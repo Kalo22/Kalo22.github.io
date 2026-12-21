@@ -1,93 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA_Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href = "style.css">
-    <title>Home</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- morning-scout-template -->
+<title>Morning Scout</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px; line-height: 1.5; }
+  h1 { margin: 0; }
+  .date { color: #666; margin: 4px 0 24px; }
+  h2 { border-bottom: 1px solid #8884; padding-bottom: 4px; margin-top: 32px; text-transform: capitalize; }
+  article { margin: 16px 0; }
+  article h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  article a { text-decoration: none; }
+  article a:hover { text-decoration: underline; }
+  .src { color: #666; font-size: .85rem; }
+</style>
 </head>
 <body>
-    <header>
-        <div id="nav-icon1" class="menu-trigger" onclick="toggleMenu()">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <nav class = "menu">
-            <ul>
-                <li><a href = "/index.html">Home</a></li>
-                <li><a href = "/about.html">About</a></li>
-                <li><a href = "/demos.html">Demos</a></li>
-                <li><a href = "https://github.com/kalo22">Git Repos</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <div class="scroll-to-top" id="scrollToTop">
-        <span>&#10597;</span>
-    </div>
-
-    <div class="photo" id="dynamicPhoto">
-        <img src="images/aplbg.jpeg" alt="cybergirl">
-        <div class="title-overlay">
-            <h1 class="gradient-text">Code the Future</h1>
-        </div>
-    </div>
-    <div class="gradient-text2">
-        <h1>Code the Future</h1>
-    </div>
-    <div class="container">
-        <h2>Here you can find some of my sideprojects</h2>
-        <h1>Memes!</h1>
-        <div class="feed-item" id="inner-box">
-            <img src="memes/meme1.png" alt="meme1">
-        </div>
-        <div class="feed-item" id="inner-box">
-            <img src="memes/meme2.png" alt="meme1">
-        </div>
-        <div class="feed-item" id="inner-box">
-            <video controls>
-                <source src="memes/videoMeme1.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="last-item">
-            <div class="feed-item" id="inner-box">
-                <img src="memes/meme3.png" alt="meme1">
-            </div>
-        </div>
-    </div>
-
-    <footer class="footer">
-        <div class="waves">
-          <div class="wave" id="wave1"></div>
-          <div class="wave" id="wave2"></div>
-          <div class="wave" id="wave3"></div>
-          <div class="wave" id="wave4"></div>
-        </div>
-        <ul class="social-icon">
-          <!--<li class="social-icon__item"><a class="social-icon__link" href="#">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a></li>
-          <li class="social-icon__item"><a class="social-icon__link" href="#">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a></li>-->
-          <li class="social-icon__item"><a class="social-icon__link" href="https://www.linkedin.com/in/kaloyan-mladenov-75aa75227">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a></li>
-          <li class="social-icon__item"><a class="social-icon__link" href="https://www.instagram.com/klnmldnv/">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a></li>
-        </ul>
-        <p>&copy;2023 Kaloyan Mladenov | All Rights Reserved</p>
-    </footer>
-
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
-    <script src="script.js"></script>
-
+<h1>Morning Scout</h1>
+<p class="date" id="date">Loading…</p>
+<main id="news"></main>
+<script>
+const FIELDS = [["aviation", "Aviation"], ["technology", "Technology"], ["general", "General"]];
+fetch("news.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(({ items }) => {
+    const latest = items.map(i => i.date).sort().pop();
+    const el = document.getElementById("date");
+    if (!latest) { el.textContent = "No news yet."; return; }
+    el.textContent = new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
+      { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    const main = document.getElementById("news");
+    for (const [key, label] of FIELDS) {
+      const list = items.filter(i => i.date === latest && i.field === key);
+      if (!list.length) continue;
+      const h2 = document.createElement("h2");
+      h2.textContent = label;
+      main.append(h2);
+      for (const i of list) {
+        const a = document.createElement("article");
+        const h3 = document.createElement("h3");
+        const link = document.createElement("a");
+        link.href = i.url; link.target = "_blank"; link.rel = "noopener";
+        link.textContent = i.title;
+        h3.append(link);
+        const p = document.createElement("p");
+        p.textContent = i.summary;
+        const s = document.createElement("div");
+        s.className = "src";
+        s.textContent = i.source;
+        a.append(h3, p, s);
+        main.append(a);
+      }
+    }
+  })
+  .catch(() => { document.getElementById("date").textContent = "Could not load the news."; });
+</script>
 </body>
 </html>
