@@ -2,7 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0a08">
+<meta name="description" content="Daily aviation, defence, technology, general and Bulgarian news.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Scout">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <!-- morning-scout-template -->
 <title>Morning Scout</title>
 <style>
@@ -58,7 +67,7 @@
               transform-origin: 0 50%; transform: scaleX(0); transition: transform 1s .2s ease-out; }
   section.in h2::after { transform: scaleX(1); }
 
-  article { position: relative; overflow: hidden; padding: 22px 26px 20px; margin-bottom: 24px; border-radius: 16px;
+  article { position: relative; overflow: hidden; margin-bottom: 24px; border-radius: 16px;
             background: linear-gradient(160deg, var(--card2), var(--card)); border: 1px solid var(--line);
             opacity: 0; transform: translateY(26px) scale(.98);
             transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s; }
@@ -68,18 +77,36 @@
   article.in { opacity: 1; transform: none; }
   article.in:hover { transform: translateY(-4px); border-color: #6b3b17; box-shadow: 0 14px 34px rgba(255,122,26,.16); }
   article:hover::before { transform: scaleY(1); }
-  .pic { margin: -22px -26px 22px; aspect-ratio: 16 / 9; overflow: hidden; background: #120c08; }
+  .txt { padding: 20px 22px 18px; }
+  .pic { aspect-ratio: 16 / 9; overflow: hidden; background: #120c08; }
+  @media (min-width: 720px) {
+    article.has-pic { display: grid; grid-template-columns: 300px 1fr; }
+    article.has-pic .pic { aspect-ratio: auto; min-height: 100%; }
+    .txt { padding: 24px 28px 22px; align-self: center; }
+  }
   .pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2,.8,.2,1); }
   article:hover .pic img { transform: scale(1.06); }
-  article h3 { margin: 0 0 12px; font-size: clamp(1.3rem, 3.6vw, 1.65rem); font-weight: 750; letter-spacing: -.015em; line-height: 1.25; }
+  article h3 { margin: 0 0 12px; font-size: clamp(1.25rem, 3.4vw, 1.55rem); font-weight: 750; letter-spacing: -.015em; line-height: 1.25; }
   article h3 a { color: var(--text); text-decoration: none; background: linear-gradient(var(--orange), var(--orange))
                  0 100% / 0 2px no-repeat; transition: background-size .4s, color .3s; }
   article h3 a:hover { color: var(--amber); background-size: 100% 2px; }
-  article p { margin: 0; color: var(--muted); font-size: 1.04rem; }
+  article p { margin: 0; color: var(--muted); font-size: 1rem; }
   .src { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: .72rem; letter-spacing: .14em;
          text-transform: uppercase; color: var(--orange); }
   .src::before { content: ""; width: 18px; height: 1px; background: var(--orange); }
 
+  header { padding-top: max(64px, calc(env(safe-area-inset-top) + 40px)); }
+  nav { top: max(10px, env(safe-area-inset-top)); -webkit-overflow-scrolling: touch; }
+  nav a { min-height: 40px; display: inline-flex; align-items: center; }
+  article h3 a { -webkit-tap-highlight-color: rgba(255,122,26,.25); }
+  @media (max-width: 600px) {
+    header { padding-bottom: 20px; }
+    main { padding: 0 12px calc(56px + env(safe-area-inset-bottom)); }
+    section { margin-top: 64px; }
+    h2 { margin-bottom: 20px; }
+    article { margin-bottom: 18px; }
+    nav a { padding: 8px 13px; }
+  }
   footer { text-align: center; color: #7d6d5e; font-size: .85rem; padding: 0 16px 40px; }
 
   @media (prefers-reduced-motion: reduce) {
@@ -143,10 +170,13 @@ fetch("news.json", { cache: "no-store" })
           img.loading = first ? "eager" : "lazy";
           if (first) img.fetchPriority = "high";
           img.src = i.image;
-          img.onerror = () => pic.remove();
+          img.onerror = () => { pic.remove(); art.classList.remove("has-pic"); };
           pic.append(img);
           art.append(pic);
+          art.classList.add("has-pic");
         }
+        const txt = document.createElement("div");
+        txt.className = "txt";
         const h3 = document.createElement("h3");
         const link = document.createElement("a");
         link.href = i.url; link.target = "_blank"; link.rel = "noopener";
@@ -154,12 +184,13 @@ fetch("news.json", { cache: "no-store" })
         h3.append(link);
         const p = document.createElement("p");
         p.textContent = i.summary;
-        art.append(h3, p);
+        txt.append(h3, p);
         if (i.source) {
           const s = document.createElement("div");
           s.className = "src"; s.textContent = i.source;
-          art.append(s);
+          txt.append(s);
         }
+        art.append(txt);
         sec.append(art);
       });
       main.append(sec);
@@ -196,6 +227,9 @@ fetch("news.json", { cache: "no-store" })
     spy();
   })
   .catch(() => { document.getElementById("date").textContent = "Could not load the news."; });
+
+// make the site installable and usable offline
+if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
 
 // progress bar and nav glow
 const bar = document.getElementById("bar");
