@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0d0a08">
 <meta name="description" content="Daily aviation, defence, technology, general and Bulgarian news.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Scout">
@@ -229,7 +229,15 @@ fetch("news.json", { cache: "no-store" })
   .catch(() => { document.getElementById("date").textContent = "Could not load the news."; });
 
 // make the site installable and usable offline
-if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+// when a new version is deployed, the new service worker deletes the old cache and the page reloads once
+if ("serviceWorker" in navigator) {
+  const hadWorker = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (hadWorker && !reloaded) { reloaded = true; location.reload(); }
+  });
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }));
+}
 
 // progress bar and nav glow
 const bar = document.getElementById("bar");

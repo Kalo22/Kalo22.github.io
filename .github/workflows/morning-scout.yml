@@ -79,6 +79,10 @@ jobs:
             Today is ${{ steps.d.outputs.today }} (Sofia time). Only use stories published after ${{ steps.d.outputs.from }} Sofia time.
             Follow scout/INSTRUCTIONS.md exactly. Edit only news.json.
 
+      - name: Add article photos
+        if: steps.d.outputs.run == 'true'
+        run: python3 scout/images.py "${{ steps.d.outputs.today }}"
+
       - name: Check the result
         if: steps.d.outputs.run == 'true'
         run: |
@@ -110,6 +114,8 @@ jobs:
         if: steps.d.outputs.run == 'true'
         run: |
           TODAY="${{ steps.d.outputs.today }}"
+          # new cache name, so phones and browsers drop the old saved copy of the site
+          python3 scout/stamp.py
           git add -A
           git commit -m "Morning Scout news for $TODAY"
           git push -u origin "$TODAY"
