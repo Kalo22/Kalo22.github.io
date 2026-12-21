@@ -10,7 +10,7 @@ A software engineer who works for EADX (technical migration, integration, AI imp
 
 1. Read `news.json`. Items in it are news already posted in the last days. Do not post the same story again (same link or same headline).
 2. Read `scout/sources.md` and `scout/criteria.md`. Follow the criteria.
-3. For each category, read its websites from `sources.md` (WebFetch). If a site blocks access or has nothing new, use WebSearch for the same category. Only use stories published inside the time window given in the task.
+3. For each category, read its websites from `sources.md` (WebFetch). Never use a site in the Blacklist section of `sources.md`, and skip stories that are only available there. If a site blocks access or has nothing new, use WebSearch for the same category. Only use stories published inside the time window given in the task.
 4. Open each article before using it. Never invent a story, a quote, a number or a link.
 5. Add new items to `news.json` with today's date. Pick exactly: 3 `aviation`, 3 `defence`, 5 `technology`, 5 `general`, 3 `bulgaria`. If there are not enough good stories for a category, add fewer.
 
