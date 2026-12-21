@@ -8,13 +8,14 @@ Edit this list by hand whenever you want. For each category, read these websites
 3. The Aviationist: https://theaviationist.com
 4. Simple Flying: https://simpleflying.com
 5. AeroTime: https://www.aerotime.aero
+6. HeliHub (helicopters): https://www.helihub.com
 
 ## Defence
 1. Army Recognition: https://www.armyrecognition.com
 2. Breaking Defense: https://breakingdefense.com
 3. Defense News: https://www.defensenews.com
 4. Defense One: https://www.defenseone.com
-5. Janes: https://www.janes.com
+5. Janes defence news: https://www.janes.com/osint-insights/defence-news
 
 ## Technology
 1. The Register: https://www.theregister.com
@@ -29,10 +30,11 @@ Edit this list by hand whenever you want. For each category, read these websites
 3. BBC News: https://www.bbc.com/news
 4. Euronews: https://www.euronews.com
 5. Al Jazeera: https://www.aljazeera.com
+6. Bloomberg: https://www.bloomberg.com
 
 ## Bulgaria
 1. BTA (Bulgarian News Agency, English): https://www.bta.bg/en
-2. Novinite: https://www.novinite.com
-3. The Sofia Globe: https://sofiaglobe.com
+2. Mediapool: https://www.mediapool.bg
+3. Bloomberg TV Bulgaria: https://www.bloombergtv.bg
 4. BNR Radio Bulgaria (English): https://bnr.bg/en
-5. Euractiv Bulgaria: https://euractiv.bg
+5. Kapital (Capital): https://www.capital.bg
