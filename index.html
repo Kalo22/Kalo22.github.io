@@ -63,6 +63,9 @@
   article.in { opacity: 1; transform: none; }
   article.in:hover { transform: translateY(-4px); border-color: #6b3b17; box-shadow: 0 14px 34px rgba(255,122,26,.16); }
   article:hover::before { transform: scaleY(1); }
+  .pic { margin: -18px -22px 16px; height: 210px; overflow: hidden; background: #120c08; }
+  .pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2,.8,.2,1); }
+  article:hover .pic img { transform: scale(1.06); }
   article h3 { margin: 0 0 8px; font-size: 1.12rem; line-height: 1.35; }
   article h3 a { color: var(--text); text-decoration: none; background: linear-gradient(var(--orange), var(--orange))
                  0 100% / 0 2px no-repeat; transition: background-size .4s, color .3s; }
@@ -126,6 +129,15 @@ fetch("news.json", { cache: "no-store" })
       list.forEach((i, n) => {
         const art = document.createElement("article");
         art.style.transitionDelay = (n * 120) + "ms";
+        if (i.image) {
+          const pic = document.createElement("div");
+          pic.className = "pic";
+          const img = document.createElement("img");
+          img.src = i.image; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+          img.onerror = () => pic.remove();
+          pic.append(img);
+          art.append(pic);
+        }
         const h3 = document.createElement("h3");
         const link = document.createElement("a");
         link.href = i.url; link.target = "_blank"; link.rel = "noopener";
@@ -167,6 +179,7 @@ fetch("news.json", { cache: "no-store" })
       const secs = [...main.querySelectorAll("section")];
       let key = secs[0] && secs[0].id;
       for (const s of secs) if (s.getBoundingClientRect().top < innerHeight * 0.4) key = s.id;
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) key = secs[secs.length - 1].id;
       setActive(key);
     };
     addEventListener("scroll", spy, { passive: true });
