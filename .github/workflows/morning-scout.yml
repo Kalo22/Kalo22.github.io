@@ -1,0 +1,129 @@
+name: Morning Scout
+
+on:
+  schedule:
+    # 08:00 in Sofia is 05:00 UTC in summer and 06:00 UTC in winter.
+    # Both times are listed; the first step lets only the right one continue.
+    - cron: "0 5 * * 1-5"
+    - cron: "0 6 * * 1-5"
+  workflow_dispatch: {}
+
+concurrency:
+  group: morning-scout
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Work out the date and search window
+        id: d
+        run: |
+          H=$(TZ=Europe/Sofia date +%H)
+          W=$(TZ=Europe/Sofia date +%u)
+          TODAY=$(TZ=Europe/Sofia date +%F)
+          RUN=true
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" != "08" ]; then RUN=false; fi
+          # Monday (and a manual run at the weekend) covers everything since Friday 18:00
+          if [ "$W" = "1" ] || [ "$W" = "6" ] || [ "$W" = "7" ]; then
+            FROM="$(TZ=Europe/Sofia date -d 'last friday' +%F) 18:00"
+          else
+            FROM="$(TZ=Europe/Sofia date -d yesterday +%F) 18:00"
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          echo "from=$FROM" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the site
+        if: steps.d.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Start today's branch and clean the memory
+        if: steps.d.outputs.run == 'true'
+        run: |
+          TODAY="${{ steps.d.outputs.today }}"
+          git config user.name "morning-scout-bot"
+          git config user.email "morning-scout-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$TODAY" >/dev/null 2>&1; then
+            git fetch origin "$TODAY"
+            git checkout -B "$TODAY" "origin/$TODAY"
+            git merge origin/main --no-edit
+          else
+            git checkout -b "$TODAY"
+          fi
+          # keep the last 5 days; drop today's items so a re-run starts clean
+          python3 - "$TODAY" <<'PY'
+          import json, sys, datetime
+          today = datetime.date.fromisoformat(sys.argv[1])
+          d = json.load(open("news.json"))
+          keep = [i for i in d["items"]
+                  if 0 < (today - datetime.date.fromisoformat(i["date"])).days <= 5]
+          json.dump({"items": keep}, open("news.json", "w"), indent=2, ensure_ascii=False)
+          print("kept", len(keep), "older items")
+          PY
+
+      - name: Scan the news with Claude
+        if: steps.d.outputs.run == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_args: --allowedTools "WebSearch,WebFetch,Read,Write,Edit" --max-turns 80
+          prompt: |
+            Today is ${{ steps.d.outputs.today }} (Sofia time). Only use stories published after ${{ steps.d.outputs.from }} Sofia time.
+            Follow scout/INSTRUCTIONS.md exactly. Edit only news.json.
+
+      - name: Check the result
+        if: steps.d.outputs.run == 'true'
+        run: |
+          TODAY="${{ steps.d.outputs.today }}"
+          CHANGED=$(git status --porcelain | awk '{print $2}' | sort | tr '\n' ' ')
+          echo "Changed files: $CHANGED"
+          if [ "$CHANGED" != "news.json " ]; then echo "::error::Only news.json may change"; exit 1; fi
+          python3 - "$TODAY" <<'PY'
+          import json, sys, collections
+          today = sys.argv[1]
+          items = json.load(open("news.json"))["items"]
+          new = [i for i in items if i["date"] == today]
+          want = {"aviation": 3, "defence": 3, "technology": 5, "general": 5, "bulgaria": 3}
+          got = collections.Counter(i["field"] for i in new)
+          for i in new:
+              assert i["field"] in want, i
+              assert i["url"].startswith("https://"), i
+              assert i["title"] and i["summary"] and i["source"], i
+              assert "image" not in i or i["image"].startswith("https://"), i
+          if not new:
+              sys.exit("No news for today")
+          for k, n in want.items():
+              if got[k] < n:
+                  print(f"::warning::{k}: {got[k]} of {n}")
+          print("OK", dict(got))
+          PY
+
+      - name: Commit, push the dated branch and merge into main
+        if: steps.d.outputs.run == 'true'
+        run: |
+          TODAY="${{ steps.d.outputs.today }}"
+          git add -A
+          git commit -m "Morning Scout news for $TODAY"
+          git push -u origin "$TODAY"
+          git checkout main
+          git pull origin main
+          git merge --no-ff "$TODAY" -m "Merge $TODAY"
+          git push origin main
+
+      - name: Check the live site
+        if: steps.d.outputs.run == 'true'
+        run: |
+          TODAY="${{ steps.d.outputs.today }}"
+          for i in 1 2 3 4 5 6; do
+            sleep 40
+            if curl -s https://kalo22.github.io/news.json | grep -q "\"date\": \"$TODAY\""; then echo "Live site updated"; exit 0; fi
+          done
+          echo "::warning::The live site did not show today's news after 4 minutes"
