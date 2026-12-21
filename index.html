@@ -6,41 +6,69 @@
 <!-- morning-scout-template -->
 <title>Morning Scout</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px; line-height: 1.5; }
-  h1 { margin: 0; }
-  .date { color: #666; margin: 4px 0 24px; }
-  h2 { border-bottom: 1px solid #8884; padding-bottom: 4px; margin-top: 32px; text-transform: capitalize; }
-  article { margin: 16px 0; }
-  article h3 { margin: 0 0 4px; font-size: 1.05rem; }
-  article a { text-decoration: none; }
-  article a:hover { text-decoration: underline; }
-  .src { color: #666; font-size: .85rem; }
+  :root {
+    --bg: #f5f6f8; --card: #ffffff; --text: #1b1f27; --muted: #667085; --line: #e4e7ec;
+    --accent: #2f5bea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1218; --card: #181c25; --text: #e8eaf0; --muted: #98a2b3; --line: #2a3040; --accent: #7a9bff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 40px 20px 24px; text-align: center; }
+  header h1 { margin: 0; font-size: 2rem; letter-spacing: -.02em; }
+  .date { margin: 6px 0 0; color: var(--muted); }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0 16px 8px;
+        position: sticky; top: 0; background: var(--bg); z-index: 1; padding-top: 8px; }
+  nav a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+          color: var(--text); text-decoration: none; font-size: .9rem; }
+  nav a:hover { border-color: var(--accent); color: var(--accent); }
+  main { max-width: 800px; margin: 0 auto; padding: 8px 16px 56px; }
+  section { margin-top: 32px; scroll-margin-top: 56px; }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--accent);
+       margin: 0 0 12px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+            padding: 16px 20px; margin-bottom: 12px; }
+  article h3 { margin: 0 0 6px; font-size: 1.1rem; line-height: 1.35; }
+  article h3 a { color: var(--text); text-decoration: none; }
+  article h3 a:hover { color: var(--accent); }
+  article p { margin: 0; color: var(--muted); }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 32px; }
 </style>
 </head>
 <body>
-<h1>Morning Scout</h1>
-<p class="date" id="date">Loading…</p>
+<header>
+  <h1>Morning Scout</h1>
+  <p class="date" id="date">Loading…</p>
+</header>
+<nav id="nav"></nav>
 <main id="news"></main>
+<footer>Updated every weekday morning.</footer>
 <script>
-const FIELDS = [["aviation", "Aviation"], ["technology", "Technology"], ["general", "General"]];
+const FIELDS = [["aviation", "Aviation"], ["defence", "Defence"], ["technology", "Technology"],
+                ["general", "General"], ["bulgaria", "Bulgaria"]];
 fetch("news.json", { cache: "no-store" })
   .then(r => r.json())
   .then(({ items }) => {
     const latest = items.map(i => i.date).sort().pop();
-    const el = document.getElementById("date");
-    if (!latest) { el.textContent = "No news yet."; return; }
-    el.textContent = new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
+    const dateEl = document.getElementById("date");
+    if (!latest) { dateEl.textContent = "No news yet."; return; }
+    dateEl.textContent = new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
       { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-    const main = document.getElementById("news");
+    const main = document.getElementById("news"), nav = document.getElementById("nav");
     for (const [key, label] of FIELDS) {
       const list = items.filter(i => i.date === latest && i.field === key);
       if (!list.length) continue;
+      const a = document.createElement("a");
+      a.href = "#" + key; a.textContent = label; nav.append(a);
+      const sec = document.createElement("section");
+      sec.id = key;
       const h2 = document.createElement("h2");
       h2.textContent = label;
-      main.append(h2);
+      sec.append(h2);
       for (const i of list) {
-        const a = document.createElement("article");
+        const art = document.createElement("article");
         const h3 = document.createElement("h3");
         const link = document.createElement("a");
         link.href = i.url; link.target = "_blank"; link.rel = "noopener";
@@ -48,12 +76,10 @@ fetch("news.json", { cache: "no-store" })
         h3.append(link);
         const p = document.createElement("p");
         p.textContent = i.summary;
-        const s = document.createElement("div");
-        s.className = "src";
-        s.textContent = i.source;
-        a.append(h3, p, s);
-        main.append(a);
+        art.append(h3, p);
+        sec.append(art);
       }
+      main.append(sec);
     }
   })
   .catch(() => { document.getElementById("date").textContent = "Could not load the news."; });

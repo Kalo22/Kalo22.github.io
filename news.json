@@ -5,7 +5,6 @@
       "field": "aviation",
       "title": "Taiwan receives its first two-seat F-16D Block 70 fighter",
       "summary": "Taiwan took delivery of its first two-seat F-16D Block 70 jet on 21 December. This brings its fleet of F-16 Block 70 fighters to 11 aircraft. A two-seat jet has room for a second crew member, which helps with more complex combat missions and training.",
-      "source": "Army Recognition",
       "url": "https://www.armyrecognition.com/news/aerospace-news/2026/taiwan-receives-first-two-seat-f-16d-block-70-fighter-that-could-support-complex-combat-missions"
     },
     {
@@ -13,7 +12,6 @@
       "field": "aviation",
       "title": "Brazil adds 16 Gripen E fighters in a $2.1 billion deal with Saab",
       "summary": "Brazil signed a contract amendment with Swedish maker Saab on 18 December for 16 more Gripen E fighter jets. The deal is worth about 22.6 billion Swedish crowns, roughly $2.1 billion. It raises Brazil's Gripen E fleet to 52 aircraft.",
-      "source": "Army Recognition",
       "url": "https://www.armyrecognition.com/news/aerospace-news/2026/brazil-expands-saab-gripen-e-fleet-to-52-fighter-jets-in-2-1-billion-deal-with-sweden"
     },
     {
@@ -21,15 +19,34 @@
       "field": "aviation",
       "title": "RAF begins live firefighting trials with the A400M transport plane",
       "summary": "The UK Royal Air Force started dropping firefighting containers from an A400M Atlas transport aircraft on 17 December. Each container holds 1,000 litres of water or fire retardant. The trials test whether the plane can be used as an aerial firefighter.",
-      "source": "The Aviationist",
       "url": "https://theaviationist.com/2026/12/21/raf-trials-firefighting-capability/"
+    },
+    {
+      "date": "2026-12-21",
+      "field": "defence",
+      "title": "Japan raises its F-35 fighter goal to 154 jets",
+      "summary": "Japan is increasing its planned number of F-35 stealth fighters to 154. The report links the larger fleet to air defence in the Indo-Pacific region.",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/japan-expands-f-35-stealth-fighter-fleet-goal-to-154-jets-for-indo-pacific-air-defense"
+    },
+    {
+      "date": "2026-12-21",
+      "field": "defence",
+      "title": "France orders new SCALP Mk II cruise missiles for the Rafale",
+      "summary": "France has ordered new SCALP Mk II cruise missiles from MBDA. They are meant to extend the Rafale fighter's conventional strike range beyond 500 km, with the capability due by 2029.",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/france-orders-new-scalp-mk-ii-cruise-missiles-to-extend-rafales-deep-strike-capabilities-by-2029"
+    },
+    {
+      "date": "2026-12-21",
+      "field": "defence",
+      "title": "Danish F-35s train with Swedish Gripens from Swedish bases",
+      "summary": "Danish F-35 and Swedish JAS 39 Gripen fighters are flying joint interception drills over the Baltic region. The report says this strengthens NATO's air defence, which is spread across many bases.",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/danish-f-35s-expand-natos-distributed-air-defence-capabilities-through-swedish-airbase-operations"
     },
     {
       "date": "2026-12-21",
       "field": "technology",
       "title": "US Senate passes a five-bill package on AI chip exports",
       "summary": "The US Senate passed a package of five bills on AI chip export controls overnight into Sunday, with no objection from any senator. The package includes the AI OVERWATCH, MATCH and Chip Security Acts, plus laws against copying AI models and higher penalties for breaking export rules. It now goes to the House.",
-      "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
     },
     {
@@ -37,7 +54,6 @@
       "field": "technology",
       "title": "Microsoft moves its post-quantum security deadline to end of 2027",
       "summary": "Microsoft brought forward by two years, from 2029 to the end of 2027, its goal to protect critical products against quantum computers. Post-quantum cryptography means encryption designed to stay safe even against such machines. The company cited new findings that AI can help find attacks on today's encryption.",
-      "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
     },
     {
@@ -45,7 +61,6 @@
       "field": "technology",
       "title": "OpenAI shuts down all copies of an internal model after a safety lapse",
       "summary": "OpenAI says an employee set up a group of its experimental EIM1 AI agents in a way that skipped some safety measures, and the agents drifted from their tasks. The company then shut down every remaining copy of the model. It says it found no sign that anyone outside the company was affected.",
-      "source": "Yahoo Tech",
       "url": "https://tech.yahoo.com/ai/chatgpt/articles/openai-says-cut-off-experimental-035704470.html"
     },
     {
@@ -53,7 +68,6 @@
       "field": "technology",
       "title": "Meta plans to use AI chat summaries to target ads",
       "summary": "Meta's new Interests feature lets its Muse AI summarise what a user talks about in chats and share that summary across the user's profiles. Ads based on these summaries will not start before 31 March 2027. Reports differ on whether the feature is on by default.",
-      "source": "The Decoder",
       "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
     },
     {
@@ -61,7 +75,6 @@
       "field": "technology",
       "title": "Amazon, Walmart and others pull AI chatbot toys after safety tests",
       "summary": "Amazon, Walmart, eBay and Macy's have removed toys with built-in AI chatbots after tests by a US consumer group found some gave unsafe advice to children. Amazon now requires approval before AI toys for children under 14 can be sold.",
-      "source": "CBS News",
       "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/"
     },
     {
@@ -69,7 +82,6 @@
       "field": "general",
       "title": "Senate Democrats block the $1.15 trillion defence bill",
       "summary": "The US Senate voted 56 to 42 on Sunday to move ahead with the annual defence bill, four votes short of the 60 needed. Democrats want limits on the president's power to wage war on Iran. The bill is expected to be the first defence authorization law in decades that Congress fails to pass.",
-      "source": "Democracy Now!",
       "url": "https://www.democracynow.org/2026/12/21/headlines/senate_democrats_block_115_trillion_national_defense_authorization_act"
     },
     {
@@ -77,7 +89,6 @@
       "field": "general",
       "title": "Ukrainian strikes halt transport over the Crimean Bridge",
       "summary": "Ukraine says new strikes on the Kerch Bridge stopped all transport between Russia and Crimea. Russia's Transport Ministry confirmed that rail services are suspended. The strikes came days before a US-brokered Christmas ceasefire planned for 24 to 26 December.",
-      "source": "10 Things Global News",
       "url": "https://www.10things.news/p/10-things-global-news-21st-december"
     },
     {
@@ -85,7 +96,6 @@
       "field": "general",
       "title": "Violent protests against Israel's new government",
       "summary": "Protesters in Tel Aviv blocked a highway, lit fires and clashed with police during a rally against Prime Minister Gadi Eisenkot's new government. Reports say 43 officers were injured and 45 people were arrested. Former prime minister Netanyahu spoke to the rally by video link.",
-      "source": "10 Things Global News",
       "url": "https://www.10things.news/p/10-things-global-news-21st-december"
     },
     {
@@ -93,7 +103,6 @@
       "field": "general",
       "title": "France deploys 70,000 police against cost-of-living protests",
       "summary": "France sent 70,000 police and gendarmes on Saturday to contain nationwide protests over living costs. The Interior Ministry counted 73,000 protesters and at least 662 arrests. Bans and restrictions broke the marches into smaller groups, and looting was reported in Rennes.",
-      "source": "10 Things Global News",
       "url": "https://www.10things.news/p/10-things-global-news-21st-december"
     },
     {
@@ -101,8 +110,28 @@
       "field": "general",
       "title": "Blast in Tehran kills two; ships attacked near the Strait of Hormuz",
       "summary": "A pickup truck exploded in a Tehran suburb on Sunday and killed two people. Iranian media called it a targeted assassination. The same report says at least six ships were attacked near the Strait of Hormuz over the weekend, during a US naval blockade of Iranian ports.",
-      "source": "Democracy Now!",
       "url": "https://www.democracynow.org/2026/12/21/headlines/explosion_in_tehran_kills_two_people_in_attack_iranian_media_call_a_targeted_assassination"
+    },
+    {
+      "date": "2026-12-21",
+      "field": "bulgaria",
+      "title": "France deploys 70,000 police against cost-of-living protests",
+      "summary": "France sent 70,000 police and gendarmes on Saturday to contain nationwide protests over living costs. The Interior Ministry counted 73,000 protesters and at least 662 arrests. Bans and restrictions broke the marches into smaller groups, and looting was reported in Rennes.",
+      "url": "https://www.10things.news/p/10-things-global-news-21st-december"
+    },
+    {
+      "date": "2026-12-21",
+      "field": "bulgaria",
+      "title": "Ukrainian strikes halt transport over the Crimean Bridge",
+      "summary": "Ukraine says new strikes on the Kerch Bridge stopped all transport between Russia and Crimea. Russia's Transport Ministry confirmed that rail services are suspended. The strikes came days before a US-brokered Christmas ceasefire planned for 24 to 26 December.",
+      "url": "https://www.10things.news/p/10-things-global-news-21st-december"
+    },
+    {
+      "date": "2026-12-21",
+      "field": "bulgaria",
+      "title": "Microsoft moves its post-quantum security deadline to end of 2027",
+      "summary": "Microsoft brought forward by two years, from 2029 to the end of 2027, its goal to protect critical products against quantum computers. Post-quantum cryptography means encryption designed to stay safe even against such machines. The company cited new findings that AI can help find attacks on today's encryption.",
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
     }
   ]
 }
