@@ -23,12 +23,11 @@ A software engineer who works for EADX (technical migration, integration, AI imp
   "title": "Headline in plain English",
   "summary": "2 to 3 sentences in your own words, key fact first.",
   "source": "Publisher name",
-  "url": "https://link-to-the-article",
-  "image": "https://optional-main-photo-address"
+  "url": "https://link-to-the-article"
 }
 ```
 
-- `image` is optional. Use the article's main photo address (its `og:image`) only if it shows the story. Skip generic banners, logos and unrelated pictures. Never download the file.
+- Do not add an `image` field. A script adds the photos afterwards.
 - Do not copy article text. Do not quote more than a few words.
 - Keep the file valid JSON in the form `{"items": [...]}`.
 
