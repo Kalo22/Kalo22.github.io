@@ -1,0 +1,54 @@
+name: Trial pipeline
+
+# Manual only. Runs the new news pipeline and saves the result as a download.
+# It publishes nothing and does not touch news.json.
+on:
+  workflow_dispatch:
+    inputs:
+      categories:
+        description: "Category keys separated by commas (empty means all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CATEGORIES: ${{ inputs.categories }}
+      OUT: ${{ github.workspace }}/trial
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install the claude command
+        run: npm install -g @anthropic-ai/claude-code@2.1.355
+
+      - name: Collect candidates
+        run: python3 scout/collect.py --out "$OUT" --categories "$CATEGORIES"
+
+      - name: Choose and summarise
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python3 scout/summarise.py --out "$OUT" --categories "$CATEGORIES"
+
+      - name: Build the data files
+        # also after a failure above, so that old files get marked stale
+        if: ${{ !cancelled() }}
+        run: python3 scout/build.py --out "$OUT" --categories "$CATEGORIES"
+
+      - name: Save the result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trial-data
+          # candidates/ holds text copied from websites, so it is left out
+          path: |
+            trial/
+            !trial/candidates/
+          retention-days: 3
+          if-no-files-found: warn
