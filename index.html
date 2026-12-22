@@ -19,24 +19,34 @@
 </head>
 <body>
 <div id="bar"></div>
+<button id="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+<div id="shade"></div>
+<nav id="menu" aria-label="Menu"></nav>
 <header>
   <span class="kicker">Morning Scout</span>
-  <h1>Daily briefing</h1>
+  <h1 id="title" tabindex="-1">Daily briefing</h1>
   <p class="date" id="date">Loading…</p>
 </header>
-<nav id="nav"><span id="pill"></span></nav>
-<main id="news"></main>
+<nav id="nav" aria-label="Sections"><span id="pill"></span></nav>
+<main>
+  <div id="page"></div>
+  <div id="news"></div>
+</main>
 <footer>Updated every weekday morning.</footer>
 <script type="module" src="js/app.js"></script>
 <script>
 // make the site installable and usable offline
 // when a new version is deployed, the new service worker deletes the old cache and the page reloads once
+// the reload waits while Settings, Profile or the category picker is shown, so nothing is lost while choosing
 if ("serviceWorker" in navigator) {
   const hadWorker = !!navigator.serviceWorker.controller;
-  let reloaded = false;
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (hadWorker && !reloaded) { reloaded = true; location.reload(); }
-  });
+  let waiting = false, reloaded = false;
+  const reload = () => {
+    const { view, unsaved } = document.body.dataset;
+    if (waiting && !reloaded && !unsaved && !["settings", "profile", "picker"].includes(view)) { reloaded = true; location.reload(); }
+  };
+  navigator.serviceWorker.addEventListener("controllerchange", () => { waiting = hadWorker; reload(); });
+  addEventListener("viewchange", reload);
   addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }));
 }
 </script>

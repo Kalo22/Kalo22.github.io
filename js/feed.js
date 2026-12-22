@@ -1,14 +1,16 @@
-// Builds the news sections and their nav links. News text is set with textContent only.
+// Builds the news sections and, when a nav is given, their links. News text is set with textContent only.
 // only https addresses become links or photos
 const isHttps = u => typeof u === "string" && u.startsWith("https://");
 
 export function renderFeed(items, categories, main, nav) {
   const links = {};
-  for (const { key, label } of categories) {
-    const list = items.filter(i => i.field === key);
+  for (const { key, label, limit } of categories) {
+    const list = items.filter(i => i.field === key).slice(0, limit);
     if (!list.length) continue;
-    const a = document.createElement("a");
-    a.href = "#" + key; a.textContent = label; nav.append(a); links[key] = a;
+    if (nav) {
+      const a = document.createElement("a");
+      a.href = "#" + key; a.textContent = label; nav.append(a); links[key] = a;
+    }
     const sec = document.createElement("section");
     sec.id = key;
     const h2 = document.createElement("h2");
