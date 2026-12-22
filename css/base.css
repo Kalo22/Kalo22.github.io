@@ -1,0 +1,75 @@
+/* Layout and motion, shared by all themes. Colours and looks are in css/themes/. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+
+/* progress bar */
+#bar { position: fixed; top: 0; left: 0; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(0);
+       z-index: 10; }
+
+header { padding: 64px 20px 28px; text-align: center; }
+.kicker { display: inline-block; letter-spacing: .3em; font-size: .75rem; text-transform: uppercase; padding: 4px 14px; }
+header h1 { margin: 16px 0 6px; font-size: clamp(2.2rem, 7vw, 3.6rem); letter-spacing: -.03em; line-height: 1.05; }
+.date { margin: 0; }
+
+/* sticky nav */
+nav { position: sticky; top: 10px; z-index: 5; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto;
+      display: flex; gap: 4px; padding: 6px; overflow-x: auto; scrollbar-width: none;
+      transition: box-shadow .4s, border-color .4s; }
+nav::-webkit-scrollbar { display: none; }
+nav a { position: relative; z-index: 1; padding: 8px 16px; text-decoration: none; font-size: .9rem; white-space: nowrap;
+        transition: color .3s; }
+#pill { position: absolute; top: 6px; bottom: 6px; left: 0; width: 0; z-index: 0;
+        transition: transform .45s cubic-bezier(.3,1.3,.5,1), width .45s cubic-bezier(.3,1.3,.5,1); }
+
+main { max-width: 920px; margin: 0 auto; padding: 8px 16px 72px; }
+section { margin-top: 88px; scroll-margin-top: 80px; }
+section:first-child { margin-top: 48px; }
+h2 { display: flex; align-items: center; gap: 18px; margin: 0 0 28px; font-size: clamp(1.6rem, 4.5vw, 2.2rem);
+     font-weight: 800; text-transform: uppercase; letter-spacing: .12em; line-height: 1.1; }
+h2::after { content: ""; flex: 1; height: 3px; transform-origin: 0 50%; transform: scaleX(0);
+            transition: transform 1s .2s ease-out; }
+section.in h2::after { transform: scaleX(1); }
+
+article { position: relative; overflow: hidden; margin-bottom: 24px; opacity: 0; transform: translateY(26px) scale(.98);
+          transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s; }
+article::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; transform: scaleY(0);
+                  transform-origin: 50% 0; transition: transform .4s; }
+article.in { opacity: 1; transform: none; }
+article.in:hover { transform: translateY(-4px); }
+article:hover::before { transform: scaleY(1); }
+.txt { padding: 20px 22px 18px; }
+.pic { aspect-ratio: 16 / 9; overflow: hidden; }
+@media (min-width: 720px) {
+  article.has-pic { display: grid; grid-template-columns: 300px 1fr; }
+  article.has-pic .pic { aspect-ratio: auto; min-height: 100%; }
+  .txt { padding: 24px 28px 22px; align-self: center; }
+}
+.pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2,.8,.2,1); }
+article:hover .pic img { transform: scale(1.06); }
+article h3 { margin: 0 0 12px; font-size: clamp(1.25rem, 3.4vw, 1.55rem); font-weight: 750; letter-spacing: -.015em; line-height: 1.25; }
+article h3 a { text-decoration: none; transition: background-size .4s, color .3s; }
+article p { margin: 0; font-size: 1rem; }
+.src { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: .72rem; letter-spacing: .14em;
+       text-transform: uppercase; }
+.src::before { content: ""; width: 18px; height: 1px; }
+
+header { padding-top: max(64px, calc(env(safe-area-inset-top) + 40px)); }
+nav { top: max(10px, env(safe-area-inset-top)); -webkit-overflow-scrolling: touch; }
+nav a { min-height: 40px; display: inline-flex; align-items: center; }
+@media (max-width: 600px) {
+  header { padding-bottom: 20px; }
+  main { padding: 0 12px calc(56px + env(safe-area-inset-bottom)); }
+  section { margin-top: 64px; }
+  h2 { margin-bottom: 20px; }
+  article { margin-bottom: 18px; }
+  nav a { padding: 8px 13px; }
+}
+footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  article { opacity: 1; transform: none; }
+  h2::after { transform: none; }
+}

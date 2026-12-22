@@ -94,17 +94,19 @@ jobs:
           echo "Changed files: $CHANGED"
           if [ "$CHANGED" != "news.json " ]; then echo "::error::Only news.json may change"; exit 1; fi
           python3 - "$TODAY" <<'PY'
-          import json, sys, collections
+          import json, sys, collections, datetime
           today = sys.argv[1]
           items = json.load(open("news.json"))["items"]
           new = [i for i in items if i["date"] == today]
           want = {"aviation": 3, "defence": 3, "technology": 5, "general": 5, "bulgaria": 3}
           got = collections.Counter(i["field"] for i in new)
+          for i in items:
+              assert datetime.date.fromisoformat(i["date"]) <= datetime.date.fromisoformat(today), i
+              assert i["url"].startswith("https://"), i
+              assert "image" not in i or i["image"].startswith("https://"), i
           for i in new:
               assert i["field"] in want, i
-              assert i["url"].startswith("https://"), i
               assert i["title"] and i["summary"] and i["source"], i
-              assert "image" not in i or i["image"].startswith("https://"), i
           if not new:
               sys.exit("No news for today")
           for k, n in want.items():

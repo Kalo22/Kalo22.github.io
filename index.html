@@ -14,107 +14,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <!-- morning-scout-template -->
 <title>Morning Scout</title>
-<style>
-  :root {
-    --bg: #0d0a08; --card: #1a130e; --card2: #231a12; --text: #f6ede4; --muted: #b3a393;
-    --line: #33261b; --orange: #ff7a1a; --amber: #ffb347; --deep: #c2410c;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
-         background: var(--bg); }
-  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-                 background: radial-gradient(1000px 500px at 50% -120px, #3a1c0a 0%, transparent 70%); }
-
-  /* progress bar */
-  #bar { position: fixed; top: 0; left: 0; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(0);
-         background: linear-gradient(90deg, var(--deep), var(--orange), var(--amber)); z-index: 10;
-         box-shadow: 0 0 12px var(--orange); }
-
-  header { padding: 64px 20px 28px; text-align: center; }
-  .kicker { display: inline-block; color: var(--orange); letter-spacing: .3em; font-size: .75rem;
-            text-transform: uppercase; border: 1px solid var(--line); padding: 4px 14px; border-radius: 999px; }
-  header h1 { margin: 16px 0 6px; font-size: clamp(2.2rem, 7vw, 3.6rem); letter-spacing: -.03em; line-height: 1.05;
-              background: linear-gradient(120deg, #fff1e3 20%, var(--amber) 55%, var(--orange));
-              -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .date { margin: 0; color: var(--muted); }
-
-  /* sticky nav */
-  nav { position: sticky; top: 10px; z-index: 5; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto;
-        display: flex; gap: 4px; padding: 6px; overflow-x: auto; scrollbar-width: none;
-        background: rgba(26, 19, 14, .72); backdrop-filter: blur(14px) saturate(1.4);
-        border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.5);
-        transition: box-shadow .4s, border-color .4s; }
-  nav.stuck { border-color: #5a3418; box-shadow: 0 10px 40px rgba(255,122,26,.18); }
-  nav::-webkit-scrollbar { display: none; }
-  nav a { position: relative; z-index: 1; padding: 8px 16px; border-radius: 999px; color: var(--muted);
-          text-decoration: none; font-size: .9rem; white-space: nowrap; transition: color .3s; }
-  nav a:hover { color: var(--text); }
-  nav a.on { color: #1a0e05; font-weight: 600; }
-  #pill { position: absolute; top: 6px; bottom: 6px; left: 0; width: 0; border-radius: 999px; z-index: 0;
-          background: linear-gradient(120deg, var(--amber), var(--orange)); box-shadow: 0 0 18px rgba(255,122,26,.55);
-          transition: transform .45s cubic-bezier(.3,1.3,.5,1), width .45s cubic-bezier(.3,1.3,.5,1); }
-
-  main { max-width: 920px; margin: 0 auto; padding: 8px 16px 72px; }
-  section { margin-top: 88px; scroll-margin-top: 80px; }
-  section:first-child { margin-top: 48px; }
-  h2 { display: flex; align-items: center; gap: 18px; margin: 0 0 28px; font-size: clamp(1.6rem, 4.5vw, 2.2rem);
-       font-weight: 800; text-transform: uppercase; letter-spacing: .12em; line-height: 1.1;
-       background: linear-gradient(120deg, var(--amber), var(--orange)); -webkit-background-clip: text;
-       background-clip: text; color: transparent; }
-  h2::after { content: ""; flex: 1; height: 3px; border-radius: 3px; box-shadow: 0 0 14px rgba(255,122,26,.5);
-              background: linear-gradient(90deg, var(--orange), var(--deep) 50%, transparent);
-              transform-origin: 0 50%; transform: scaleX(0); transition: transform 1s .2s ease-out; }
-  section.in h2::after { transform: scaleX(1); }
-
-  article { position: relative; overflow: hidden; margin-bottom: 24px; border-radius: 16px;
-            background: linear-gradient(160deg, var(--card2), var(--card)); border: 1px solid var(--line);
-            opacity: 0; transform: translateY(26px) scale(.98);
-            transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s; }
-  article::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
-                    background: linear-gradient(var(--amber), var(--deep)); transform: scaleY(0); transform-origin: 50% 0;
-                    transition: transform .4s; }
-  article.in { opacity: 1; transform: none; }
-  article.in:hover { transform: translateY(-4px); border-color: #6b3b17; box-shadow: 0 14px 34px rgba(255,122,26,.16); }
-  article:hover::before { transform: scaleY(1); }
-  .txt { padding: 20px 22px 18px; }
-  .pic { aspect-ratio: 16 / 9; overflow: hidden; background: #120c08; }
-  @media (min-width: 720px) {
-    article.has-pic { display: grid; grid-template-columns: 300px 1fr; }
-    article.has-pic .pic { aspect-ratio: auto; min-height: 100%; }
-    .txt { padding: 24px 28px 22px; align-self: center; }
-  }
-  .pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2,.8,.2,1); }
-  article:hover .pic img { transform: scale(1.06); }
-  article h3 { margin: 0 0 12px; font-size: clamp(1.25rem, 3.4vw, 1.55rem); font-weight: 750; letter-spacing: -.015em; line-height: 1.25; }
-  article h3 a { color: var(--text); text-decoration: none; background: linear-gradient(var(--orange), var(--orange))
-                 0 100% / 0 2px no-repeat; transition: background-size .4s, color .3s; }
-  article h3 a:hover { color: var(--amber); background-size: 100% 2px; }
-  article p { margin: 0; color: var(--muted); font-size: 1rem; }
-  .src { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: .72rem; letter-spacing: .14em;
-         text-transform: uppercase; color: var(--orange); }
-  .src::before { content: ""; width: 18px; height: 1px; background: var(--orange); }
-
-  header { padding-top: max(64px, calc(env(safe-area-inset-top) + 40px)); }
-  nav { top: max(10px, env(safe-area-inset-top)); -webkit-overflow-scrolling: touch; }
-  nav a { min-height: 40px; display: inline-flex; align-items: center; }
-  article h3 a { -webkit-tap-highlight-color: rgba(255,122,26,.25); }
-  @media (max-width: 600px) {
-    header { padding-bottom: 20px; }
-    main { padding: 0 12px calc(56px + env(safe-area-inset-bottom)); }
-    section { margin-top: 64px; }
-    h2 { margin-bottom: 20px; }
-    article { margin-bottom: 18px; }
-    nav a { padding: 8px 13px; }
-  }
-  footer { text-align: center; color: #7d6d5e; font-size: .85rem; padding: 0 16px 40px; }
-
-  @media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
-    article { opacity: 1; transform: none; }
-    h2::after { transform: none; }
-  }
-</style>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/themes/morning.css">
 </head>
 <body>
 <div id="bar"></div>
@@ -126,108 +27,8 @@
 <nav id="nav"><span id="pill"></span></nav>
 <main id="news"></main>
 <footer>Updated every weekday morning.</footer>
+<script type="module" src="js/app.js"></script>
 <script>
-const FIELDS = [["aviation", "Aviation"], ["defence", "Defence"], ["technology", "Technology"],
-                ["general", "General"], ["bulgaria", "Bulgaria"]];
-const nav = document.getElementById("nav"), pill = document.getElementById("pill");
-
-function movePill(a) {
-  if (!a) return;
-  pill.style.width = a.offsetWidth + "px";
-  pill.style.transform = "translateX(" + a.offsetLeft + "px)";
-  a.scrollIntoView({ inline: "center", block: "nearest" });
-}
-
-fetch("news.json", { cache: "no-store" })
-  .then(r => r.json())
-  .then(({ items }) => {
-    const latest = items.map(i => i.date).sort().pop();
-    const dateEl = document.getElementById("date");
-    if (!latest) { dateEl.textContent = "No news yet."; return; }
-    dateEl.textContent = new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
-      { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-    const main = document.getElementById("news");
-    const links = {};
-    for (const [key, label] of FIELDS) {
-      const list = items.filter(i => i.date === latest && i.field === key);
-      if (!list.length) continue;
-      const a = document.createElement("a");
-      a.href = "#" + key; a.textContent = label; nav.append(a); links[key] = a;
-      const sec = document.createElement("section");
-      sec.id = key;
-      const h2 = document.createElement("h2");
-      h2.textContent = label;
-      sec.append(h2);
-      list.forEach((i, n) => {
-        const art = document.createElement("article");
-        art.style.transitionDelay = (n * 120) + "ms";
-        if (i.image) {
-          const pic = document.createElement("div");
-          pic.className = "pic";
-          const img = document.createElement("img");
-          const first = !main.querySelector("img") && !sec.querySelector("img");
-          img.alt = ""; img.decoding = "async"; img.referrerPolicy = "no-referrer";
-          img.loading = first ? "eager" : "lazy";
-          if (first) img.fetchPriority = "high";
-          img.src = i.image;
-          img.onerror = () => { pic.remove(); art.classList.remove("has-pic"); };
-          pic.append(img);
-          art.append(pic);
-          art.classList.add("has-pic");
-        }
-        const txt = document.createElement("div");
-        txt.className = "txt";
-        const h3 = document.createElement("h3");
-        const link = document.createElement("a");
-        link.href = i.url; link.target = "_blank"; link.rel = "noopener";
-        link.textContent = i.title;
-        h3.append(link);
-        const p = document.createElement("p");
-        p.textContent = i.summary;
-        txt.append(h3, p);
-        if (i.source) {
-          const s = document.createElement("div");
-          s.className = "src"; s.textContent = i.source;
-          txt.append(s);
-        }
-        art.append(txt);
-        sec.append(art);
-      });
-      main.append(sec);
-    }
-
-    // reveal on scroll
-    const reveal = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add("in");
-        e.target.querySelectorAll("article").forEach(a => a.classList.add("in"));
-        reveal.unobserve(e.target);
-      }
-    }), { threshold: 0.08 });
-    main.querySelectorAll("section").forEach(s => reveal.observe(s));
-
-    // highlight the section being read
-    let current = null;
-    const setActive = key => {
-      if (key === current || !links[key]) return;
-      current = key;
-      Object.values(links).forEach(l => l.classList.remove("on"));
-      links[key].classList.add("on");
-      movePill(links[key]);
-    };
-    const spy = () => {
-      const secs = [...main.querySelectorAll("section")];
-      let key = secs[0] && secs[0].id;
-      for (const s of secs) if (s.getBoundingClientRect().top < innerHeight * 0.4) key = s.id;
-      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) key = secs[secs.length - 1].id;
-      setActive(key);
-    };
-    addEventListener("scroll", spy, { passive: true });
-    addEventListener("resize", () => movePill(links[current]));
-    spy();
-  })
-  .catch(() => { document.getElementById("date").textContent = "Could not load the news."; });
-
 // make the site installable and usable offline
 // when a new version is deployed, the new service worker deletes the old cache and the page reloads once
 if ("serviceWorker" in navigator) {
@@ -238,14 +39,6 @@ if ("serviceWorker" in navigator) {
   });
   addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }));
 }
-
-// progress bar and nav glow
-const bar = document.getElementById("bar");
-addEventListener("scroll", () => {
-  const h = document.documentElement;
-  bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
-  nav.classList.toggle("stuck", nav.getBoundingClientRect().top <= 12);
-}, { passive: true });
 </script>
 </body>
 </html>
