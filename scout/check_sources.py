@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""Check that every website in scout/sources.md can be opened. Usage: python3 scout/check_sources.py"""
-import re, sys, urllib.request
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-section, bad = "", 0
-for line in open("scout/sources.md"):
-    if line.startswith("## "):
-        section = line[3:].strip(); continue
-    m = re.match(r"\d+\.\s+(.*?):\s+(https?://\S+)", line)
-    if not m:
-        continue
-    name, url = m.groups()
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            body = r.read(400000).decode("utf-8", "ignore")
-            t = re.search(r"<title[^>]*>(.*?)</title>", body, re.S | re.I)
-            res = f"OK {r.status}, {len(body)//1024} KB, title: {(t.group(1).strip()[:50] if t else '-')}"
-    except Exception as e:
-        bad += 1
-        res = f"FAIL {getattr(e, 'code', type(e).__name__)}"
-    print(f"{section:<11} {name[:34]:<34} {res}")
-print(f"\n{bad} of the sites could not be opened")
+"""Check that every source in scout/sources.md can be read, the same way the morning run reads it.
+Usage: python3 scout/check_sources.py"""
+import concurrent.futures
+from collect import sources, blacklist, blocked, read_source
+
+hosts = blacklist()
+listed = [(section, entry) for section, entries in sources().items() for entry in entries]
+
+
+def look(row):
+    entry = row[1]
+    return ([], "blacklisted") if blocked(entry[1], hosts) else read_source(entry)[1:]
+
+
+bad = 0
+with concurrent.futures.ThreadPoolExecutor(10) as pool:
+    for (section, entry), (items, error) in zip(listed, pool.map(look, listed)):
+        dated = sum(bool(i["published"]) for i in items)
+        error = error or ("" if dated else "no dated items")
+        bad += bool(error)
+        print(f"{section:<11} {entry[0][:34]:<34} " + (f"FAIL {error}" if error else f"OK {len(items)} items, {dated} dated"))
+print(f"\n{bad} of the sources could not be read")

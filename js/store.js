@@ -1,5 +1,16 @@
 // Loads the site's data files and keeps the reader's settings on this device.
-export const loadNews = () => fetch("news.json", { cache: "no-store" }).then(r => r.json());
+const readJson = url => fetch(url, { cache: "no-store" }).then(r => {
+  if (!r.ok) throw new Error(url + ": " + r.status);
+  return r.json();
+});
+
+// which categories have stories, and from which day
+export const loadIndex = () => readJson("data/index.json").then(d => {
+  if (!Array.isArray(d.categories)) throw new Error("bad data/index.json");
+  return d.categories;
+});
+
+export const loadStories = key => readJson("data/" + key + ".json").then(d => d.items.filter(i => i && i.field === key));
 
 // the five categories switched on until the reader chooses
 const DEFAULT_ON = ["aviation", "defence", "technology", "general", "bulgaria"];

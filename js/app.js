@@ -1,5 +1,5 @@
 // Starts the page: loads the news, shows the page named in the address and runs the scroll effects.
-import { loadNews, loadCategories, getSettings, myCategories, onOtherTab } from "./store.js";
+import { loadIndex, loadStories, loadCategories, getSettings, myCategories, onOtherTab } from "./store.js";
 import { renderFeed } from "./feed.js";
 import { el, renderPicker, renderSettings, NOT_SAVED } from "./settings.js";
 import { loadPhoto, renderProfile } from "./profile.js";
@@ -9,7 +9,10 @@ const nav = document.getElementById("nav"), pill = document.getElementById("pill
       main = document.getElementById("news"), page = document.getElementById("page"),
       title = document.getElementById("title"), dateEl = document.getElementById("date");
 
-let categories = [], today = [], hasNews = null, dateText = "";
+let categories = [], hasNews = null, dateText = "", latest = "";
+// the stories loaded so far: key -> list, or null if the file could not be loaded
+const stories = new Map();
+let turns = 0;
 let links = {}, current = null, view = "";
 
 function movePill(a) {
@@ -76,13 +79,35 @@ function message(text) {
 
 function showStories(list, withNav) {
   if (!hasNews) return; // the date line already says why
-  const found = renderFeed(today, list, main, withNav ? nav : null);
+  const all = [...stories.values()].flatMap(s => s || []);
+  const found = renderFeed(all, list, main, withNav ? nav : null, latest);
   if (withNav) links = found;
   main.querySelectorAll("section").forEach(s => reveal.observe(s));
 }
 
+// the categories the page at this address shows whose files are not loaded yet
+function needed() {
+  const hash = location.hash;
+  if (!hasNews || !getSettings().picked || hash === "#/settings" || hash === "#/profile") return [];
+  const mine = myCategories(categories);
+  const one = hash.startsWith("#/c/") && mine.find(c => c.key === hash.slice(4));
+  return (one ? [one] : mine.filter(c => c.on)).map(c => c.key).filter(k => hasNews.has(k) && !stories.has(k));
+}
+
+const load = key => loadStories(key).then(list => stories.set(key, list), () => stories.set(key, null));
+
+function couldNotLoad(list) {
+  const failed = list.filter(c => stories.get(c.key) === null).map(c => c.label);
+  if (failed.length) message("Could not load the news for " + failed.join(", ") + ".");
+  return failed.length > 0;
+}
+
 // Addresses: #/ (feed), #/c/<key>, #/settings, #/profile. "#<key>" is a place on the feed.
 function route(moved) {
+  // only the files of the categories on screen are fetched; draw when they are in
+  const turn = ++turns, need = needed();
+  if (need.length) return Promise.all(need.map(load)).then(() => { if (turn === turns) return route(moved); });
+
   const hash = location.hash;
   const anchor = hash.startsWith("#/") ? "" : hash.slice(1);
   // an entry seen before (Back or Forward) has a saved place
@@ -128,24 +153,25 @@ function route(moved) {
     view = "";
     // a reload would lose choices that are only in memory
     if (!saved) document.body.dataset.unsaved = "true";
-    route(true);
-    if (!saved) {
+    Promise.resolve(route(true)).then(() => {
+      if (saved) return;
       const notice = el("div", "panel");
       const text = el("p", "warning", NOT_SAVED);
       text.setAttribute("role", "alert");
       notice.append(text);
       page.prepend(notice);
-    }
+    });
   });
   else if (view === "category") {
     showStories([{ ...one, limit: one.count }], false);
     if (hasNews && !hasNews.has(one.key)) message("No news yet for " + one.label + ".");
+    couldNotLoad([one]);
   } else {
     const on = mine.filter(c => c.on);
     if (!on.length) message("All categories are switched off.");
     else {
       showStories(on.map(c => ({ ...c, limit: c.count })), true);
-      if (hasNews && !main.firstChild) message("No news yet for your categories.");
+      if (!couldNotLoad(on) && hasNews && !main.firstChild) message("No news yet for your categories.");
     }
   }
   nav.hidden = !Object.keys(links).length;
@@ -163,19 +189,23 @@ function route(moved) {
 // the photo comes when it comes: a slow or stuck photo store must not hold up the news
 const showPhoto = () => loadPhoto().then(refreshAvatar);
 
-Promise.all([loadNews().catch(() => null), loadCategories()])
-  .then(([news, list]) => {
+Promise.all([loadIndex().catch(() => null), loadCategories()])
+  .then(([index, list]) => {
     categories = list;
-    if (news && Array.isArray(news.items)) {
-      const latest = news.items.map(i => i.date).sort().pop();
-      today = news.items.filter(i => i.date === latest);
-      hasNews = new Set(today.map(i => i.field));
+    if (index) {
+      const filled = index.filter(c => c.count > 0);
+      latest = filled.map(c => c.date).sort().pop();
+      hasNews = new Set(filled.map(c => c.key));
       dateText = !latest ? "No news yet." : new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
         { weekday: "long", day: "numeric", month: "long", year: "numeric" });
     } else {
       dateText = "Could not load the news.";
     }
-    addEventListener("hashchange", () => route(true));
+    addEventListener("hashchange", () => {
+      // try again for a file that failed
+      for (const [key, list] of stories) if (!list) stories.delete(key);
+      route(true);
+    });
     onOtherTab(() => {
       if (view === "picker") places.delete(entry);
       view = "";

@@ -2,7 +2,10 @@
 // only https addresses become links or photos
 const isHttps = u => typeof u === "string" && u.startsWith("https://");
 
-export function renderFeed(items, categories, main, nav) {
+const day = date => new Date(date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+
+// latest is the day shown at the top of the page; an older story says which day it is from
+export function renderFeed(items, categories, main, nav, latest) {
   const links = {};
   for (const { key, label, limit } of categories) {
     const list = items.filter(i => i.field === key).slice(0, limit);
@@ -44,9 +47,10 @@ export function renderFeed(items, categories, main, nav) {
       const p = document.createElement("p");
       p.textContent = i.summary;
       txt.append(h3, p);
-      if (i.source) {
+      const about = [i.source, i.date < latest && "from " + day(i.date)].filter(Boolean).join(" · ");
+      if (about) {
         const s = document.createElement("div");
-        s.className = "src"; s.textContent = i.source;
+        s.className = "src"; s.textContent = about;
         txt.append(s);
       }
       art.append(txt);

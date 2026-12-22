@@ -1,17 +1,19 @@
 # Criteria
 
-How to choose and write the news. Add your own guides here. Anything written here overrides the defaults below.
+How to choose and write the news. Add your own guides under "Your guides". That section is sent to Claude with every category and overrides the built-in rules about choice and style.
 
 ## Your guides
 
 (empty for now)
 
-## Defaults
+## Built-in rules (for your information)
 
-- Pick the most important and most reliable stories. Prefer the main outlet or an official source.
-- Use two sources for any surprising claim.
-- Prefer news that matters to a consultant in aerospace and defence, and to a software engineer in migration, integration, AI and data.
-- Skip a story already posted in the last 5 days (same link or same headline). Skip duplicates inside one batch.
-- Never invent a story, a quote, a number or a link. Every item must come from a page you read.
-- Title: the headline in plain English. Summary: 2 to 3 sentences in your own words, key fact first. Explain any technical term in one sentence.
-- If there are not enough good stories for a category, post fewer and say so.
+Editing this part changes nothing. The rules are in `scout/summarise.py` and the other scripts. To change one, write a guide above.
+
+- Claude sees only the headline and a short extract of each story. It states nothing that is not in them.
+- Pick the most important and most reliable stories of each category. No adverts, shopping deals, quizzes, opinion columns, reviews or podcasts.
+- A surprising claim is used only if a second source reports it.
+- A story posted in the last 5 days is not posted again. One event appears once.
+- Plain technical English, news-report style, key fact first. Headline under 120 characters, summary of 2 to 3 sentences.
+- The number of stories per category is set in `categories.json`. A guide cannot raise it.
+- Where the news comes from is set in `scout/sources.md`.

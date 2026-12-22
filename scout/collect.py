@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Collect news candidates for each category from the feeds in scout/feeds.md.
-Usage: python3 scout/collect.py [--out FOLDER] [--categories general,aviation]
-Writes <out>/candidates/<category>.json. Publishes nothing."""
+"""Collect news candidates for each category from the sources in scout/sources.md.
+Usage: python3 scout/collect.py [--out FOLDER] [--data FOLDER] [--categories general,aviation]
+Writes <out>/candidates/<category>.json and reads what was already posted from <data>/seen.json."""
 import argparse, concurrent.futures, datetime, difflib, email.utils, html, html.parser, http.client, ipaddress
 import json, os, re, socket, sys, time, urllib.parse, urllib.request, zlib, zoneinfo
 import xml.etree.ElementTree as ET
@@ -15,6 +15,7 @@ UTC = datetime.timezone.utc
 PER_CATEGORY = 25   # candidates sent to Claude
 QUIET_MAX = 5       # categories with this daily maximum or less may use older stories
 QUIET_DAYS = 5
+SURROGATE = re.compile("[\ud800-\udfff]")
 PAGE_LINKS = 15     # articles opened from a front page
 SHORT_EXTRACT = 400  # a shorter or cut-off feed text is replaced by text from the article
 ARTICLE_TEXT = 1500
@@ -27,7 +28,8 @@ GENERIC = re.compile(r"logo|banner|default|placeholder|favicon|sprite|avatar|bra
 
 def options(description):
     p = argparse.ArgumentParser(description=description)
-    p.add_argument("--out", default=os.path.join(ROOT, "trial"), help="output folder (default: trial/, not published)")
+    p.add_argument("--out", default=os.path.join(ROOT, "work"), help="working folder (default: work/, not published)")
+    p.add_argument("--data", default=os.path.join(ROOT, "data"), help="published data files (default: data/)")
     p.add_argument("--categories", nargs="*", default=[], help="category keys, separated by commas or spaces (default: all)")
     return p
 
@@ -49,10 +51,30 @@ def read_json(path, default):
         return default
 
 
+def read_work(path):
+    """A file of this run, or None if it is missing or damaged, so that only its category fails."""
+    try:
+        return read_json(path, None)
+    except (OSError, ValueError) as e:
+        print(f"::warning::cannot read {path}: {type(e).__name__}")
+
+
 def write_json(path, data):
+    """The file is replaced in one step, so it is never left half written."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
+    temp = path + ".tmp"
+    try:
+        with open(temp, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+        os.replace(temp, path)
+    finally:
+        if os.path.exists(temp):
+            os.remove(temp)
+
+
+def valid_text(text):
+    """Web text can hold half of a character pair (a lone surrogate), which cannot be saved."""
+    return SURROGATE.sub("", text)
 
 
 def now_sofia():
@@ -135,15 +157,13 @@ def host(url):
 
 
 def blacklist():
-    """Hosts listed under '## Blacklist' in sources.md (and in feeds.md, if added there)."""
-    hosts = set()
-    for name in ("sources.md", "feeds.md"):
-        section = ""
-        for line in open(os.path.join(ROOT, "scout", name)):
-            if line.startswith("## "):
-                section = line[3:].strip().lower()
-            elif section == "blacklist":
-                hosts.update(host(u) for u in re.findall(r"https?://[^\s)]+", line))
+    """Hosts listed under '## Blacklist' in sources.md."""
+    hosts, section = set(), ""
+    for line in open(os.path.join(ROOT, "scout", "sources.md")):
+        if line.startswith("## "):
+            section = line[3:].strip().lower()
+        elif section == "blacklist":
+            hosts.update(host(u) for u in re.findall(r"https?://[^\s)]+", line))
     return hosts
 
 
@@ -153,9 +173,9 @@ def blocked(url, hosts):
 
 
 def sources():
-    """{category label in lower case: [(name, address, is_front_page)]} from feeds.md."""
+    """{category label in lower case: [(name, address, is_front_page)]} from sources.md."""
     found, section = {}, ""
-    for line in open(os.path.join(ROOT, "scout", "feeds.md")):
+    for line in open(os.path.join(ROOT, "scout", "sources.md")):
         if line.startswith("## "):
             section = line[3:].strip().lower()
             continue
@@ -171,7 +191,7 @@ def clean_url(url):
         p = urllib.parse.urlsplit(url.strip())
     except ValueError:
         return ""
-    if p.scheme not in ("http", "https") or not p.hostname or re.search(r"[\s<>\"']", url.strip()):
+    if p.scheme not in ("http", "https") or not p.hostname or re.search(r"[\s<>\"']", url.strip()) or SURROGATE.search(url):
         return ""
     query = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
              if not re.match(r"(utm_|at_|fbclid|gclid|mc_|cmp$|ref$|ref_|src$|source$|ito$|guccounter|ncid)", k, re.I)]
@@ -196,7 +216,7 @@ def similar(a, b):
 
 def plain(text, limit):
     text = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", html.unescape((text or "")[:MARKUP])[:MARKUP])
-    text = " ".join(html.unescape(re.sub(r"<[^>]*>", " ", text)).split())
+    text = " ".join(valid_text(html.unescape(re.sub(r"<[^>]*>", " ", text))).split())
     text = re.sub(r"\s*The post .{0,300}? appeared first on .*$", "", text)  # added by many feeds
     return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "..."
 
@@ -221,8 +241,11 @@ def parse_date(text):
 def good_image(url, base):
     if not url:
         return ""
-    url = urllib.parse.urljoin(base, html.unescape(url.strip()))
-    if not url.startswith("https://") or re.search(r"[\s<>\"']", url) or GENERIC.search(url.split("?")[0].rsplit("/", 1)[-1]):
+    try:
+        url = urllib.parse.urljoin(base, html.unescape(url.strip()))
+    except ValueError:
+        return ""
+    if not url.startswith("https://") or re.search(r"[\s<>\"']", url) or SURROGATE.search(url) or GENERIC.search(url.split("?")[0].rsplit("/", 1)[-1]):
         return ""
     # BBC feeds give a small thumbnail; the same address has a larger size
     return re.sub(r"(ichef\.bbci\.co\.uk/ace/standard)/\d+/", r"\1/976/", url)
@@ -259,7 +282,7 @@ def feed_items(source, address):
                 kind = (child.get("type") or "") + (child.get("medium") or "")
                 if not kind or "image" in kind:
                     width = child.get("width") or ""
-                    pics.append((int(width) if width.isdigit() else 0, child.get("url")))
+                    pics.append((int(width) if re.fullmatch(r"\d{1,9}", width) else 0, child.get("url")))
             elif child.text:
                 text.setdefault(tag, child.text)
                 if tag in ("description", "summary", "encoded", "content"):
@@ -371,7 +394,7 @@ def linked_data(page, name):
     """A text value from the page's description block for search engines (JSON-LD)."""
     m = re.search(r'"%s"\s*:\s*("(?:[^"\\]|\\.)*")' % name, page)
     try:
-        return json.loads(m.group(1)) if m else ""
+        return valid_text(json.loads(m.group(1))) if m else ""
     except ValueError:
         return ""
 
@@ -448,12 +471,13 @@ def main():
     start = window_start(now)
     today = now.date().isoformat()
 
-    # stories already posted on earlier days (today's are ignored, so a re-run starts clean)
-    seen = []
-    for path in (os.path.join(ROOT, "data", "seen.json"), os.path.join(args.out, "seen.json")):
-        seen += [s for s in read_json(path, {"items": []})["items"] if s["date"] < today]
+    # stories already posted: earlier days, and today's in the categories this run does not redo
+    redo = {c["key"] for c in cats}
+    seen = [s for s in read_json(os.path.join(args.data, "seen.json"), {"items": []})["items"]
+            if s["date"] < today or s.get("field") not in redo]
     used_urls = {url_key(s["url"]) for s in seen}
-    used_titles = [s["title"] for s in seen]
+    # the website's own headline and the rewritten one
+    used_titles = [s[k] for s in seen for k in ("title", "original") if s.get(k)]
 
     wanted = {e for c in cats for e in listed.get(c["label"].lower(), []) if not blocked(e[1], bad)}
     with concurrent.futures.ThreadPoolExecutor(10) as pool:

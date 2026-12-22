@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-23T00:44:03+02:00",
+  "seeded": true,
+  "categories": [
+    {
+      "key": "aviation",
+      "label": "Aviation",
+      "date": "2026-12-22",
+      "stale": false,
+      "count": 3
+    },
+    {
+      "key": "defence",
+      "label": "Defence",
+      "date": "2026-12-22",
+      "stale": false,
+      "count": 3
+    },
+    {
+      "key": "technology",
+      "label": "Technology",
+      "date": "2026-12-22",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "general",
+      "label": "General",
+      "date": "2026-12-22",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "bulgaria",
+      "label": "Bulgaria",
+      "date": "2026-12-22",
+      "stale": false,
+      "count": 3
+    }
+  ]
+}
