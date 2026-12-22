@@ -1,0 +1,23 @@
+/* Minimal theme: white, black, hairlines and space. No decoration. */
+[data-theme="minimal"] {
+  --bg: #ffffff; --card: #ffffff; --card2: #f4f4f4; --text: #111111; --muted: #555555;
+  --line: #e4e4e4; --link: #111111; --fill: linear-gradient(#111111, #111111); --on-accent: #ffffff;
+  --page: none; --nopic: #f4f4f4; --scrim: 0, 0, 0; --radius: 6px; --statusbar: #111111;
+  --display: "Helvetica Neue", Helvetica, Arial, sans-serif; --body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+[data-theme="minimal"] #bar { height: 2px; }
+[data-theme="minimal"] .kicker { color: var(--muted); }
+[data-theme="minimal"] header h1 { font-weight: 300; letter-spacing: -.04em; }
+[data-theme="minimal"] #nav { border-width: 0 0 1px; border-radius: 0; }
+[data-theme="minimal"] h2 { font-size: .85rem; font-weight: 600; letter-spacing: .22em; }
+[data-theme="minimal"] h2::after { height: 1px; background: var(--line); }
+[data-theme="minimal"] article { border: 0; border-radius: 0; }
+[data-theme="minimal"] .media { border-radius: var(--radius); }
+[data-theme="minimal"] article.in:hover { transform: none; }
+[data-theme="minimal"] article h3 { font-weight: 500; }
+[data-theme="minimal"] .no-pic .media { border: 0; }
+[data-theme="minimal"] .no-pic .media::before { display: none; }
+[data-theme="minimal"] .txt { padding: 14px 0 0; }
+[data-theme="minimal"] .src { color: var(--muted); }
+[data-theme="minimal"] .src::before { display: none; }

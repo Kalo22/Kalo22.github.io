@@ -1,5 +1,5 @@
 // The settings page and the first-opening category picker.
-import { myCategories, updateSettings } from "./store.js";
+import { getSettings, myCategories, updateSettings } from "./store.js";
 
 export const el = (tag, className, text) => {
   const e = document.createElement(tag);
@@ -34,6 +34,34 @@ export function renderPicker(page, categories, hasNews, done) {
     done(updateSettings(s => { s.picked = true; s.on = on; }));
   });
   page.append(form);
+}
+
+// one radio button per theme, each with a small picture of it
+function themes(save) {
+  const set = el("fieldset", "themes");
+  set.append(el("legend", "", "Theme"));
+  const chosen = getSettings().theme;
+  for (const [key, name] of THEMES) {
+    const label = el("label", "theme");
+    const radio = el("input");
+    radio.type = "radio"; radio.name = "theme"; radio.value = key; radio.checked = key === chosen;
+    radio.addEventListener("change", () => {
+      applyTheme(key);
+      save(s => { s.theme = key; });
+    });
+    // the picture takes its colours and fonts from the theme's own file
+    const swatch = el("span", "swatch");
+    swatch.dataset.theme = key;
+    swatch.setAttribute("aria-hidden", "true");
+    const card = el("span", "sw-card");
+    card.append(el("span", "sw-head", "Headline"), el("span", "sw-line"), el("span", "sw-line"));
+    swatch.append(el("span", "sw-title", "Today"), el("span", "sw-chip"), card);
+    const caption = el("span", "choice");
+    caption.append(radio, el("span", "", name));
+    label.append(swatch, caption);
+    set.append(label);
+  }
+  return set;
 }
 
 export function renderSettings(page, categories, hasNews, changed) {
@@ -99,6 +127,7 @@ export function renderSettings(page, categories, hasNews, changed) {
     list.append(row);
   }
   ends();
+  panel.prepend(themes(save));
   panel.append(warning, list);
   page.append(panel);
 }

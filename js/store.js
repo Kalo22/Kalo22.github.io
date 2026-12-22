@@ -46,7 +46,9 @@ function clean(raw) {
     on: strings(d.on) || [...DEFAULT_ON],
     order: strings(d.order) || [],
     count,
-    name: typeof d.name === "string" ? d.name.slice(0, 40) : ""
+    name: typeof d.name === "string" ? d.name.slice(0, 40) : "",
+    // THEMES is set by the script in the head of index.html
+    theme: THEMES.some(([key]) => key === d.theme) ? d.theme : "morning"
   };
 }
 

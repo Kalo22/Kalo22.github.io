@@ -1,0 +1,26 @@
+/* News broadcast theme: studio navy, red and white bars, condensed capitals, lower-third headlines. */
+[data-theme="broadcast"] {
+  --bg: #06122a; --card: #0d2149; --card2: #15306a; --text: #f4f7ff; --muted: #b9c6e4;
+  --line: #2b4a8c; --link: #ffd23f; --fill: linear-gradient(#d0122f, #a80c24); --on-accent: #ffffff;
+  --page: linear-gradient(115deg, transparent 0 58%, rgba(60,120,255,.13) 58% 68%, transparent 68% 72%, rgba(60,120,255,.09) 72% 76%, transparent 76%),
+          radial-gradient(900px 600px at 80% 0, #173a80, transparent 70%);
+  --nopic: linear-gradient(115deg, #15306a 55%, #1d3f88 55% 70%, #15306a 70%); --scrim: 3, 10, 28; --radius: 2px;
+  --display: "HelveticaNeue-CondensedBold", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif-condensed, sans-serif;
+  --body: "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+[data-theme="broadcast"] .kicker { padding: 3px 14px; color: #fff; background: var(--fill); font-weight: 800; }
+[data-theme="broadcast"] header h1 { display: table; margin: 0 0 0; padding: 4px 18px 6px; color: #0a1a3d; background: #fff;
+  text-transform: uppercase; letter-spacing: 0; border-right: 14px solid #d0122f; }
+[data-theme="broadcast"] .date { display: table; padding: 3px 14px; color: #0a1a3d; background: #ffd23f; font-weight: 700; }
+[data-theme="broadcast"] #nav { border-top: 3px solid #d0122f; }
+[data-theme="broadcast"] #nav a { text-transform: uppercase; font-weight: 700; letter-spacing: .04em; }
+[data-theme="broadcast"] h2 { gap: 0; letter-spacing: .03em; }
+[data-theme="broadcast"] h2::before { content: ""; align-self: stretch; width: 12px; margin-right: 12px; background: var(--fill); }
+[data-theme="broadcast"] h2::after { height: 6px; margin-left: 16px; background: linear-gradient(90deg, #d0122f 0 40%, #fff 40% 43%, #2b4a8c 43%); }
+[data-theme="broadcast"] article { border-bottom: 5px solid #d0122f; }
+[data-theme="broadcast"] article h3 { text-transform: uppercase; letter-spacing: .01em; }
+[data-theme="broadcast"] .has-pic h3 { border-bottom: 3px solid #ffd23f; text-shadow: none; }
+[data-theme="broadcast"] .meta { gap: 0; }
+[data-theme="broadcast"] .meta .age { color: #0a1a3d; background: #fff; }
+[data-theme="broadcast"] .src::before { width: 8px; height: 8px; background: #ff3b52; }
