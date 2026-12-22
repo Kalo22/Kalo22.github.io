@@ -2,10 +2,10 @@ name: Morning Scout
 
 on:
   schedule:
-    # 08:00 in Sofia is 05:00 UTC in summer and 06:00 UTC in winter.
-    # Both times are listed; the first step lets only the right one continue.
-    - cron: "0 5 * * 1-5"
-    - cron: "0 6 * * 1-5"
+    # Target: 08:00 in Sofia. Times are UTC. GitHub often starts scheduled jobs late or skips them,
+    # so there are backup times. A run goes ahead only if it is after 08:00 in Sofia
+    # and today's news is not published yet. Minute 17 avoids the busy start of the hour.
+    - cron: "17 5,6,7,9 * * 1-5"
   workflow_dispatch: {}
 
 concurrency:
@@ -27,7 +27,10 @@ jobs:
           W=$(TZ=Europe/Sofia date +%u)
           TODAY=$(TZ=Europe/Sofia date +%F)
           RUN=true
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$H" != "08" ]; then RUN=false; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$((10#$H))" -lt 8 ]; then RUN=false; fi
+            if curl -sf "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/news.json" | grep -q "\"date\": \"$TODAY\""; then RUN=false; fi
+          fi
           # Monday (and a manual run at the weekend) covers everything since Friday 18:00
           if [ "$W" = "1" ] || [ "$W" = "6" ] || [ "$W" = "7" ]; then
             FROM="$(TZ=Europe/Sofia date -d 'last friday' +%F) 18:00"
