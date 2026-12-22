@@ -1,0 +1,24 @@
+{
+  "categories": [
+    { "key": "aviation", "label": "Aviation", "order": 1, "max": 8 },
+    { "key": "defence", "label": "Defence", "order": 2, "max": 8 },
+    { "key": "technology", "label": "Technology", "order": 3, "max": 10 },
+    { "key": "general", "label": "General", "order": 4, "max": 10 },
+    { "key": "bulgaria", "label": "Bulgaria", "order": 5, "max": 5 },
+    { "key": "politics", "label": "Politics", "order": 6, "max": 10 },
+    { "key": "business", "label": "Business", "order": 7, "max": 10 },
+    { "key": "ai", "label": "AI", "order": 8, "max": 10 },
+    { "key": "maritime", "label": "Maritime", "order": 9, "max": 3 },
+    { "key": "space", "label": "Space", "order": 10, "max": 5 },
+    { "key": "cars", "label": "Cars", "order": 11, "max": 5 },
+    { "key": "sports", "label": "Sports", "order": 12, "max": 10 },
+    { "key": "cinema", "label": "Cinema", "order": 13, "max": 5 },
+    { "key": "pop", "label": "Pop", "order": 14, "max": 5 },
+    { "key": "gaming", "label": "Gaming", "order": 15, "max": 5 },
+    { "key": "biology", "label": "Biology", "order": 16, "max": 3 },
+    { "key": "chemistry", "label": "Chemistry", "order": 17, "max": 3 },
+    { "key": "health", "label": "Health", "order": 18, "max": 5 },
+    { "key": "climate", "label": "Climate", "order": 19, "max": 5 },
+    { "key": "animals", "label": "Animals", "order": 20, "max": 3 }
+  ]
+}
