@@ -1,8 +1,9 @@
 // Morning Scout service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261222-175032";
+const CACHE = "morning-scout-20261222-223637";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "categories.json",
   "css/base.css", "css/themes/morning.css", "js/app.js", "js/feed.js", "js/store.js",
+  "js/menu.js", "js/settings.js", "js/profile.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, location).href));
