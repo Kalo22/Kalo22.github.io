@@ -1,6 +1,8 @@
 // Morning Scout service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261222-223637";
+const CACHE = "morning-scout-20261222-231331";
+// the news is kept apart, so that a new release does not throw away the copy used offline
+const DATA = "morning-scout-data";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "categories.json",
   "css/base.css", "css/themes/morning.css", "js/app.js", "js/feed.js", "js/store.js",
   "js/menu.js", "js/settings.js", "js/profile.js",
@@ -9,10 +11,10 @@ const SHELL = ["./", "index.html", "manifest.webmanifest", "categories.json",
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, location).href));
 
 // keep a copy of good responses only, so an error page never replaces a saved file
-const save = (req, res) => {
+const save = (req, res, name = CACHE) => {
   if (!res.ok) return;
   const copy = res.clone();
-  caches.open(CACHE).then(c => c.put(req, copy));
+  caches.open(name).then(c => c.put(req, copy));
 };
 
 self.addEventListener("install", e => {
@@ -21,7 +23,7 @@ self.addEventListener("install", e => {
 
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== DATA).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -32,7 +34,7 @@ self.addEventListener("fetch", e => {
   if (url.pathname.endsWith("news.json") || url.pathname.includes("/data/")) {
     // news: newest from the network, saved copy when offline
     e.respondWith(fetch(req).then(res => {
-      save(req, res);
+      save(req, res, DATA);
       return res;
     }).catch(() => caches.match(req)));
     return;

@@ -1,0 +1,34 @@
+{
+  "category": "defence",
+  "date": "2026-12-22",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-22",
+      "field": "defence",
+      "title": "US clears possible $1.3 billion sale of 16 Black Hawk helicopters to Canada",
+      "summary": "The US State Department approved a possible sale of up to 16 UH-60M Black Hawks to Canada for its special forces, replacing an ageing fleet. The approval is not a purchase: Canada still has to decide, and a formal US offer is expected in early 2027.",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/canada-eyes-16-black-hawks-for-special-forces-as-us-approves-possible-1-3b-sale",
+      "image": "https://www.aerotime.aero/images/2026/12/Untitled-Design-2026-12-22T173247.089-1200x675.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "field": "defence",
+      "title": "Raytheon gets $692 million to build four NASAMS air defence units for Egypt",
+      "summary": "The US Army added the order to an existing NASAMS contract, with work due by January 2031. It is the first funded part of a $4.67 billion Egyptian package that also includes 800 missiles. It is the first major US air defence sale to Egypt in 17 years.",
+      "source": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt",
+      "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Raytheon%20wins%20692%20million%20US%20contract%20to%20supply%20Egypt%20with%20four%20NASAMS%20air%20defense%20systems%20925%20001.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "field": "defence",
+      "title": "US Senate blocks the annual defence policy bill, likely ending a 65-year streak",
+      "summary": "The Senate voted 56-42 against advancing the $1.15 trillion defence authorization bill, four votes short of the 60 needed. The fight is over the large spending rise and Democratic demands to restrict military operations against Iran. Democrats take control of Congress on 3 January and plan to retry in January.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-21T111517Z_3_LYNXMPEMBJ04P_RTROPTP_4_USA-CONGRESS.jpg"
+    }
+  ]
+}

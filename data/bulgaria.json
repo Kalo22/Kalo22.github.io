@@ -1,0 +1,34 @@
+{
+  "category": "bulgaria",
+  "date": "2026-12-22",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-22",
+      "field": "bulgaria",
+      "title": "Studies point to clear economic gains from Bulgaria's EU membership",
+      "summary": "Ahead of the 20th anniversary of accession, an economist cites research estimating Bulgaria's pre-COVID GDP was about 15% higher than it would have been outside the EU. An EBRD study found the gap with Germany narrowed by 11% by 2023.",
+      "source": "BNR Radio Bulgaria",
+      "url": "https://bnrnews.bg/en/post/575901/bulgaria-is-at-least-20percent-wealthier-thanks-to-eu-membership",
+      "image": "https://bnrnews.bg/api/media/95a2ae64-0716-4280-91ba-87bda519b104?Size=large"
+    },
+    {
+      "date": "2026-12-22",
+      "field": "bulgaria",
+      "title": "Bulgaria plans an agricultural attaché in Beijing to boost exports to China",
+      "summary": "Agriculture Minister Plamen Abrovski said the attaché will be in place by the end of 2027. China's ambassador welcomed the move and noted demand for Bulgarian wine, honey, yoghurt and rose oil. Priority exports include wheat, cherries, rapeseed meal and sunflower seeds.",
+      "source": "BNR Radio Bulgaria",
+      "url": "https://bnrnews.bg/en/post/575793/bulgaria-seeks-to-boost-agricultural-exports-to-china",
+      "image": "https://bnrnews.bg/api/media/4d20b15b-6ebc-4f7e-90eb-06855fbbc7b8?Size=large"
+    },
+    {
+      "date": "2026-12-22",
+      "field": "bulgaria",
+      "title": "Truck queues at Kapitan Andreevo as Bulgaria's road deaths rise",
+      "summary": "Border Police report heavy truck queues towards Türkiye, and the Svishtov–Zimnicea ferry is suspended because of low Danube levels. Road accidents have killed 478 people this year, 40 more than at this point in 2025.",
+      "source": "BNR Radio Bulgaria",
+      "url": "https://bnrnews.bg/en/post/575802/heavy-truck-traffic-at-kapitan-andreevo-border-crossing",
+      "image": "https://bnrnews.bg/api/media/419cc4dc-e4e9-4f2e-9778-35af2b7453d8?Size=large"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "category": "aviation",
+  "date": "2026-12-22",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-22",
+      "field": "aviation",
+      "title": "US Navy's MQ-25A Stingray tanker drone completes first long ferry flight",
+      "summary": "The unmanned MQ-25A flew 875 miles nonstop from Boeing's site in Illinois to NAS Patuxent River in Maryland, about three hours at 19,000 feet. It will now be tested with the carrier landing-guidance system. A trial at sea aboard an aircraft carrier is planned for spring 2027.",
+      "source": "The Aviationist",
+      "url": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/",
+      "image": "https://theaviationist.com/wp-content/uploads/2026/12/MQ-25_Pax_River_10171805.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "field": "aviation",
+      "title": "Mexico conditionally approves the Volaris and Viva Aerobus merger",
+      "summary": "Mexico's antitrust commission approved the merger of the two low-cost airlines, but final clearance depends on conditions that have not been published. Reuters reported they may include keeping fares low and avoiding mass layoffs. The airlines will sit under a new holding company, while each keeps its own brand and operating licence.",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/volaris-viva-aerobus-merger-mexican-antitrust-commission",
+      "image": "https://www.aerotime.aero/images/2025/12/Volaris-Viva-Aerobus.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "field": "aviation",
+      "title": "Boeing 777-9 certification advances while a GE9X engine problem stays open",
+      "summary": "Boeing has finished about 75% of the certification flight tests for the 777-9. GE's proposed fix for a durability problem in the GE9X engine failed testing, so GE is working on a different design. Boeing still targets first delivery in 2027 but has not said if the engine issue will change that.",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/boeing-777x-certification-progress-ge9x-engine-issue",
+      "image": "https://www.aerotime.aero/images/Boeing-777X-9-during-a-flying-performance-at-the-Dubai-Air-Show-in-November-2021.jpg"
+    }
+  ]
+}
