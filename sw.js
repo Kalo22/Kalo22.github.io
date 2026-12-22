@@ -1,6 +1,6 @@
 // Morning Scout service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261221-171415";
+const CACHE = "morning-scout-20261222-102504";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
