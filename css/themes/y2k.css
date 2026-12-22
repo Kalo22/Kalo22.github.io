@@ -1,0 +1,27 @@
+/* Year 2000 TV theme: deep blue screen, scan lines, chrome bevels, on-screen menu colours. */
+[data-theme="y2k"] {
+  --bg: #04104a; --card: #0a1a66; --card2: #14288a; --text: #ffffff; --muted: #cdd8ff;
+  --line: #8fa0c8; --link: #5ff2ff; --fill: linear-gradient(#fff36b, #ffc400); --on-accent: #14104a;
+  --page: repeating-linear-gradient(0deg, rgba(0,0,0,.28) 0 1px, transparent 1px 3px),
+          radial-gradient(120% 80% at 50% 0, #1c3bb5, transparent 75%);
+  --nopic: repeating-linear-gradient(90deg, #c0c0c0 0 14%, #c8c800 14% 28%, #00b4b4 28% 42%, #00a000 42% 56%, #b000b0 56% 70%, #b40000 70% 84%, #0000b4 84% 100%) top / 100% 40px no-repeat, #14288a;
+  --scrim: 2, 6, 40; --radius: 4px;
+  --display: Verdana, Tahoma, Geneva, sans-serif; --body: Tahoma, Verdana, Geneva, sans-serif;
+  color-scheme: dark;
+}
+[data-theme="y2k"] .kicker { color: #14104a; background: linear-gradient(#ffffff, #b8c2d8 45%, #7d89a8 55%, #dfe5f2); padding: 3px 14px;
+  border: 2px outset #dfe5f2; font-weight: 700; }
+[data-theme="y2k"] header h1 { font-style: italic; letter-spacing: -.04em; font-size: clamp(2rem, 8.5vw, 4rem);
+  text-shadow: 3px 3px 0 #000, -1px -1px 0 #5ff2ff; }
+[data-theme="y2k"] .date { color: #fff36b; font-family: "Courier New", Courier, monospace; font-weight: 700; text-transform: uppercase; }
+[data-theme="y2k"] #nav, [data-theme="y2k"] #menu-button { border: 3px outset #c6d0ea; }
+[data-theme="y2k"] #nav a, [data-theme="y2k"] #pill { border-radius: 2px; }
+[data-theme="y2k"] h2 { font-style: italic; color: #fff36b; text-shadow: 3px 3px 0 #000; letter-spacing: .04em; }
+[data-theme="y2k"] h2::after { height: 8px; background: linear-gradient(#fff, #8fa0c8 50%, #e8edf8); }
+[data-theme="y2k"] article { border: 4px ridge #b9c4e0; }
+[data-theme="y2k"] article h3 { font-weight: 700; font-size: 1.15rem; }
+[data-theme="y2k"] .no-pic .media { padding-top: 84px; }
+[data-theme="y2k"] .no-pic .meta { top: 48px; }
+[data-theme="y2k"] .no-pic .media::before { display: none; }
+[data-theme="y2k"] .meta span { border: 2px outset #fff3a0; }
+[data-theme="y2k"] .meta .age { color: #5ff2ff; background: #000; border-color: #8fa0c8; font-family: "Courier New", Courier, monospace; }

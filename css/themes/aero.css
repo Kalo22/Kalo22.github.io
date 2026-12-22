@@ -1,0 +1,32 @@
+/* Frutiger aero theme: sky, grass and water, glass panels with a glossy shine, bubbles. */
+[data-theme="aero"] {
+  --bg: #bfe6fb; --card: #f4fbff; --card2: #e2f3fd; --text: #06304a; --muted: #2c4d66;
+  --line: #a9d6ef; --link: #00588f; --fill: linear-gradient(#0a78ba 0%, #00679f 50%, #005a8c 51%, #006da8 100%); --on-accent: #ffffff;
+  --page: radial-gradient(circle at 12% 18%, rgba(255,255,255,.9) 0 2px, rgba(255,255,255,.25) 40px, transparent 42px),
+          radial-gradient(circle at 86% 30%, rgba(255,255,255,.85) 0 3px, rgba(255,255,255,.22) 70px, transparent 72px),
+          radial-gradient(circle at 70% 72%, rgba(255,255,255,.8) 0 2px, rgba(255,255,255,.2) 30px, transparent 32px),
+          radial-gradient(140% 55% at 20% 108%, #5cbb3f 0 45%, #a6e27a 60%, transparent 61%),
+          linear-gradient(#7ecbf5, #cdeefd 45%, #eefbe6);
+  --nopic: radial-gradient(circle at 80% 15%, #fff, transparent 45%), linear-gradient(#bfe8ff, #d8f5cf);
+  --scrim: 2, 30, 52; --radius: 18px; --statusbar: #06304a;
+  --display: "Frutiger", "Segoe UI", "Myriad Pro", "Lucida Grande", "Trebuchet MS", sans-serif;
+  --body: "Frutiger", "Segoe UI", "Lucida Grande", "Trebuchet MS", sans-serif;
+  color-scheme: light;
+}
+[data-theme="aero"] .kicker { color: #fff; background: var(--fill); padding: 3px 16px; border-radius: 999px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.6), 0 3px 8px rgba(0,70,120,.25); }
+[data-theme="aero"] header h1 { font-weight: 400; text-shadow: 0 1px 0 #fff, 0 0 18px #fff; }
+[data-theme="aero"] .date, [data-theme="aero"] footer { color: var(--text); }
+[data-theme="aero"] #nav { background: rgba(244,251,255,.78); backdrop-filter: blur(12px) saturate(1.6); border-color: #fff;
+  border-radius: 999px; box-shadow: inset 0 1px 0 #fff, 0 8px 22px rgba(0,80,130,.2); }
+[data-theme="aero"] #nav a, [data-theme="aero"] #pill, [data-theme="aero"] .meta span, [data-theme="aero"] #menu-button,
+[data-theme="aero"] .panel button { border-radius: 999px; }
+[data-theme="aero"] h2 { text-transform: none; letter-spacing: 0; font-weight: 600; text-shadow: 0 1px 0 #fff; }
+[data-theme="aero"] h2::after { height: 8px; border-radius: 8px; box-shadow: inset 0 1px 0 rgba(255,255,255,.7); }
+[data-theme="aero"] article { background: linear-gradient(#ffffff, var(--card) 70%, var(--card2)); border: 3px solid rgba(255,255,255,.9);
+  box-shadow: 0 10px 26px rgba(0,70,120,.22); }
+[data-theme="aero"] article.in:hover { box-shadow: 0 16px 34px rgba(0,70,120,.3); }
+/* the glass shine across the top of each card */
+[data-theme="aero"] .media::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 36%; pointer-events: none;
+  background: linear-gradient(rgba(255,255,255,.42), rgba(255,255,255,.08)); border-radius: 0 0 50% 50% / 0 0 40% 40%; }
+[data-theme="aero"] .main-button { box-shadow: inset 0 1px 0 rgba(255,255,255,.6); }

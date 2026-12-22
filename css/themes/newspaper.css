@@ -1,0 +1,30 @@
+/* Newspaper theme: ink on paper, serif type, ruled lines, black and white photos. */
+[data-theme="newspaper"] {
+  --bg: #f1ecdf; --card: #f8f5ec; --card2: #ebe5d5; --text: #17140f; --muted: #46413a;
+  --line: #a59d8b; --link: #6e1a12; --fill: linear-gradient(#17140f, #17140f); --on-accent: #f8f5ec;
+  --page: repeating-linear-gradient(0deg, rgba(90,70,30,.035) 0 1px, transparent 1px 3px);
+  --nopic: repeating-linear-gradient(0deg, transparent 0 22px, rgba(23,20,15,.09) 22px 23px), #f8f5ec;
+  --scrim: 10, 9, 7; --radius: 0px; --statusbar: #17140f;
+  --display: "Didot", "Bodoni 72", "Playfair Display", Georgia, "Times New Roman", serif;
+  --body: Georgia, "Times New Roman", "Noto Serif", serif;
+  color-scheme: light;
+}
+[data-theme="newspaper"] header { text-align: center; }
+[data-theme="newspaper"] .kicker { display: block; padding: 6px 0; border-top: 4px double var(--text);
+  border-bottom: 1px solid var(--text); color: var(--text); }
+[data-theme="newspaper"] header h1 { letter-spacing: -.01em; }
+[data-theme="newspaper"] .date { padding: 5px 0; border-top: 1px solid var(--text); border-bottom: 4px double var(--text);
+  font-style: italic; }
+[data-theme="newspaper"] #nav { border-width: 1px 0; border-color: var(--text); }
+[data-theme="newspaper"] h2 { justify-content: center; letter-spacing: .06em; }
+[data-theme="newspaper"] h2::before { content: ""; flex: 1; border-top: 4px double var(--text); }
+[data-theme="newspaper"] h2::after { height: 4px; background: none; border-top: 4px double var(--text); }
+[data-theme="newspaper"] article { background: transparent; border: 0; border-top: 2px solid var(--text); }
+[data-theme="newspaper"] .has-pic .media { margin-top: 8px; }
+[data-theme="newspaper"] .media img { filter: grayscale(1) contrast(1.15) sepia(.12); }
+[data-theme="newspaper"] .no-pic .media::before { content: "\201C"; border: 0; top: -20px; right: 12px; width: auto; height: auto;
+  font: 12rem/1 Georgia, serif; }
+[data-theme="newspaper"] .txt { padding: 12px 10px 4px; }
+[data-theme="newspaper"] .no-pic .media { padding-left: 10px; padding-right: 10px; }
+[data-theme="newspaper"] article p { color: var(--text); text-align: left; hyphens: auto; }
+[data-theme="newspaper"] .src { font-style: italic; letter-spacing: .04em; text-transform: none; font-size: .85rem; }

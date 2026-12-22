@@ -1,0 +1,34 @@
+/* 70s TV theme: walnut brown, orange, mustard and avocado stripes, rounded picture tubes. */
+[data-theme="seventies"] {
+  --bg: #2c1a10; --card: #f1e1bd; --card2: #e6d2a6; --text: #2c1a10; --muted: #4f3421;
+  --line: #a8792f; --link: #8a3208; --fill: linear-gradient(#e9a825, #e9a825); --on-accent: #2c1a10; --statusbar: #2c1a10;
+  --page: repeating-linear-gradient(90deg, rgba(0,0,0,.14) 0 2px, transparent 2px 7px, rgba(255,190,120,.035) 7px 9px, transparent 9px 17px);
+  --nopic: radial-gradient(circle at 100% 0, #7c8a32 0 20px, #e9a825 21px 31px, #d1601d 32px 42px, #8a3208 43px 52px, transparent 53px), #e6d2a6;
+  --scrim: 30, 15, 6; --radius: 26px;
+  --display: "Cooper Black", "Cooper Std", "Bookman Old Style", "URW Bookman", "Bookman", Georgia, serif;
+  --body: "American Typewriter", "Bookman Old Style", Georgia, serif;
+  color-scheme: light;
+}
+/* text that sits straight on the brown cabinet is cream */
+[data-theme="seventies"] header, [data-theme="seventies"] h2, [data-theme="seventies"] footer { color: #f6e7c4; }
+[data-theme="seventies"] .kicker { color: #f3b63a; }
+[data-theme="seventies"] .date { color: #e6d2a6; }
+[data-theme="seventies"] header h1 { letter-spacing: 0; color: #f3b63a; text-shadow: 3px 3px 0 #d1601d, 6px 6px 0 #8a3208; }
+[data-theme="seventies"] header::after { content: ""; display: block; height: 22px; margin-top: 20px; border-radius: 22px;
+  background: linear-gradient(#e9a825 0 6px, transparent 6px 8px, #d1601d 8px 14px, transparent 14px 16px, #7c8a32 16px); }
+[data-theme="seventies"] #bar { height: 5px; }
+[data-theme="seventies"] #nav { border: 3px solid #a8792f; border-radius: 999px; }
+[data-theme="seventies"] #nav a, [data-theme="seventies"] #pill, [data-theme="seventies"] .meta span,
+[data-theme="seventies"] #menu-button, [data-theme="seventies"] .panel button { border-radius: 999px; }
+[data-theme="seventies"] h2 { font-weight: 700; letter-spacing: .04em; text-transform: none; }
+[data-theme="seventies"] h2::after { height: 14px; background: linear-gradient(#e9a825 0 4px, transparent 4px 5px, #d1601d 5px 9px, transparent 9px 10px, #7c8a32 10px); }
+[data-theme="seventies"] article { border: 6px solid #8b5a2b; box-shadow: 0 0 0 2px #c9964a, 0 12px 24px rgba(0,0,0,.45); }
+/* the picture tube */
+[data-theme="seventies"] .has-pic .media { margin: 8px 8px 0; border-radius: 12% / 10%; }
+[data-theme="seventies"] .has-pic h3 { padding-left: 26px; padding-right: 26px; padding-bottom: 20px; }
+[data-theme="seventies"] .has-pic .meta { left: 22px; top: 16px; }
+[data-theme="seventies"] .media img { filter: sepia(.25) saturate(1.2); }
+[data-theme="seventies"] .no-pic .media::before { display: none; }
+[data-theme="seventies"] article h3 { font-weight: 700; }
+[data-theme="seventies"] .no-pic .media { padding-top: 58px; }
+.swatch[data-theme="seventies"] .sw-title { color: #f3b63a; }

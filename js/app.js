@@ -207,6 +207,7 @@ Promise.all([loadIndex().catch(() => null), loadCategories()])
       route(true);
     });
     onOtherTab(() => {
+      applyTheme(getSettings().theme);
       if (view === "picker") places.delete(entry);
       view = "";
       route(false);

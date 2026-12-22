@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="morning">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -16,6 +16,25 @@
 <title>Morning Scout</title>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/themes/morning.css">
+<link rel="stylesheet" href="css/themes/newspaper.css">
+<link rel="stylesheet" href="css/themes/broadcast.css">
+<link rel="stylesheet" href="css/themes/minimal.css">
+<link rel="stylesheet" href="css/themes/y2k.css">
+<link rel="stylesheet" href="css/themes/aero.css">
+<link rel="stylesheet" href="css/themes/seventies.css">
+<script>
+// the reader's theme is applied here, before the first paint; an unknown value gives Morning
+window.THEMES = [["morning", "Morning"], ["newspaper", "Newspaper"], ["broadcast", "News broadcast"], ["minimal", "Minimal"],
+                 ["y2k", "Year 2000 TV"], ["aero", "Frutiger aero"], ["seventies", "70s TV"]];
+window.applyTheme = key => {
+  const root = document.documentElement;
+  root.dataset.theme = THEMES.some(t => t[0] === key) ? key : "morning";
+  // the browser's own bar takes the theme's background colour
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--bg").trim();
+};
+try { applyTheme(JSON.parse(localStorage.getItem("morning-scout-settings")).theme); }
+catch { applyTheme("morning"); }
+</script>
 </head>
 <body>
 <div id="bar"></div>
