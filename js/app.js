@@ -1,7 +1,7 @@
 // Starts the page: loads the news, shows the page named in the address and runs the scroll effects.
 import { loadIndex, loadStories, loadCategories, getSettings, myCategories, onOtherTab } from "./store.js";
 import { renderFeed } from "./feed.js";
-import { el, renderPicker, renderSettings, NOT_SAVED } from "./settings.js";
+import { el, renderPicker, renderSettings, SETTINGS_PAGES, NOT_SAVED } from "./settings.js";
 import { loadPhoto, renderProfile } from "./profile.js";
 import { renderMenu, closeMenu, refreshAvatar } from "./menu.js";
 
@@ -78,7 +78,7 @@ function message(text) {
 }
 
 function showStories(list, withNav) {
-  if (!hasNews) return; // the date line already says why
+  if (!hasNews) return; // the header already says why
   const all = [...stories.values()].flatMap(s => s || []);
   const found = renderFeed(all, list, main, withNav ? nav : null, latest);
   if (withNav) links = found;
@@ -88,7 +88,7 @@ function showStories(list, withNav) {
 // the categories the page at this address shows whose files are not loaded yet
 function needed() {
   const hash = location.hash;
-  if (!hasNews || !getSettings().picked || hash === "#/settings" || hash === "#/profile") return [];
+  if (!hasNews || !getSettings().picked || hash.startsWith("#/settings") || hash === "#/profile") return [];
   const mine = myCategories(categories);
   const one = hash.startsWith("#/c/") && mine.find(c => c.key === hash.slice(4));
   return (one ? [one] : mine.filter(c => c.on)).map(c => c.key).filter(k => hasNews.has(k) && !stories.has(k));
@@ -102,7 +102,7 @@ function couldNotLoad(list) {
   return failed.length > 0;
 }
 
-// Addresses: #/ (feed), #/c/<key>, #/settings, #/profile. "#<key>" is a place on the feed.
+// Addresses: #/ (feed), #/c/<key>, #/settings, #/settings/<page>, #/profile. "#<key>" is a place on the feed.
 function route(moved) {
   // only the files of the categories on screen are fetched; draw when they are in
   const turn = ++turns, need = needed();
@@ -124,7 +124,9 @@ function route(moved) {
   const known = key => categories.some(c => c.key === key);
   const mine = myCategories(categories);
   const one = hash.startsWith("#/c/") ? mine.find(c => c.key === hash.slice(4)) : null;
-  let next = hash === "#/settings" ? "settings" : hash === "#/profile" ? "profile" : one ? "category" : "feed";
+  const settings = hash === "#/settings" || hash.startsWith("#/settings/");
+  const sub = settings ? hash.slice("#/settings/".length) : "";
+  let next = settings ? "settings" : hash === "#/profile" ? "profile" : one ? "category" : "feed";
   if ((next === "feed" || next === "category") && !getSettings().picked) next = "picker";
   // an old link to a category that is not on the feed opens that category by itself
   if (next === "feed" && anchor && known(anchor) && !mine.some(c => c.key === anchor && c.on && (!hasNews || hasNews.has(c.key)))) {
@@ -140,14 +142,17 @@ function route(moved) {
   links = {}; current = null;
   pill.style.width = "0";
   document.body.dataset.view = view;
-  title.textContent = { settings: "Settings", profile: "Profile", picker: "Your news" }[view] || (one ? one.label : "Daily briefing");
+  // the feed's title is the day; a category page has the day under its name
+  title.textContent = { settings: SETTINGS_PAGES[sub] || "Settings", profile: "Profile", picker: "Your news" }[view] ||
+    (one ? one.label : dateText);
   dateEl.textContent = dateText;
-  dateEl.hidden = view === "settings" || view === "profile";
+  dateEl.hidden = !(view === "category");
   closeMenu();
-  menuFor(view === "feed" ? "#/" : hash);
+  const address = view === "feed" ? "#/" : settings ? "#/settings" : hash;
+  menuFor(address);
 
-  if (view === "settings") renderSettings(page, categories, hasNews, () => menuFor(hash));
-  else if (view === "profile") renderProfile(page, () => menuFor(hash));
+  if (view === "settings") renderSettings(page, sub, categories, hasNews, () => menuFor(address));
+  else if (view === "profile") renderProfile(page, () => menuFor(location.hash.startsWith("#/settings") ? "#/settings" : location.hash || "#/"));
   else if (view === "picker") renderPicker(page, categories, hasNews, saved => {
     places.delete(entry);
     view = "";
@@ -197,7 +202,7 @@ Promise.all([loadIndex().catch(() => null), loadCategories()])
       latest = filled.map(c => c.date).sort().pop();
       hasNews = new Set(filled.map(c => c.key));
       dateText = !latest ? "No news yet." : new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
-        { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+        { weekday: "long", day: "numeric", month: "long" });
     } else {
       dateText = "Could not load the news.";
     }
@@ -217,8 +222,8 @@ Promise.all([loadIndex().catch(() => null), loadCategories()])
     showPhoto();
   })
   .catch(() => {
-    dateEl.hidden = false;
-    dateEl.textContent = "Could not load the news.";
+    title.textContent = "Could not load the news.";
+    dateEl.hidden = true;
   });
 
 // progress bar and nav glow
@@ -226,5 +231,6 @@ const bar = document.getElementById("bar");
 addEventListener("scroll", () => {
   const h = document.documentElement;
   bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
-  nav.classList.toggle("stuck", nav.getBoundingClientRect().top <= 12);
+  // stuck at the top, it makes room for the menu button
+  nav.classList.toggle("stuck", scrollY > 0 && nav.getBoundingClientRect().top <= parseFloat(getComputedStyle(nav).top) + 1);
 }, { passive: true });

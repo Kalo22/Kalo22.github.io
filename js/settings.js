@@ -1,11 +1,20 @@
-// The settings page and the first-opening category picker.
+// The settings pages and the first-opening category picker.
 import { getSettings, myCategories, updateSettings } from "./store.js";
+import { renderCategories } from "./categories.js";
 
 export const el = (tag, className, text) => {
   const e = document.createElement(tag);
   if (className) e.className = className;
   if (text !== undefined) e.textContent = text;
   return e;
+};
+
+// name is what a screen reader says, when the sign on the button is not enough
+export const button = (className, text, name) => {
+  const b = el("button", className, text);
+  b.type = "button";
+  if (name) b.setAttribute("aria-label", name);
+  return b;
 };
 
 export const NOT_SAVED = "This browser is not saving data, so your choices will be lost when you close the page.";
@@ -36,12 +45,24 @@ export function renderPicker(page, categories, hasNews, done) {
   page.append(form);
 }
 
+// a status line and a save function that reports into it
+function saver(changed) {
+  const warning = el("p", "warning");
+  warning.setAttribute("role", "status");
+  const save = change => {
+    warning.textContent = updateSettings(change) ? "" : NOT_SAVED;
+    changed();
+  };
+  return [warning, save];
+}
+
 // one radio button per theme, each with a small picture of it
-function themes(save) {
+function themes(panel, changed) {
+  const [warning, save] = saver(changed);
   const set = el("fieldset", "themes");
-  set.append(el("legend", "", "Theme"));
+  set.append(el("legend", "sr", "Theme"));
   const chosen = getSettings().theme;
-  for (const [key, name] of THEMES) {
+  for (const { key, name } of THEMES) {
     const label = el("label", "theme");
     const radio = el("input");
     radio.type = "radio"; radio.name = "theme"; radio.value = key; radio.checked = key === chosen;
@@ -57,77 +78,69 @@ function themes(save) {
     card.append(el("span", "sw-head", "Headline"), el("span", "sw-line"), el("span", "sw-line"));
     swatch.append(el("span", "sw-title", "Today"), el("span", "sw-chip"), card);
     const caption = el("span", "choice");
-    caption.append(radio, el("span", "", name));
-    label.append(swatch, caption);
+    caption.append(themeIcon(key), el("span", "name", name));
+    label.append(radio, swatch, caption);
     set.append(label);
   }
-  return set;
+  panel.append(warning, set);
 }
 
-export function renderSettings(page, categories, hasNews, changed) {
-  const panel = el("div", "panel");
-  panel.append(el("p", "", "Switch categories on or off, set their order and the number of stories. Changes are saved at once, on this device only."));
-  const warning = el("p", "warning");
-  warning.setAttribute("role", "status");
-  const list = el("ol", "rows");
-  const save = change => {
-    warning.textContent = updateSettings(change) ? "" : NOT_SAVED;
-    changed();
-  };
+function greeting(panel, changed) {
+  const [warning, save] = saver(changed);
+  const label = el("label", "choice");
+  const box = el("input");
+  box.type = "checkbox"; box.checked = getSettings().greet;
+  box.addEventListener("change", () => save(s => { s.greet = box.checked; }));
+  label.append(box, el("span", "", "Greet me when the app opens"));
+  const now = button("main-button", "Show the greeting now");
+  // after this click is over, so that the same key press or tap does not close it
+  now.addEventListener("click", () => setTimeout(window.greet));
+  panel.append(label, el("p", "", "It lasts under two seconds. A tap or any key skips it, and it moves differently in each theme."),
+    warning, now);
+}
 
-  // the first row cannot move up and the last cannot move down
-  const ends = () => [...list.children].forEach((row, n) => {
-    row.querySelector(".up").disabled = n === 0;
-    row.querySelector(".down").disabled = n === list.children.length - 1;
-  });
+function about(panel) {
+  panel.append(
+    el("p", "", "Morning Scout collects the news every weekday morning. Each story is a short summary with a link to the publisher."),
+    el("p", "", "Your settings, name and photo are saved on this device only. Nothing is uploaded."),
+    el("p", "", "Story photos load straight from the publishers' own sites."));
+}
 
-  const move = (row, up) => {
-    if (up) list.insertBefore(row, row.previousElementSibling);
-    else list.insertBefore(row.nextElementSibling, row);
-    // move just this category in the order as saved now, which another tab may have changed
-    save(s => {
-      const order = myCategories(categories, s).map(c => c.key);
-      const from = order.indexOf(row.dataset.key);
-      order.splice(from, 1);
-      order.splice(from + (up ? -1 : 1), 0, row.dataset.key);
-      s.order = [...order, ...s.order.filter(k => !order.includes(k))];
-    });
-    ends();
-    const [same, other] = [".up", ".down"].map(q => row.querySelector(q));
-    const [first, second] = up ? [same, other] : [other, same];
-    (first.disabled ? second : first).focus();
-  };
+export const SETTINGS_PAGES = { categories: "Categories", themes: "Themes", greeting: "Greeting", about: "About" };
 
-  for (const c of myCategories(categories)) {
-    const row = el("li");
-    row.dataset.key = c.key;
+export function backToSettings() {
+  const a = el("a", "back", "Settings");
+  a.href = "#/settings";
+  return a;
+}
 
-    const check = choice(c, hasNews);
-    check.querySelector("input").addEventListener("change", e => {
-      const on = e.target.checked;
-      save(s => { s.picked = true; s.on = s.on.filter(k => k !== c.key).concat(on ? [c.key] : []); });
-    });
-
-    const select = el("select");
-    select.setAttribute("aria-label", "Stories in " + c.label);
-    for (let n = 1; n <= c.max; n++) select.append(new Option(n, n));
-    select.value = c.count;
-    select.addEventListener("change", () => save(s => { s.count[c.key] = Number(select.value); }));
-
-    const buttons = [["up", "↑", "Move " + c.label + " up"], ["down", "↓", "Move " + c.label + " down"]]
-      .map(([className, sign, name]) => {
-        const b = el("button", className, sign);
-        b.type = "button";
-        b.setAttribute("aria-label", name);
-        b.addEventListener("click", () => move(row, className === "up"));
-        return b;
-      });
-
-    row.append(check, select, ...buttons);
-    list.append(row);
+// the short list that opens the separate pages
+function menuList(page, categories) {
+  const s = getSettings();
+  const on = myCategories(categories).filter(c => c.on).length;
+  const list = el("ul", "panel links");
+  const rows = [["#/settings/categories", "Categories", on + " on your feed"],
+    ["#/settings/themes", "Themes", themeOf(s.theme).name],
+    ["#/profile", "Profile", s.name.trim() || "Name and picture"],
+    ["#/settings/greeting", "Greeting", s.greet ? "On" : "Off"],
+    ["#/settings/about", "About", "How the news is made"]];
+  for (const [href, name, value] of rows) {
+    const a = el("a");
+    a.href = href;
+    a.append(el("span", "name", name), el("span", "value", value));
+    const item = el("li");
+    item.append(a);
+    list.append(item);
   }
-  ends();
-  panel.prepend(themes(save));
-  panel.append(warning, list);
-  page.append(panel);
+  page.append(list);
+}
+
+export function renderSettings(page, sub, categories, hasNews, changed) {
+  if (!SETTINGS_PAGES[sub]) return menuList(page, categories);
+  const panel = el("div", "panel page-" + sub);
+  if (sub === "categories") renderCategories(panel, categories, hasNews, changed);
+  else if (sub === "themes") themes(panel, changed);
+  else if (sub === "greeting") greeting(panel, changed);
+  else about(panel);
+  page.append(backToSettings(), panel);
 }

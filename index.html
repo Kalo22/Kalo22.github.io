@@ -22,29 +22,19 @@
 <link rel="stylesheet" href="css/themes/y2k.css">
 <link rel="stylesheet" href="css/themes/aero.css">
 <link rel="stylesheet" href="css/themes/seventies.css">
-<script>
-// the reader's theme is applied here, before the first paint; an unknown value gives Morning
-window.THEMES = [["morning", "Morning"], ["newspaper", "Newspaper"], ["broadcast", "News broadcast"], ["minimal", "Minimal"],
-                 ["y2k", "Year 2000 TV"], ["aero", "Frutiger aero"], ["seventies", "70s TV"]];
-window.applyTheme = key => {
-  const root = document.documentElement;
-  root.dataset.theme = THEMES.some(t => t[0] === key) ? key : "morning";
-  // the browser's own bar takes the theme's background colour
-  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--bg").trim();
-};
-try { applyTheme(JSON.parse(localStorage.getItem("morning-scout-settings")).theme); }
-catch { applyTheme("morning"); }
-</script>
+<link rel="stylesheet" href="css/greeting.css">
+<script src="js/themes.js"></script>
 </head>
 <body>
+<script src="js/greeting.js"></script>
 <div id="bar"></div>
 <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
 <div id="shade"></div>
 <nav id="menu" aria-label="Menu"></nav>
 <header>
-  <span class="kicker">Morning Scout</span>
-  <h1 id="title" tabindex="-1">Daily briefing</h1>
-  <p class="date" id="date">Loading…</p>
+  <h1 id="title" tabindex="-1">Loading…</h1>
+  <p class="date" id="date" hidden></p>
+  <a id="me" href="#/profile" aria-label="Your profile"></a>
 </header>
 <nav id="nav" aria-label="Sections"><span id="pill"></span></nav>
 <main>
@@ -56,13 +46,13 @@ catch { applyTheme("morning"); }
 <script>
 // make the site installable and usable offline
 // when a new version is deployed, the new service worker deletes the old cache and the page reloads once
-// the reload waits while Settings, Profile or the category picker is shown, so nothing is lost while choosing
+// the reload waits while the greeting, Settings, Profile or the category picker is shown, so nothing is lost while choosing
 if ("serviceWorker" in navigator) {
   const hadWorker = !!navigator.serviceWorker.controller;
   let waiting = false, reloaded = false;
   const reload = () => {
     const { view, unsaved } = document.body.dataset;
-    if (waiting && !reloaded && !unsaved && !["settings", "profile", "picker"].includes(view)) { reloaded = true; location.reload(); }
+    if (waiting && !reloaded && !unsaved && !document.getElementById("greeting") && !["settings", "profile", "picker"].includes(view)) { reloaded = true; location.reload(); }
   };
   navigator.serviceWorker.addEventListener("controllerchange", () => { waiting = hadWorker; reload(); });
   addEventListener("viewchange", reload);

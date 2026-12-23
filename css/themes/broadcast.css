@@ -9,11 +9,11 @@
   --body: "Helvetica Neue", Arial, sans-serif;
   color-scheme: dark;
 }
-[data-theme="broadcast"] .kicker { padding: 3px 14px; color: #fff; background: var(--fill); font-weight: 800; }
-[data-theme="broadcast"] header h1 { display: table; margin: 0 0 0; padding: 4px 18px 6px; color: #0a1a3d; background: #fff;
-  text-transform: uppercase; letter-spacing: 0; border-right: 14px solid #d0122f; }
-[data-theme="broadcast"] .date { display: table; padding: 3px 14px; color: #0a1a3d; background: #ffd23f; font-weight: 700; }
+[data-theme="broadcast"] header h1 { justify-self: start; padding: 4px 14px 6px; color: #0a1a3d; background: #fff;
+  text-transform: uppercase; letter-spacing: 0; border-right: 10px solid #d0122f; }
+[data-theme="broadcast"] .date { justify-self: start; padding: 3px 14px; color: #0a1a3d; background: #ffd23f; font-weight: 700; }
 [data-theme="broadcast"] #nav { border-top: 3px solid #d0122f; }
+[data-theme="broadcast"] #menu { border-top: 6px solid #d0122f; }
 [data-theme="broadcast"] #nav a { text-transform: uppercase; font-weight: 700; letter-spacing: .04em; }
 [data-theme="broadcast"] h2 { gap: 0; letter-spacing: .03em; }
 [data-theme="broadcast"] h2::before { content: ""; align-self: stretch; width: 12px; margin-right: 12px; background: var(--fill); }

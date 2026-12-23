@@ -8,7 +8,6 @@
   color-scheme: dark;
 }
 [data-theme="morning"] #bar { box-shadow: 0 0 12px #ff7a1a; }
-[data-theme="morning"] .kicker { border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; }
 [data-theme="morning"] header h1 { background: linear-gradient(120deg, #fff1e3 20%, #ffb347 55%, #ff7a1a);
   -webkit-background-clip: text; background-clip: text; color: transparent; }
 [data-theme="morning"] #nav { background: rgba(26, 19, 14, .94); backdrop-filter: blur(14px) saturate(1.4);
