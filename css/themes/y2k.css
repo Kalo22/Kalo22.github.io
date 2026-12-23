@@ -56,7 +56,7 @@
 [data-theme="y2k"] .meta .age { color: #fff; background: #000080; border-color: #d4d0c8; }
 [data-theme="y2k"] .src::before { display: none; }
 @media (min-width: 720px) {
-  [data-theme="y2k"] body[data-view] article:first-child h3 { font-size: 1.5rem; }
+  [data-theme="y2k"] #top article:first-child h3, [data-theme="y2k"] body[data-view="category"] article:first-child h3 { font-size: 1.5rem; }
 }
 /* text that sits straight on the desktop */
 [data-theme="y2k"] footer, [data-theme="y2k"] .back { color: #fff; }

@@ -58,7 +58,7 @@
 [data-theme="intel"] .meta { top: 16px; left: 16px; right: 16px; }
 [data-theme="intel"] .no-pic .media::before { display: none; }
 [data-theme="intel"] article h3 a[href]::after { z-index: 2; }
-@media (min-width: 720px) { [data-theme="intel"] body[data-view] article:first-child h3 { font-size: 1.6rem; } }
+@media (min-width: 720px) { [data-theme="intel"] #top article:first-child h3, [data-theme="intel"] body[data-view="category"] article:first-child h3 { font-size: 1.6rem; } }
 /* settings and profile: a framed sheet with reticle corners */
 [data-theme="intel"] .panel { --c: linear-gradient(#4fd6c4, #4fd6c4);
   background: var(--c) 0 0 / 22px 3px, var(--c) 0 0 / 3px 22px, var(--c) 100% 0 / 22px 3px, var(--c) 100% 0 / 3px 22px,

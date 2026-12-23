@@ -1,0 +1,78 @@
+/* Photojournalism theme: a picture magazine in black and white. Large photographs, heavy captions in Libre Franklin,
+   a contact sheet for a menu and a red grease pencil to mark the frame. */
+@font-face { font-family: "Libre Franklin"; font-style: normal; font-weight: 100 500; font-display: swap;
+  src: url("../../fonts/libre-franklin-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Libre Franklin"; font-style: normal; font-weight: 100 500; font-display: swap;
+  src: url("../../fonts/libre-franklin-cyrillic-400-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Libre Franklin"; font-style: normal; font-weight: 600 900; font-display: swap;
+  src: url("../../fonts/libre-franklin-latin-900-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Libre Franklin"; font-style: normal; font-weight: 600 900; font-display: swap;
+  src: url("../../fonts/libre-franklin-cyrillic-900-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+[data-theme="photojournalism"] {
+  --bg: #000000; --card: #000000; --card2: #1b1b1b; --text: #ffffff; --muted: #c6c6c6;
+  --line: #4a4a4a; --link: #ffffff; --fill: linear-gradient(#ffffff, #ffffff); --on-accent: #000000;
+  --page: none; --nopic: #ffffff; --scrim: 0, 0, 0; --radius: 0px; --statusbar: #000000;
+  --display: "Libre Franklin", "Franklin Gothic Medium", "Helvetica Neue", Arial, sans-serif;
+  --body: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+[data-theme="photojournalism"] header h1 { font-weight: 900; font-size: clamp(1.35rem, 6.4vw, 3rem); line-height: 1.05; letter-spacing: -.035em; }
+[data-theme="photojournalism"] #detail { margin-top: 14px; padding-top: 8px; font-weight: 900; font-size: 1.05rem; line-height: 1.35;
+  border-top: 1px solid #fff; }
+[data-theme="photojournalism"] #nav { border-width: 0 0 1px; }
+[data-theme="photojournalism"] #nav a.on { font-weight: 900; }
+/* the menu is a contact sheet: numbered frames with sprocket holes, the open one circled in grease pencil */
+[data-theme="photojournalism"] #menu { border: 1px solid #6a6a6a; border-radius: 2px; background: #0d0d0d; box-shadow: 0 20px 50px rgba(0,0,0,.8); }
+[data-theme="photojournalism"] .menu-list { gap: 10px 8px; padding: 6px; counter-reset: frame; }
+[data-theme="photojournalism"] #menu .menu-list a { position: relative; flex-direction: column; justify-content: flex-end; align-items: flex-start;
+  gap: 0; min-height: 74px; padding: 15px 8px 13px; color: #fff; font-weight: 900; font-size: .9rem; line-height: 1.25; border-radius: 0;
+  background: repeating-linear-gradient(90deg, #cfcfcf 0 6px, transparent 6px 13px) 4px 4px / calc(100% - 8px) 5px no-repeat,
+    repeating-linear-gradient(90deg, #cfcfcf 0 6px, transparent 6px 13px) 4px calc(100% - 4px) / calc(100% - 8px) 5px no-repeat, #222; }
+[data-theme="photojournalism"] #menu .menu-list a::before { counter-increment: frame; content: counter(frame); font-weight: 400; font-size: .75rem; color: #bdbdbd; }
+[data-theme="photojournalism"] #menu .menu-list a:hover { background-color: #333; }
+[data-theme="photojournalism"] #menu .menu-list a[aria-current]::after { content: ""; position: absolute; inset: 0 -3px; border: 3px solid #ff5a47;
+  border-radius: 48% 52% 50% 46%; transform: rotate(-3deg); pointer-events: none; }
+[data-theme="photojournalism"] .menu-foot { border-top-color: #6a6a6a; }
+[data-theme="photojournalism"] #shade { background: rgba(0,0,0,.8); }
+@media (min-width: 960px) { [data-theme="photojournalism"] #menu { border-width: 0 1px 0 0; box-shadow: none; }
+  [data-theme="photojournalism"] .menu-list { display: grid; padding: 4px; gap: 10px 6px; }
+  [data-theme="photojournalism"] #menu .menu-list a { padding-left: 5px; padding-right: 3px; font-size: .78rem; } }
+[data-theme="photojournalism"] h2 { font-weight: 900; font-size: clamp(1.8rem, 7vw, 2.8rem); letter-spacing: -.035em; }
+[data-theme="photojournalism"] h2::after { height: 1px; background: #fff; }
+/* the photograph first, at full size, and the caption under it */
+[data-theme="photojournalism"] .cards { gap: 44px 26px; }
+[data-theme="photojournalism"] article { border: 0; background: none; }
+[data-theme="photojournalism"] article.in:hover { transform: none; }
+[data-theme="photojournalism"] .has-pic .media { aspect-ratio: auto; background: none; }
+[data-theme="photojournalism"] .media img { position: static; flex: none; height: auto; aspect-ratio: 3 / 2; background: #1b1b1b; }
+[data-theme="photojournalism"] article:hover .media img { transform: none; }
+[data-theme="photojournalism"] #top article:first-child .media img,
+[data-theme="photojournalism"] body[data-view="category"] article:first-child .media img { aspect-ratio: 4 / 5; }
+[data-theme="photojournalism"] article h3 { font-weight: 900; font-size: 1.45rem; line-height: 1.15; letter-spacing: -.025em; }
+[data-theme="photojournalism"] .has-pic h3 { padding: 12px 0 0; background: none; text-shadow: none; }
+[data-theme="photojournalism"] .txt { padding: 8px 0 0; }
+[data-theme="photojournalism"] article p { line-height: 1.6; }
+[data-theme="photojournalism"] .src { padding-top: 10px; font-weight: 900; }
+[data-theme="photojournalism"] .src::before { width: 24px; height: 3px; background: #ff5a47; }
+/* without a photograph the headline is the picture: black on a white print */
+[data-theme="photojournalism"] .no-pic .media { min-height: 250px; padding: 56px 18px 20px; color: #000; border: 0; }
+[data-theme="photojournalism"] .no-pic .media::before { display: none; }
+[data-theme="photojournalism"] .no-pic h3 { font-size: clamp(1.6rem, 7.4vw, 2rem); line-height: 1.06; letter-spacing: -.04em; }
+[data-theme="photojournalism"] .no-pic .meta .tag { color: #fff; background: #000; }
+@media (max-width: 600px) {
+  [data-theme="photojournalism"] article { margin: 0 -12px; }
+  [data-theme="photojournalism"] .has-pic h3 { padding: 12px 14px 0; }
+  [data-theme="photojournalism"] .txt { padding: 8px 14px 0; }
+}
+@media (min-width: 720px) {
+  [data-theme="photojournalism"] #top article:first-child .media img,
+  [data-theme="photojournalism"] body[data-view="category"] article:first-child .media img { aspect-ratio: 16 / 9; }
+  [data-theme="photojournalism"] #top article:first-child h3, [data-theme="photojournalism"] body[data-view="category"] article:first-child h3 { font-size: 2.6rem; }
+  [data-theme="photojournalism"] #top article.no-pic:first-child h3, [data-theme="photojournalism"] body[data-view="category"] article.no-pic:first-child h3 { font-size: 3.4rem; }
+}
+/* settings and profile: a white rule and a print of the portrait, with room under it for the caption */
+[data-theme="photojournalism"] .panel { border-width: 6px 0 1px; border-color: #fff #fff var(--line); padding-left: 2px; padding-right: 2px; }
+[data-theme="photojournalism"] .panel h2.sub { font-weight: 900; }
+[data-theme="photojournalism"] .links .name { font-weight: 900; font-size: 1.4rem; letter-spacing: -.02em; }
+[data-theme="photojournalism"] .hero .avatar.big { width: 168px; height: 188px; border-radius: 0; border: 12px solid #fff; border-bottom-width: 32px; box-shadow: none; }
+[data-theme="photojournalism"] .panel .hero .who { font-weight: 900; font-size: min(2rem, calc((min(100vw, 590px) - 48px) / var(--word, 1) / .66)); letter-spacing: -.03em; }

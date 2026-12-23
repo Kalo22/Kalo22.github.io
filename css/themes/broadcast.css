@@ -41,7 +41,7 @@
 [data-theme="broadcast"] .meta .age { color: #0a1a3d; background: #fff; }
 [data-theme="broadcast"] .src::before { width: 8px; height: 8px; background: #ff3b52; }
 @media (min-width: 720px) {
-  [data-theme="broadcast"] body[data-view] article:first-child h3 { font-size: 2.4rem; }
+  [data-theme="broadcast"] #top article:first-child h3, [data-theme="broadcast"] body[data-view="category"] article:first-child h3 { font-size: 2.4rem; }
 }
 /* settings and profile: studio graphics */
 [data-theme="broadcast"] .panel { border-top: 6px solid #d0122f; }

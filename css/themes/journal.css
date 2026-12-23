@@ -55,7 +55,7 @@
 [data-theme="journal"] .meta .age { color: var(--text); background: var(--card2); }
 [data-theme="journal"] .src { font-style: italic; font-size: .9rem; }
 [data-theme="journal"] .src::before { display: none; }
-@media (min-width: 720px) { [data-theme="journal"] body[data-view] article:first-child h3 { font-size: 2.1rem; } }
+@media (min-width: 720px) { [data-theme="journal"] #top article:first-child h3, [data-theme="journal"] body[data-view="category"] article:first-child h3 { font-size: 2.1rem; } }
 /* settings and profile: ruled like a table */
 [data-theme="journal"] .panel { border-width: 3px 0 1px; border-color: var(--text); padding-left: 4px; padding-right: 4px; }
 [data-theme="journal"] .links .name { font-size: 1.25rem; }

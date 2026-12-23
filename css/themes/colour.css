@@ -1,0 +1,120 @@
+/* Colour theme: near-black, and every category has its own colour, set by the story's data-field. Onest. */
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 100 500; font-display: swap;
+  src: url("../../fonts/onest-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 100 500; font-display: swap;
+  src: url("../../fonts/onest-cyrillic-400-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600 900; font-display: swap;
+  src: url("../../fonts/onest-latin-800-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600 900; font-display: swap;
+  src: url("../../fonts/onest-cyrillic-800-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+[data-theme="colour"] {
+  --bg: #0e0e12; --card: #1a1a22; --card2: #292935; --text: #f6f6f8; --muted: #cbcbd6;
+  --line: #3a3a48; --link: #9fd0ff; --fill: linear-gradient(#f6f6f8, #f6f6f8); --on-accent: #0e0e12;
+  --page: none; --nopic: #1a1a22; --scrim: 8, 8, 14; --radius: 22px; --statusbar: #0e0e12;
+  --display: "Onest", system-ui, sans-serif; --body: "Onest", system-ui, sans-serif;
+  color-scheme: dark;
+}
+/* one hue for each category; a category added later keeps the blue */
+[data-theme="colour"] :is([data-field="aviation"], [data-key="aviation"], a[href="#/c/aviation"], a[href="#aviation"], section#aviation) { --h: 205; }
+[data-theme="colour"] :is([data-field="defence"], [data-key="defence"], a[href="#/c/defence"], a[href="#defence"], section#defence) { --h: 90; }
+[data-theme="colour"] :is([data-field="technology"], [data-key="technology"], a[href="#/c/technology"], a[href="#technology"], section#technology) { --h: 250; }
+[data-theme="colour"] :is([data-field="general"], [data-key="general"], a[href="#/c/general"], a[href="#general"], section#general) { --h: 38; }
+[data-theme="colour"] :is([data-field="bulgaria"], [data-key="bulgaria"], a[href="#/c/bulgaria"], a[href="#bulgaria"], section#bulgaria) { --h: 148; }
+[data-theme="colour"] :is([data-field="politics"], [data-key="politics"], a[href="#/c/politics"], a[href="#politics"], section#politics) { --h: 350; }
+[data-theme="colour"] :is([data-field="business"], [data-key="business"], a[href="#/c/business"], a[href="#business"], section#business) { --h: 175; }
+[data-theme="colour"] :is([data-field="ai"], [data-key="ai"], a[href="#/c/ai"], a[href="#ai"], section#ai) { --h: 280; }
+[data-theme="colour"] :is([data-field="maritime"], [data-key="maritime"], a[href="#/c/maritime"], a[href="#maritime"], section#maritime) { --h: 225; }
+[data-theme="colour"] :is([data-field="space"], [data-key="space"], a[href="#/c/space"], a[href="#space"], section#space) { --h: 265; }
+[data-theme="colour"] :is([data-field="cars"], [data-key="cars"], a[href="#/c/cars"], a[href="#cars"], section#cars) { --h: 14; }
+[data-theme="colour"] :is([data-field="sports"], [data-key="sports"], a[href="#/c/sports"], a[href="#sports"], section#sports) { --h: 120; }
+[data-theme="colour"] :is([data-field="cinema"], [data-key="cinema"], a[href="#/c/cinema"], a[href="#cinema"], section#cinema) { --h: 318; }
+[data-theme="colour"] :is([data-field="pop"], [data-key="pop"], a[href="#/c/pop"], a[href="#pop"], section#pop) { --h: 335; }
+[data-theme="colour"] :is([data-field="gaming"], [data-key="gaming"], a[href="#/c/gaming"], a[href="#gaming"], section#gaming) { --h: 298; }
+[data-theme="colour"] :is([data-field="biology"], [data-key="biology"], a[href="#/c/biology"], a[href="#biology"], section#biology) { --h: 72; }
+[data-theme="colour"] :is([data-field="chemistry"], [data-key="chemistry"], a[href="#/c/chemistry"], a[href="#chemistry"], section#chemistry) { --h: 55; }
+[data-theme="colour"] :is([data-field="health"], [data-key="health"], a[href="#/c/health"], a[href="#health"], section#health) { --h: 0; }
+[data-theme="colour"] :is([data-field="climate"], [data-key="climate"], a[href="#/c/climate"], a[href="#climate"], section#climate) { --h: 165; }
+[data-theme="colour"] :is([data-field="animals"], [data-key="animals"], a[href="#/c/animals"], a[href="#animals"], section#animals) { --h: 25; }
+/* the reader's favourite is the first category in their order, the second entry of the menu */
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/aviation"]) { --fav: 205; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/defence"]) { --fav: 90; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/technology"]) { --fav: 250; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/general"]) { --fav: 38; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/bulgaria"]) { --fav: 148; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/politics"]) { --fav: 350; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/business"]) { --fav: 175; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/ai"]) { --fav: 280; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/maritime"]) { --fav: 225; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/space"]) { --fav: 265; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/cars"]) { --fav: 14; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/sports"]) { --fav: 120; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/cinema"]) { --fav: 318; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/pop"]) { --fav: 335; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/gaming"]) { --fav: 298; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/biology"]) { --fav: 72; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/chemistry"]) { --fav: 55; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/health"]) { --fav: 0; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/climate"]) { --fav: 165; }
+[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/animals"]) { --fav: 25; }
+/* light for text and blocks, deep for the surface behind a story */
+[data-theme="colour"] :is(article, section, a, .rows li) { --tint: hsl(var(--h, 215) 88% 79%); --deep: hsl(var(--h, 215) 42% 17%); }
+[data-theme="colour"] header h1 { font-weight: 800; letter-spacing: -.03em; }
+[data-theme="colour"] #detail { margin-top: 12px; color: hsl(var(--fav, 215) 90% 77%); font-weight: 800; letter-spacing: -.03em; line-height: 1.15;
+  font-size: min(2.3rem, calc((min(100vw, 1080px) - 32px) / var(--word, 1) / .66)); }
+[data-theme="colour"] #nav { border-color: transparent; }
+[data-theme="colour"] #pill { display: none; }
+[data-theme="colour"] #nav a { color: var(--tint); }
+[data-theme="colour"] #nav a.on { color: #0e0e12; background: var(--tint); }
+[data-theme="colour"] #nav a[href="#top"].on { background: #f6f6f8; }
+/* the menu is a wall of colour blocks */
+[data-theme="colour"] #menu { border-radius: 30px; background: #16161d; box-shadow: 0 24px 60px rgba(0,0,0,.7); }
+[data-theme="colour"] .menu-list { display: grid; gap: 7px; }
+[data-theme="colour"] #menu .menu-list a { flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 0; min-height: 68px;
+  padding: 8px 10px 10px; color: #0e0e12; font-weight: 800; line-height: 1.25; background: var(--tint); border-radius: 18px; }
+[data-theme="colour"] #menu .menu-list a:first-child { grid-column: 1 / -1; min-height: 52px; background: #f6f6f8; }
+[data-theme="colour"] #menu .menu-list a:hover { filter: brightness(1.1); }
+/* the open block turns dark inside a ring of its own colour */
+[data-theme="colour"] #menu .menu-list a[aria-current] { color: var(--tint); background: #0e0e12; box-shadow: inset 0 0 0 4px var(--tint); }
+[data-theme="colour"] #menu .menu-list a:first-child[aria-current] { color: #f6f6f8; box-shadow: inset 0 0 0 4px #f6f6f8; }
+@media (min-width: 960px) { [data-theme="colour"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; }
+  [data-theme="colour"] #menu .menu-list a { min-height: 54px; font-size: .85rem; padding-left: 8px; padding-right: 8px; } }
+[data-theme="colour"] h2 { gap: 14px; font-weight: 800; letter-spacing: -.03em; color: var(--tint, #f6f6f8); }
+[data-theme="colour"] #top h2 { color: #f6f6f8; }
+[data-theme="colour"] h2::after { flex: 0 0 44px; height: 12px; border-radius: 12px; background: currentColor; }
+/* a block of the category's colour, the picture set into it */
+[data-theme="colour"] article { border: 0; background: var(--deep); border-radius: 26px; }
+[data-theme="colour"] .has-pic .media { aspect-ratio: auto; background: none; margin: 8px 8px 0; overflow: visible; }
+[data-theme="colour"] .media img { position: static; flex: none; height: auto; aspect-ratio: 4 / 3; border-radius: 19px; background: #0e0e12; }
+[data-theme="colour"] article:hover .media img { transform: none; }
+[data-theme="colour"] article h3 { font-weight: 800; font-size: 1.35rem; line-height: 1.22; letter-spacing: -.025em; }
+[data-theme="colour"] .has-pic h3 { padding: 14px 10px 0; color: var(--text); background: none; text-shadow: none; }
+[data-theme="colour"] .txt { padding: 9px 18px 18px; }
+[data-theme="colour"] .meta span { color: #0e0e12; background: var(--tint); }
+[data-theme="colour"] .meta .age { color: #fff; background: rgba(0,0,0,.75); }
+/* with no picture, two overlapping circles of the colour */
+[data-theme="colour"] .no-pic .media { min-height: 215px; padding: 108px 18px 0; border: 0;
+  background: radial-gradient(circle at calc(100% - 46px) 30px, var(--tint) 0 62px, transparent 63px),
+    radial-gradient(circle at calc(100% - 128px) 12px, hsl(calc(var(--h, 215) + 45) 75% 52%) 0 56px, transparent 57px); }
+[data-theme="colour"] .no-pic .media::before { display: none; }
+[data-theme="colour"] .no-pic h3 { font-size: 1.6rem; }
+[data-theme="colour"] .src { color: var(--tint); }
+[data-theme="colour"] .src::before { width: 10px; height: 10px; border-radius: 50%; }
+@media (min-width: 720px) { [data-theme="colour"] #top article:first-child h3, [data-theme="colour"] body[data-view="category"] article:first-child h3 { font-size: 2.1rem; } }
+/* settings and profile */
+[data-theme="colour"] .panel { border: 0; border-radius: 28px; }
+[data-theme="colour"] .panel h2.sub { font-weight: 800; }
+[data-theme="colour"] .panel.links { background: none; padding-left: 0; padding-right: 0; }
+[data-theme="colour"] .links li { margin-bottom: 8px; padding: 0 14px; border: 0; border-radius: 20px; background: hsl(205 42% 18%); }
+[data-theme="colour"] .links li:nth-child(2) { background: hsl(280 36% 20%); }
+[data-theme="colour"] .links li:nth-child(3) { background: hsl(38 45% 17%); }
+[data-theme="colour"] .links li:nth-child(4) { background: hsl(148 42% 15%); }
+[data-theme="colour"] .links li:nth-child(5) { background: hsl(350 40% 19%); }
+[data-theme="colour"] .links .name { font-weight: 800; }
+[data-theme="colour"] .links .value, [data-theme="colour"] .links a::after { color: #f6f6f8; }
+[data-theme="colour"] .rows li { margin-bottom: 8px; padding: 8px 8px 8px 12px; border: 0; border-radius: 18px; background: var(--deep); }
+[data-theme="colour"] .chosen li { padding-left: 4px; }
+[data-theme="colour"] .rows .name { color: var(--tint); }
+[data-theme="colour"] .panel .stepper button, [data-theme="colour"] .panel .chosen .up, [data-theme="colour"] .panel .chosen .down,
+[data-theme="colour"] .panel .add { border-color: transparent; background: rgba(255,255,255,.12); border-radius: 14px; }
+[data-theme="colour"] .hero .avatar { box-shadow: 0 0 0 4px var(--card), 0 0 0 9px hsl(var(--fav, 215) 90% 77%); margin: 8px 0; }
+[data-theme="colour"] .panel .hero .who { font-weight: 800; font-size: min(1.8rem, calc((min(100vw, 590px) - 80px) / var(--word, 1) / .66)); }
