@@ -1,34 +1,95 @@
 {
   "category": "aviation",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "aviation",
-      "title": "US Navy's MQ-25A Stingray tanker drone completes first long ferry flight",
-      "summary": "The unmanned MQ-25A flew 875 miles nonstop from Boeing's site in Illinois to NAS Patuxent River in Maryland, about three hours at 19,000 feet. It will now be tested with the carrier landing-guidance system. A trial at sea aboard an aircraft carrier is planned for spring 2027.",
-      "source": "The Aviationist",
-      "url": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/",
-      "image": "https://theaviationist.com/wp-content/uploads/2026/12/MQ-25_Pax_River_10171805.jpg"
+      "title": "United 737 pilots abort Las Vegas landing as crosswind tips wing toward runway",
+      "summary": "A United Airlines 737-800 flying from Denver abandoned its landing at Las Vegas on Tuesday morning as strong gusts pushed its left wingtip close to the runway. The pilots climbed away, and the jet landed safely about 12 minutes later on a different runway. United confirmed no injuries among the 75 passengers and six crew.",
+      "topic": "Aviation safety",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
+      "published": "2026-12-23T10:03+02:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-737-800-landing.jpg"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "aviation",
-      "title": "Mexico conditionally approves the Volaris and Viva Aerobus merger",
-      "summary": "Mexico's antitrust commission approved the merger of the two low-cost airlines, but final clearance depends on conditions that have not been published. Reuters reported they may include keeping fares low and avoiding mass layoffs. The airlines will sit under a new holding company, while each keeps its own brand and operating licence.",
+      "title": "Powerful storms threaten busiest US Christmas air travel period in 20 years",
+      "summary": "The FAA expects 305,231 flights across the US from December 21 to 27, its busiest Christmas period in two decades, with December 23 forecast as the busiest day at 49,358 flights. Winter storms are forecast to bring heavy snow, severe thunderstorms and heavy rain to several regions through Christmas Eve. On December 22, FlightAware reported 4,529 delays and 238 cancellations for US flights as of 4:46 p.m. Eastern time.",
+      "topic": "Air travel, weather",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/volaris-viva-aerobus-merger-mexican-antitrust-commission",
-      "image": "https://www.aerotime.aero/images/2025/12/Volaris-Viva-Aerobus.jpg"
+      "url": "https://www.aerotime.aero/articles/us-christmas-air-travel-winter-storms-faa-2026",
+      "published": "2026-12-22T23:59+02:00",
+      "image": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-19.jpeg"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "aviation",
-      "title": "Boeing 777-9 certification advances while a GE9X engine problem stays open",
-      "summary": "Boeing has finished about 75% of the certification flight tests for the 777-9. GE's proposed fix for a durability problem in the GE9X engine failed testing, so GE is working on a different design. Boeing still targets first delivery in 2027 but has not said if the engine issue will change that.",
+      "title": "AAR becomes majority shareholder of MRO Holdings",
+      "summary": "AAR Corp. closed its purchase of 65% of MRO Holdings on December 22, giving it a controlling stake in the aircraft maintenance company. The stake is valued at about $1.7 billion, and the implied value of the whole company is $4 billion. AAR intends to buy the remaining 35% over four years, and the deal adds facilities in El Salvador, Mexico, Colombia and the US.",
+      "topic": "Aerospace business",
+      "source": "Aviation Week",
+      "url": "https://aviationweek.com/mro/aircraft-propulsion/aar-becomes-majority-shareholder-mro-holdings",
+      "published": "2026-12-23T02:22+02:00",
+      "image": "https://aviationweek.com/sites/default/files/2026-12/aeroman_2_2.png"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "aviation",
+      "title": "FAA moves to force flight cuts at San Diego airport ahead of summer 2027",
+      "summary": "The FAA says airlines' proposed summer 2027 schedules at San Diego International Airport would exceed its capacity, and it plans to meet airlines in early January to negotiate reductions. No specific flight cap has been set and no airline has been ordered to cut flights yet. Southwest, Alaska, Delta, United and American could all be affected.",
+      "topic": "Airport capacity",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
+      "published": "2026-12-23T01:09+02:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/southwest-airlines-737-touches-down-at-san-diego-international.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "aviation",
+      "title": "American Airlines A320 declares emergency after navigation problems on Dallas approach",
+      "summary": "An American Airlines A320 flying from Milwaukee declared an emergency on December 21 while approaching Dallas/Fort Worth, reporting problems with several navigation systems. The crew said the aircraft was drifting left of its approach course, and it landed safely with no injuries reported.",
+      "topic": "Aviation safety",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/american-airlines-a320-emergency-navigation-failure-pilots-off-course-airport/",
+      "published": "2026-12-22T22:19+02:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2801263235_cropped.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "aviation",
+      "title": "Southwest and Air China sign international interline partnership",
+      "summary": "Southwest Airlines has started an interline agreement with Air China, letting passengers book combined trips on both airlines on one ticket via Los Angeles and San Francisco. Air China is Southwest's 13th international interline partner. Air China is also a Star Alliance partner of United Airlines, and both gateway airports are United hubs.",
+      "topic": "Airline partnerships",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/southwest-air-china-13th-international-airline-partner/",
+      "published": "2026-12-22T23:42+02:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/249-southwest-airlines-boeing-737-max-8-angel-dibilio-_-shutterstock.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "aviation",
+      "title": "United plans its biggest international expansion for 2027, with 10 new cities",
+      "summary": "According to Cirium Diio data, United plans an average of 369 daily international departures in the first half of 2027, up 4% on the year before. The network includes 20 routes launching next year, 11 of them brand new, involving 10 cities new to United's network. Some routes have never had a nonstop flight between the two airports.",
+      "topic": "Airline routes",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/united-airlines-biggest-ever-international-expansion-2027-10-new-cities-1st-ever-nonstops/",
+      "published": "2026-12-22T22:06+02:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/768-united-airlines-boeing-777-200-robin-guess-_-shutterstock-2.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "aviation",
+      "title": "Italy denies report that Ukraine aid package includes 12 Eurofighter Typhoons",
+      "summary": "Italy's Defence Ministry said on December 22 that it categorically denies a Bloomberg report that 12 Eurofighter Typhoon jets were part of a military aid package for Ukraine worth up to €2 billion. Bloomberg, citing people familiar with the matter, said the jets were among Italy's oldest and were already due for retirement. The ministry did not confirm which weapons were in the package.",
+      "topic": "Military aid",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/boeing-777x-certification-progress-ge9x-engine-issue",
-      "image": "https://www.aerotime.aero/images/Boeing-777X-9-during-a-flying-performance-at-the-Dubai-Air-Show-in-November-2021.jpg"
+      "url": "https://www.aerotime.aero/articles/italy-denies-eurofighter-typhoons-ukraine-military-aid",
+      "published": "2026-12-22T23:42+02:00",
+      "image": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-18-1200x675.jpeg"
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "category": "biology",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "biology",
+      "title": "Asgard archaea move fats between membranes, suggesting the ability predates complex cells",
+      "summary": "Researchers at UC San Diego found that Asgard archaea, considered the closest simple-celled relatives of complex cells, carry a conserved group of proteins that move lipids (fatty molecules that build membranes) between membranes. These proteins work much like the lipid transporters in complex cells. The finding suggests such machinery may have evolved before complex cells with organelles appeared.",
+      "topic": "Cell evolution",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
+      "published": "2026-12-23T04:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enlarged-image-of-asga.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "biology",
+      "title": "Nanoparticles built inside tumour cells trigger lasting anti-tumour immunity in mice",
+      "summary": "Chinese researchers from the Hefei Institutes of Physical Science and the University of Science and Technology of China built functional nanoparticles directly inside the mitochondria (energy-producing parts) of tumour cells. This triggered pyroptosis, an inflammatory form of cell death, and activated long-lasting anti-tumour immunity. The study was published in Nature Nanotechnology on 2 December.",
+      "topic": "Cancer immunotherapy",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+      "published": "2026-12-23T02:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "biology",
+      "title": "New method maps which viruses infect which bacteria in a freshwater lake",
+      "summary": "A Spanish-Swedish team used a method called MetaHi-C to directly link more than 100 bacteriophages (viruses that infect bacteria) to their bacterial hosts in a freshwater reservoir. Some phages infected several bacterial hosts, and individual cells carried more than one phage. The researchers suggest the patterns indicate that phages may keep dominant bacteria in check and help maintain microbial diversity. The study was published in Nature Communications.",
+      "topic": "Freshwater microbes",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-viruses-method-infects-freshwater-microbial.html",
+      "published": "2026-12-23T00:10+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/catching-viruses-in-th.jpg"
+    }
+  ]
+}

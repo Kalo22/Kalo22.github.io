@@ -1,6 +1,6 @@
 // Morning Scout service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261222-235152";
+const CACHE = "morning-scout-20261223-092158";
 // the news is kept apart, so that a new release does not throw away the copy used offline
 const DATA = "morning-scout-data";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "categories.json",

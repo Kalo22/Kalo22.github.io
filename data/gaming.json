@@ -1,0 +1,62 @@
+{
+  "category": "gaming",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "gaming",
+      "title": "US Government Sues Roblox Over Child Safety",
+      "summary": "The Federal Trade Commission, with the states of Pennsylvania and Utah, has sued Roblox and its CEO David Baszucki. The FTC's complaint alleges the company failed to protect children from predators, deceived parents about its safety protections, and broke children's online privacy rules. The case adds to a growing list of state lawsuits against Roblox over child safety.",
+      "topic": "Roblox lawsuit",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
+      "published": "2026-12-22T23:20+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "gaming",
+      "title": "Crusader Kings 3 Fans Revolt After Paradox Admits Using AI for Event Text",
+      "summary": "Paradox released the Silk and Silver expansion for Crusader Kings 3, and players noticed clumsy AI-written event dialogue in it. The studio admitted AI generated much of that text, and fans on Steam reacted strongly. The base game's recent reviews are now mostly negative, down from an overall 84% positive rating, and the expansion has only 17% positive reviews.",
+      "topic": "AI in games",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/",
+      "published": "2026-12-22T23:24+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "gaming",
+      "title": "Marvel Games Ties 10 Games to Avengers: Doomsday in Its Largest Initiative",
+      "summary": "Marvel Games has announced Avengers: Doomsday events in 10 games, with original stories, battles and Easter eggs linked to the film. Marvel calls it the largest theatrical initiative ever for its games division and aims to reach hundreds of millions of players worldwide.",
+      "topic": "Marvel games",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+      "published": "2026-12-22T23:51+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "gaming",
+      "title": "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
+      "summary": "Saber Interactive CEO Matt Karch told Game File that a remake of Knights of the Old Republic 2 is \"much more likely than not\" to happen. Lucasfilm Games has previously said in court documents that such a remake is planned, but few details have been announced. The sequel was cut heavily during development, so a remake could restore that lost content.",
+      "topic": "Star Wars games",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
+      "published": "2026-12-23T01:23+02:00",
+      "image": "https://assets-prd.ignimgs.com/2024/06/06/knight-of-the-old-republic-2-1280-1655778102191-1717711406700.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "gaming",
+      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
+      "summary": "Rockstar North co-studio head Rob Nelson told VGC that the team tried to set GTA 6's endgame after the main story, as in earlier Rockstar games, but found it did not work. GTA 6's endgame returns players to just before the final mission, which some critics find redundant. Nelson said the team explored making Jason and Lucia playable after reuniting with their son, but felt it was too jarring.",
+      "topic": "GTA 6",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
+      "published": "2026-12-22T23:01+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-bruised-1797971760039.jpg"
+    }
+  ]
+}

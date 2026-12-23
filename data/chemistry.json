@@ -1,0 +1,40 @@
+{
+  "category": "chemistry",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "chemistry",
+      "title": "Room-temperature process turns surplus sulfur into polymers without a catalyst",
+      "summary": "University of Osaka researchers developed a green method that makes polymers (long-chain materials) from surplus sulfur in water at room temperature, without a catalyst, which is a substance that speeds up a reaction. The method gave 1.2 times as much polymer per unit of sulfur as the previous method, and hydrogen sulfide was below the detection limit. Sulfur is a refining byproduct, with a surplus of about 7 million metric tons each year. The work is published in ACS Sustainable Chemistry & Engineering.",
+      "topic": "Green polymers",
+      "source": "Phys.org Chemistry",
+      "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+      "published": "2026-12-23T07:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surplus-sulfur-transfo.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "chemistry",
+      "title": "Aluminum catalyst makes long-chain, recyclable sulfur-containing plastics",
+      "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology used an aluminum catalyst to produce sulfur-containing plastics with unusually long polymer chains. Simulations indicated that aluminum resisted sulfur-related deactivation better than chromium, cobalt or zinc catalysts. The plastics could be made into fibers and foams, 3D printed and chemically broken down, and the findings appear in Angewandte Chemie.",
+      "topic": "Catalysts, plastics",
+      "source": "Phys.org Chemistry",
+      "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+      "published": "2026-12-23T05:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "chemistry",
+      "title": "Ball mill speeds up amide synthesis and cuts solvent use",
+      "summary": "Hokkaido University researchers used a ball mill, a grinding device, to make amide compounds, which are found in proteins and many medicines. Reaction time fell from up to 48 hours to 60 minutes, or to as little as 3 minutes at higher catalyst loading. The method used about one-sixth as much organic solvent as conventional methods, according to the study in Angewandte Chemie International Edition.",
+      "topic": "Sustainable synthesis",
+      "source": "Phys.org Chemistry",
+      "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html",
+      "published": "2026-12-22T20:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/making-amide-synthesis.jpg"
+    }
+  ]
+}

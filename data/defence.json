@@ -1,34 +1,62 @@
 {
   "category": "defence",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "defence",
-      "title": "US clears possible $1.3 billion sale of 16 Black Hawk helicopters to Canada",
-      "summary": "The US State Department approved a possible sale of up to 16 UH-60M Black Hawks to Canada for its special forces, replacing an ageing fleet. The approval is not a purchase: Canada still has to decide, and a formal US offer is expected in early 2027.",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/canada-eyes-16-black-hawks-for-special-forces-as-us-approves-possible-1-3b-sale",
-      "image": "https://www.aerotime.aero/images/2026/12/Untitled-Design-2026-12-22T173247.089-1200x675.jpg"
+      "title": "SpaceX, Anduril and Palantir win Pentagon drone-swarm software contest",
+      "summary": "On December 11, SpaceX, Anduril and Palantir won a Defense Innovation Unit contest to demonstrate software that could control a mixed fleet of drones. They will now join the Autonomous Vehicle Orchestrator programme to turn the prototype into a production-ready system. Lawmakers and allied officials are wary of SpaceX's dependence on CEO Elon Musk, after his decisions to limit services the Ukrainian military relied on.",
+      "topic": "Drone warfare",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
+      "published": "2026-12-22T20:59+02:00",
+      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/22/GettyImages_2275029244/large.jpg"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "defence",
-      "title": "Raytheon gets $692 million to build four NASAMS air defence units for Egypt",
-      "summary": "The US Army added the order to an existing NASAMS contract, with work due by January 2031. It is the first funded part of a $4.67 billion Egyptian package that also includes 800 missiles. It is the first major US air defence sale to Egypt in 17 years.",
-      "source": "Army Recognition",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt",
-      "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Raytheon%20wins%20692%20million%20US%20contract%20to%20supply%20Egypt%20with%20four%20NASAMS%20air%20defense%20systems%20925%20001.jpg"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "defence",
-      "title": "US Senate blocks the annual defence policy bill, likely ending a 65-year streak",
-      "summary": "The Senate voted 56-42 against advancing the $1.15 trillion defence authorization bill, four votes short of the 60 needed. The fight is over the large spending rise and Democratic demands to restrict military operations against Iran. Democrats take control of Congress on 3 January and plan to retry in January.",
+      "title": "Greenland seeks economic gains from growing US and Danish military presence",
+      "summary": "Greenland wants its growing Danish and US military presence to become a new base for its economy, which now relies on fishing and Danish grants. A September security deal lets the US build two new bases and commits the US to award military contracts to Greenlandic firms \"to the maximum possible extent\". Prime Minister Jens-Frederik Nielsen said this could support growth, but Greenland has few large companies, and housing and hotel space are limited.",
+      "topic": "Greenland defence",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-21T111517Z_3_LYNXMPEMBJ04P_RTROPTP_4_USA-CONGRESS.jpg"
+      "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "published": "2026-12-22T20:00+02:00",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/7459705-1.jpg.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "defence",
+      "title": "Airshow China 2026 showcases new Chinese military aircraft, drones and sensors",
+      "summary": "Airshow China 2026 in Zhuhai displayed new military platforms, weapons and sensors, according to Janes analysts' imagery. The seven-day event in December, its 30th anniversary, reportedly drew more than 1,100 exhibitors from nearly 50 countries and regions, according to Chinese state media. The J-20A stealth fighter and Y-20B strategic transport made their Airshow China debut.",
+      "topic": "Airshow China",
+      "source": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-and-national-security-analysis/special-report-airshow-china-2026-through-the-lens",
+      "published": "2026-12-23T12:00+02:00",
+      "image": "https://www.janes.com/images/default-source/4.-insights/janes-analysis/a-j16-aircraft-on-display-at-airshow-china-2026.jpg?sfvrsn=af857c51_1"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "defence",
+      "title": "Pentagon expands AI use across air, land and sea in 2026",
+      "summary": "In January, Defense Secretary Pete Hegseth reorganised Pentagon research and development to speed up artificial intelligence, centralising authority over several AI-related offices. Breaking Defense's year-end review says the military also applied AI to physical systems on air, land and sea. The review describes the pace and breadth of AI and autonomy adoption during the year.",
+      "topic": "Military AI",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
+      "published": "2026-12-22T22:00+02:00",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/07/SecDef-Hegseth-Emil-Michael-RE-with-Kratos-XQ-58-at-Pentagon-Drone-Day-250716-D-PM193-1138K-scaled-e1752860021751-1024x577.jpeg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "defence",
+      "title": "Defence spending surges across the Indo-Pacific as China concerns grow",
+      "summary": "Breaking Defense's 2026 review says China continued to dominate security concerns in the Indo-Pacific. Australia, Japan and Taiwan set new records for defence spending in response to Beijing's assertiveness. Australia also agreed a deal worth about $1.75 billion for Canada to acquire its Over The Horizon Radar, which the review calls Australia's largest ever defence export.",
+      "topic": "Indo-Pacific defence",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
+      "published": "2026-12-22T19:00+02:00",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/ROCAF_F-16-70_6728_chihhang_2026_9-1024x626.jpg"
     }
   ]
 }

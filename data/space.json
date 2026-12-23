@@ -1,0 +1,62 @@
+{
+  "category": "space",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "space",
+      "title": "SpaceX catches both stages of Starship, a first for any orbital rocket",
+      "summary": "On Starship's 16th test flight, SpaceX caught the upper stage after a day-long orbital flight, about 22 hours after catching the booster that had launched it. SpaceX said no orbital rocket had ever been recovered in full before. The company plans to use Starship to deploy its next Starlink satellites and eventually carry people to Mars.",
+      "topic": "SpaceX Starship",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "published": "2026-12-23T01:26+02:00",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "space",
+      "title": "NASA to broadcast spacewalks to repair a cooling loop on the International Space Station",
+      "summary": "One of the station's two external cooling loops shut down unexpectedly on December 21. NASA says the crew is safe and the second loop is working normally. The first spacewalk, on December 24, will replace a faulty pump with a spare already on the station.",
+      "topic": "ISS repair",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "published": "2026-12-22T23:57+02:00",
+      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "space",
+      "title": "NASA plans to roll the Artemis III rocket to its launch pad for a tanking test",
+      "summary": "NASA is targeting no earlier than 6 a.m. EST on Monday, December 28, to move the SLS rocket's core stage and boosters to Launch Pad 39B at Kennedy Space Center. The journey takes up to 12 hours, and the rocket will then be loaded with cryogenic propellant to test redesigned equipment. Timing may change because of technical preparations or weather.",
+      "topic": "Artemis III",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "published": "2026-12-23T00:28+02:00",
+      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "space",
+      "title": "NASA reviews a historic 2026 that included the Artemis II Moon flight",
+      "summary": "NASA says 2026 included sending astronauts around the Moon for the first time in more than 50 years on Artemis II, and bringing them home safely. The agency also launched the Nancy Grace Roman Space Telescope, which has sent back its first images, and announced plans for a Moon Base. NASA Administrator Jared Isaacman called it an exceptional year for the agency.",
+      "topic": "NASA 2026",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "published": "2026-12-22T22:29+02:00",
+      "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "space",
+      "title": "Italian startup Space Industries opens a 20 million euro satellite factory",
+      "summary": "Space Industries, a Turin-based startup, opened its roughly 8,000-square-metre Stellar HUB factory in October. It is built to make components and satellites for clients and to provide test and build space for other spacecraft makers. According to general manager Alberto Dosio, the plant was built in 15 months and its design draws on the automotive, aviation and energy sectors. Comat, an Italian power plant builder, financed the building.",
+      "topic": "Space manufacturing",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+      "published": "2026-12-22T19:24+02:00",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1"
+    }
+  ]
+}
