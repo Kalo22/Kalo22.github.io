@@ -303,13 +303,12 @@ Promise.all([loadIndex().catch(() => null), loadCategories()])
       for (const [key, list] of stories) if (!list) stories.delete(key);
       route(true);
     });
-    onOtherTab(() => {
-      applyTheme(getSettings().theme);
+    onOtherTab(() => applyTheme(getSettings().theme).then(() => {
       if (view === "picker") places.delete(entry);
       view = "";
       route(false);
       showPhoto();
-    });
+    }));
     route(false);
     showPhoto();
   })
@@ -324,6 +323,6 @@ addEventListener("scroll", () => {
   const h = document.documentElement;
   bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
   toTop.hidden = scrollY < 600;
-  // on wide screens the bar sticks to the top
+  // on wide screens the bar is fixed at the top: it is marked once the page has scrolled
   nav.classList.toggle("stuck", scrollY > 0 && nav.getBoundingClientRect().top <= parseFloat(getComputedStyle(nav).top) + 1);
 }, { passive: true });

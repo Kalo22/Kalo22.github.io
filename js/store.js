@@ -1,5 +1,6 @@
 // Loads the site's data files and keeps the reader's settings on this device.
-const readJson = url => fetch(url, { cache: "no-store" }).then(r => {
+// "no-cache": the server is always asked, and an unchanged file is not downloaded again
+const readJson = url => fetch(url, { cache: "no-cache" }).then(r => {
   if (!r.ok) throw new Error(url + ": " + r.status);
   return r.json();
 });

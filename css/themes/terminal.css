@@ -30,7 +30,6 @@
 @keyframes term-blink { 50% { opacity: 0; } }
 /* wide screens: the title bar of the window */
 @media (min-width: 960px) {
-  [data-theme="terminal"] main, [data-theme="terminal"] header { max-width: 1180px; }
   [data-theme="terminal"] header { grid-template-areas: "bar bar bar" ". title ." "date date date" "detail detail detail"; grid-template-rows: auto; padding-top: 14px; }
   [data-theme="terminal"] header::before { content: "\25cf \25cf \25cf      scout \2014  zsh"; grid-area: bar; white-space: pre; padding: 6px 12px;
     margin-bottom: 14px; color: #a0a0a0; font-size: .8rem; background: #232323; border-radius: 8px 8px 0 0; }

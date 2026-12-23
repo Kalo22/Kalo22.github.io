@@ -242,6 +242,19 @@ def parse_date(text):
     return d if d.tzinfo else d.replace(tzinfo=SOFIA)
 
 
+# Publishers whose photo address can ask for a size. Each was tested with a request. Guardian addresses are
+# signed, so they are left as they are.
+PHOTO_SIZES = (
+    # BBC feeds give a small thumbnail; the same address has a larger size
+    (r"(ichef\.bbci\.co\.uk/ace/standard)/\d+/", r"\1/976/"),
+    # the others give pictures far wider than a story card
+    (r"(images-assets\.nasa\.gov/image/[^?]+)~large(\.jpg).*", r"\1~medium\2"),
+    (r"(//e2\.365dm\.com/\d\d/\d\d)/1920x1080/", r"\1/768x432/"),
+    (r"(//electrek\.co/wp-content/uploads/[^?]+\?(?:[^#]*&)?w=)(?:1[1-9]\d\d|[2-9]\d{3})\b", r"\g<1>1000"),
+    (r"^(https://static0\.(?:simpleflying|polygon)images\.com/wordpress/wp-content/uploads/[^?#]+)$", r"\1?w=1000"),
+)
+
+
 def good_image(url, base):
     if not url:
         return ""
@@ -251,8 +264,9 @@ def good_image(url, base):
         return ""
     if not url.startswith("https://") or re.search(r"[\s<>\"']", url) or SURROGATE.search(url) or GENERIC.search(url.split("?")[0].rsplit("/", 1)[-1]):
         return ""
-    # BBC feeds give a small thumbnail; the same address has a larger size
-    return re.sub(r"(ichef\.bbci\.co\.uk/ace/standard)/\d+/", r"\1/976/", url)
+    for pattern, size in PHOTO_SIZES:
+        url = re.sub(pattern, size, url)
+    return url
 
 
 def no_entities(*declaration):

@@ -63,6 +63,8 @@ function themes(panel, changed) {
   const set = el("fieldset", "themes");
   set.append(el("legend", "sr", "Theme"));
   const chosen = getSettings().theme;
+  // every picture needs its theme's file
+  THEMES.forEach(t => loadTheme(t.key));
   for (const { key, name } of THEMES) {
     const label = el("label", "theme");
     const radio = el("input");

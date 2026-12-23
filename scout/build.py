@@ -143,8 +143,8 @@ def main():
         write_json(os.path.join(out, "index.json"), {"updated": now.isoformat(timespec="seconds"), "categories": index})
 
     oldest = (now.date() - datetime.timedelta(days=MEMORY_DAYS)).isoformat()
-    seen = {url_key(s["url"]): s for s in memory
-            if oldest <= s["date"] < today or (s["date"] == today and not new.get(s.get("field")))}
+    # stories that a second run of the day replaced were published too: they stay remembered
+    seen = {url_key(s["url"]): s for s in memory if oldest <= s["date"] <= today}
     for key in new:
         for i in new[key]:
             seen[url_key(i["url"])] = {"date": today, "field": key, "url": i["url"], "title": i["title"],

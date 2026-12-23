@@ -6,7 +6,12 @@ on:
     # so there are backup times. A run goes ahead only if it is after 08:00 in Sofia and some category
     # has no news from today yet; it redoes only those. Minute 17 avoids the busy start of the hour.
     - cron: "17 5,6,7,9 * * 1-5"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Make today's news again for every category"
+        type: boolean
+        default: false
 
 concurrency:
   group: morning-scout
@@ -21,18 +26,24 @@ jobs:
     timeout-minutes: 50
     steps:
       - name: Check out the site
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
           fetch-depth: 0
+          # the token is not left in the git settings: only the push step gets it
+          persist-credentials: false
 
       - name: Work out the date and what is left to do
         id: d
+        env:
+          FORCE: ${{ inputs.force }}
         run: |
           H=$(TZ=Europe/Sofia date +%H)
           TODAY=$(TZ=Europe/Sofia date +%F)
-          # categories without news from today, judged from data/index.json
-          TODO=$(python3 scout/todo.py)
+          # categories without news from today, judged from data/index.json; all of them for a forced run
+          ALL=""
+          if [ "$FORCE" = "true" ]; then ALL=--all; fi
+          TODO=$(python3 scout/todo.py $ALL)
           RUN=true
           if [ -z "$TODO" ]; then RUN=false; echo "Every category has today's news"; fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$((10#$H))" -lt 8 ]; then RUN=false; fi
@@ -89,8 +100,8 @@ jobs:
         if: steps.d.outputs.run == 'true'
         run: python3 scout/check_data.py
 
-      - name: Commit, then push the news branch and main together
-        id: ship
+      - name: Commit and merge into main
+        id: commit
         if: steps.d.outputs.run == 'true'
         run: |
           TODAY="${{ steps.d.outputs.today }}"
@@ -110,10 +121,21 @@ jobs:
           git commit -am "New cache name"
           git checkout -B main origin/main
           git merge --no-ff "news/$TODAY" -m "Merge news $TODAY"
-          # both or neither, and never forced: an earlier news branch of today is already part of main
-          git push --atomic origin main "news/$TODAY"
-          echo "published=true" >> "$GITHUB_OUTPUT"
+          echo "ready=true" >> "$GITHUB_OUTPUT"
           echo "first=$FIRST" >> "$GITHUB_OUTPUT"
+
+      # the only step with the token; git reads it from the environment, so it is not written anywhere
+      - name: Push the news branch and main together
+        id: ship
+        if: steps.commit.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # both or neither, and never forced: an earlier news branch of today is already part of main
+          git -c credential.helper= -c credential.helper='!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f' \
+            push --atomic origin main "news/${{ steps.d.outputs.today }}"
+          echo "published=true" >> "$GITHUB_OUTPUT"
+          echo "first=${{ steps.commit.outputs.first }}" >> "$GITHUB_OUTPUT"
 
       - name: Check the live site
         if: steps.ship.outputs.published == 'true'

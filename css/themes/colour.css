@@ -61,7 +61,7 @@
   --bubble: hsl(var(--h, 215) var(--s, 52%) 29%); --soft: hsl(var(--h, 215) var(--s-tint, 100%) 90%); }
 [data-theme="colour"] header h1 { font-weight: 800; letter-spacing: -.03em; }
 [data-theme="colour"] #detail { margin-top: 12px; color: hsl(var(--fav, 215) 90% 77%); font-weight: 800; letter-spacing: -.03em; line-height: 1.15;
-  font-size: min(2.3rem, calc((min(100vw, 1080px) - 32px) / var(--word, 1) / .66)); }
+  font-size: min(2.3rem, calc((min(100vw, 1440px) - 32px) / var(--word, 1) / .66)); }
 [data-theme="colour"] #nav { border-color: transparent; }
 [data-theme="colour"] #pill { display: none; }
 [data-theme="colour"] #nav a { color: var(--tint); }

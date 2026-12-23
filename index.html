@@ -2,6 +2,9 @@
 <html lang="en" data-theme="morning">
 <head>
 <meta charset="utf-8">
+<!-- only this site's own files run; story photos may come from any https address -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; img-src 'self' https: data: blob:; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d0a08">
 <meta name="description" content="Daily aviation, defence, technology, general and Bulgarian news.">
@@ -15,24 +18,18 @@
 <!-- morning-scout-template -->
 <title>Morning Scout</title>
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/themes/morning.css">
-<link rel="stylesheet" href="css/themes/newspaper.css">
-<link rel="stylesheet" href="css/themes/broadcast.css">
-<link rel="stylesheet" href="css/themes/minimal.css">
-<link rel="stylesheet" href="css/themes/y2k.css">
-<link rel="stylesheet" href="css/themes/aero.css">
-<link rel="stylesheet" href="css/themes/retro.css">
-<link rel="stylesheet" href="css/themes/seventies.css">
-<link rel="stylesheet" href="css/themes/intel.css">
-<link rel="stylesheet" href="css/themes/notes.css">
-<link rel="stylesheet" href="css/themes/journal.css">
-<link rel="stylesheet" href="css/themes/photojournalism.css">
-<link rel="stylesheet" href="css/themes/museum.css">
-<link rel="stylesheet" href="css/themes/terminal.css">
-<link rel="stylesheet" href="css/themes/colour.css">
+<!-- themes.js writes the link of the chosen theme here, after base.css and before greeting.css -->
+<script src="js/themes.js"></script>
 <link rel="stylesheet" href="css/greeting.css">
 <link rel="stylesheet" href="css/motion.css">
-<script src="js/themes.js"></script>
+<link rel="modulepreload" href="js/app.js">
+<link rel="modulepreload" href="js/store.js">
+<link rel="modulepreload" href="js/feed.js">
+<link rel="modulepreload" href="js/settings.js">
+<link rel="modulepreload" href="js/profile.js">
+<link rel="modulepreload" href="js/menu.js">
+<link rel="modulepreload" href="js/categories.js">
+<link rel="modulepreload" href="js/push.js">
 </head>
 <body>
 <script src="js/greeting.js"></script>
@@ -54,26 +51,6 @@
 <button id="to-top" type="button" aria-label="Back to the top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg></button>
 <footer>Updated every weekday morning.</footer>
 <script type="module" src="js/app.js"></script>
-<script>
-// make the site installable and usable offline
-// when a new version is deployed, the new service worker deletes the old cache and the page reloads once
-// the reload waits while the greeting, Settings, Profile or the category picker is shown, so nothing is lost while choosing
-if ("serviceWorker" in navigator) {
-  const hadWorker = !!navigator.serviceWorker.controller;
-  let waiting = false, reloaded = false;
-  const reload = () => {
-    const { view, unsaved } = document.body.dataset;
-    if (waiting && !reloaded && !unsaved && !document.getElementById("greeting") && !["settings", "profile", "picker"].includes(view)) { reloaded = true; location.reload(); }
-  };
-  navigator.serviceWorker.addEventListener("controllerchange", () => { waiting = hadWorker; reload(); });
-  addEventListener("viewchange", reload);
-  addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }));
-  // the first visit loads its fonts before the service worker is in charge: put them in its font cache too
-  new PerformanceObserver(list => list.getEntries().forEach(({ name }) => {
-    if (name.endsWith(".woff2")) navigator.serviceWorker.ready.then(() => caches.open("morning-scout-fonts-v2"))
-      .then(cache => cache.match(name).then(hit => hit || cache.add(new Request(name, { cache: "reload" })))).catch(() => {});
-  })).observe({ type: "resource", buffered: true });
-}
-</script>
+<script src="js/start.js"></script>
 </body>
 </html>

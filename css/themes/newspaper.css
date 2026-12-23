@@ -64,7 +64,6 @@
 
 /* the front page on a wide screen: a masthead, the lead story in the middle and ruled columns around it */
 @media (min-width: 960px) {
-  [data-theme="newspaper"] header, [data-theme="newspaper"] main { max-width: 1240px; }
   [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header { grid-template-columns: 48px minmax(0, 1fr) 48px;
     grid-template-areas: "mast mast mast" "title title title" "date date date" "detail detail detail"; grid-template-rows: auto; }
   [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header::before { content: "The Morning Scout"; grid-area: mast;

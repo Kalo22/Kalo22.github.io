@@ -1,4 +1,4 @@
-// The list of themes, loaded before the first paint: name, icon, tab icon colours, greeting, four avatars and
+// The list of themes, and the loading of their stylesheets, run before the first paint: name, icon, tab icon colours, greeting, four avatars and
 // detail, the personal line under the date. It gets the reader's name, which may be empty.
 // All drawings are lists of paths. A colour that starts with "s" is drawn as a line, any other is filled.
 (() => {
@@ -174,8 +174,33 @@
     Math.max(1, ...(name.match(/[^\s-]*-|[^\s-]+/g) || [])
       .map(part => part.length + .5 * (part.match(/[mwMWжмфшщюЖМФШЩЮ]/g) || []).length)));
 
-  window.applyTheme = key => {
-    const root = document.documentElement, theme = themeOf(key);
+  // Only the stylesheet of the theme in use is loaded. The others are added when they are needed.
+  const loading = {}; // key -> a promise: true once the file is in, false if it could not be loaded
+  const address = key => "css/themes/" + key + ".css";
+  const sheet = key => document.querySelector(`link[href="${address(key)}"]`);
+  const watch = (key, link) => loading[key] = new Promise(resolve => {
+    link.addEventListener("load", () => resolve(true));
+    link.addEventListener("error", () => {
+      link.remove();
+      delete loading[key]; // try again next time
+      resolve(false);
+    });
+  });
+
+  window.loadTheme = key => {
+    if (loading[key]) return loading[key];
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = address(key);
+    const done = watch(key, link);
+    // the files keep the order of the list, between base.css and greeting.css
+    const next = THEMES.slice(THEMES.indexOf(themeOf(key)) + 1).map(t => sheet(t.key)).find(Boolean);
+    (next || document.querySelector('link[href="css/greeting.css"]')).before(link);
+    return done;
+  };
+
+  const show = theme => {
+    const root = document.documentElement;
     root.dataset.theme = theme.key;
     // the browser's own bar takes the theme's background colour
     document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--bg").trim();
@@ -186,7 +211,22 @@
     document.querySelector('link[rel="icon"]').href = "data:image/svg+xml," + encodeURIComponent(svg);
   };
 
-  // the reader's theme is applied here, before the first paint; an unknown value gives Morning
-  try { applyTheme(JSON.parse(localStorage.getItem("morning-scout-settings")).theme); }
-  catch { applyTheme("morning"); }
+  // the theme changes once its file is in, so the page is never shown without its colours
+  let wanted = "";
+  window.applyTheme = key => {
+    const theme = themeOf(key);
+    wanted = theme.key;
+    return loadTheme(theme.key).then(ok => { if (ok && wanted === theme.key) show(theme); });
+  };
+
+  // The reader's theme is applied here, before the first paint; an unknown value gives Morning.
+  // Its link is written while the page is being read, so the first paint waits for the file.
+  let saved = "";
+  try { saved = JSON.parse(localStorage.getItem("morning-scout-settings")).theme; }
+  catch { /* no saved settings */ }
+  const first = themeOf(saved).key;
+  document.write(`<link rel="stylesheet" href="${address(first)}">`);
+  watch(first, sheet(first));
+  document.documentElement.dataset.theme = first;
+  applyTheme(first);
 })();

@@ -14,7 +14,7 @@ body::after { content: ""; position: fixed; top: 0; left: 0; right: 0; height: e
        z-index: 10; background: var(--fill); }
 
 /* one row: room for the logo, the title, room for the menu button */
-header { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; column-gap: 12px;
+header { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; column-gap: 12px;
          grid-template-rows: minmax(48px, auto) auto auto; grid-template-areas: ". title ." ". date ." "detail detail detail";
          align-items: center; padding: max(10px, env(safe-area-inset-top)) 12px 14px; }
 header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/1.2 var(--display); letter-spacing: -.02em;
@@ -46,15 +46,10 @@ header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/
          border-radius: var(--radius); transition: color .3s; }
 #nav a:hover { color: var(--text); }
 #nav a.on { color: var(--on-accent); font-weight: 600; }
-/* a solid strip behind the stuck bar, so that no story text shows above it */
-@media (min-width: 960px) {
-  body:has(#nav.stuck:not([hidden]))::after { z-index: 4; height: calc(max(10px, env(safe-area-inset-top)) + 56px);
-    background: linear-gradient(var(--statusbar, var(--bg)) env(safe-area-inset-top), var(--bg) 0); }
-}
 #pill { position: absolute; top: 3px; bottom: 3px; left: 0; width: 0; z-index: 0; background: var(--fill);
         border-radius: var(--radius); transition: transform .45s cubic-bezier(.3,1.3,.5,1), width .45s cubic-bezier(.3,1.3,.5,1); }
 
-main { max-width: 1080px; margin: 0 auto; padding: 8px 16px 72px; }
+main { max-width: 1440px; margin: 0 auto; padding: 8px 16px 72px; }
 section { margin-top: 72px; scroll-margin-top: 80px; }
 section:first-child { margin-top: 36px; }
 h2 { display: flex; align-items: center; gap: 18px; margin: 0 0 24px; font: 800 clamp(1.4rem, 4.5vw, 2rem)/1.15 var(--display);
@@ -155,18 +150,24 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
 @media (max-width: 959px) {
   #menu .menu-list a.off { display: none; }
 }
-/* wide screens: the logo and the menu bubble stay in the top left corner, in a column of their own */
+/* wide screens: a header that never moves, with the logo on the left, the category bar and the menu button on the right.
+   They stay three separate fixed elements: a blur on a box around them would break the phone's bottom bar. */
 @media (min-width: 960px) {
-  body { padding: 0 92px; }
-  #logo { position: fixed; z-index: 9; top: 12px; left: 12px; width: 68px; height: auto; flex-direction: column; gap: 4px;
-          font-size: .72rem; line-height: 1.15; text-align: center; }
+  body { padding-top: calc(max(10px, env(safe-area-inset-top)) + 58px); }
+  /* a solid strip behind the header, so that no story text shows above or between its parts */
+  body::after { z-index: 4; height: calc(max(10px, env(safe-area-inset-top)) + 58px);
+                background: linear-gradient(var(--statusbar, var(--bg)) env(safe-area-inset-top), var(--bg) 0); }
+  main { padding-left: 24px; padding-right: 24px; }
+  /* keyboard focus moving up the page must not end under the header */
+  main :is(a, button, input) { scroll-margin-top: 80px; }
+  #logo { position: fixed; left: 24px; width: 220px; justify-content: flex-start; white-space: nowrap; }
   #logo span { display: block; }
-  #menu-button { position: fixed; top: 92px; left: 22px; right: auto; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-  #menu { top: 148px; left: 16px; right: auto; width: min(580px, calc(100% - 32px)); max-height: calc(100% - 164px); padding: 14px;
-          clip-path: circle(0 at 30px 0); }
-  .menu-open #menu { clip-path: circle(150% at 30px 0); }
+  #menu-button { right: 24px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+  #menu { top: calc(max(10px, env(safe-area-inset-top)) + 56px); right: 24px; width: min(580px, calc(100% - 48px));
+          max-height: calc(100% - max(10px, env(safe-area-inset-top)) - 72px); padding: 14px; }
   #menu .menu-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  #nav { top: 12px; margin-top: 12px; }
+  /* the bar ends beside the menu button and scrolls inside itself; "html[data-theme]" is stronger than a theme's margin */
+  html[data-theme] #nav { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 80px; max-width: calc(100% - 340px); margin: 0; }
   .phone-only { display: none; }
   #to-top { display: grid; place-items: center; position: fixed; right: 24px; bottom: 24px; z-index: 6; width: 48px; height: 48px;
             padding: 0; cursor: pointer; color: var(--text); background: var(--card2); border: 1px solid var(--line);
@@ -376,3 +377,6 @@ small { display: block; font-size: .72rem; line-height: 1.3; }
   article { opacity: 1; transform: none; }
   h2::after { transform: none; }
 }
+
+/* room for the scrollbar is kept, so the fixed header does not jump when the menu opens */
+@media (min-width: 960px) { html { scrollbar-gutter: stable; } }
