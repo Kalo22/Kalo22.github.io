@@ -22,6 +22,10 @@
 <link rel="stylesheet" href="css/themes/y2k.css">
 <link rel="stylesheet" href="css/themes/aero.css">
 <link rel="stylesheet" href="css/themes/seventies.css">
+<link rel="stylesheet" href="css/themes/intel.css">
+<link rel="stylesheet" href="css/themes/notes.css">
+<link rel="stylesheet" href="css/themes/journal.css">
+<link rel="stylesheet" href="css/themes/terminal.css">
 <link rel="stylesheet" href="css/greeting.css">
 <script src="js/themes.js"></script>
 </head>
@@ -60,8 +64,8 @@ if ("serviceWorker" in navigator) {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }));
   // the first visit loads its fonts before the service worker is in charge: put them in its font cache too
   new PerformanceObserver(list => list.getEntries().forEach(({ name }) => {
-    if (name.endsWith(".woff2")) navigator.serviceWorker.ready.then(() => caches.open("morning-scout-fonts"))
-      .then(cache => cache.match(name).then(hit => hit || cache.add(name))).catch(() => {});
+    if (name.endsWith(".woff2")) navigator.serviceWorker.ready.then(() => caches.open("morning-scout-fonts-v2"))
+      .then(cache => cache.match(name).then(hit => hit || cache.add(new Request(name, { cache: "reload" })))).catch(() => {});
   })).observe({ type: "resource", buffered: true });
 }
 </script>

@@ -1,0 +1,69 @@
+/* Intelligence briefing theme: a map at night. Slate and teal, B612 (a cockpit typeface), a graticule, contour lines
+   and reticle corners. No coordinates or classifications: nothing on the page is invented. */
+/* B612 has no Cyrillic letters: the device's own sans-serif stands in for them */
+@font-face { font-family: "B612"; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url("../../fonts/b612-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "B612"; font-style: normal; font-weight: 600 900; font-display: swap;
+  src: url("../../fonts/b612-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+[data-theme="intel"] {
+  --bg: #0f1b21; --card: #16272e; --card2: #1e343d; --text: #e4f0f1; --muted: #a5bdc2;
+  --line: #31515b; --link: #4fd6c4; --fill: linear-gradient(#4fd6c4, #4fd6c4); --on-accent: #06201d;
+  --page: repeating-radial-gradient(circle at 88% 8%, transparent 0 43px, rgba(79,214,196,.07) 43px 44px),
+          repeating-linear-gradient(0deg, transparent 0 63px, rgba(150,200,210,.06) 63px 64px),
+          repeating-linear-gradient(90deg, transparent 0 63px, rgba(150,200,210,.06) 63px 64px);
+  --nopic: repeating-radial-gradient(ellipse 140% 100% at 100% 0, transparent 0 17px, rgba(79,214,196,.17) 17px 18px), #16272e;
+  --scrim: 4, 16, 20; --radius: 3px;
+  --display: "B612", "Trebuchet MS", system-ui, sans-serif; --body: "B612", system-ui, sans-serif;
+  color-scheme: dark;
+}
+[data-theme="intel"] body { font-size: 15px; }
+[data-theme="intel"] header h1 { font-size: clamp(1rem, 4.6vw, 1.8rem); letter-spacing: -.02em; }
+/* who it is for, marked with a crosshair */
+[data-theme="intel"] #detail { justify-self: start; max-width: 100%; margin-top: 14px; padding: 9px 16px 9px 46px; font-weight: 700;
+  font-size: 1.05rem; line-height: 1.4; border: 1px solid var(--line); border-left: 3px solid var(--link);
+  background: radial-gradient(circle at 22px 50%, transparent 0 6px, var(--link) 6px 7.5px, transparent 8.5px),
+    linear-gradient(var(--link), var(--link)) 11px 50% / 22px 1px no-repeat,
+    linear-gradient(var(--link), var(--link)) 21.5px 50% / 1px 22px no-repeat, var(--card); }
+/* the menu is the map's list of layers */
+[data-theme="intel"] #menu { border-color: var(--link); border-radius: 4px; background: repeating-linear-gradient(0deg, transparent 0 31px, rgba(150,200,210,.07) 31px 32px),
+  repeating-linear-gradient(90deg, transparent 0 31px, rgba(150,200,210,.07) 31px 32px), var(--card); }
+[data-theme="intel"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+[data-theme="intel"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; gap: 14px; min-height: 46px; color: var(--text);
+  border-bottom: 1px solid var(--line); border-radius: 0; }
+/* each layer has its own mark in the key */
+[data-theme="intel"] #menu .menu-list a::before { content: ""; flex: none; width: 10px; height: 10px; border: 2px solid #4fd6c4; transform: rotate(45deg); }
+[data-theme="intel"] #menu .menu-list a:nth-child(4n+2)::before { border-color: #e8b04b; border-radius: 50%; transform: none; }
+[data-theme="intel"] #menu .menu-list a:nth-child(4n+3)::before { border-color: #7cc0ff; transform: none; }
+[data-theme="intel"] #menu .menu-list a:nth-child(4n)::before { width: 0; border: 7px solid transparent; border-bottom: 12px solid #9bd67f; border-top: 0; transform: none; }
+[data-theme="intel"] #menu .menu-list a:hover { background: var(--card2); }
+[data-theme="intel"] #menu .menu-list a[aria-current] { color: var(--on-accent); background: var(--fill); }
+[data-theme="intel"] #menu .menu-list a[aria-current]::before { border-color: var(--on-accent); }
+[data-theme="intel"] #menu .menu-list a:nth-child(4n)[aria-current]::before { border-color: transparent transparent var(--on-accent); }
+@media (min-width: 960px) { [data-theme="intel"] #menu { border-width: 0 1px 0 0; border-radius: 0; } }
+/* a crosshair before each heading and a scale bar after it */
+[data-theme="intel"] h2 { gap: 14px; font-size: clamp(1.25rem, 4.4vw, 1.7rem); }
+[data-theme="intel"] h2::before { content: ""; flex: none; width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--link);
+  background: radial-gradient(circle, var(--link) 0 3px, transparent 4px); }
+[data-theme="intel"] h2::after { height: 7px; background: repeating-linear-gradient(90deg, var(--link) 0 28px, transparent 28px 56px) top / 100% 3px no-repeat,
+  linear-gradient(var(--line), var(--line)) bottom / 100% 1px no-repeat; }
+[data-theme="intel"] article h3 { font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
+[data-theme="intel"] .has-pic h3 { border-bottom: 3px solid var(--link); }
+[data-theme="intel"] .media img { filter: saturate(.75) contrast(1.06); }
+/* reticle corners on every picture */
+[data-theme="intel"] .media::after { content: ""; position: absolute; inset: 7px; z-index: 1; pointer-events: none; opacity: .9;
+  --c: linear-gradient(#4fd6c4, #4fd6c4);
+  background: var(--c) 0 0 / 18px 2px, var(--c) 0 0 / 2px 18px, var(--c) 100% 0 / 18px 2px, var(--c) 100% 0 / 2px 18px,
+    var(--c) 0 100% / 18px 2px, var(--c) 0 100% / 2px 18px, var(--c) 100% 100% / 18px 2px, var(--c) 100% 100% / 2px 18px;
+  background-repeat: no-repeat; }
+[data-theme="intel"] .meta { top: 16px; left: 16px; right: 16px; }
+[data-theme="intel"] .no-pic .media::before { display: none; }
+[data-theme="intel"] article h3 a[href]::after { z-index: 2; }
+@media (min-width: 720px) { [data-theme="intel"] body[data-view] article:first-child h3 { font-size: 1.6rem; } }
+/* settings and profile: a framed sheet with reticle corners */
+[data-theme="intel"] .panel { --c: linear-gradient(#4fd6c4, #4fd6c4);
+  background: var(--c) 0 0 / 22px 3px, var(--c) 0 0 / 3px 22px, var(--c) 100% 0 / 22px 3px, var(--c) 100% 0 / 3px 22px,
+    var(--c) 0 100% / 22px 3px, var(--c) 0 100% / 3px 22px, var(--c) 100% 100% / 22px 3px, var(--c) 100% 100% / 3px 22px;
+  background-repeat: no-repeat; background-color: var(--card); }
+[data-theme="intel"] .links .name { font-size: 1rem; }
+[data-theme="intel"] .hero .avatar.big { box-shadow: 0 0 0 4px var(--card), 0 0 0 5px var(--link), 0 0 0 14px var(--card), 0 0 0 15px var(--line); margin: 12px 0; }
+[data-theme="intel"] .panel .hero .who { font-size: 1.35rem; }

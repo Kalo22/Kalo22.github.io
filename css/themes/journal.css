@@ -1,0 +1,64 @@
+/* Scientific journal theme: white paper, journal blue, STIX Two, numbered sections and figures, abstracts set justified. */
+/* the headings; text uses the STIX Two Text already on Apple devices, else a book serif */
+@font-face { font-family: "STIX Two Display"; font-style: normal; font-weight: 400 900; font-display: swap;
+  src: url("../../fonts/stix-two-text-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "STIX Two Display"; font-style: normal; font-weight: 400 900; font-display: swap;
+  src: url("../../fonts/stix-two-text-cyrillic-700-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+[data-theme="journal"] {
+  --bg: #ffffff; --card: #ffffff; --card2: #eef2f8; --text: #161a22; --muted: #454d5f;
+  --line: #c3cbda; --link: #1b4a94; --fill: linear-gradient(#1b4a94, #1b4a94); --on-accent: #ffffff;
+  --page: none; --nopic: #eef2f8; --scrim: 8, 16, 34; --radius: 0px; --statusbar: #1b4a94;
+  --display: "STIX Two Display", "STIX Two Text", Charter, Georgia, serif;
+  --body: "STIX Two Text", Charter, Georgia, "Noto Serif", serif;
+  color-scheme: light;
+}
+[data-theme="journal"] body { font-size: 17px; }
+/* the running head: a thick rule, the date, a thin rule */
+[data-theme="journal"] header { border-bottom: 1px solid var(--text); box-shadow: inset 0 -7px 0 -1px var(--bg), inset 0 -10px 0 -1px var(--link); padding-bottom: 20px; }
+[data-theme="journal"] header h1 { font-weight: 700; letter-spacing: 0; }
+[data-theme="journal"] #detail { margin-top: 10px; font-style: italic; font-size: 1.15rem; line-height: 1.4; color: var(--link); }
+[data-theme="journal"] #nav { margin-top: 8px; border-width: 0 0 1px; }
+/* the menu is the table of contents */
+[data-theme="journal"] #menu { border: 1px solid var(--text); border-top: 8px solid var(--link); border-radius: 0; box-shadow: 0 18px 44px rgba(10,30,70,.25); }
+[data-theme="journal"] .menu-brand { font-size: 1.3rem; border-bottom: 1px solid var(--text); }
+[data-theme="journal"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; counter-reset: entry; }
+[data-theme="journal"] #menu .menu-list a { justify-content: flex-start; align-items: baseline; gap: 10px; min-height: 46px; padding: 10px 10px 6px; color: var(--text); font-size: 1.1rem; }
+[data-theme="journal"] #menu .menu-list a::before { counter-increment: entry; content: counter(entry); flex: none; min-width: 1.6em; color: var(--link); font-variant-numeric: lining-nums tabular-nums; }
+/* dotted leader */
+[data-theme="journal"] #menu .menu-list a::after { content: ""; flex: 1; min-width: 16px; border-bottom: 2px dotted var(--line); }
+[data-theme="journal"] #menu .menu-list small { order: 1; font-style: italic; }
+[data-theme="journal"] #menu .menu-list a:hover { background: var(--card2); }
+[data-theme="journal"] #menu .menu-list a[aria-current] { color: var(--link); background: var(--card2); font-weight: 700; }
+[data-theme="journal"] .menu-foot { border-top: 1px solid var(--text); }
+@media (min-width: 960px) { [data-theme="journal"] #menu { border-width: 0 1px 0 0; box-shadow: none; } }
+/* sections and figures are numbered in order */
+[data-theme="journal"] #news { counter-reset: part figure; }
+[data-theme="journal"] h2 { align-items: baseline; gap: 12px; font-weight: 700; letter-spacing: 0; }
+[data-theme="journal"] #news h2::before { counter-increment: part; content: counter(part) "."; color: var(--link); }
+[data-theme="journal"] h2::after { height: 1px; align-self: center; background: var(--text); }
+[data-theme="journal"] article { border: 0; border-top: 1px solid var(--text); }
+[data-theme="journal"] article.in:hover { transform: none; }
+[data-theme="journal"] .has-pic .media { aspect-ratio: auto; background: none; margin-top: 10px; }
+[data-theme="journal"] .media img { position: static; flex: none; height: auto; aspect-ratio: 4 / 3; transform: none; }
+/* the figure number sits in the corner of its picture */
+[data-theme="journal"] .has-pic .media::after { counter-increment: figure; content: "Figure " counter(figure); order: 1; align-self: flex-start; position: relative; z-index: 1;
+  margin-top: -27px; padding: 2px 12px 0 0; height: 27px; font: italic 400 .9rem/25px var(--body); color: var(--link); background: #fff; }
+[data-theme="journal"] article h3 { font-size: 1.35rem; line-height: 1.3; letter-spacing: 0; }
+[data-theme="journal"] .has-pic h3 { order: 2; padding: 6px 0 0; color: var(--text); background: none; text-shadow: none; }
+[data-theme="journal"] .no-pic .media { min-height: 0; padding: 46px 0 0; border: 0; background: none; }
+[data-theme="journal"] .no-pic .media::before { display: none; }
+[data-theme="journal"] .no-pic .meta { left: 0; }
+/* the summary is set like an abstract */
+[data-theme="journal"] .txt { padding: 10px 0 6px; }
+[data-theme="journal"] article p { padding: 0 0 0 14px; border-left: 2px solid var(--line); color: var(--text); font-size: .98rem; text-align: justify; hyphens: auto; }
+[data-theme="journal"] .meta span { font-weight: 400; }
+[data-theme="journal"] .meta .age { color: var(--text); background: var(--card2); }
+[data-theme="journal"] .src { font-style: italic; font-size: .9rem; }
+[data-theme="journal"] .src::before { display: none; }
+@media (min-width: 720px) { [data-theme="journal"] body[data-view] article:first-child h3 { font-size: 2.1rem; } }
+/* settings and profile: ruled like a table */
+[data-theme="journal"] .panel { border-width: 3px 0 1px; border-color: var(--text); padding-left: 4px; padding-right: 4px; }
+[data-theme="journal"] .links .name { font-size: 1.25rem; }
+[data-theme="journal"] .links .value { font-style: italic; font-size: .95rem; }
+[data-theme="journal"] .hero .avatar.big { border-radius: 0; box-shadow: 0 0 0 1px var(--line), 0 0 0 8px var(--card), 0 0 0 9px var(--text); margin: 8px 0; }
+[data-theme="journal"] .panel .hero .who { align-self: stretch; padding: 8px 0; font-size: 1.8rem; border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); }

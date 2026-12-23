@@ -68,6 +68,42 @@
         ["Record", back("#d1601d"), ["#2c1a10", dot(32, 32, 24)], ["s#8a3208", dot(32, 32, 17)], ["#e9a825", dot(32, 32, 9)], ["#2c1a10", dot(32, 32, 2.500)]],
         ["Flower", back("#7c8a32"), ["#f1e1bd", dot(32, 17, 10) + dot(47, 32, 10) + dot(32, 47, 10) + dot(17, 32, 10)], ["#d1601d", dot(32, 32, 10)]],
         ["Sunglasses", back("#f1e1bd"), ["#8a3208", "M7 27h21v7a10.500 10.500 0 0 1-21 0zM36 27h21v7a10.500 10.500 0 0 1-21 0z"], ["s#2c1a10", "M28 29q4-3 8 0M7 27h21M36 27h21"]]
+      ] },
+    { key: "intel", name: "Intelligence briefing", greeting: "sweep", tab: ["#0f1b21", "#4fd6c4"],
+      icon: "M5 12a7 7 0 1 0 14 0a7 7 0 1 0-14 0M12 2v6M12 16v6M2 12h6M16 12h6",
+      detail: name => name ? "Prepared for " + name : "Your briefing",
+      avatars: [
+        ["Satellite", back("#16272e"), ["#e4f0f1", "M27 27h10v10H27z"], ["#4fd6c4", "M8 27h15v10H8zM41 27h15v10H41z"], ["s#e4f0f1", "M23 32h4M37 32h4M32 27v-9M25 14q7 8 14 0M32 37v13"]],
+        ["Radar", back("#06201d"), ["#1f6f66", "M32 32V10a22 22 0 0 1 19 11z"], ["s#4fd6c4", dot(32, 32, 22) + dot(32, 32, 12) + "M32 32l19-11"], ["#e8b04b", dot(41, 40, 3.5)]],
+        ["Compass", back("#4fd6c4"), ["s#06201d", dot(32, 32, 22)], ["#06201d", "M32 14l8 18H24z"], ["#ffffff", "M32 50l-8-18h16z"]],
+        ["Globe", back("#e4f0f1"), ["#12515f", dot(32, 32, 22)], ["s#9be8dc", "M32 10c-16 12-16 32 0 44c16-12 16-32 0-44M11 25h42M11 39h42"]]
+      ] },
+    { key: "notes", name: "Field notes", greeting: "write", tab: ["#c6d0b8", "#1c3327"],
+      icon: "M7 3h12v18H7zM4 7h5M4 12h5M4 17h5M12 8h4",
+      detail: name => name ? "This notebook belongs to " + name : "My field notes",
+      avatars: [
+        ["Binoculars", back("#c6d0b8"), ["#1c3327", "M13 22h14v26H13zM37 22h14v26H37zM27 27h10v8H27zM16 14h8v8h-8zM40 14h8v8h-8z"], ["#e4e9d6", dot(20, 42, 4) + dot(44, 42, 4)]],
+        ["Fern", back("#f4f6ea"), ["s#1f5c3f", "M20 56q6-24 26-46M24 45q-12 0-15-9q11-1 15 9M25 43q10 4 17-2q-9-7-17 2M29 33q-11-2-12-11q11 1 12 11M31 30q9 4 16-2q-9-6-16 2M36 22q-8-2-8-10q8 2 8 10M38 20q7 2 11-3q-7-4-11 3"]],
+        ["Pencil", back("#1f5c3f"), ["#e9d9a0", "M14 40l26-26l10 10l-26 26z"], ["#f4f6ea", "M14 40l10 10l-15 5z"], ["#1c3327", "M11.500 47.500l5 5l-7.500 2.500z"], ["#c9756a", "M40 14l4-4q3-3 6 0l4 4q3 3 0 6l-4 4z"]],
+        ["Beetle", back("#e9d9a0"), ["#7a2f22", "M20 30c0-7 24-7 24 0v10c0 20-24 20-24 0z"], ["#1c3327", dot(32, 19, 7)], ["s#1c3327", "M32 26v29M20 33l-9-6M20 41H9M22 49l-9 7M44 33l9-6M44 41h11M42 49l9 7M28 13l-5-6M36 13l5-6"]]
+      ] },
+    { key: "journal", name: "Scientific journal", greeting: "typeset", tab: ["#ffffff", "#1b4a94"],
+      icon: "M12 6c-2-2-5-2.500-9-1v13c4-1.500 7-1 9 1c2-2 5-2.500 9-1V5c-4-1.500-7-1-9 1zM12 6v13",
+      detail: name => name ? "Reader\u2019s copy: " + name : "Today\u2019s issue",
+      avatars: [
+        ["Flask", back("#eef2f8"), ["#7ea6df", "M20 42h24l6 10q2 4-3 4H17q-5 0-3-4z"], ["s#1b4a94", "M26 10v15L14 50q-3 6 4 6h28q7 0 4-6L38 25V10M22 10h20"], ["#1b4a94", dot(33, 34, 2.500) + dot(29, 27, 1.500)]],
+        ["Atom", back("#1b4a94"), ["s#ffffff", "M8 32a24 9 0 1 0 48 0a24 9 0 1 0-48 0M20 11.200c4-2.300 12 5.300 18 17s8 22.300 4 24.600s-12-5.300-18-17s-8-22.300-4-24.600M44 11.200c4 2.300 2 12.900-4 24.600s-14 19.300-18 17s-2-12.900 4-24.600s14-19.300 18-17"], ["#ffffff", dot(32, 32, 5)]],
+        ["Helix", back("#161a22"), ["s#8fb4ee", "M22 8c0 16 20 16 20 24s-20 8-20 24"], ["s#ffffff", "M42 8c0 16-20 16-20 24s20 8 20 24"], ["s#8fb4ee", "M25 14h14M25 50h14M28 25h8M28 39h8"]],
+        ["Telescope", back("#cdd9ee"), ["#1b4a94", "M10 32l34-20l7 12l-34 20z"], ["#161a22", "M44 9l6-3l8 14l-5 3z"], ["s#161a22", "M30 36l-10 21M30 36l10 21M30 36v19"]]
+      ] },
+    { key: "terminal", name: "Terminal", greeting: "type", tab: ["#000000", "#3df27a"],
+      icon: "M3 4h18v16H3zM7 9l3 3l-3 3M13 15h4",
+      detail: name => (name ? name.toLowerCase().replace(/\s+/g, "-") : "reader") + "@scout:~$",
+      avatars: [
+        ["Prompt", back("#06170c"), ["s#3df27a", "M14 20l13 12l-13 12M33 46h18"]],
+        ["Robot", back("#3df27a"), ["#001a08", "M14 20h36v30H14zM28 10h8v10h-8zM8 30h6v12H8zM50 30h6v12h-6z"], ["#3df27a", "M22 28h7v7h-7zM35 28h7v7h-7zM22 41h20v4H22z"]],
+        ["Chip", back("#000000"), ["s#3df27a", "M18 18h28v28H18zM25 8v10M32 8v10M39 8v10M25 46v10M32 46v10M39 46v10M8 25h10M8 32h10M8 39h10M46 25h10M46 32h10M46 39h10"], ["#3df27a", "M26 26h12v12H26z"]],
+        ["Braces", back("#0e3b1f"), ["s#b9f5c7", "M25 12q-8 0-8 8v6q0 6-6 6q6 0 6 6v6q0 8 8 8M39 12q8 0 8 8v6q0 6 6 6q-6 0-6 6v6q0 8-8 8"], ["#3df27a", "M29 29h6v6h-6z"]]
       ] }
   ];
 
@@ -102,13 +138,19 @@
     Math.max(1, ...(name.match(/[^\s-]*-|[^\s-]+/g) || [])
       .map(part => part.length + .5 * (part.match(/[mwMWжмфшщюЖМФШЩЮ]/g) || []).length)));
 
+  // where the sun is between 6:00 and 20:00, for the themes that draw it: across (0 to 1) and height (0 to 1)
+  const placeSun = () => {
+    const now = new Date(), day = (now.getHours() + now.getMinutes() / 60 - 6) / 14, style = document.documentElement.style;
+    style.setProperty("--sun-x", Math.min(1, Math.max(0, day)).toFixed(3));
+    style.setProperty("--sun-up", Math.max(0, Math.sin(Math.PI * day)).toFixed(3));
+  };
+  // an app left open all day moves the sun when the reader comes back to it
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) placeSun(); });
+
   window.applyTheme = key => {
     const root = document.documentElement, theme = themeOf(key);
     root.dataset.theme = theme.key;
-    // where the sun is between 6:00 and 20:00, for the themes that draw it: across (0 to 1) and height (0 to 1)
-    const now = new Date(), day = (now.getHours() + now.getMinutes() / 60 - 6) / 14;
-    root.style.setProperty("--sun-x", Math.min(1, Math.max(0, day)).toFixed(3));
-    root.style.setProperty("--sun-up", Math.max(0, Math.sin(Math.PI * day)).toFixed(3));
+    placeSun();
     // the browser's own bar takes the theme's background colour
     document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--bg").trim();
     // the icon on the browser tab follows the theme
