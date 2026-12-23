@@ -1,0 +1,40 @@
+name: Send notification
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: "What to send"
+        type: choice
+        options: [news, test]
+        default: news
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the notification library
+        timeout-minutes: 3
+        run: |
+          python3 -m venv "$RUNNER_TEMP/push"
+          "$RUNNER_TEMP/push/bin/pip" install --quiet --require-hashes --only-binary=:all: -r scout/push-requirements.txt
+
+      - name: Send the notification
+        timeout-minutes: 3
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
+          PUSH_SUBSCRIPTIONS_2: ${{ secrets.PUSH_SUBSCRIPTIONS_2 }}
+          PUSH_SUBSCRIPTIONS_3: ${{ secrets.PUSH_SUBSCRIPTIONS_3 }}
+          PUSH_SUBSCRIPTIONS_4: ${{ secrets.PUSH_SUBSCRIPTIONS_4 }}
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          FLAG=--now
+          if [ "$MESSAGE" = "test" ]; then FLAG=--test; fi
+          "$RUNNER_TEMP/push/bin/python" scout/notify.py "$FLAG"
