@@ -38,6 +38,27 @@ window.greet = () => {
   const date = document.createElement("p");
   date.className = "g-date";
   date.textContent = now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  // handwriting and typing arrive letter by letter, all within about a second
+  if (box.dataset.type === "write" || box.dataset.type === "type") {
+    const text = line.textContent;
+    const letters = Intl.Segmenter ? Array.from(new Intl.Segmenter().segment(text), s => s.segment) : Array.from(text);
+    line.style.setProperty("--step", Math.min(55, 1000 / letters.length).toFixed(1) + "ms");
+    // screen readers get the whole sentence; the single letters are for the eyes only
+    const whole = document.createElement("span");
+    whole.className = "sr";
+    whole.textContent = text;
+    const shown = document.createElement("span");
+    shown.setAttribute("aria-hidden", "true");
+    letters.forEach((letter, i) => {
+      if (letter === " ") return shown.append(letter);
+      const span = document.createElement("span");
+      span.className = "g-ch";
+      span.style.setProperty("--i", i);
+      span.textContent = letter;
+      shown.append(span);
+    });
+    line.replaceChildren(whole, shown);
+  }
   card.append(art, line, date);
   box.append(card);
   box.addEventListener("click", done);

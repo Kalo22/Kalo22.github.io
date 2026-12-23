@@ -1,0 +1,74 @@
+/* Field notes theme: a sage notebook. Green ink, taped photographs, ruled pages, index tabs and a bookplate with
+   the reader's name. Headings are handwritten (Kalam), text is typed (Courier Prime). */
+@font-face { font-family: "Kalam"; font-style: normal; font-weight: 400 900; font-display: swap;
+  src: url("../../fonts/kalam-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* neither family has Cyrillic letters: an italic and a typewriter face from the device stand in */
+@font-face { font-family: "Kalam"; font-weight: 400 900; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  src: local("Georgia Bold Italic"), local("Georgia-BoldItalic"), local("Noto Serif Bold Italic"), local("NotoSerif-BoldItalic"); }
+@font-face { font-family: "Courier Prime"; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url("../../fonts/courier-prime-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+[data-theme="notes"] {
+  --bg: #c6d0b8; --card: #f4f6ea; --card2: #e4e9d6; --text: #1c3327; --muted: #334a3b;
+  --line: #9daa8c; --link: #1f5c3f; --fill: linear-gradient(#1f5c3f, #1f5c3f); --on-accent: #f4f6ea;
+  --page: radial-gradient(rgba(28,51,39,.14) 1px, transparent 1.5px) 0 0 / 18px 18px;
+  --nopic: repeating-linear-gradient(transparent 0 25px, rgba(52,100,130,.22) 25px 26px), #f4f6ea;
+  --scrim: 8, 20, 12; --radius: 3px; --statusbar: #1c3327;
+  --display: "Kalam", "Segoe Print", cursive; --body: "Courier Prime", "Courier New", Courier, monospace;
+  color-scheme: light;
+}
+[data-theme="notes"] header h1 { font-weight: 700; letter-spacing: 0; line-height: 1.35; }
+/* the name written inside the cover */
+[data-theme="notes"] #detail { justify-self: center; max-width: 100%; margin: 16px 0 4px; padding: 10px 24px 8px; text-align: center;
+  font: 700 1.25rem/1.45 var(--display); text-wrap: balance; background: var(--card); border: 1px solid var(--text);
+  box-shadow: inset 0 0 0 4px var(--card), inset 0 0 0 5px var(--line), 0 6px 14px rgba(28,51,39,.2); transform: rotate(-.8deg); }
+[data-theme="notes"] #nav { border-color: var(--text); }
+/* the menu is the notebook's index: holes down the side, one tab for each section */
+[data-theme="notes"] #menu { padding-left: 30px; border-color: var(--text); border-radius: 4px 16px 16px 4px;
+  background: radial-gradient(circle at 13px 13px, #6f7c66 0 5px, transparent 6px) 0 58px / 26px 34px repeat-y, var(--card); }
+[data-theme="notes"] .menu-brand { margin-left: 36px; font-size: 1.25rem; }
+[data-theme="notes"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+[data-theme="notes"] #menu .menu-list a { flex-wrap: wrap; justify-content: flex-start; column-gap: 10px; margin-right: 26px; color: var(--text);
+  font: 700 1.15rem/1.35 var(--display); background: #d8e2c6; border-radius: 0 14px 14px 0; border-left: 4px solid #6f8a5c; }
+[data-theme="notes"] #menu .menu-list a:nth-child(4n+2) { background: #eee1ac; border-left-color: #a8852a; }
+[data-theme="notes"] #menu .menu-list a:nth-child(4n+3) { background: #d3e1e6; border-left-color: #4f7c8c; }
+[data-theme="notes"] #menu .menu-list a:nth-child(4n) { background: #f0d6cd; border-left-color: #a8574a; }
+[data-theme="notes"] #menu .menu-list a:hover { margin-right: 12px; }
+/* the open tab is pulled out further */
+[data-theme="notes"] #menu .menu-list a[aria-current] { margin-right: 0; color: var(--on-accent); background: var(--text); border-left-color: #b4443a; }
+[data-theme="notes"] #menu small { font-family: var(--body); }
+@media (min-width: 960px) {
+  [data-theme="notes"] #menu { padding-left: 26px; padding-right: 8px; border-width: 0 1px 0 0; border-radius: 0; }
+  [data-theme="notes"] .menu-brand { margin-left: 0; font-size: 1.1rem; }
+  [data-theme="notes"] #menu .menu-list a { margin-right: 16px; }
+}
+/* headings are underlined with a pencil */
+[data-theme="notes"] h2 { font-weight: 700; letter-spacing: 0; line-height: 1.4; }
+[data-theme="notes"] h2::after { height: 10px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='10'%3E%3Cpath d='M0 6q11-6 22-1t22-1' fill='none' stroke='%231f5c3f' stroke-width='2'/%3E%3C/svg%3E") repeat-x; }
+/* a ruled page with a red margin, the photograph taped in */
+[data-theme="notes"] article { border: 0; box-shadow: 0 8px 18px rgba(28,51,39,.2);
+  background: linear-gradient(90deg, transparent 10px, rgba(180,68,58,.65) 10px 11px, transparent 11px), var(--card); }
+[data-theme="notes"] .has-pic .media { aspect-ratio: auto; background: none; padding: 20px 18px 0 22px; }
+[data-theme="notes"] .media img { position: static; flex: none; height: auto; aspect-ratio: 4 / 3; transform: rotate(-.9deg);
+  border: 6px solid #fff; box-shadow: 0 3px 8px rgba(28,51,39,.3); }
+[data-theme="notes"] article:nth-child(even) .media img { transform: rotate(.9deg); }
+[data-theme="notes"] .has-pic .media::before { content: ""; position: absolute; top: 9px; left: calc(50% - 40px); z-index: 1; width: 84px; height: 22px;
+  background: rgba(233,217,160,.85); transform: rotate(-3deg); pointer-events: none; }
+[data-theme="notes"] .has-pic .meta { top: 34px; left: 34px; right: 30px; }
+[data-theme="notes"] .has-pic h3 { padding: 14px 0 0; color: var(--text); background: none; text-shadow: none; }
+[data-theme="notes"] .no-pic .media { min-height: 0; padding: 48px 18px 2px 22px; border: 0; background: none; }
+[data-theme="notes"] .no-pic .media::before { display: none; }
+[data-theme="notes"] article h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.45; letter-spacing: 0; }
+[data-theme="notes"] .txt { padding: 6px 18px 16px 22px; }
+[data-theme="notes"] article p { color: var(--text); }
+[data-theme="notes"] .meta span { border-radius: 2px; }
+[data-theme="notes"] .meta .age { color: var(--text); background: #eee1ac; }
+@media (min-width: 720px) { [data-theme="notes"] body[data-view] article:first-child h3 { font-size: 1.8rem; } }
+[data-theme="notes"] footer, [data-theme="notes"] .back { color: var(--text); }
+/* settings and profile: pages of the notebook */
+[data-theme="notes"] .panel { padding-left: 34px; box-shadow: 0 10px 24px rgba(28,51,39,.2);
+  background: radial-gradient(circle at 13px 13px, #6f7c66 0 5px, transparent 6px) 0 8px / 26px 34px repeat-y, var(--card); }
+[data-theme="notes"] .panel.page-categories { padding-left: 30px; padding-right: 10px; }
+[data-theme="notes"] .panel h2.sub { font-weight: 700; }
+[data-theme="notes"] .links .name { font-size: 1.3rem; }
+[data-theme="notes"] .hero .avatar.big { border-radius: 2px; border: 7px solid #fff; box-shadow: 0 4px 12px rgba(28,51,39,.35); transform: rotate(-2deg); }
+[data-theme="notes"] .panel .hero .who { align-self: stretch; padding: 2px 8px 4px; font-weight: 700; border-bottom: 2px solid var(--text); }
