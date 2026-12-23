@@ -1,12 +1,12 @@
-// The menu: a sidebar on wide screens that can be hidden, on narrow ones a bubble that grows from the button.
-import { getSettings, updateSettings, myCategories } from "./store.js";
+// The menu: a bubble that grows from the button. On wide screens it lists every category, on narrow ones the reader's own.
+import { getSettings, myCategories } from "./store.js";
 import { avatar } from "./profile.js";
 import { el } from "./settings.js";
 
 const button = document.getElementById("menu-button"), menu = document.getElementById("menu"),
       shade = document.getElementById("shade");
 // everything behind the open panel, so the keyboard cannot reach it
-const behind = document.querySelectorAll("#logo, header, #nav, main, footer");
+const behind = document.querySelectorAll("header, #nav, main, footer, #to-top");
 const wide = matchMedia("(min-width: 960px)");
 
 function toggle(open) {
@@ -34,21 +34,8 @@ menu.addEventListener("click", e => {
   if (a.getAttribute("aria-current")) button.focus();
 });
 wide.addEventListener("change", closeMenu);
-
-// wide screens: hide or show the sidebar, and remember it
-const side = document.getElementById("side-toggle");
-function showSide(open) {
-  document.body.classList.toggle("side-off", !open);
-  side.setAttribute("aria-expanded", open);
-  side.setAttribute("aria-label", open ? "Hide menu" : "Show menu");
-}
-side.addEventListener("click", () => {
-  const open = document.body.classList.contains("side-off");
-  updateSettings(s => { s.side = open; });
-  showSide(open);
-  // the width of the page changed: the highlight under the category bar moves with it
-  dispatchEvent(new Event("resize"));
-});
+// the logo stays usable over the open menu; on the front page its address does not change
+document.getElementById("logo").addEventListener("click", closeMenu);
 
 export const refreshAvatar = () => menu.querySelector(".avatar")?.replaceWith(avatar("small"));
 
@@ -60,14 +47,12 @@ export function renderMenu(categories, hasNews, current) {
     if (href === current) a.setAttribute("aria-current", href === location.hash || href === "#/" ? "page" : "true");
     return a;
   };
-  const brand = el("p", "menu-brand");
-  // the same mark as at the top of the page
-  brand.append(...document.getElementById("logo").cloneNode(true).childNodes);
-
   const list = el("div", "menu-list");
   list.append(link("#/", "Today"));
-  for (const c of myCategories(categories).filter(c => c.on)) {
-    const a = link("#/c/" + c.key, c.label);
+  // the reader's own categories come first; the others are only listed on wide screens
+  const mineFirst = myCategories(categories).sort((a, b) => b.on - a.on);
+  for (const c of mineFirst) {
+    const a = link("#/c/" + c.key, c.label, c.on ? "" : "off");
     if (hasNews && !hasNews.has(c.key)) a.append(el("small", "", "no news yet"));
     list.append(a);
   }
@@ -75,8 +60,7 @@ export function renderMenu(categories, hasNews, current) {
   mine.append(avatar("small"), el("span", "", getSettings().name.trim() || "Your profile"));
   const foot = el("div", "menu-foot");
   foot.append(mine, link("#/settings", "Settings"));
-  menu.replaceChildren(brand, list, foot);
-  showSide(getSettings().side);
+  menu.replaceChildren(list, foot);
   // the theme's personal line under the date
   const s = getSettings();
   sizeName(s.name.trim());

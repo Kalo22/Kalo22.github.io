@@ -1,0 +1,6 @@
+# The picture library (scout/images.py, for the colour of each photo): pinned, with the hashes of its Linux builds.
+# Install with: pip install --require-hashes --only-binary=:all: -r scout/build-requirements.txt
+pillow==13.0.0 \
+    --hash=sha256:42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca \
+    --hash=sha256:5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582 \
+    --hash=sha256:e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d

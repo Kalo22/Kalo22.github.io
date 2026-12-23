@@ -4,7 +4,7 @@
     { "key": "defence", "label": "Defence", "order": 2, "max": 8 },
     { "key": "technology", "label": "Technology", "order": 3, "max": 10 },
     { "key": "general", "label": "General", "order": 4, "max": 10 },
-    { "key": "bulgaria", "label": "Bulgaria", "order": 5, "max": 5 },
+    { "key": "bulgaria", "label": "Bulgaria", "order": 5, "max": 5, "bilingual": true },
     { "key": "politics", "label": "Politics", "order": 6, "max": 10 },
     { "key": "business", "label": "Business", "order": 7, "max": 10 },
     { "key": "ai", "label": "AI", "order": 8, "max": 10 },
@@ -19,7 +19,6 @@
     { "key": "chemistry", "label": "Chemistry", "order": 17, "max": 3 },
     { "key": "health", "label": "Health", "order": 18, "max": 5 },
     { "key": "climate", "label": "Climate", "order": 19, "max": 5 },
-    { "key": "animals", "label": "Animals", "order": 20, "max": 3 },
-    { "key": "bulgaria-bg", "label": "Bulgaria (Bulgarian)", "order": 21, "max": 5, "variant_of": "bulgaria", "lang": "bg" }
+    { "key": "animals", "label": "Animals", "order": 20, "max": 3 }
   ]
 }

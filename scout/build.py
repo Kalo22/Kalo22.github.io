@@ -10,6 +10,7 @@ from collect import (ROOT, options, categories, read_json, read_work, write_json
 
 MEMORY_DAYS = 5
 PHOTO_SECONDS = 4 * 60  # after this, stories are published without looking for a missing photo
+COLOUR_SECONDS = 90  # for all photo colours together: the job has a time limit
 # pages saved before the switch to data/ still read news.json: written until this day, then this part can go
 NEWS_JSON_UNTIL = "2026-12-31"
 NEWS_JSON_FIELDS = ("aviation", "defence", "technology", "general", "bulgaria")
@@ -19,6 +20,12 @@ def add_photo(item, deadline):
     """For a story whose feed had no photo: take the address of the article's main picture."""
     if not item["image"] and time.monotonic() < deadline:
         item["image"] = images.find(item["url"])
+
+
+def add_colour(item, deadline):
+    """The main colour of the story's photo, for the theme that paints a story in it."""
+    if item["image"].startswith("https://") and time.monotonic() < deadline:
+        item["colour"] = images.colour(item["image"])
 
 
 def follow_categories(folder):
@@ -59,14 +66,8 @@ def main():
     # today's stories of the categories this run does not redo must not appear twice
     redo = {c["key"] for c in cats}
     published = [s for s in memory if s["date"] == today and s.get("field") not in redo]
-    # a list in another language is compared only with itself
-    lang = {c["key"]: c.get("lang", "") for c in categories([])}
-    new, urls_by, titles_by = {}, collections.defaultdict(set), collections.defaultdict(list)
-    for s in published:
-        urls_by[lang.get(s.get("field"), "")].add(url_key(s["url"]))
-        titles_by[lang.get(s.get("field"), "")].append(s["title"])
+    new, urls, titles = {}, {url_key(s["url"]) for s in published}, [s["title"] for s in published]
     for cat in cats:
-        urls, titles = urls_by[cat.get("lang", "")], titles_by[cat.get("lang", "")]
         data = read_work(os.path.join(args.out, "summaries", cat["key"] + ".json"))
         try:
             if not data or data["date"] != today:
@@ -81,6 +82,8 @@ def main():
                 if not all(isinstance(v, str) for v in story.values()):
                     raise TypeError("a value is not text")
                 story["original"] = str(i.get("original") or i["title"])
+                if isinstance(i.get("title_bg"), str) and isinstance(i.get("summary_bg"), str):
+                    story["title_bg"], story["summary_bg"] = i["title_bg"], i["summary_bg"]
                 kept_urls.add(url_key(story["url"]))
                 kept_titles.append(story["title"])
                 keep.append(story)
@@ -89,14 +92,19 @@ def main():
             continue
         new[cat["key"]] = keep[:cat["max"]]
         urls.update(url_key(i["url"]) for i in new[cat["key"]])
-        titles.extend(i["title"] for i in new[cat["key"]])
+        titles += [i["title"] for i in new[cat["key"]]]
 
     items = [i for keep in new.values() for i in keep]
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
         deadline = time.monotonic() + PHOTO_SECONDS
         list(pool.map(lambda i: add_photo(i, deadline), items))
     # one picture used by several stories is a generic banner, not a photo of the story
-    pictures = collections.Counter((lang[key], i["image"]) for key, keep in new.items() for i in keep)
+    pictures = collections.Counter(i["image"] for i in items)
+    if not images.can_read():
+        print("::warning::the picture library is not installed: stories get no photo colour")
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        deadline = time.monotonic() + COLOUR_SECONDS
+        list(pool.map(lambda i: add_colour(i, deadline), [i for i in items if pictures[i["image"]] == 1]))
 
     for cat in cats:
         key = cat["key"]
@@ -106,8 +114,13 @@ def main():
             for i in new[key]:
                 story = {"date": today, "field": key, "title": i["title"], "summary": i["summary"], "topic": i["topic"],
                          "source": i["source"], "url": i["url"], "published": i["published"]}
-                if i["image"].startswith("https://") and pictures[(lang[key], i["image"])] == 1:
+                if i["image"].startswith("https://") and pictures[i["image"]] == 1:
                     story["image"] = i["image"]
+                    if i.get("colour"):
+                        story["colour"] = i["colour"]
+                for name in ("title_bg", "summary_bg"):
+                    if name in i:
+                        story[name] = i[name]
                 stories.append(story)
             write_json(path, {"category": key, "date": today, "stale": False, "items": stories})
         else:

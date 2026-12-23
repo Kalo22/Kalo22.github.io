@@ -27,12 +27,13 @@ header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/
 #logo { position: absolute; z-index: 6; top: max(10px, env(safe-area-inset-top)); left: 12px; display: flex; align-items: center;
         justify-content: center; gap: 10px; min-width: 48px; height: 48px; text-decoration: none; color: var(--text);
         font: 800 1.1rem/1 var(--display); }
-#logo svg, .menu-brand svg { width: 34px; height: 34px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
+#logo svg { width: 34px; height: 34px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
         stroke-linejoin: round; color: var(--link); }
 .logo-north { fill: currentColor; stroke: none; }
 .logo-south { stroke-width: 1.4; }
 #logo span { display: none; }
-#side-toggle { display: none; }
+#to-top { display: none; }
+.only-post { display: none; }
 
 /* category chips: at the top on wide screens, a bar at the bottom on phones */
 #nav { position: sticky; top: max(10px, env(safe-area-inset-top)); z-index: 5; width: fit-content;
@@ -116,15 +117,13 @@ article p { margin: 0; font-size: .97rem; color: var(--muted); overflow-wrap: an
 }
 footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var(--muted); }
 
-/* menu: a bubble that grows from the button, or a sidebar on wide screens */
+/* menu: a bubble that grows from the button */
 [hidden] { display: none !important; }
-#menu { position: fixed; z-index: 8; top: calc(max(10px, env(safe-area-inset-top)) - 6px); right: 6px;
-        width: min(380px, calc(100% - 12px)); max-height: calc(100% - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px);
-        display: flex; flex-direction: column; gap: 10px; padding: 6px 10px 10px;
-        visibility: hidden; clip-path: circle(0 at calc(100% - 30px) 30px);
+#menu { position: fixed; z-index: 8; top: calc(max(10px, env(safe-area-inset-top)) + 56px); right: 6px;
+        width: min(380px, calc(100% - 12px)); max-height: calc(100% - max(10px, env(safe-area-inset-top)) - env(safe-area-inset-bottom) - 68px);
+        display: flex; flex-direction: column; gap: 10px; padding: 10px;
+        visibility: hidden; clip-path: circle(0 at calc(100% - 30px) 0);
         transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s .35s; }
-.menu-brand { display: flex; align-items: center; gap: 10px; flex: none; min-height: 48px; margin: 0 56px 0 4px;
-              font: 700 1.05rem/1.2 var(--display); }
 #menu a { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex: none; min-width: 0; min-height: 44px;
           padding: 4px 12px; text-decoration: none; overflow-wrap: anywhere; }
 .menu-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 2px 6px;
@@ -132,7 +131,7 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
 .menu-foot { display: flex; align-items: center; gap: 6px; flex: none; padding-top: 10px; }
 #menu .me { flex: 1; justify-content: flex-start; gap: 8px; padding: 4px 6px; font-size: .9rem; line-height: 1.35; font-weight: 700; }
 .menu-open { overflow: hidden; }
-.menu-open #menu { visibility: visible; clip-path: circle(150% at calc(100% - 30px) 30px);
+.menu-open #menu { visibility: visible; clip-path: circle(150% at calc(100% - 30px) 0);
                    transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s; }
 #shade { position: fixed; inset: 0; z-index: 7; display: none; }
 .menu-open #shade { display: block; }
@@ -153,32 +152,72 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
   footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
   main { padding-bottom: 32px; }
 }
+@media (max-width: 959px) {
+  #menu .menu-list a.off { display: none; }
+}
+/* wide screens: the logo and the menu bubble stay in the top left corner, in a column of their own */
 @media (min-width: 960px) {
-  body { padding-left: 232px; }
-  body.side-off { padding-left: 0; }
-  header { grid-template-areas: ". title ." "date date date" "detail detail detail"; padding: 22px 16px 18px; }
-  #menu { top: 0; bottom: 0; left: 0; right: auto; width: 232px; max-height: none; padding: 18px 14px; visibility: visible; clip-path: none; }
-  .side-off #menu { visibility: hidden; }
-  /* the logo's place at the start of the row is only needed when the sidebar is hidden */
-  body:not(.side-off) header h1 { grid-column: 1 / -1; }
-  .menu-brand { margin: 0 40px 0 0; gap: 7px; white-space: nowrap; }
-  #menu .menu-brand { font-size: .92rem; }
-  #menu .menu-brand svg { width: 26px; height: 26px; }
-  .menu-list { display: flex; flex-direction: column; flex: 1; }
-  .menu-foot { flex-direction: column; align-items: stretch; }
-  #menu .me { flex: none; }
-  #menu-button, #shade { display: none !important; }
-  /* the sidebar carries the logo; with the sidebar hidden it is at the top of the page, after the button */
-  #logo { display: none; top: 22px; left: 70px; }
-  .side-off #logo { display: flex; }
-  #side-toggle { display: grid; place-items: center; position: fixed; z-index: 9; top: 20px; left: 180px; width: 40px; height: 40px;
-                 padding: 0; cursor: pointer; color: var(--muted); background: transparent; border: 1px solid transparent;
-                 border-radius: min(var(--radius), 12px); }
-  #side-toggle:hover { color: var(--text); border-color: var(--line); }
-  #side-toggle svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
-  .side-off #side-toggle { position: absolute; top: 26px; left: 18px; color: var(--text); }
-  /* the sidebar already lists the categories on a category page */
-  body:not(.side-off)[data-view="category"] #nav { display: none !important; }
+  body { padding: 0 92px; }
+  #logo { position: fixed; z-index: 9; top: 12px; left: 12px; width: 68px; height: auto; flex-direction: column; gap: 4px;
+          font-size: .72rem; line-height: 1.15; text-align: center; }
+  #logo span { display: block; }
+  #menu-button { position: fixed; top: 92px; left: 22px; right: auto; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+  #menu { top: 148px; left: 16px; right: auto; width: min(580px, calc(100% - 32px)); max-height: calc(100% - 164px); padding: 14px;
+          clip-path: circle(0 at 30px 0); }
+  .menu-open #menu { clip-path: circle(150% at 30px 0); }
+  #menu .menu-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #nav { top: 12px; margin-top: 12px; }
+  .phone-only { display: none; }
+  #to-top { display: grid; place-items: center; position: fixed; right: 24px; bottom: 24px; z-index: 6; width: 48px; height: 48px;
+            padding: 0; cursor: pointer; color: var(--text); background: var(--card2); border: 1px solid var(--line);
+            border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,.3); animation: arrive .25s ease-out; }
+  #to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+}
+@keyframes arrive { from { opacity: 0; transform: translateY(10px); } }
+
+/* the day and the reader's name: one small line, in each theme's own colours */
+html body[data-view="feed"] header, html body[data-view="category"] header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
+  min-height: 68px; padding-top: max(10px, env(safe-area-inset-top)); padding-bottom: 10px; padding-left: 64px; padding-right: 64px; }
+html body[data-view="feed"] header::before, html body[data-view="feed"] header::after,
+html body[data-view="category"] header::before, html body[data-view="category"] header::after { flex: 0 0 100%; }
+html body[data-view="feed"] header h1 { font-size: 1rem; line-height: 1.4; margin: 0; padding: 0; }
+html body[data-view="category"] header h1 { flex: 0 0 100%; text-align: center; }
+html body[data-view="category"] header .date { font-size: .9rem; margin: 0; }
+html body[data-view] header p#detail:is(#detail) { margin: 0; min-width: 0; padding: 2px 10px; font-size: .9rem; line-height: 1.4; letter-spacing: 0; }
+
+/* the language switch of the Bulgaria news */
+.lang { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 18px; font-size: .8rem; color: var(--muted); }
+.lang button { min-width: 48px; min-height: 36px; padding: 4px 12px; cursor: pointer; font: 700 .85rem/1 var(--body); color: var(--text);
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.lang button[aria-pressed="true"] { color: var(--on-accent); background: var(--fill); border-color: transparent; }
+body[data-view="category"] .lang { justify-content: center; }
+
+/* phones, post by post: one story fills the screen */
+@media (max-width: 959px) {
+  html.by-post { scroll-snap-type: y mandatory; scroll-padding-top: calc(env(safe-area-inset-top) + 8px); }
+  .by-post header, .by-post article { scroll-snap-align: start; scroll-snap-stop: always; }
+  .by-post main article { scroll-margin-top: 0; }
+  /* these two themes set the headline at the top of the story: keep it clear of the menu button */
+  html:is([data-theme="newspaper"], [data-theme="terminal"]).by-post main article :is(.meta, h3) { padding-right: 56px; }
+  .by-post main { padding-bottom: 0; }
+  .by-post main h2 { display: none; }
+  .by-post main section { margin-top: 16px; }
+  .by-post .cards { gap: 16px; }
+  .by-post main article { height: calc(100vh - 92px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+                          height: calc(100svh - 92px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+  .by-post main article .media.media { flex: 0 1 58%; min-height: 0; aspect-ratio: auto; }
+  .by-post main article .media img { flex: 1 1 0; min-height: 0; aspect-ratio: auto; object-fit: cover; }
+  .by-post main article .txt { flex: 1 1 0; min-height: 0; overflow: hidden; }
+  .by-post main article p { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; flex: none; }
+  .by-post main article .src { flex: none; }
+  /* the language switch comes with the first Bulgaria story, as one screen */
+  .by-post main section#bulgaria .lang { scroll-snap-align: start; scroll-snap-stop: always; height: 48px; margin: 0; }
+  .by-post main section#bulgaria .lang + .cards article:first-child { scroll-snap-align: none;
+    height: calc(100vh - 140px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    height: calc(100svh - 140px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+  .by-post .only-post { display: inline; }
+  .by-post footer { display: none; }
 }
 
 /* a single category needs no second heading */
@@ -293,7 +332,6 @@ small { display: block; font-size: .72rem; line-height: 1.3; }
 #menu a[aria-current] .avatar { box-shadow: 0 0 0 2px var(--on-accent); }
 .menu-foot { border-top: 1px solid var(--line); }
 #shade { background: rgba(0,0,0,.6); }
-@media (min-width: 960px) { #menu { border-width: 0 1px 0 0; border-radius: 0; } }
 
 /* settings, profile, picker and messages */
 .panel p, small, .links .value { color: var(--muted); }

@@ -22,7 +22,6 @@
 [data-theme="broadcast"] #nav a { font: 700 1.1rem/1.2 var(--display); }
 /* the menu is the programme rundown: one numbered item after another */
 [data-theme="broadcast"] #menu { gap: 6px; border-top: 6px solid #d0122f; border-radius: 4px; }
-[data-theme="broadcast"] .menu-brand { font-size: 1.5rem; }
 [data-theme="broadcast"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; counter-reset: run; }
 [data-theme="broadcast"] #menu .menu-list a { justify-content: flex-start; gap: 12px; padding-left: 0; color: var(--text);
   border-bottom: 1px solid var(--line); border-radius: 0; font: 700 1.3rem/1.2 var(--display); }

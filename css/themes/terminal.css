@@ -34,7 +34,6 @@
   [data-theme="terminal"] header { grid-template-areas: "bar bar bar" ". title ." "date date date" "detail detail detail"; grid-template-rows: auto; padding-top: 14px; }
   [data-theme="terminal"] header::before { content: "\25cf \25cf \25cf      scout \2014  zsh"; grid-area: bar; white-space: pre; padding: 6px 12px;
     margin-bottom: 14px; color: #a0a0a0; font-size: .8rem; background: #232323; border-radius: 8px 8px 0 0; }
-  [data-theme="terminal"] .side-off #logo, [data-theme="terminal"] .side-off #side-toggle { top: 62px; }
 }
 /* the status line: windows as in tmux */
 [data-theme="terminal"] #nav { background: #1c1c1c; border: 0; border-top: 1px solid var(--line); gap: 0; }
@@ -43,7 +42,6 @@
 [data-theme="terminal"] #nav a.on { color: #06200a; }
 /* the menu is the output of ls */
 [data-theme="terminal"] #menu { background: #111; border: 1px solid #4a4a4a; box-shadow: 0 18px 44px rgba(0,0,0,.8); border-radius: 8px; }
-[data-theme="terminal"] .menu-brand { border-bottom: 1px solid var(--line); }
 [data-theme="terminal"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
 [data-theme="terminal"] .menu-list::before { content: "$ ls ~/news"; padding: 6px 12px; color: var(--link); }
 [data-theme="terminal"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; column-gap: 10px; min-height: 40px; color: #7ab7ff; text-transform: lowercase; }
@@ -52,7 +50,6 @@
 [data-theme="terminal"] #menu .menu-list a[aria-current] { color: var(--on-accent); background: var(--fill); }
 [data-theme="terminal"] .menu-foot { border-top: 1px solid var(--line); }
 [data-theme="terminal"] #shade { background: rgba(0,0,0,.7); }
-@media (min-width: 960px) { [data-theme="terminal"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; } }
 /* headings as tail prints them */
 [data-theme="terminal"] h2 { display: block; font-weight: 700; font-size: 1.05rem; color: #e5c07b; }
 [data-theme="terminal"] h2::before { content: "==> "; }

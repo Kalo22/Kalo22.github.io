@@ -41,10 +41,10 @@ Answer with JSON only, no other text, in this form: {"groups": [[4, 31], [8, 9, 
 Each group holds the numbers of one event. Leave out stories that have no twin. If there are none, answer {"groups": []}."""
 
 
-# added for a category with "lang": "bg" in categories.json
-BULGARIAN = """
+# added for a category with "bilingual": true in categories.json
+BILINGUAL = """
 
-This category is Bulgaria's national news, shown in Bulgarian. Pick only stories about events in Bulgaria or directly about Bulgaria; leave out news from other countries, also if a Bulgarian website reports it. Write title, summary and topic in Bulgarian, in Cyrillic. This replaces the rules about plain English and about translating the headline. All other rules apply."""
+This category is Bulgaria's national news, shown in English or in Bulgarian. Pick only stories about events in Bulgaria or directly about Bulgaria; leave out news from other countries, also if a Bulgarian website reports it. Candidates may be in Bulgarian or in English. Write title, summary and topic in English as above, and add to every story "title_bg" and "summary_bg": the same headline and summary in Bulgarian, in Cyrillic, saying the same things."""
 
 
 def guides():
@@ -102,8 +102,13 @@ def check(answer, candidates, maximum):
         if not (title and summary and topic):
             continue
         c = by_n.pop(s["n"])  # each candidate once
-        out.append({"title": title, "original": c["title"], "summary": summary, "topic": topic, "source": c["source"],
-                    "url": c["url"], "image": c["image"], "published": c["published"]})
+        story = {"title": title, "original": c["title"], "summary": summary, "topic": topic, "source": c["source"],
+                 "url": c["url"], "image": c["image"], "published": c["published"]}
+        # the Bulgarian version is kept only whole; without it the story is shown in English
+        bg = text_ok(s.get("title_bg"), 8, 200), text_ok(s.get("summary_bg"), 40, 900)
+        if all(bg) and all(re.search("[\u0400-\u04ff]", t) for t in bg):
+            story["title_bg"], story["summary_bg"] = bg
+        out.append(story)
         if len(out) == maximum:
             break
     if not out:
@@ -148,12 +153,10 @@ def event_groups(answer, count, new):
     return out
 
 
-def published_today(folder, redo, date, own):
+def published_today(folder, redo, date):
     """Today's stories in the categories this run does not redo, as (category, None, story)."""
     out = []
     for c in categories([]):
-        if (c["key"] in own) != bool(c.get("variant_of")) or own and c["key"] not in own:
-            continue  # a list in another language is compared only with itself
         d = None if c["key"] in redo else read_json(os.path.join(folder, c["key"] + ".json"), None)
         if d and d["date"] == date:
             out += [(c["key"], None, i) for i in d["items"]]
@@ -167,12 +170,10 @@ def readable(data):
                     for i in data["items"]))
 
 
-def posted_before(folder, date, own):
+def posted_before(folder, date):
     """Titles posted on earlier days (seen.json keeps 5 days), as (category, None, story)."""
     items = read_json(os.path.join(folder, "seen.json"), {"items": []})["items"]
-    variants = {c["key"] for c in categories([]) if c.get("variant_of")}
-    return [(s.get("field"), None, {"title": s["title"], "posted": True}) for s in items
-            if s["date"] < date and (s.get("field") in own if own else s.get("field") not in variants)]
+    return [(s.get("field"), None, {"title": s["title"], "posted": True}) for s in items if s["date"] < date]
 
 
 def drop_repeats(out, published, cats, folder, calls):
@@ -184,8 +185,7 @@ def drop_repeats(out, published, cats, folder, calls):
     if not flat:
         return
     new, date = len(flat), next(iter(data.values()))["date"]
-    own = {c["key"] for c in cats if c.get("variant_of")}
-    flat += published_today(published, {c["key"] for c in cats}, date, own) + posted_before(published, date, own)
+    flat += published_today(published, {c["key"] for c in cats}, date) + posted_before(published, date)
     if len(flat) < 2:
         return
     short = [{"n": n, "category": k, "title": i["title"],
@@ -234,7 +234,7 @@ def run(cat, out, system, folder, deadline):
             short = [{k: c[k] for k in ("n", "source", "also", "new", "title", "extract")} for c in data["items"]]
             prompt = (f"Category: {cat['label']}\nDate: {data['date']}\nMaximum stories: {cat['max'] + SPARES}\n\n"
                       + json.dumps(short, ensure_ascii=False))
-            extra = BULGARIAN if cat.get("lang") == "bg" else ""
+            extra = BILINGUAL if cat.get("bilingual") else ""
             answer = call(prompt, system + extra, folder, cat["key"], attempt, calls, deadline)
             stories = check(answer, data["items"], cat["max"] + SPARES)
             write_json(path, {"category": cat["key"], "date": data["date"], "items": stories})
@@ -254,12 +254,7 @@ def main():
         deadline = time.monotonic() + CATEGORY_SECONDS
         results = list(pool.map(lambda c: run(c, out, system, folder, deadline), cats))
         calls = [c for r in results for c in r[2]]
-        # the same event may stand in both Bulgarian lists, as the reader sees only one of them,
-        # so a list in another language gets its own check against its own earlier days
-        drop_repeats(out, args.data, [c for c in cats if not c.get("variant_of")], folder, calls)
-        for c in cats:
-            if c.get("variant_of"):
-                drop_repeats(out, args.data, [c], folder, calls)
+        drop_repeats(out, args.data, cats, folder, calls)
     write_json(os.path.join(out, "usage.json"), {"calls": calls})
     for key, count, made, error in results:
         print(f"{key}: {count} stories" if count else f"{key}: FAILED ({error})")

@@ -18,13 +18,27 @@ const make = (tag, className, text) => {
   return e;
 };
 
+// hue and strength of "#rrggbb", left on the story for the stylesheets
+function tint(art, colour) {
+  if (typeof colour !== "string" || !/^#[0-9a-f]{6}$/i.test(colour)) return;
+  const [r, g, b] = [1, 3, 5].map(at => parseInt(colour.slice(at, at + 2), 16) / 255);
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+  const hue = !d ? 0 : max === r ? (g - b) / d + 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  const strength = !d ? 0 : d / (1 - Math.abs(max + min - 1));
+  art.style.setProperty("--h", Math.round(hue * 60) % 360);
+  art.style.setProperty("--s", Math.round(Math.min(strength, .62) * 100) + "%");
+  art.style.setProperty("--s-tint", Math.round(Math.min(strength * 1.6, .88) * 100) + "%");
+}
+
 // one story: the headline sits on the photo, or on a plain panel if there is no photo or it fails
-function card(i, latest, tag, eager) {
+function card(i, latest, tag, eager, section) {
   const art = make("article", "no-pic");
   const media = make("div", "media");
   // for a theme that colours stories by category
   art.dataset.field = i.field;
   if (i.lang) art.lang = i.lang;
+  // the photo's main colour, for the theme that paints a story in it
+  tint(art, i.colour);
   if (isHttps(i.image)) {
     art.className = "has-pic";
     const img = make("img");
@@ -37,6 +51,8 @@ function card(i, latest, tag, eager) {
   }
   const meta = make("div", "meta");
   if (tag) meta.append(make("span", "tag", tag));
+  // post-by-post scrolling has no section headings on screen: the card names its section
+  else if (section) meta.append(make("span", "tag only-post", section));
   const old = age(i.date);
   if (old) meta.append(make("span", "age", old));
   const h3 = make("h3");
@@ -70,8 +86,8 @@ export function renderFeed(items, categories, main, nav, latest) {
     main.append(sec);
     return cards;
   };
-  const add = (cards, i, tag) => {
-    const art = card(i, latest, tag, !pictures && isHttps(i.image));
+  const add = (cards, i, tag, name) => {
+    const art = card(i, latest, tag, !pictures && isHttps(i.image), name);
     if (isHttps(i.image)) pictures++;
     art.style.transitionDelay = (Math.min(cards.children.length, 5) * 120) + "ms";
     cards.append(art);
@@ -98,7 +114,7 @@ export function renderFeed(items, categories, main, nav, latest) {
     const list = nav ? g.list.slice(1) : g.list;
     if (!list.length) continue;
     const cards = section(g.key, g.label);
-    list.forEach(i => add(cards, i));
+    list.forEach(i => add(cards, i, "", g.label));
   }
   return links;
 }

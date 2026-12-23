@@ -19,7 +19,6 @@
 [data-theme="morning"] .meta span, [data-theme="morning"] #menu-button { border-radius: 999px; }
 [data-theme="morning"] #pill { box-shadow: 0 0 18px rgba(255,122,26,.55); }
 [data-theme="morning"] #menu { border-color: #5a3418; border-radius: 28px; }
-@media (min-width: 960px) { [data-theme="morning"] #menu { border-radius: 0; } }
 [data-theme="morning"] #menu a { border-radius: 999px; }
 [data-theme="morning"] h2 { color: #ff962e; }
 [data-theme="morning"] h2::after { border-radius: 3px; box-shadow: 0 0 14px rgba(255,122,26,.5);

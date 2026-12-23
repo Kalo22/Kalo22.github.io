@@ -18,13 +18,11 @@ The one place to edit where the news comes from. The morning run reads this file
 ## Bulgaria
 1. BNR Radio Bulgaria: https://bnrnews.bg/api/rss/en
 2. The Sofia Globe: https://feeds.feedburner.com/TheSofiaGlobe
-
-## Bulgaria (Bulgarian)
-1. Mediapool: https://www.mediapool.bg/rss/
-2. Dnevnik: https://www.dnevnik.bg/rss/
-3. 24 Chasa: https://www.24chasa.bg/rss
-4. OffNews: https://offnews.bg/rss/all
-5. Bloomberg TV Bulgaria: https://www.bloombergtv.bg (front page)
+3. Mediapool: https://www.mediapool.bg/rss/
+4. Dnevnik: https://www.dnevnik.bg/rss/
+5. 24 Chasa: https://www.24chasa.bg/rss
+6. OffNews: https://offnews.bg/rss/all
+7. Bloomberg TV Bulgaria: https://www.bloombergtv.bg (front page)
 
 ## Politics
 1. Politico Europe: https://www.politico.eu/feed/

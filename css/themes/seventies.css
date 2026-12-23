@@ -32,12 +32,6 @@
 /* the menu is the set's tuner: a dial on top, then the channels */
 [data-theme="seventies"] #menu { gap: 8px; color: #f6e7c4; background: #3a2316; border: 6px solid #8b5a2b; border-radius: 30px;
   box-shadow: 0 0 0 2px #c9964a, 0 20px 50px rgba(0,0,0,.6); }
-[data-theme="seventies"] .menu-brand { min-height: 72px; justify-content: space-between; color: #f3b63a; font-size: 1.2rem; }
-[data-theme="seventies"] .menu-brand svg { display: none; }
-[data-theme="seventies"] .menu-brand::after { content: ""; flex: none; width: 64px; height: 64px; border-radius: 50%;
-  background: linear-gradient(#2c1a10, #2c1a10) 50% 8px / 4px 16px no-repeat,
-    radial-gradient(circle, #e6d2a6 0 20px, #a8792f 21px 23px, transparent 24px),
-    repeating-conic-gradient(#f3b63a 0 4deg, #3a2316 4deg 30deg); transform: rotate(40deg); }
 [data-theme="seventies"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 4px; counter-reset: channel; }
 [data-theme="seventies"] #menu .menu-list a { justify-content: flex-start; gap: 12px; flex-wrap: wrap; padding-left: 4px; color: #f6e7c4; border-radius: 999px; }
 [data-theme="seventies"] #menu .menu-list a::before { counter-increment: channel; content: counter(channel); flex: none; display: grid;
@@ -52,10 +46,6 @@
 [data-theme="seventies"] #menu .menu-foot a[aria-current] { color: #2c1a10; background: #e9a825; }
 /* open, the button's cross sits on the dark tuner */
 [data-theme="seventies"] .menu-open #menu-button { background: var(--card2); }
-@media (min-width: 960px) {
-  [data-theme="seventies"] #menu { border-width: 0 6px 0 0; border-radius: 0; box-shadow: none; }
-  [data-theme="seventies"] .menu-brand { font-size: 1rem; gap: 6px; }
-}
 [data-theme="seventies"] h2 { font-weight: 400; }
 [data-theme="seventies"] h2::after { height: 14px; background: linear-gradient(#e9a825 0 4px, transparent 4px 5px, #d1601d 5px 9px, transparent 9px 10px, #7c8a32 10px); }
 [data-theme="seventies"] article { border: 6px solid #8b5a2b; box-shadow: 0 0 0 2px #c9964a, 0 12px 24px rgba(0,0,0,.45); }
@@ -79,3 +69,6 @@
 /* a long name gets smaller type, so that it breaks only at spaces and hyphens: the room there is, shared by the letters */
 [data-theme="seventies"] #detail { font-size: min(1.5rem, calc((100vw - 100px) / var(--word, 1) / .72)); }
 [data-theme="seventies"] .panel .hero .who { font-size: min(1.6rem, calc((min(100vw, 590px) - 140px) / var(--word, 1) / .72)); }
+/* the corner logo stands on the dark wood */
+[data-theme="seventies"] #logo { color: #f6e7c4; }
+[data-theme="seventies"] #logo svg { color: #f3b63a; }

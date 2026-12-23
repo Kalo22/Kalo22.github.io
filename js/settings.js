@@ -105,8 +105,8 @@ function bulgarian(panel, changed) {
   const set = el("fieldset", "options");
   set.append(el("legend", "sr", "Language of the Bulgaria news"));
   const chosen = getSettings().bulgarian;
-  for (const [value, name, note] of [["bg", "Български", "National news from Bulgarian media, in Bulgarian"],
-                                     ["en", "English", "Bulgarian news from English-language media"]]) {
+  for (const [value, name, note] of [["bg", "Български", "The Bulgaria stories in Bulgarian"],
+                                     ["en", "English", "The same stories in English"]]) {
     const label = el("label", "choice");
     const radio = el("input");
     radio.type = "radio"; radio.name = "bulgarian"; radio.value = value; radio.checked = value === chosen;
@@ -119,6 +119,25 @@ function bulgarian(panel, changed) {
   panel.append(warning, set);
 }
 
+function scrolling(panel, changed) {
+  const [warning, save] = saver(changed);
+  const set = el("fieldset", "options");
+  set.append(el("legend", "sr", "Scrolling on a phone"));
+  const chosen = getSettings().scroll;
+  for (const [value, name, note] of [["free", "Free", "Scroll through the stories as you like"],
+                                     ["post", "Post by post", "One story fills the screen, a swipe brings the next"]]) {
+    const label = el("label", "choice");
+    const radio = el("input");
+    radio.type = "radio"; radio.name = "scroll"; radio.value = value; radio.checked = value === chosen;
+    radio.addEventListener("change", () => save(s => { s.scroll = value; }));
+    const text = el("span", "name", name);
+    text.append(el("small", "", note));
+    label.append(radio, text);
+    set.append(label);
+  }
+  panel.append(warning, set, el("p", "", "This changes phones only."));
+}
+
 function about(panel) {
   panel.append(
     el("p", "", "Morning Scout collects the news every weekday morning. Each story is a short summary with a link to the publisher."),
@@ -127,7 +146,7 @@ function about(panel) {
     el("p", "", "Story photos load straight from the publishers' own sites."));
 }
 
-export const SETTINGS_PAGES = { categories: "Categories", bulgarian: "Bulgaria news", themes: "Themes", greeting: "Greeting", notifications: "Notifications", about: "About" };
+export const SETTINGS_PAGES = { categories: "Categories", bulgarian: "Bulgaria news", themes: "Themes", greeting: "Greeting", scrolling: "Scrolling", notifications: "Notifications", about: "About" };
 
 export function backToSettings() {
   const a = el("a", "back", "Settings");
@@ -145,13 +164,14 @@ function menuList(page, categories) {
     ["#/settings/themes", "Themes", themeOf(s.theme).name],
     ["#/profile", "Profile", s.name.trim() || "Name and picture"],
     ["#/settings/greeting", "Greeting", s.greet ? "On" : "Off"],
+    ["#/settings/scrolling", "Scrolling", s.scroll === "post" ? "Post by post" : "Free"],
     ["#/settings/notifications", "Notifications", "When the news is ready"],
     ["#/settings/about", "About", "How the news is made"]];
   for (const [href, name, value] of rows) {
     const a = el("a");
     a.href = href;
     a.append(el("span", "name", name), el("span", "value", value));
-    const item = el("li");
+    const item = el("li", href === "#/settings/scrolling" ? "phone-only" : "");
     item.append(a);
     list.append(item);
   }
@@ -165,6 +185,7 @@ export function renderSettings(page, sub, categories, hasNews, changed) {
   else if (sub === "bulgarian") bulgarian(panel, changed);
   else if (sub === "themes") themes(panel, changed);
   else if (sub === "greeting") greeting(panel, changed);
+  else if (sub === "scrolling") scrolling(panel, changed);
   else if (sub === "notifications") renderNotifications(panel);
   else about(panel);
   page.append(backToSettings(), panel);

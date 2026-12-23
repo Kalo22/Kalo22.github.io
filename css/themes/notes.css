@@ -25,7 +25,6 @@
 /* the menu is the notebook's index: holes down the side, one tab for each section */
 [data-theme="notes"] #menu { padding-left: 30px; border-color: var(--text); border-radius: 4px 16px 16px 4px;
   background: radial-gradient(circle at 13px 13px, #6f7c66 0 5px, transparent 6px) 0 58px / 26px 34px repeat-y, var(--card); }
-[data-theme="notes"] .menu-brand { font-size: 1.25rem; }
 [data-theme="notes"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 3px; }
 [data-theme="notes"] #menu .menu-list a { flex-wrap: wrap; justify-content: flex-start; column-gap: 10px; margin-right: 26px; color: var(--text);
   font: 700 1.15rem/1.35 var(--display); background: #d8e2c6; border-radius: 0 14px 14px 0; border-left: 4px solid #6f8a5c; }
@@ -36,11 +35,6 @@
 /* the open tab is pulled out further */
 [data-theme="notes"] #menu .menu-list a[aria-current] { margin-right: 0; color: var(--on-accent); background: var(--text); border-left-color: #b4443a; }
 [data-theme="notes"] #menu small { font-family: var(--body); }
-@media (min-width: 960px) {
-  [data-theme="notes"] #menu { padding-left: 26px; padding-right: 8px; border-width: 0 1px 0 0; border-radius: 0; }
-  [data-theme="notes"] .menu-brand { font-size: 1.1rem; }
-  [data-theme="notes"] #menu .menu-list a { margin-right: 16px; }
-}
 /* headings are underlined with a pencil */
 [data-theme="notes"] h2 { font-weight: 700; letter-spacing: 0; line-height: 1.4; }
 [data-theme="notes"] h2::after { height: 10px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='10'%3E%3Cpath d='M0 6q11-6 22-1t22-1' fill='none' stroke='%231f5c3f' stroke-width='2'/%3E%3C/svg%3E") repeat-x; }

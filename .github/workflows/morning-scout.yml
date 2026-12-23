@@ -69,9 +69,21 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python3 scout/summarise.py --out "$RUNNER_TEMP/work" --categories "${{ steps.d.outputs.todo }}"
 
+      # for the colour of each photo: without it the news is still published
+      - name: Get the picture library
+        if: steps.d.outputs.run == 'true'
+        timeout-minutes: 3
+        continue-on-error: true
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pictures"
+          "$RUNNER_TEMP/pictures/bin/pip" install --quiet --require-hashes --only-binary=:all: -r scout/build-requirements.txt
+
       - name: Build the data files
         if: steps.d.outputs.run == 'true'
-        run: python3 scout/build.py --out "$RUNNER_TEMP/work" --categories "${{ steps.d.outputs.todo }}"
+        run: |
+          PY="$RUNNER_TEMP/pictures/bin/python"
+          [ -x "$PY" ] || PY=python3
+          "$PY" scout/build.py --out "$RUNNER_TEMP/work" --categories "${{ steps.d.outputs.todo }}"
 
       - name: Check the result
         if: steps.d.outputs.run == 'true'

@@ -2,7 +2,7 @@
 """Collect news candidates for each category from the sources in scout/sources.md.
 Usage: python3 scout/collect.py [--out FOLDER] [--data FOLDER] [--categories general,aviation]
 Writes <out>/candidates/<category>.json and reads what was already posted from <data>/seen.json."""
-import argparse, collections, concurrent.futures, datetime, difflib, email.utils, html, html.parser, http.client, ipaddress
+import argparse, concurrent.futures, datetime, difflib, email.utils, html, html.parser, http.client, ipaddress
 import json, os, re, socket, sys, time, urllib.parse, urllib.request, zlib, zoneinfo
 import xml.etree.ElementTree as ET
 import xml.parsers.expat
@@ -484,14 +484,9 @@ def main():
     redo = {c["key"] for c in cats}
     seen = [s for s in read_json(os.path.join(args.data, "seen.json"), {"items": []})["items"]
             if s["date"] < today or s.get("field") not in redo]
-    # a list in another language has its own memory, so the two never take stories from each other
-    lang = {c["key"]: c.get("lang", "") for c in categories([])}
-    urls_by, titles_by = collections.defaultdict(set), collections.defaultdict(list)
-    for s in seen:
-        key = lang.get(s.get("field"), "")
-        urls_by[key].add(url_key(s["url"]))
-        # the website's own headline and the rewritten one
-        titles_by[key] += [s[k] for k in ("title", "original") if s.get(k)]
+    used_urls = {url_key(s["url"]) for s in seen}
+    # the website's own headline and the rewritten one
+    used_titles = [s[k] for s in seen for k in ("title", "original") if s.get(k)]
 
     wanted = {e for c in cats for e in listed.get(c["label"].lower(), []) if not blocked(e[1], bad)}
     with concurrent.futures.ThreadPoolExecutor(10) as pool:
@@ -500,7 +495,6 @@ def main():
     report, chosen_by_key = {}, []
     for cat in sorted(cats, key=lambda c: (BROAD.index(c["key"]) + 1 if c["key"] in BROAD else 0, c["max"])):
         quiet = cat["max"] <= QUIET_MAX
-        used_urls, used_titles = urls_by[cat.get("lang", "")], titles_by[cat.get("lang", "")]
         oldest = min(start, now - datetime.timedelta(days=QUIET_DAYS)) if quiet else start
         fresh, older, feeds = [], [], {}
         for name, address, _ in listed.get(cat["label"].lower(), []):
@@ -515,7 +509,7 @@ def main():
                 (fresh if i["published"] >= start else older).append(i)
 
         most = PER_CATEGORY
-        if cat.get("lang"):
+        if cat.get("bilingual"):
             most = PER_NATIONAL
             fresh, older = ([i for i in found if section(i["url"]) not in NOT_NATIONAL] for found in (fresh, older))
         picked = []

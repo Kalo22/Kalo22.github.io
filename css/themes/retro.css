@@ -21,7 +21,7 @@
 [data-theme="retro"] #detail { justify-self: center; max-width: 100%; margin: 12px 0 0; padding: 7px 22px; color: #1d2430; font-weight: 700;
   font-size: 1rem; text-shadow: 0 1px 0 #fff; border: 1px solid #5c6b82; border-radius: 999px;
   background: linear-gradient(#ffffff, #e9edf3 48%, #d3d9e3 50%, #e4e9f0); box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(0,0,0,.35); }
-[data-theme="retro"] #menu-button, [data-theme="retro"] #side-toggle { color: #fff; border: 1px solid #2f4364; border-radius: 9px;
+[data-theme="retro"] #menu-button, [data-theme="retro"] #to-top { color: #fff; border: 1px solid #2f4364; border-radius: 9px;
   background: linear-gradient(#8ea4c4, #5c7aa6 48%, #44659a 50%, #52739f); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 1px 1px rgba(255,255,255,.4); }
 [data-theme="retro"] .menu-open #menu-button span::before, [data-theme="retro"] .menu-open #menu-button span::after { background: #fff; }
 /* phones: the black tab bar. Wide screens: a segmented control */
@@ -41,7 +41,6 @@
 [data-theme="retro"] #menu { border: 1px solid #6e737c; border-radius: 16px; box-shadow: inset 0 1px 0 #fff, 0 24px 50px rgba(0,0,0,.45);
   background: repeating-linear-gradient(90deg, rgba(255,255,255,.28) 0 1px, rgba(0,0,0,.035) 1px 2px, transparent 2px 4px),
     linear-gradient(#e3e5e9, #b9bdc5 55%, #cfd2d8); }
-[data-theme="retro"] .menu-brand { text-shadow: 0 1px 0 #fff; }
 [data-theme="retro"] .menu-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 4px; }
 [data-theme="retro"] #menu .menu-list a { --c: #1d7fe0; flex-direction: column; justify-content: flex-start; gap: 5px; min-height: 88px; padding: 6px 2px;
   color: #15171c; font-weight: 700; font-size: .74rem; line-height: 1.25; text-align: center; text-shadow: 0 1px 0 rgba(255,255,255,.8); border-radius: 10px; }
@@ -54,13 +53,6 @@
 [data-theme="retro"] #menu .menu-list a:nth-child(6n)::before { --c: #6b7280; }
 [data-theme="retro"] #menu .menu-list a[aria-current] { color: #fff; text-shadow: 0 -1px 0 #0a3d7d; background: var(--fill); }
 [data-theme="retro"] .menu-foot { border-top: 1px solid #80858e; box-shadow: inset 0 1px 0 #fff; }
-@media (min-width: 960px) {
-  /* a Mac source list */
-  [data-theme="retro"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; }
-  [data-theme="retro"] .menu-list { display: flex; gap: 2px; }
-  [data-theme="retro"] #menu .menu-list a { flex: none; flex-direction: row; justify-content: flex-start; flex-wrap: wrap; gap: 10px; min-height: 40px; padding: 4px 8px; font-size: .85rem; border-radius: 7px; }
-  [data-theme="retro"] #menu .menu-list a::before { width: 22px; height: 22px; border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,.35); }
-}
 [data-theme="retro"] h2 { font-weight: 700; color: #3c4350; font-size: clamp(1.2rem, 4vw, 1.6rem); text-shadow: 0 1px 0 #fff; }
 [data-theme="retro"] h2::after { height: 1px; background: #9da2ac; box-shadow: 0 1px 0 #fff; }
 [data-theme="retro"] article { border-color: #a2a7b1; box-shadow: 0 1px 0 #fff, 0 3px 10px rgba(30,40,60,.18); }
@@ -86,3 +78,7 @@
   -webkit-box-reflect: below 6px linear-gradient(transparent 80%, rgba(255,255,255,.4)); }
 [data-theme="retro"] .panel .hero .who { margin-top: 16px; font-weight: 700; text-shadow: 0 1px 0 #fff;
   font-size: min(1.6rem, calc((min(100vw, 590px) - 80px) / var(--word, 1) / .66)); }
+/* wide screens: the logo stands on the light pinstripes, not on the blue bar */
+@media (min-width: 960px) {
+  [data-theme="retro"] #logo, [data-theme="retro"] #logo svg { color: #2f4364; filter: none; text-shadow: 0 1px 0 #fff; }
+}

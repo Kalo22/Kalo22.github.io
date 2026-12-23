@@ -1,5 +1,5 @@
 // Starts the page: loads the news, shows the page named in the address and runs the scroll effects.
-import { loadIndex, loadStories, loadCategories, getSettings, myCategories, onOtherTab, fileFor } from "./store.js";
+import { loadIndex, loadStories, loadCategories, getSettings, updateSettings, myCategories, onOtherTab } from "./store.js";
 import { renderFeed } from "./feed.js";
 import { el, renderPicker, renderSettings, SETTINGS_PAGES, NOT_SAVED } from "./settings.js";
 import { loadPhoto, renderProfile } from "./profile.js";
@@ -7,7 +7,9 @@ import { renderMenu, closeMenu, refreshAvatar } from "./menu.js";
 
 const nav = document.getElementById("nav"), pill = document.getElementById("pill"),
       main = document.getElementById("news"), page = document.getElementById("page"),
-      title = document.getElementById("title"), dateEl = document.getElementById("date");
+      title = document.getElementById("title"), dateEl = document.getElementById("date"),
+      toTop = document.getElementById("to-top");
+const narrow = matchMedia("(max-width: 959px)"), still = matchMedia("(prefers-reduced-motion: reduce)");
 
 let categories = [], hasNews = null, dateText = "", latest = "";
 // data/index.json as loaded, and the language of the Bulgaria news it was last read for
@@ -68,6 +70,23 @@ addEventListener("resize", () => movePill(links[current]));
 // the chips change width when a theme's font arrives
 document.fonts.addEventListener("loadingdone", () => movePill(links[current]));
 
+// phones, post by post: each story is one screen, and its summary is cut to the lines that fit
+function fitPosts() {
+  const on = narrow.matches && getSettings().scroll === "post" && (view === "feed" || view === "category");
+  document.documentElement.classList.toggle("by-post", on);
+  for (const p of main.querySelectorAll("article p")) p.style.webkitLineClamp = "";
+  if (!on) return;
+  for (const p of main.querySelectorAll("article p")) {
+    const room = p.parentElement, src = room.querySelector(".src"), box = getComputedStyle(room);
+    const space = room.clientHeight - parseFloat(box.paddingTop) - parseFloat(box.paddingBottom) - (src ? src.offsetHeight : 0);
+    p.style.webkitLineClamp = String(Math.max(1, Math.floor(space / parseFloat(getComputedStyle(p).lineHeight))));
+  }
+}
+addEventListener("resize", fitPosts);
+document.fonts.addEventListener("loadingdone", fitPosts);
+
+toTop.addEventListener("click", () => scrollTo({ top: 0, behavior: still.matches ? "instant" : "smooth" }));
+
 // where the reader was on each history entry, so that Back returns there
 history.scrollRestoration = "manual";
 // (kept in sessionStorage when the page is left, so that they also survive a reload)
@@ -113,10 +132,40 @@ function needed() {
 }
 
 function load(key) {
-  const file = fileFor(key);
+  const chosen = getSettings().bulgarian;
   // a download that ends after the reader changed the language is thrown away
-  const keep = list => { if (fileFor(key) === file) stories.set(key, list); };
+  const keep = list => { if (getSettings().bulgarian === chosen) stories.set(key, list); };
   return loadStories(key).then(keep, () => keep(null));
+}
+
+// the two languages of the Bulgaria news, switched where the news is read
+function addLanguageSwitch() {
+  const before = view === "category" && location.hash === "#/c/bulgaria" ? main.firstChild
+    : main.querySelector("section#bulgaria .cards");
+  if (!before) return;
+  const box = el("div", "lang");
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", "Language of the Bulgaria news");
+  const chosen = getSettings().bulgarian;
+  for (const [value, text, name] of [["bg", "БГ", "Български"], ["en", "EN", "English"]]) {
+    const b = el("button", "", text);
+    b.type = "button";
+    b.setAttribute("aria-label", name);
+    b.setAttribute("aria-pressed", value === chosen);
+    b.addEventListener("click", () => {
+      if (value === getSettings().bulgarian) return;
+      places.set(entry, scrollY);
+      updateSettings(s => { s.bulgarian = value; });
+      view = "";
+      Promise.resolve(route(false)).then(() => main.querySelector('.lang [aria-pressed="true"]')?.focus({ preventScroll: true }));
+    });
+    box.append(b);
+  }
+  // stories from before the two languages have English only
+  if (chosen === "bg" && !(stories.get("bulgaria") || []).some(i => i.lang)) {
+    box.append(el("span", "", "Bulgarian versions arrive with the next weekday run."));
+  }
+  before.before(box);
 }
 
 function couldNotLoad(list) {
@@ -132,10 +181,9 @@ function readIndex() {
     dateText = "Could not load the news.";
     return;
   }
-  const shownFiles = new Set(categories.map(c => fileFor(c.key)));
-  const filled = index.filter(c => c.count > 0 && shownFiles.has(c.key));
+  const filled = index.filter(c => c.count > 0);
   latest = filled.map(c => c.date).sort().pop();
-  hasNews = new Set(categories.filter(c => filled.some(f => f.key === fileFor(c.key))).map(c => c.key));
+  hasNews = new Set(filled.map(c => c.key));
   dateText = !latest ? "No news yet." : new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
     { weekday: "long", day: "numeric", month: "long" });
 }
@@ -227,8 +275,10 @@ function route(moved) {
       if (!couldNotLoad(on) && hasNews && !main.firstChild) message("No news yet for your categories.");
     }
   }
+  addLanguageSwitch();
   nav.hidden = !Object.keys(links).length;
   movePill(links[current]);
+  fitPosts();
 
   const target = view === "feed" && anchor && document.getElementById(anchor);
   if (saved === undefined && target && links[anchor]) target.scrollIntoView({ behavior: "instant" });
@@ -273,6 +323,7 @@ const bar = document.getElementById("bar");
 addEventListener("scroll", () => {
   const h = document.documentElement;
   bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
+  toTop.hidden = scrollY < 600;
   // on wide screens the bar sticks to the top
   nav.classList.toggle("stuck", scrollY > 0 && nav.getBoundingClientRect().top <= parseFloat(getComputedStyle(nav).top) + 1);
 }, { passive: true });

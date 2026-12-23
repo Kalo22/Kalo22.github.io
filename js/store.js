@@ -10,14 +10,12 @@ export const loadIndex = () => readJson("data/index.json").then(d => {
   return d.categories;
 });
 
-// the file a category is read from: Bulgaria has a second list, in Bulgarian, with its own file
-export const fileFor = key => key === "bulgaria" && getSettings().bulgarian === "bg" ? "bulgaria-bg" : key;
-
-export const loadStories = key => {
-  const file = fileFor(key);
-  return readJson("data/" + file + ".json").then(d => d.items.filter(i => i && i.field === file)
-    .map(i => file === key ? i : { ...i, field: key, lang: "bg" }));
-};
+// a story that has a Bulgarian version is shown in it when the reader chose Bulgarian
+export const loadStories = key => readJson("data/" + key + ".json").then(d => {
+  const bg = getSettings().bulgarian === "bg";
+  return d.items.filter(i => i && i.field === key)
+    .map(i => bg && i.title_bg && i.summary_bg ? { ...i, title: i.title_bg, summary: i.summary_bg, lang: "bg" } : i);
+});
 
 // the five categories switched on until the reader chooses
 const DEFAULT_ON = ["aviation", "defence", "technology", "general", "bulgaria"];
@@ -30,8 +28,7 @@ export const loadCategories = () => fetch("categories.json")
   .then(r => r.json())
   .then(({ categories }) => {
     if (!categories.length || !categories.every(c => c.key && c.label)) throw new Error("bad categories.json");
-    // a second language of a category is not a category of its own
-    return categories.filter(c => !c.variant_of).sort((a, b) => a.order - b.order);
+    return categories.sort((a, b) => a.order - b.order);
   })
   .catch(() => FALLBACK);
 
@@ -63,8 +60,8 @@ function clean(raw) {
     greet: d.greet !== false,
     // the language of the Bulgaria news
     bulgarian: d.bulgarian === "bg" ? "bg" : "en",
-    // the sidebar on wide screens is open until the reader hides it
-    side: d.side !== false
+    // phones: scroll freely, or move one story at a time
+    scroll: d.scroll === "post" ? "post" : "free"
   };
 }
 

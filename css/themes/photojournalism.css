@@ -30,8 +30,6 @@
 [data-theme="photojournalism"] #menu .menu-list a[aria-current] { color: #fff; background: none; box-shadow: inset 3px 0 0 #ff5a47; }
 [data-theme="photojournalism"] .menu-foot { border-top-color: #333; }
 [data-theme="photojournalism"] #shade { background: rgba(0,0,0,.8); }
-@media (min-width: 960px) { [data-theme="photojournalism"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; }
-  [data-theme="photojournalism"] #menu .menu-list a { min-height: 46px; font-size: 1.05rem; } }
 [data-theme="photojournalism"] h2 { font-weight: 900; font-size: clamp(1.8rem, 7vw, 2.8rem); letter-spacing: -.035em; }
 [data-theme="photojournalism"] h2::after { height: 1px; background: #fff; }
 /* the photograph first, at full size, and the caption under it */
