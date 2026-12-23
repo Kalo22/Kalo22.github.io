@@ -1,5 +1,5 @@
 // Starts the page: loads the news, shows the page named in the address and runs the scroll effects.
-import { loadIndex, loadStories, loadCategories, getSettings, myCategories, onOtherTab } from "./store.js";
+import { loadIndex, loadStories, loadCategories, getSettings, myCategories, onOtherTab, fileFor } from "./store.js";
 import { renderFeed } from "./feed.js";
 import { el, renderPicker, renderSettings, SETTINGS_PAGES, NOT_SAVED } from "./settings.js";
 import { loadPhoto, renderProfile } from "./profile.js";
@@ -10,6 +10,8 @@ const nav = document.getElementById("nav"), pill = document.getElementById("pill
       title = document.getElementById("title"), dateEl = document.getElementById("date");
 
 let categories = [], hasNews = null, dateText = "", latest = "";
+// data/index.json as loaded, and the language of the Bulgaria news it was last read for
+let index = null, language = "";
 // the stories loaded so far: key -> list, or null if the file could not be loaded
 const stories = new Map();
 let turns = 0;
@@ -20,6 +22,20 @@ function movePill(a) {
   pill.style.width = a.offsetWidth + "px";
   pill.style.transform = "translateX(" + a.offsetLeft + "px)";
   a.scrollIntoView({ inline: "center", block: "nearest" });
+}
+
+// the category bar on a category page: the same chips, leading to the other pages
+function chips(mine, one) {
+  for (const [key, label, href] of [["top", "Top", "#/"], ...mine.map(c => [c.key, c.label, "#/c/" + c.key])]) {
+    const a = el("a", "", label);
+    a.href = href;
+    nav.append(a);
+    links[key] = a;
+  }
+  current = one.key;
+  if (!links[current]) return;
+  links[current].classList.add("on");
+  links[current].setAttribute("aria-current", "page");
 }
 
 // reveal on scroll
@@ -49,6 +65,8 @@ const spy = () => {
 };
 addEventListener("scroll", spy, { passive: true });
 addEventListener("resize", () => movePill(links[current]));
+// the chips change width when a theme's font arrives
+document.fonts.addEventListener("loadingdone", () => movePill(links[current]));
 
 // where the reader was on each history entry, so that Back returns there
 history.scrollRestoration = "manual";
@@ -94,7 +112,12 @@ function needed() {
   return (one ? [one] : mine.filter(c => c.on)).map(c => c.key).filter(k => hasNews.has(k) && !stories.has(k));
 }
 
-const load = key => loadStories(key).then(list => stories.set(key, list), () => stories.set(key, null));
+function load(key) {
+  const file = fileFor(key);
+  // a download that ends after the reader changed the language is thrown away
+  const keep = list => { if (fileFor(key) === file) stories.set(key, list); };
+  return loadStories(key).then(keep, () => keep(null));
+}
 
 function couldNotLoad(list) {
   const failed = list.filter(c => stories.get(c.key) === null).map(c => c.label);
@@ -102,8 +125,28 @@ function couldNotLoad(list) {
   return failed.length > 0;
 }
 
+// which categories have news, and from which day, in the reader's language
+function readIndex() {
+  language = getSettings().bulgarian;
+  if (!index) {
+    dateText = "Could not load the news.";
+    return;
+  }
+  const shownFiles = new Set(categories.map(c => fileFor(c.key)));
+  const filled = index.filter(c => c.count > 0 && shownFiles.has(c.key));
+  latest = filled.map(c => c.date).sort().pop();
+  hasNews = new Set(categories.filter(c => filled.some(f => f.key === fileFor(c.key))).map(c => c.key));
+  dateText = !latest ? "No news yet." : new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
+    { weekday: "long", day: "numeric", month: "long" });
+}
+
 // Addresses: #/ (feed), #/c/<key>, #/settings, #/settings/<page>, #/profile. "#<key>" is a place on the feed.
 function route(moved) {
+  // the reader changed the language: read the other Bulgaria file
+  if (language !== getSettings().bulgarian) {
+    stories.delete("bulgaria");
+    readIndex();
+  }
   // only the files of the categories on screen are fetched; draw when they are in
   const turn = ++turns, need = needed();
   if (need.length) return Promise.all(need.map(load)).then(() => { if (turn === turns) return route(moved); });
@@ -175,6 +218,7 @@ function route(moved) {
     showStories([{ ...one, limit: one.count }], false);
     if (hasNews && !hasNews.has(one.key)) message("No news yet for " + one.label + ".");
     couldNotLoad([one]);
+    chips(mine.filter(c => c.on), one);
   } else {
     const on = mine.filter(c => c.on);
     if (!on.length) message("All categories are switched off.");
@@ -184,6 +228,7 @@ function route(moved) {
     }
   }
   nav.hidden = !Object.keys(links).length;
+  movePill(links[current]);
 
   const target = view === "feed" && anchor && document.getElementById(anchor);
   if (saved === undefined && target && links[anchor]) target.scrollIntoView({ behavior: "instant" });
@@ -199,17 +244,10 @@ function route(moved) {
 const showPhoto = () => loadPhoto().then(refreshAvatar);
 
 Promise.all([loadIndex().catch(() => null), loadCategories()])
-  .then(([index, list]) => {
+  .then(([loaded, list]) => {
     categories = list;
-    if (index) {
-      const filled = index.filter(c => c.count > 0);
-      latest = filled.map(c => c.date).sort().pop();
-      hasNews = new Set(filled.map(c => c.key));
-      dateText = !latest ? "No news yet." : new Date(latest + "T12:00:00").toLocaleDateString("en-GB",
-        { weekday: "long", day: "numeric", month: "long" });
-    } else {
-      dateText = "Could not load the news.";
-    }
+    index = loaded;
+    readIndex();
     addEventListener("hashchange", () => {
       // try again for a file that failed
       for (const [key, list] of stories) if (!list) stories.delete(key);
@@ -235,6 +273,6 @@ const bar = document.getElementById("bar");
 addEventListener("scroll", () => {
   const h = document.documentElement;
   bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
-  // stuck at the top, it makes room for the menu button
+  // on wide screens the bar sticks to the top
   nav.classList.toggle("stuck", scrollY > 0 && nav.getBoundingClientRect().top <= parseFloat(getComputedStyle(nav).top) + 1);
 }, { passive: true });

@@ -23,7 +23,7 @@
 [data-theme="y2k"] #nav a.on { color: #fff; }
 /* the menu is a bevelled link sidebar */
 [data-theme="y2k"] #menu { gap: 6px; padding: 6px; background: #d4d0c8; border: 3px outset #eeeade; border-radius: 0; }
-[data-theme="y2k"] .menu-brand { margin: 0; padding-left: 58px; color: #fff; background: var(--fill); }
+[data-theme="y2k"] .menu-brand { margin: 0; padding: 0 58px 0 8px; color: #fff; background: var(--fill); }
 [data-theme="y2k"] .menu-brand svg { color: #ffe14d; }
 [data-theme="y2k"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; background: #fff; border: 2px inset #eeeade; padding: 4px; }
 [data-theme="y2k"] #menu .menu-list a { justify-content: flex-start; gap: 8px; flex-wrap: wrap; color: #0000cc; text-decoration: underline; }
@@ -35,7 +35,7 @@
 [data-theme="y2k"] #menu .menu-foot a[aria-current] { color: #000; border-style: inset; }
 @media (min-width: 960px) {
   [data-theme="y2k"] #menu { border-width: 0 3px 0 0; }
-  [data-theme="y2k"] .menu-brand { padding-left: 8px; }
+  [data-theme="y2k"] .menu-brand { padding-right: 8px; }
 }
 [data-theme="y2k"] h2 { padding: 8px 12px; gap: 12px; font-size: 1.15rem; font-weight: 700; color: #fff; background: var(--fill);
   border: 2px outset #d4d0c8; }

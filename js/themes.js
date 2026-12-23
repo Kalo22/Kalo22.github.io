@@ -174,19 +174,9 @@
     Math.max(1, ...(name.match(/[^\s-]*-|[^\s-]+/g) || [])
       .map(part => part.length + .5 * (part.match(/[mwMWжмфшщюЖМФШЩЮ]/g) || []).length)));
 
-  // where the sun is between 6:00 and 20:00, for the themes that draw it: across (0 to 1) and height (0 to 1)
-  const placeSun = () => {
-    const now = new Date(), day = (now.getHours() + now.getMinutes() / 60 - 6) / 14, style = document.documentElement.style;
-    style.setProperty("--sun-x", Math.min(1, Math.max(0, day)).toFixed(3));
-    style.setProperty("--sun-up", Math.max(0, Math.sin(Math.PI * day)).toFixed(3));
-  };
-  // an app left open all day moves the sun when the reader comes back to it
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) placeSun(); });
-
   window.applyTheme = key => {
     const root = document.documentElement, theme = themeOf(key);
     root.dataset.theme = theme.key;
-    placeSun();
     // the browser's own bar takes the theme's background colour
     document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--bg").trim();
     // the icon on the browser tab follows the theme

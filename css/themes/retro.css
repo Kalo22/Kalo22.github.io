@@ -1,88 +1,88 @@
-/* Retro glass theme: the glossy glass of the late 2000s. Deep blue and cyan, hard highlights, reflections, a dock for
-   a menu. Unlike Glass it blurs nothing. Lucida Grande comes with Apple computers; other devices use a close relative. */
+/* Retro glass theme: the glossy glass of early Mac OS X and the first iPhones. Pinstripes, brushed metal, blue gel
+   buttons and a navigation bar with a hard highlight. Lucida Grande comes with Apple computers. */
 [data-theme="retro"] {
-  --bg: #06275a; --card: #0d3876; --card2: #164f9a; --text: #ffffff; --muted: #d6ebff;
-  --line: #66bdec; --link: #9cf2ff; --fill: linear-gradient(#a5efff, #62d6fb 48%, #2bbcf2 50%, #6fdcff); --on-accent: #021c38;
-  --page: radial-gradient(ellipse 80% 30% at 50% 0, rgba(90,220,255,.28), transparent),
-          linear-gradient(112deg, transparent 0 46%, rgba(130,230,255,.11) 46% 56%, transparent 56% 62%, rgba(130,230,255,.07) 62% 66%, transparent 66%),
-          linear-gradient(#0a3d80, #041a3e);
-  --nopic: radial-gradient(ellipse 34px 17px at calc(100% - 52px) 24px, rgba(255,255,255,.85), transparent 70%),
-    radial-gradient(circle at calc(100% - 50px) 48px, #2fc4f7 0, #0d70c2 52px, rgba(150,235,255,.9) 57px, transparent 59px),
-    radial-gradient(circle at calc(100% - 132px) 20px, #1a86d8 0 30px, rgba(150,235,255,.7) 33px, transparent 35px),
-    linear-gradient(#145aa8, #072b60);
-  --scrim: 2, 18, 46; --radius: 14px; --statusbar: #000a1c;
-  --display: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "Trebuchet MS", sans-serif;
-  --body: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "Trebuchet MS", sans-serif;
-  color-scheme: dark;
+  --bg: #dfe3ea; --card: #ffffff; --card2: #f1f3f7; --text: #141416; --muted: #454a54;
+  --line: #a7acb6; --link: #0a57b0; --fill: linear-gradient(#4f94e3, #2470cc 48%, #0d58b3 50%, #1a6fd0); --on-accent: #ffffff;
+  --page: repeating-linear-gradient(90deg, rgba(255,255,255,.75) 0 2px, transparent 2px 5px);
+  --nopic: radial-gradient(ellipse 90% 60% at 50% 0, #ffffff, transparent 70%), linear-gradient(#d6e6fa, #a9c6ee);
+  --scrim: 10, 14, 24; --radius: 11px; --statusbar: #000000;
+  --display: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "Helvetica Neue", sans-serif;
+  --body: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "Helvetica Neue", sans-serif;
+  color-scheme: light;
 }
 [data-theme="retro"] body { font-size: 15px; }
-/* the glossy bar at the top */
-[data-theme="retro"] header { border-radius: 0 0 22px 22px; box-shadow: inset 0 -1px 0 #66bdec, 0 8px 18px rgba(0,0,0,.45);
-  background: linear-gradient(#4a6a96, #1d3760 40px, #020d22 41px, #0a2450); }
-[data-theme="retro"] header h1 { font-weight: 700; font-size: clamp(1.1rem, 5vw, 2rem); text-align: center; text-shadow: 0 -1px 0 #000; }
-/* the glossy name badge, with its reflection */
-[data-theme="retro"] #detail { justify-self: center; position: relative; max-width: 100%; margin: 16px 0 14px; padding: 11px 24px 11px 52px;
-  color: #06275a; font-weight: 700; font-size: 1.15rem; line-height: 1.35; border: 1px solid #fff; border-radius: 999px;
-  background: linear-gradient(#ffffff, #e2f1ff 48%, #bedaf8 50%, #e6f6ff);
-  -webkit-box-reflect: below 2px linear-gradient(transparent 62%, rgba(255,255,255,.28)); }
-[data-theme="retro"] #detail::before { content: ""; position: absolute; left: 9px; top: calc(50% - 16px); width: 32px; height: 32px; border-radius: 50%;
-  background: radial-gradient(ellipse 55% 30% at 50% 22%, #fff, rgba(255,255,255,.15) 90%, transparent), radial-gradient(circle at 50% 80%, #8ff0ff, #0a7fd0 55%, #064a8c); }
-[data-theme="retro"] #menu-button { background: linear-gradient(#f6fbff, #d5e9fc 48%, #a9ccf0 50%, #cfe8ff); color: #06275a; border-color: #fff; border-radius: 50%; }
-[data-theme="retro"] .menu-open #menu-button span::before, [data-theme="retro"] .menu-open #menu-button span::after { background: #06275a; }
-[data-theme="retro"] #nav { border-radius: 999px; background: linear-gradient(#2a63a8, #174a8c 50%, #0a2f66 50%, #123f7e);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 6px 14px rgba(0,0,0,.4); }
-[data-theme="retro"] #nav a, [data-theme="retro"] #pill, [data-theme="retro"] .meta span { border-radius: 999px; }
-[data-theme="retro"] #nav a { color: #fff; }
-[data-theme="retro"] #nav a.on { color: var(--on-accent); font-weight: 700; }
-/* the menu is a dock: glossy tiles standing on glass shelves */
-[data-theme="retro"] #menu { border: 1px solid #a8e2ff; border-radius: 24px; background: linear-gradient(#1c558f, #0a2d5e 58px, #03142f);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 24px 50px rgba(0,0,0,.6); }
-[data-theme="retro"] .menu-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 0; }
-[data-theme="retro"] #menu .menu-list a { --c: #1797e6; flex-direction: column; justify-content: flex-start; gap: 5px; min-height: 92px; padding: 7px 2px 6px;
-  color: #fff; font-size: .74rem; line-height: 1.25; text-align: center; border-radius: 0; border-bottom: 2px solid rgba(190,235,255,.5); }
-[data-theme="retro"] #menu .menu-list a::before { content: ""; flex: none; width: 46px; height: 46px; border-radius: 13px; border: 1px solid rgba(255,255,255,.7);
-  background: linear-gradient(rgba(255,255,255,.85), rgba(255,255,255,.28) 48%, transparent 50%), var(--c); box-shadow: inset 0 -8px 10px rgba(255,255,255,.35); }
-[data-theme="retro"] #menu .menu-list a:nth-child(6n+2)::before { --c: #2fae3f; }
-[data-theme="retro"] #menu .menu-list a:nth-child(6n+3)::before { --c: #e8821a; }
-[data-theme="retro"] #menu .menu-list a:nth-child(6n+4)::before { --c: #8a4fd0; }
-[data-theme="retro"] #menu .menu-list a:nth-child(6n+5)::before { --c: #d8344a; }
-[data-theme="retro"] #menu .menu-list a:nth-child(6n)::before { --c: #0f9e9e; }
-[data-theme="retro"] #menu .menu-list a:hover { background: rgba(255,255,255,.1); }
-[data-theme="retro"] #menu .menu-list a[aria-current] { color: #fff; border-bottom-color: #fff;
-  background: radial-gradient(ellipse 70% 26% at 50% 100%, rgba(140,240,255,.85), transparent), rgba(255,255,255,.14); }
-[data-theme="retro"] #menu .menu-list a[aria-current]::before { box-shadow: 0 0 0 3px #fff, 0 0 18px 4px #7fe8ff; }
-[data-theme="retro"] .menu-foot { border-top-color: #66bdec; }
+/* the navigation bar of the first iPhones */
+[data-theme="retro"] header { max-width: none; border-bottom: 1px solid #2d3642; box-shadow: inset 0 1px 0 #cdd5e0, 0 2px 6px rgba(0,0,0,.35);
+  background: linear-gradient(#b4c0d0, #8a9cb4 34px, #7b90ad 35px, #6b83a4 68px, #61799b); }
+[data-theme="retro"] header h1 { font-weight: 700; font-size: clamp(1.05rem, 4.8vw, 1.8rem); text-align: center; color: #fff; text-shadow: 0 -1px 0 #38475e; }
+[data-theme="retro"] #logo { color: #fff; }
+[data-theme="retro"] #logo svg { color: #fff; filter: drop-shadow(0 -1px 0 #38475e); }
+[data-theme="retro"] .date { color: #fff; text-align: center; }
+[data-theme="retro"] #detail { justify-self: center; max-width: 100%; margin: 12px 0 0; padding: 7px 22px; color: #1d2430; font-weight: 700;
+  font-size: 1rem; text-shadow: 0 1px 0 #fff; border: 1px solid #5c6b82; border-radius: 999px;
+  background: linear-gradient(#ffffff, #e9edf3 48%, #d3d9e3 50%, #e4e9f0); box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(0,0,0,.35); }
+[data-theme="retro"] #menu-button, [data-theme="retro"] #side-toggle { color: #fff; border: 1px solid #2f4364; border-radius: 9px;
+  background: linear-gradient(#8ea4c4, #5c7aa6 48%, #44659a 50%, #52739f); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 1px 1px rgba(255,255,255,.4); }
+[data-theme="retro"] .menu-open #menu-button span::before, [data-theme="retro"] .menu-open #menu-button span::after { background: #fff; }
+/* phones: the black tab bar. Wide screens: a segmented control */
+[data-theme="retro"] #nav { border: 1px solid #000; border-radius: 12px; background: linear-gradient(#4a4a4e, #2a2a2d 49%, #0b0b0c 51%, #101012);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 6px 14px rgba(0,0,0,.4); }
+[data-theme="retro"] #nav a, [data-theme="retro"] #pill { border-radius: 8px; }
+[data-theme="retro"] #nav a { color: #c9c9ce; text-shadow: 0 -1px 0 #000; }
+[data-theme="retro"] #nav a.on { color: #fff; font-weight: 700; }
+[data-theme="retro"] #pill { background: linear-gradient(rgba(255,255,255,.3), rgba(255,255,255,.12) 49%, rgba(255,255,255,.05) 51%, rgba(255,255,255,.1)); }
 @media (min-width: 960px) {
-  [data-theme="retro"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; }
-  [data-theme="retro"] .menu-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  [data-theme="retro"] #nav { border-color: #7d828c; background: linear-gradient(#ffffff, #eef0f4 49%, #dde0e6 51%, #eceef2); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+  [data-theme="retro"] #nav a { color: #1d1d20; text-shadow: 0 1px 0 #fff; }
+  [data-theme="retro"] #nav a.on { color: #fff; text-shadow: 0 -1px 0 #0a3d7d; }
+  [data-theme="retro"] #pill { background: var(--fill); }
 }
-[data-theme="retro"] h2 { font-weight: 700; text-shadow: 0 2px 3px rgba(0,0,0,.6); }
-[data-theme="retro"] h2::after { height: 8px; border-radius: 8px; box-shadow: inset 0 1px 0 #fff; }
-[data-theme="retro"] article { border-color: #7fd4fa; background: linear-gradient(#15539c, #0a2f66);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.65), 0 14px 26px rgba(0,0,0,.45); }
-[data-theme="retro"] .has-pic .media { margin: 6px 6px 0; border-radius: 10px; }
+/* the menu is a brushed-metal panel with the icons of an early home screen */
+[data-theme="retro"] #menu { border: 1px solid #6e737c; border-radius: 16px; box-shadow: inset 0 1px 0 #fff, 0 24px 50px rgba(0,0,0,.45);
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.28) 0 1px, rgba(0,0,0,.035) 1px 2px, transparent 2px 4px),
+    linear-gradient(#e3e5e9, #b9bdc5 55%, #cfd2d8); }
+[data-theme="retro"] .menu-brand { text-shadow: 0 1px 0 #fff; }
+[data-theme="retro"] .menu-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 4px; }
+[data-theme="retro"] #menu .menu-list a { --c: #1d7fe0; flex-direction: column; justify-content: flex-start; gap: 5px; min-height: 88px; padding: 6px 2px;
+  color: #15171c; font-weight: 700; font-size: .74rem; line-height: 1.25; text-align: center; text-shadow: 0 1px 0 rgba(255,255,255,.8); border-radius: 10px; }
+[data-theme="retro"] #menu .menu-list a::before { content: ""; flex: none; width: 48px; height: 48px; border-radius: 12px; border: 1px solid rgba(0,0,0,.35);
+  background: linear-gradient(rgba(255,255,255,.75), rgba(255,255,255,.22) 48%, transparent 50%), var(--c); box-shadow: 0 2px 4px rgba(0,0,0,.35), inset 0 -8px 10px rgba(255,255,255,.3); }
+[data-theme="retro"] #menu .menu-list a:nth-child(6n+2)::before { --c: #38a63a; }
+[data-theme="retro"] #menu .menu-list a:nth-child(6n+3)::before { --c: #e8871a; }
+[data-theme="retro"] #menu .menu-list a:nth-child(6n+4)::before { --c: #7d55c8; }
+[data-theme="retro"] #menu .menu-list a:nth-child(6n+5)::before { --c: #d33a48; }
+[data-theme="retro"] #menu .menu-list a:nth-child(6n)::before { --c: #6b7280; }
+[data-theme="retro"] #menu .menu-list a[aria-current] { color: #fff; text-shadow: 0 -1px 0 #0a3d7d; background: var(--fill); }
+[data-theme="retro"] .menu-foot { border-top: 1px solid #80858e; box-shadow: inset 0 1px 0 #fff; }
+@media (min-width: 960px) {
+  /* a Mac source list */
+  [data-theme="retro"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; }
+  [data-theme="retro"] .menu-list { display: flex; gap: 2px; }
+  [data-theme="retro"] #menu .menu-list a { flex: none; flex-direction: row; justify-content: flex-start; flex-wrap: wrap; gap: 10px; min-height: 40px; padding: 4px 8px; font-size: .85rem; border-radius: 7px; }
+  [data-theme="retro"] #menu .menu-list a::before { width: 22px; height: 22px; border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,.35); }
+}
+[data-theme="retro"] h2 { font-weight: 700; color: #3c4350; font-size: clamp(1.2rem, 4vw, 1.6rem); text-shadow: 0 1px 0 #fff; }
+[data-theme="retro"] h2::after { height: 1px; background: #9da2ac; box-shadow: 0 1px 0 #fff; }
+[data-theme="retro"] article { border-color: #a2a7b1; box-shadow: 0 1px 0 #fff, 0 3px 10px rgba(30,40,60,.18); }
+[data-theme="retro"] .has-pic .media { margin: 7px 7px 0; border-radius: 7px; border: 1px solid rgba(0,0,0,.3); }
 /* the curved highlight across the top of each picture */
-[data-theme="retro"] .has-pic .media::after { content: ""; position: absolute; z-index: 1; left: -20%; right: -20%; top: -55%; height: 100%; border-radius: 50%;
-  background: linear-gradient(transparent 52%, rgba(255,255,255,.3)); pointer-events: none; }
-[data-theme="retro"] article h3 { font-weight: 700; font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
-[data-theme="retro"] .has-pic h3 { padding: 12px 14px; text-shadow: 0 -1px 0 #000; border-top: 1px solid rgba(190,235,255,.8);
-  background: linear-gradient(rgba(26,82,146,.94), rgba(14,56,108,.94) 50%, rgba(2,20,50,.95) 50%, rgba(5,32,72,.95)); }
-[data-theme="retro"] .no-pic .media { border-bottom: 1px solid rgba(190,235,255,.8); padding-top: 112px; }
+[data-theme="retro"] .has-pic .media::after { content: ""; position: absolute; z-index: 1; left: -20%; right: -20%; top: -62%; height: 100%; border-radius: 50%;
+  background: linear-gradient(rgba(255,255,255,.08) 50%, rgba(255,255,255,.34)); pointer-events: none; }
+[data-theme="retro"] article h3 { font-weight: 700; font-size: 1.12rem; line-height: 1.35; letter-spacing: -.01em; }
+[data-theme="retro"] .has-pic h3 { padding: 40px 14px 12px; background: linear-gradient(transparent, rgba(var(--scrim), .8) 40px, rgba(var(--scrim), .92)); }
+[data-theme="retro"] .no-pic .media { min-height: 150px; border-bottom: 1px solid var(--line); text-shadow: 0 1px 0 #fff; }
 [data-theme="retro"] .no-pic .media::before { display: none; }
-[data-theme="retro"] .no-pic h3 { text-shadow: 0 1px 3px #000; }
-[data-theme="retro"] .meta span { box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 2px 4px rgba(0,0,0,.35); }
-[data-theme="retro"] .meta .age { color: #fff; background: linear-gradient(#4a5a74, #1c2a42 49%, #02081a 51%, #0d1a30); }
-[data-theme="retro"] .src::before { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #fff, #39c4f5 60%); }
+[data-theme="retro"] .meta span { text-shadow: 0 -1px 0 rgba(0,0,0,.4); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 1px 3px rgba(0,0,0,.4); }
+[data-theme="retro"] .meta .age { color: #fff; background: linear-gradient(#6c727e, #3c414c 49%, #1b1e25 51%, #2a2e37); }
+[data-theme="retro"] .src::before { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #fff, #1d7fe0 62%); }
 @media (min-width: 720px) { [data-theme="retro"] #top article:first-child h3, [data-theme="retro"] body[data-view="category"] article:first-child h3 { font-size: 1.7rem; } }
-/* settings and profile: a glass window with pill buttons */
-[data-theme="retro"] .panel { border-color: #7fd4fa; border-radius: 18px; background: linear-gradient(#1a5298, #0d3876 90px, #092a5c);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 14px 30px rgba(0,0,0,.45); }
-[data-theme="retro"] .panel button:not(.quiet, .remove, .main-button), [data-theme="retro"] .panel input[type="text"] {
-  color: #06275a; border-color: #fff; border-radius: 999px; background: linear-gradient(#ffffff, #e2f1ff 48%, #bedaf8 50%, #e6f6ff); }
-[data-theme="retro"] .panel input[type="text"] { background: #fff; }
-[data-theme="retro"] .panel .main-button { border-radius: 999px; box-shadow: inset 0 1px 0 #fff, 0 4px 10px rgba(0,0,0,.35); }
+/* settings and profile: a grouped list with gel buttons */
+[data-theme="retro"] .panel { border-color: #a2a7b1; box-shadow: 0 1px 0 #fff, 0 3px 10px rgba(30,40,60,.18); }
+[data-theme="retro"] .panel button:not(.quiet, .remove, .main-button) { color: #16181d; border-color: #767c88; border-radius: 999px;
+  background: linear-gradient(#ffffff, #edf0f5 48%, #d8dde6 50%, #eaeef4); }
+[data-theme="retro"] .panel .main-button { border-radius: 999px; text-shadow: 0 -1px 0 #0a3d7d; box-shadow: inset 0 1px 0 rgba(255,255,255,.6), 0 2px 5px rgba(0,0,0,.3); }
 [data-theme="retro"] .links .name { font-size: 1.05rem; }
-[data-theme="retro"] .hero .avatar.big { border-radius: 30px; box-shadow: 0 0 0 2px #fff, 0 0 26px rgba(127,232,255,.7);
-  -webkit-box-reflect: below 6px linear-gradient(transparent 84%, rgba(255,255,255,.35)); }
-[data-theme="retro"] .panel .hero .who { margin-top: 16px; font-weight: 700; text-shadow: 0 2px 3px rgba(0,0,0,.6);
+[data-theme="retro"] .hero .avatar.big { border-radius: 30px; box-shadow: 0 0 0 1px rgba(0,0,0,.3), 0 6px 16px rgba(0,0,0,.3);
+  -webkit-box-reflect: below 6px linear-gradient(transparent 80%, rgba(255,255,255,.4)); }
+[data-theme="retro"] .panel .hero .who { margin-top: 16px; font-weight: 700; text-shadow: 0 1px 0 #fff;
   font-size: min(1.6rem, calc((min(100vw, 590px) - 80px) / var(--word, 1) / .66)); }

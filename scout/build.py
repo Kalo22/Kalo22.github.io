@@ -59,8 +59,14 @@ def main():
     # today's stories of the categories this run does not redo must not appear twice
     redo = {c["key"] for c in cats}
     published = [s for s in memory if s["date"] == today and s.get("field") not in redo]
-    new, urls, titles = {}, {url_key(s["url"]) for s in published}, [s["title"] for s in published]
+    # a list in another language is compared only with itself
+    lang = {c["key"]: c.get("lang", "") for c in categories([])}
+    new, urls_by, titles_by = {}, collections.defaultdict(set), collections.defaultdict(list)
+    for s in published:
+        urls_by[lang.get(s.get("field"), "")].add(url_key(s["url"]))
+        titles_by[lang.get(s.get("field"), "")].append(s["title"])
     for cat in cats:
+        urls, titles = urls_by[cat.get("lang", "")], titles_by[cat.get("lang", "")]
         data = read_work(os.path.join(args.out, "summaries", cat["key"] + ".json"))
         try:
             if not data or data["date"] != today:
@@ -83,14 +89,14 @@ def main():
             continue
         new[cat["key"]] = keep[:cat["max"]]
         urls.update(url_key(i["url"]) for i in new[cat["key"]])
-        titles += [i["title"] for i in new[cat["key"]]]
+        titles.extend(i["title"] for i in new[cat["key"]])
 
     items = [i for keep in new.values() for i in keep]
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
         deadline = time.monotonic() + PHOTO_SECONDS
         list(pool.map(lambda i: add_photo(i, deadline), items))
     # one picture used by several stories is a generic banner, not a photo of the story
-    pictures = collections.Counter(i["image"] for i in items)
+    pictures = collections.Counter((lang[key], i["image"]) for key, keep in new.items() for i in keep)
 
     for cat in cats:
         key = cat["key"]
@@ -100,7 +106,7 @@ def main():
             for i in new[key]:
                 story = {"date": today, "field": key, "title": i["title"], "summary": i["summary"], "topic": i["topic"],
                          "source": i["source"], "url": i["url"], "published": i["published"]}
-                if i["image"].startswith("https://") and pictures[i["image"]] == 1:
+                if i["image"].startswith("https://") and pictures[(lang[key], i["image"])] == 1:
                     story["image"] = i["image"]
                 stories.append(story)
             write_json(path, {"category": key, "date": today, "stale": False, "items": stories})

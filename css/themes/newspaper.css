@@ -26,7 +26,7 @@
 /* the menu is a section divider: a sheet with a masthead, double rules and one ruled entry per section */
 [data-theme="newspaper"] #menu { gap: 4px; border: 1px solid var(--text); box-shadow: inset 0 0 0 4px var(--card), inset 0 0 0 5px var(--text),
   0 18px 44px rgba(0,0,0,.35); padding: 10px 16px 16px; }
-[data-theme="newspaper"] .menu-brand { justify-content: center; min-height: 48px; margin-right: 0; border-bottom: 4px double var(--text);
+[data-theme="newspaper"] .menu-brand { justify-content: center; min-height: 48px; border-bottom: 4px double var(--text);
   font-style: italic; font-weight: 400; font-size: 1.4rem; }
 [data-theme="newspaper"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
 [data-theme="newspaper"] #menu .menu-list a { justify-content: center; flex-wrap: wrap; border-bottom: 1px solid var(--line);
@@ -38,21 +38,67 @@
 [data-theme="newspaper"] h2 { justify-content: center; text-align: center; }
 [data-theme="newspaper"] h2::before { content: ""; flex: 1; border-top: 4px double var(--text); }
 [data-theme="newspaper"] h2::after { height: 4px; background: none; border-top: 4px double var(--text); }
-/* columns: photo, then the headline in ink */
+/* every story is set like in print: a kicker, the headline, the picture, then justified text */
 [data-theme="newspaper"] article { background: transparent; border: 0; border-top: 2px solid var(--text); }
-[data-theme="newspaper"] .has-pic .media { aspect-ratio: auto; background: none; margin-top: 8px; }
-[data-theme="newspaper"] .media img { position: static; flex: none; height: auto; aspect-ratio: 4 / 3; transform: none;
-  filter: grayscale(1) contrast(1.15) sepia(.12); }
-[data-theme="newspaper"] article h3 { font-size: 1.45rem; line-height: 1.2; }
-[data-theme="newspaper"] .has-pic h3 { padding: 12px 6px 0; color: var(--text); background: none; text-shadow: none; }
-[data-theme="newspaper"] .no-pic .media { min-height: 0; padding: 48px 6px 0; background: none; border: 0; }
+[data-theme="newspaper"] article.in:hover { transform: none; }
+[data-theme="newspaper"] .has-pic .media { aspect-ratio: auto; background: none; }
+[data-theme="newspaper"] .media { justify-content: flex-start; }
+[data-theme="newspaper"] .meta { position: static; order: 0; padding: 10px 6px 0; gap: 8px; }
+[data-theme="newspaper"] .meta span, [data-theme="newspaper"] .meta .age { padding: 0; background: none; color: var(--link);
+  font: italic 400 .95rem/1.3 var(--display); }
+[data-theme="newspaper"] .meta .age { color: var(--muted); }
+[data-theme="newspaper"] .meta span + span::before { content: "\00b7"; margin-right: 8px; }
+[data-theme="newspaper"] article h3 { order: 1; padding: 4px 6px 10px; font-size: 1.4rem; line-height: 1.16; }
+[data-theme="newspaper"] .has-pic h3 { padding: 4px 6px 10px; color: var(--text); background: none; text-shadow: none; }
+[data-theme="newspaper"] .media img { position: static; order: 2; flex: none; height: auto; aspect-ratio: 4 / 3; transform: none;
+  filter: grayscale(1) contrast(1.15) sepia(.12); border-bottom: 1px solid var(--text); }
+[data-theme="newspaper"] article:hover .media img { transform: none; }
+[data-theme="newspaper"] .no-pic .media { min-height: 0; padding: 0; background: none; border: 0; }
 [data-theme="newspaper"] .no-pic .media::before { display: none; }
-[data-theme="newspaper"] .txt { padding: 10px 6px 4px; }
-[data-theme="newspaper"] article p { color: var(--text); hyphens: auto; }
+[data-theme="newspaper"] .txt { padding: 10px 6px 8px; }
+[data-theme="newspaper"] article p { color: var(--text); font-size: .93rem; line-height: 1.55; text-align: justify; hyphens: auto; }
 [data-theme="newspaper"] .src { font-style: italic; }
 [data-theme="newspaper"] .src::before { display: none; }
-@media (min-width: 720px) {
-  [data-theme="newspaper"] #top article:first-child h3, [data-theme="newspaper"] body[data-view="category"] article:first-child h3 { font-size: 2.2rem; }
+[data-theme="newspaper"] #top article:first-child h3, [data-theme="newspaper"] body[data-view="category"] article:first-child h3 {
+  font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.06; }
+/* the lead story opens with a large first letter */
+[data-theme="newspaper"] #top article:first-child p::first-letter, [data-theme="newspaper"] body[data-view="category"] article:first-child p::first-letter {
+  float: left; margin: 4px 8px 0 0; font: 900 3.4rem/.82 var(--display); }
+
+/* the front page on a wide screen: a masthead, the lead story in the middle and ruled columns around it */
+@media (min-width: 960px) {
+  [data-theme="newspaper"] header, [data-theme="newspaper"] main { max-width: 1240px; }
+  [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header { grid-template-columns: 48px minmax(0, 1fr) 48px;
+    grid-template-areas: "mast mast mast" "title title title" "date date date" "detail detail detail"; grid-template-rows: auto; }
+  [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header::before { content: "The Morning Scout"; grid-area: mast;
+    font: 700 clamp(2.6rem, 5.4vw, 5rem)/1.15 var(--display); letter-spacing: -.02em; border-bottom: 1px solid var(--text); margin-bottom: 4px; }
+  [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header h1 { font-size: 1.05rem; font-weight: 700; }
+  [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) #detail { border-top: 0; padding-top: 0; font-size: 1.05rem; }
+  [data-theme="newspaper"] section, [data-theme="newspaper"] section:first-child { margin-top: 30px; }
+  [data-theme="newspaper"] .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: row dense; gap: 26px 0; }
+  [data-theme="newspaper"] article { padding: 0 10px; border-right: 1px solid var(--line); margin-right: -1px; }
+  [data-theme="newspaper"] #top article:first-child, [data-theme="newspaper"] body[data-view="category"] article:first-child {
+    grid-column: 2 / span 2; border-left: 1px solid var(--line); }
+  /* the other sections are four wide: the last row is stretched, so no column is left empty */
+  [data-theme="newspaper"] section:not(#top) .cards article:first-child:is(:nth-last-child(2), :nth-last-child(3)),
+  [data-theme="newspaper"] section:not(#top) .cards article:nth-child(2):last-child,
+  [data-theme="newspaper"] section:not(#top) .cards article:nth-child(4n+5):nth-last-child(2),
+  [data-theme="newspaper"] section:not(#top) .cards article:nth-child(4n+6):last-child,
+  [data-theme="newspaper"] section:not(#top) .cards article:nth-child(4n+7):last-child { grid-column: span 2; }
+  [data-theme="newspaper"] section:not(#top) .cards article:nth-child(4n+5):last-child { grid-column: 1 / -1; }
+  /* the lead takes one row (three stories); the rows below are four wide, and the last one is stretched to fill */
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:nth-child(4n):last-child { grid-column: 1 / -1; }
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:nth-child(4n+4):nth-last-child(2),
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:nth-child(4n+5):last-child,
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:nth-child(4n+6):last-child { grid-column: span 2; }
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:first-child:nth-last-child(2) { grid-column: 1 / span 2; }
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:nth-child(2):last-child { grid-column: span 2; }
+  [data-theme="newspaper"] :is(#top, body[data-view="category"]) .cards article:only-child { grid-column: 1 / -1; }
+  [data-theme="newspaper"] #top article:first-child .meta, [data-theme="newspaper"] body[data-view="category"] article:first-child .meta { justify-content: center; }
+  [data-theme="newspaper"] #top article:first-child h3, [data-theme="newspaper"] body[data-view="category"] article:first-child h3 { text-align: center; }
+  [data-theme="newspaper"] #top article:first-child .media img, [data-theme="newspaper"] body[data-view="category"] article:first-child .media img { aspect-ratio: 16 / 10; }
+  [data-theme="newspaper"] #top article:first-child p, [data-theme="newspaper"] body[data-view="category"] article:first-child p {
+    columns: 2; column-gap: 24px; column-rule: 1px solid var(--line); font-size: 1rem; }
 }
 /* settings and profile: a framed notice in the paper, with a square cut for the picture */
 [data-theme="newspaper"] .panel { border: 1px solid var(--text); box-shadow: inset 0 0 0 4px var(--card), inset 0 0 0 5px var(--text);

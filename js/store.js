@@ -10,7 +10,14 @@ export const loadIndex = () => readJson("data/index.json").then(d => {
   return d.categories;
 });
 
-export const loadStories = key => readJson("data/" + key + ".json").then(d => d.items.filter(i => i && i.field === key));
+// the file a category is read from: Bulgaria has a second list, in Bulgarian, with its own file
+export const fileFor = key => key === "bulgaria" && getSettings().bulgarian === "bg" ? "bulgaria-bg" : key;
+
+export const loadStories = key => {
+  const file = fileFor(key);
+  return readJson("data/" + file + ".json").then(d => d.items.filter(i => i && i.field === file)
+    .map(i => file === key ? i : { ...i, field: key, lang: "bg" }));
+};
 
 // the five categories switched on until the reader chooses
 const DEFAULT_ON = ["aviation", "defence", "technology", "general", "bulgaria"];
@@ -23,7 +30,8 @@ export const loadCategories = () => fetch("categories.json")
   .then(r => r.json())
   .then(({ categories }) => {
     if (!categories.length || !categories.every(c => c.key && c.label)) throw new Error("bad categories.json");
-    return categories.sort((a, b) => a.order - b.order);
+    // a second language of a category is not a category of its own
+    return categories.filter(c => !c.variant_of).sort((a, b) => a.order - b.order);
   })
   .catch(() => FALLBACK);
 
@@ -52,7 +60,11 @@ function clean(raw) {
     // "" means not chosen yet: the photo if there is one, else the letter
     look: ["letter", "avatar", "photo"].includes(d.look) ? d.look : "",
     avatar: [0, 1, 2, 3].includes(d.avatar) ? d.avatar : 0,
-    greet: d.greet !== false
+    greet: d.greet !== false,
+    // the language of the Bulgaria news
+    bulgarian: d.bulgarian === "bg" ? "bg" : "en",
+    // the sidebar on wide screens is open until the reader hides it
+    side: d.side !== false
   };
 }
 

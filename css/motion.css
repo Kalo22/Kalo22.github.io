@@ -1,0 +1,48 @@
+/* How stories arrive as the reader scrolls: one movement per theme, matching its greeting.
+   Only the state before arrival is set here; base.css holds the state after it. */
+article { transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1), clip-path .7s ease, filter .7s ease,
+          border-color .3s, box-shadow .3s; }
+
+/* Morning: rises like the sun */
+[data-theme="morning"] article:not(.in) { transform: translateY(64px); filter: brightness(1.8); }
+/* Newspaper: a page turns in from its left edge */
+[data-theme="newspaper"] article { transform-origin: 0 50%; }
+[data-theme="newspaper"] article:not(.in) { transform: perspective(1100px) rotateY(-32deg); }
+/* News broadcast: slides in like a name bar */
+[data-theme="broadcast"] article:not(.in) { transform: translateX(-72px); }
+/* Minimal: appears, without movement */
+[data-theme="minimal"] article:not(.in) { transform: none; }
+/* 2000s website: loads strip by strip */
+[data-theme="y2k"] article { transition: clip-path .9s steps(10, end), border-color .3s; }
+[data-theme="y2k"] article.in { clip-path: inset(-40px); }
+[data-theme="y2k"] article:not(.in) { opacity: 1; transform: none; clip-path: inset(0 0 100% 0); }
+/* Glass: a blur clears */
+[data-theme="aero"] article:not(.in) { filter: blur(16px); transform: scale(1.04); }
+/* Retro glass: pops up like an icon on an early iPhone */
+[data-theme="retro"] article { transition: opacity .35s ease, transform .55s cubic-bezier(.3,1.6,.5,1), box-shadow .3s; }
+[data-theme="retro"] article:not(.in) { transform: scale(.72); }
+/* 70s TV: the tube warms up */
+[data-theme="seventies"] article:not(.in) { transform: scaleY(.04); filter: brightness(2.8); }
+/* Intelligence briefing: uncovered from left to right */
+[data-theme="intel"] article.in { clip-path: inset(-40px); }
+[data-theme="intel"] article:not(.in) { transform: none; clip-path: inset(0 100% 0 0); }
+/* Field notes: laid on the page */
+[data-theme="notes"] article:not(.in) { transform: translateY(-22px) rotate(-2.5deg); }
+/* Scientific journal: set from the top down */
+[data-theme="journal"] article.in { clip-path: inset(-40px); }
+[data-theme="journal"] article:not(.in) { opacity: 1; transform: none; clip-path: inset(0 0 100% 0); }
+/* Photojournalism: a flash, then the print comes up */
+[data-theme="photojournalism"] article:not(.in) { opacity: 0; transform: none; filter: brightness(3) contrast(.6); }
+/* Museum: the lights come up slowly */
+[data-theme="museum"] article { transition: opacity 1.2s ease, filter 1.4s ease, transform .3s, box-shadow .3s; }
+[data-theme="museum"] article:not(.in) { transform: none; filter: brightness(.1); }
+/* Terminal: printed line by line */
+[data-theme="terminal"] article { transition: clip-path .6s steps(18, end), border-color .2s; }
+[data-theme="terminal"] article.in { clip-path: inset(-4px); }
+[data-theme="terminal"] article:not(.in) { opacity: 1; transform: none; clip-path: inset(0 0 100% 0); }
+/* Colour: grows while the colour floods in */
+[data-theme="colour"] article:not(.in) { transform: translateY(40px) scale(.9); filter: saturate(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  article { opacity: 1 !important; transform: none !important; clip-path: none !important; filter: none !important; }
+}

@@ -19,6 +19,7 @@
     { "key": "chemistry", "label": "Chemistry", "order": 17, "max": 3 },
     { "key": "health", "label": "Health", "order": 18, "max": 5 },
     { "key": "climate", "label": "Climate", "order": 19, "max": 5 },
-    { "key": "animals", "label": "Animals", "order": 20, "max": 3 }
+    { "key": "animals", "label": "Animals", "order": 20, "max": 3 },
+    { "key": "bulgaria-bg", "label": "Bulgaria (Bulgarian)", "order": 21, "max": 5, "variant_of": "bulgaria", "lang": "bg" }
   ]
 }

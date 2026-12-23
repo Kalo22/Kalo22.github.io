@@ -24,6 +24,7 @@ function card(i, latest, tag, eager) {
   const media = make("div", "media");
   // for a theme that colours stories by category
   art.dataset.field = i.field;
+  if (i.lang) art.lang = i.lang;
   if (isHttps(i.image)) {
     art.className = "has-pic";
     const img = make("img");

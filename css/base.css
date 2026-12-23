@@ -13,9 +13,9 @@ body::after { content: ""; position: fixed; top: 0; left: 0; right: 0; height: e
 #bar { position: fixed; top: 0; left: 0; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(0);
        z-index: 10; background: var(--fill); }
 
-/* one row: room for the menu button, the title, the reader's picture */
+/* one row: room for the logo, the title, room for the menu button */
 header { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; column-gap: 12px;
-         grid-template-rows: minmax(48px, auto) auto auto; grid-template-areas: ". title me" ". date date" "detail detail detail";
+         grid-template-rows: minmax(48px, auto) auto auto; grid-template-areas: ". title ." ". date ." "detail detail detail";
          align-items: center; padding: max(10px, env(safe-area-inset-top)) 12px 14px; }
 header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/1.2 var(--display); letter-spacing: -.02em;
             padding-bottom: .06em; overflow-wrap: anywhere; text-wrap: balance; }
@@ -23,10 +23,18 @@ header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/
 /* the theme's personal line, on the news pages only */
 #detail { grid-area: detail; margin: 8px 0 0; min-width: 0; overflow-wrap: anywhere; }
 #detail:empty, body:not([data-view="feed"], [data-view="category"]) #detail { display: none; }
-#me { grid-area: me; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; text-decoration: none; }
-body[data-view="profile"] #me { visibility: hidden; }
+/* the logo, top left: a folded news page with a compass needle */
+#logo { position: absolute; z-index: 6; top: max(10px, env(safe-area-inset-top)); left: 12px; display: flex; align-items: center;
+        justify-content: center; gap: 10px; min-width: 48px; height: 48px; text-decoration: none; color: var(--text);
+        font: 800 1.1rem/1 var(--display); }
+#logo svg, .menu-brand svg { width: 34px; height: 34px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
+        stroke-linejoin: round; color: var(--link); }
+.logo-north { fill: currentColor; stroke: none; }
+.logo-south { stroke-width: 1.4; }
+#logo span { display: none; }
+#side-toggle { display: none; }
 
-/* sticky chips */
+/* category chips: at the top on wide screens, a bar at the bottom on phones */
 #nav { position: sticky; top: max(10px, env(safe-area-inset-top)); z-index: 5; width: fit-content;
        max-width: calc(100% - 24px); margin: 0 auto; display: flex; gap: 4px; padding: 3px; overflow-x: auto;
        scrollbar-width: none; -webkit-overflow-scrolling: touch; background: var(--card); border: 1px solid var(--line);
@@ -38,8 +46,10 @@ body[data-view="profile"] #me { visibility: hidden; }
 #nav a:hover { color: var(--text); }
 #nav a.on { color: var(--on-accent); font-weight: 600; }
 /* a solid strip behind the stuck bar, so that no story text shows above it */
-body:has(#nav.stuck:not([hidden]))::after { z-index: 4; height: calc(max(10px, env(safe-area-inset-top)) + 56px);
-  background: linear-gradient(var(--statusbar, var(--bg)) env(safe-area-inset-top), var(--bg) 0); }
+@media (min-width: 960px) {
+  body:has(#nav.stuck:not([hidden]))::after { z-index: 4; height: calc(max(10px, env(safe-area-inset-top)) + 56px);
+    background: linear-gradient(var(--statusbar, var(--bg)) env(safe-area-inset-top), var(--bg) 0); }
+}
 #pill { position: absolute; top: 3px; bottom: 3px; left: 0; width: 0; z-index: 0; background: var(--fill);
         border-radius: var(--radius); transition: transform .45s cubic-bezier(.3,1.3,.5,1), width .45s cubic-bezier(.3,1.3,.5,1); }
 
@@ -108,14 +118,13 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
 
 /* menu: a bubble that grows from the button, or a sidebar on wide screens */
 [hidden] { display: none !important; }
-#menu { position: fixed; z-index: 8; top: calc(max(10px, env(safe-area-inset-top)) - 6px); left: 6px;
+#menu { position: fixed; z-index: 8; top: calc(max(10px, env(safe-area-inset-top)) - 6px); right: 6px;
         width: min(380px, calc(100% - 12px)); max-height: calc(100% - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px);
         display: flex; flex-direction: column; gap: 10px; padding: 6px 10px 10px;
-        visibility: hidden; clip-path: circle(0 at 30px 30px);
+        visibility: hidden; clip-path: circle(0 at calc(100% - 30px) 30px);
         transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s .35s; }
-.menu-brand { display: flex; align-items: center; gap: 10px; flex: none; min-height: 48px; margin: 0 0 0 56px;
+.menu-brand { display: flex; align-items: center; gap: 10px; flex: none; min-height: 48px; margin: 0 56px 0 4px;
               font: 700 1.05rem/1.2 var(--display); }
-.menu-brand svg { width: 24px; height: 24px; flex: none; color: var(--link); }
 #menu a { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex: none; min-width: 0; min-height: 44px;
           padding: 4px 12px; text-decoration: none; overflow-wrap: anywhere; }
 .menu-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 2px 6px;
@@ -123,12 +132,12 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
 .menu-foot { display: flex; align-items: center; gap: 6px; flex: none; padding-top: 10px; }
 #menu .me { flex: 1; justify-content: flex-start; gap: 8px; padding: 4px 6px; font-size: .9rem; line-height: 1.35; font-weight: 700; }
 .menu-open { overflow: hidden; }
-.menu-open #menu { visibility: visible; clip-path: circle(150% at 30px 30px);
+.menu-open #menu { visibility: visible; clip-path: circle(150% at calc(100% - 30px) 30px);
                    transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s; }
 #shade { position: fixed; inset: 0; z-index: 7; display: none; }
 .menu-open #shade { display: block; }
 #menu-button { color: var(--text); background: var(--card2); border: 1px solid var(--line); border-radius: var(--radius);
-               position: fixed; top: max(10px, env(safe-area-inset-top)); left: 12px; z-index: 9; width: 48px; height: 48px;
+               position: fixed; top: max(10px, env(safe-area-inset-top)); right: 12px; z-index: 9; width: 48px; height: 48px;
                display: grid; place-items: center; cursor: pointer; }
 #menu-button span, #menu-button span::before, #menu-button span::after { display: block; width: 18px; height: 2px; background: currentColor; }
 #menu-button span { position: relative; }
@@ -140,18 +149,36 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
 .menu-open #menu-button span::after { top: 0; transform: rotate(-45deg); background: var(--text); }
 #title:focus { outline: none; }
 @media (max-width: 959px) {
-  #nav { transition: margin .25s, max-width .25s, box-shadow .4s, border-color .4s; }
-  #nav.stuck { margin-left: 68px; max-width: calc(100% - 80px); }
+  #nav { position: fixed; top: auto; bottom: max(10px, env(safe-area-inset-bottom)); left: 0; right: 0; }
+  footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+  main { padding-bottom: 32px; }
 }
 @media (min-width: 960px) {
   body { padding-left: 232px; }
-  header { grid-template-columns: minmax(0, 1fr) 48px; grid-template-areas: "title me" "date date" "detail detail"; padding: 22px 16px 18px; }
-  #menu { top: 0; bottom: 0; left: 0; width: 232px; max-height: none; padding: 18px 14px; visibility: visible; clip-path: none; }
-  .menu-brand { margin-left: 4px; }
+  body.side-off { padding-left: 0; }
+  header { grid-template-areas: ". title ." "date date date" "detail detail detail"; padding: 22px 16px 18px; }
+  #menu { top: 0; bottom: 0; left: 0; right: auto; width: 232px; max-height: none; padding: 18px 14px; visibility: visible; clip-path: none; }
+  .side-off #menu { visibility: hidden; }
+  /* the logo's place at the start of the row is only needed when the sidebar is hidden */
+  body:not(.side-off) header h1 { grid-column: 1 / -1; }
+  .menu-brand { margin: 0 40px 0 0; gap: 7px; white-space: nowrap; }
+  #menu .menu-brand { font-size: .92rem; }
+  #menu .menu-brand svg { width: 26px; height: 26px; }
   .menu-list { display: flex; flex-direction: column; flex: 1; }
   .menu-foot { flex-direction: column; align-items: stretch; }
   #menu .me { flex: none; }
   #menu-button, #shade { display: none !important; }
+  /* the sidebar carries the logo; with the sidebar hidden it is at the top of the page, after the button */
+  #logo { display: none; top: 22px; left: 70px; }
+  .side-off #logo { display: flex; }
+  #side-toggle { display: grid; place-items: center; position: fixed; z-index: 9; top: 20px; left: 180px; width: 40px; height: 40px;
+                 padding: 0; cursor: pointer; color: var(--muted); background: transparent; border: 1px solid transparent;
+                 border-radius: min(var(--radius), 12px); }
+  #side-toggle:hover { color: var(--text); border-color: var(--line); }
+  #side-toggle svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+  .side-off #side-toggle { position: absolute; top: 26px; left: 18px; color: var(--text); }
+  /* the sidebar already lists the categories on a category page */
+  body:not(.side-off)[data-view="category"] #nav { display: none !important; }
 }
 
 /* a single category needs no second heading */
@@ -167,6 +194,9 @@ body[data-view="category"] #news h2 { display: none; }
 .panel input[type="checkbox"] { width: 20px; height: 20px; flex: none; margin: 0; }
 .choice { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; }
 small { display: block; font-size: .72rem; line-height: 1.3; }
+.options { margin: 0; padding: 0; border: 0; min-width: 0; }
+.options .choice { align-items: flex-start; padding: 8px 0; }
+.options input { width: 20px; height: 20px; flex: none; margin: 2px 0 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0 14px; margin-bottom: 24px; }
 .panel .main-button { width: 100%; min-height: 48px; }
 .page-notifications .main-button + p { margin-top: 18px; }
@@ -175,7 +205,6 @@ small { display: block; font-size: .72rem; line-height: 1.3; }
 .avatar { display: inline-grid; place-items: center; flex: none; overflow: hidden; border-radius: 50%; font-weight: 800; line-height: 1; }
 .avatar img, .avatar svg { width: 100%; height: 100%; object-fit: cover; }
 .avatar.small { width: 36px; height: 36px; }
-#me .avatar.small { width: 44px; height: 44px; }
 .avatar.big { width: 144px; height: 144px; font-size: 3.6rem; }
 
 /* the list of settings pages */

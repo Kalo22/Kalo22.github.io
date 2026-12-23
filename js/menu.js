@@ -1,12 +1,12 @@
-// The menu: a sidebar on wide screens, on narrow ones a bubble that grows from the button.
-import { getSettings, myCategories } from "./store.js";
+// The menu: a sidebar on wide screens that can be hidden, on narrow ones a bubble that grows from the button.
+import { getSettings, updateSettings, myCategories } from "./store.js";
 import { avatar } from "./profile.js";
 import { el } from "./settings.js";
 
 const button = document.getElementById("menu-button"), menu = document.getElementById("menu"),
       shade = document.getElementById("shade");
 // everything behind the open panel, so the keyboard cannot reach it
-const behind = document.querySelectorAll("header, #nav, main, footer");
+const behind = document.querySelectorAll("#logo, header, #nav, main, footer");
 const wide = matchMedia("(min-width: 960px)");
 
 function toggle(open) {
@@ -35,11 +35,22 @@ menu.addEventListener("click", e => {
 });
 wide.addEventListener("change", closeMenu);
 
-const me = document.getElementById("me");
-export const refreshAvatar = () => {
-  me.replaceChildren(avatar("small"));
-  menu.querySelector(".avatar")?.replaceWith(avatar("small"));
-};
+// wide screens: hide or show the sidebar, and remember it
+const side = document.getElementById("side-toggle");
+function showSide(open) {
+  document.body.classList.toggle("side-off", !open);
+  side.setAttribute("aria-expanded", open);
+  side.setAttribute("aria-label", open ? "Hide menu" : "Show menu");
+}
+side.addEventListener("click", () => {
+  const open = document.body.classList.contains("side-off");
+  updateSettings(s => { s.side = open; });
+  showSide(open);
+  // the width of the page changed: the highlight under the category bar moves with it
+  dispatchEvent(new Event("resize"));
+});
+
+export const refreshAvatar = () => menu.querySelector(".avatar")?.replaceWith(avatar("small"));
 
 export function renderMenu(categories, hasNews, current) {
   const link = (href, text, className) => {
@@ -50,7 +61,8 @@ export function renderMenu(categories, hasNews, current) {
     return a;
   };
   const brand = el("p", "menu-brand");
-  brand.append(themeIcon(getSettings().theme), "Morning Scout");
+  // the same mark as at the top of the page
+  brand.append(...document.getElementById("logo").cloneNode(true).childNodes);
 
   const list = el("div", "menu-list");
   list.append(link("#/", "Today"));
@@ -64,7 +76,7 @@ export function renderMenu(categories, hasNews, current) {
   const foot = el("div", "menu-foot");
   foot.append(mine, link("#/settings", "Settings"));
   menu.replaceChildren(brand, list, foot);
-  me.replaceChildren(avatar("small"));
+  showSide(getSettings().side);
   // the theme's personal line under the date
   const s = getSettings();
   sizeName(s.name.trim());
