@@ -60,6 +60,15 @@
         ["Leaf", back("#eefbe6"), ["#3f9a2a", "M12 52c-3-25 13-41 42-41c0 28-16 44-42 41z"], ["s#eefbe6", "M12 52c9-14 18-23 31-30"]],
         ["Water drop", back("#d8f0ff"), ["#0a78ba", "M32 8c9 13 17 22 17 31a17 17 0 0 1-34 0c0-9 8-18 17-31z"], ["s#ffffff", "M23 39a10 10 0 0 0 7 10"]]
       ] },
+    { key: "retro", name: "Retro glass", greeting: "shine", tab: ["#06275a", "#8ff0ff"],
+      icon: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M6.500 9.500c2-4 9-4 11 0c-3-1.500-8-1.500-11 0",
+      detail: name => name || "Welcome",
+      avatars: [
+        ["Orb", back("#06275a"), ["#1797e6", dot(32, 32, 22)], ["#bff2ff", "M17 26c3-17 27-17 30 0c-8-5-22-5-30 0z"], ["s#8ff0ff", "M20 45q12 9 24 0"]],
+        ["Music note", back("#2bbcf2"), ["#ffffff", "M24 14l24-5v32a8 7 0 1 1-5-6.500V20l-14 3v24a8 7 0 1 1-5-6.500z"]],
+        ["Speech bubble", back("#e6f6ff"), ["#0a5fb0", "M10 14h44v28H32L19 54v-12h-9z"], ["#ffffff", dot(22, 28, 3.500) + dot(32, 28, 3.500) + dot(42, 28, 3.500)]],
+        ["Power button", back("#021c38"), ["s#8ff0ff", "M22 18a18 18 0 1 0 20 0M32 10v20"]]
+      ] },
     { key: "seventies", name: "70s TV", greeting: "tube", tab: ["#2c1a10", "#e9a825"],
       icon: "M4 8h16v12H4zM8 3l4 5l4-5M7 11h8v6H7zM17.500 11.500v.5M17.500 15v.5",
       detail: name => name || "Your set",
@@ -96,6 +105,24 @@
         ["Helix", back("#161a22"), ["s#8fb4ee", "M22 8c0 16 20 16 20 24s-20 8-20 24"], ["s#ffffff", "M42 8c0 16-20 16-20 24s20 8 20 24"], ["s#8fb4ee", "M25 14h14M25 50h14M28 25h8M28 39h8"]],
         ["Telescope", back("#cdd9ee"), ["#1b4a94", "M10 32l34-20l7 12l-34 20z"], ["#161a22", "M44 9l6-3l8 14l-5 3z"], ["s#161a22", "M30 36l-10 21M30 36l10 21M30 36v19"]]
       ] },
+    { key: "photojournalism", name: "Photo\u00adjournalism", greeting: "shutter", tab: ["#000000", "#ffffff"],
+      icon: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M14.500 3.400L9.500 12M20.800 9.500H11M18.400 18.400L13.500 10M9.500 20.600l5-8.600M3.200 14.500H13M5.600 5.600L10.500 14",
+      detail: name => name ? "Edited for " + name : "Today\u2019s assignment",
+      avatars: [
+        ["Lens", back("#1b1b1b"), ["#ffffff", dot(32, 32, 23)], ["#000000", dot(32, 32, 17)], ["#3a3a3a", dot(32, 32, 9)], ["s#ffffff", "M22 29a11 11 0 0 1 8-8"]],
+        ["Film roll", back("#ffffff"), ["#000000", "M14 14h22v40H14zM19 8h12v6H19z"], ["s#000000", "M36 20h18v28H36"], ["#000000", "M40 24h4v4h-4zM47 24h4v4h-4zM40 40h4v4h-4zM47 40h4v4h-4z"]],
+        ["Marked frame", back("#000000"), ["#cfcfcf", "M14 18h36v28H14z"], ["#000000", "M14 46l12-15l8 9l6-6l10 12z"], ["s#ff5a47", "M9 33c0-27 48-28 47-2c-1 25-45 27-46 6"]],
+        ["Tripod", back("#ff5a47"), ["#000000", "M20 11h24v15H20zM44 15l8-3v13l-8-3z"], ["s#000000", "M32 26v10M32 34L17 56M32 34l15 22M32 34v22"]]
+      ] },
+    { key: "museum", name: "Museum exhibition", greeting: "spotlight", tab: ["#6b1f24", "#f6f3ec"],
+      icon: "M3 9l9-5.500l9 5.500zM6 12v6M10 12v6M14 12v6M18 12v6M3 21h18",
+      detail: name => name ? "From the collection of " + name : "Today\u2019s exhibition",
+      avatars: [
+        ["Column", back("#6b1f24"), ["#f6f3ec", "M17 10h30v6H17zM15 50h34v6H15zM22 18h20v30H22z"], ["s#6b1f24", "M28 20v26M36 20v26"]],
+        ["Amphora", back("#d8d3ca"), ["#8a3b22", "M25 9h14v4l-3 3v5c9 4 13 11 10 19c-2 7-7 12-10 14v3h-8v-3c-3-2-8-7-10-14c-3-8 1-15 10-19v-5l-3-3z"], ["s#2b2420", "M27 16c-12 0-13 12-7 14M37 16c12 0 13 12 7 14M21 36h22"]],
+        ["Framed picture", back("#f6f3ec"), ["#2b2420", "M9 13h46v38H9z"], ["#fdfcf9", "M14 18h36v28H14z"], ["#6b1f24", "M18 42l10-14l7 9l5-6l6 11z"], ["#c99a2e", dot(41, 25, 3.500)]],
+        ["Ticket", back("#2b2420"), ["#e8e3d9", "M9 20h46v8a4 4 0 0 0 0 8v8H9v-8a4 4 0 0 0 0-8z"], ["s#6b1f24", "M21 27h22M21 33h22M21 39h12"]]
+      ] },
     { key: "terminal", name: "Terminal", greeting: "type", tab: ["#000000", "#3df27a"],
       icon: "M3 4h18v16H3zM7 9l3 3l-3 3M13 15h4",
       detail: name => (name ? name.toLowerCase().replace(/\s+/g, "-") : "reader") + "@scout:~$",
@@ -104,6 +131,15 @@
         ["Robot", back("#3df27a"), ["#001a08", "M14 20h36v30H14zM28 10h8v10h-8zM8 30h6v12H8zM50 30h6v12h-6z"], ["#3df27a", "M22 28h7v7h-7zM35 28h7v7h-7zM22 41h20v4H22z"]],
         ["Chip", back("#000000"), ["s#3df27a", "M18 18h28v28H18zM25 8v10M32 8v10M39 8v10M25 46v10M32 46v10M39 46v10M8 25h10M8 32h10M8 39h10M46 25h10M46 32h10M46 39h10"], ["#3df27a", "M26 26h12v12H26z"]],
         ["Braces", back("#0e3b1f"), ["s#b9f5c7", "M25 12q-8 0-8 8v6q0 6-6 6q6 0 6 6v6q0 8 8 8M39 12q8 0 8 8v6q0 6 6 6q-6 0-6 6v6q0 8-8 8"], ["#3df27a", "M29 29h6v6h-6z"]]
+      ] },
+    { key: "colour", name: "Colour", greeting: "merge", tab: ["#0e0e12", "#ffb3d4"],
+      icon: "M7 9a5 5 0 1 0 10 0a5 5 0 1 0-10 0M3 15a5 5 0 1 0 10 0a5 5 0 1 0-10 0M11 15a5 5 0 1 0 10 0a5 5 0 1 0-10 0",
+      detail: name => name || "Your colours",
+      avatars: [
+        ["Three circles", back("#0e0e12"), ["#9fd0ff", dot(32, 23, 14)], ["#ffb3d4", dot(22, 40, 14)], ["#ffd98a", dot(42, 40, 14)]],
+        ["Blocks", back("#f6f6f8"), ["#3b6fe0", "M10 10h24v30H10z"], ["#e2557f", "M38 10h16v18H38z"], ["#e99a22", "M38 32h16v22H38z"], ["#1f9d77", "M10 44h24v10H10z"]],
+        ["Waves", back("#2a1b4d"), ["s#9fd0ff", "M8 22q12-10 24 0t24 0"], ["s#ffb3d4", "M8 33q12-10 24 0t24 0"], ["s#ffd98a", "M8 44q12-10 24 0t24 0"]],
+        ["Facets", back("#ffd98a"), ["#2a1b4d", "M32 8l20 24H32z"], ["#e2557f", "M32 8L12 32h20z"], ["#3b6fe0", "M12 32l20 24V32z"], ["#0e0e12", "M52 32L32 56V32z"]]
       ] }
   ];
 

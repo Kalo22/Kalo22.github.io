@@ -22,6 +22,8 @@ const make = (tag, className, text) => {
 function card(i, latest, tag, eager) {
   const art = make("article", "no-pic");
   const media = make("div", "media");
+  // for a theme that colours stories by category
+  art.dataset.field = i.field;
   if (isHttps(i.image)) {
     art.className = "has-pic";
     const img = make("img");

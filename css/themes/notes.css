@@ -62,7 +62,7 @@
 [data-theme="notes"] article p { color: var(--text); }
 [data-theme="notes"] .meta span { border-radius: 2px; }
 [data-theme="notes"] .meta .age { color: var(--text); background: #eee1ac; }
-@media (min-width: 720px) { [data-theme="notes"] body[data-view] article:first-child h3 { font-size: 1.8rem; } }
+@media (min-width: 720px) { [data-theme="notes"] #top article:first-child h3, [data-theme="notes"] body[data-view="category"] article:first-child h3 { font-size: 1.8rem; } }
 [data-theme="notes"] footer, [data-theme="notes"] .back { color: var(--text); }
 /* settings and profile: pages of the notebook */
 [data-theme="notes"] .panel { padding-left: 34px; box-shadow: 0 10px 24px rgba(28,51,39,.2);

@@ -52,7 +52,7 @@
 [data-theme="newspaper"] .src { font-style: italic; }
 [data-theme="newspaper"] .src::before { display: none; }
 @media (min-width: 720px) {
-  [data-theme="newspaper"] body[data-view] article:first-child h3 { font-size: 2.2rem; }
+  [data-theme="newspaper"] #top article:first-child h3, [data-theme="newspaper"] body[data-view="category"] article:first-child h3 { font-size: 2.2rem; }
 }
 /* settings and profile: a framed notice in the paper, with a square cut for the picture */
 [data-theme="newspaper"] .panel { border: 1px solid var(--text); box-shadow: inset 0 0 0 4px var(--card), inset 0 0 0 5px var(--text);

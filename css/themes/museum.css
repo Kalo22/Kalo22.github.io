@@ -1,0 +1,81 @@
+/* Museum exhibition theme: stone walls and oxblood, Jost. Photographs hang in frames with a wall label under each,
+   and the menu is the floor guide. */
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 100 350; font-display: swap;
+  src: url("../../fonts/jost-latin-300-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 100 350; font-display: swap;
+  src: url("../../fonts/jost-cyrillic-300-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 351 450; font-display: swap;
+  src: url("../../fonts/jost-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 351 450; font-display: swap;
+  src: url("../../fonts/jost-cyrillic-400-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 451 900; font-display: swap;
+  src: url("../../fonts/jost-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 451 900; font-display: swap;
+  src: url("../../fonts/jost-cyrillic-500-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+[data-theme="museum"] {
+  --bg: #d8d3ca; --card: #f6f3ec; --card2: #e8e3d9; --text: #211d1a; --muted: #49423c;
+  --line: #a89f92; --link: #6b1f24; --fill: linear-gradient(#6b1f24, #6b1f24); --on-accent: #f8f3ea;
+  /* two soft spotlights on the stone */
+  --page: radial-gradient(ellipse 55% 45% at 18% 0, rgba(255,252,240,.75), transparent 70%),
+          radial-gradient(ellipse 55% 45% at 82% 0, rgba(255,252,240,.75), transparent 70%);
+  --nopic: #6b1f24; --scrim: 30, 20, 15; --radius: 0px; --statusbar: #4f151a;
+  --display: "Jost", Futura, "Century Gothic", sans-serif; --body: "Jost", Futura, "Century Gothic", sans-serif;
+  color-scheme: light;
+}
+[data-theme="museum"] body { font-size: 16.5px; }
+/* the oxblood wall at the entrance */
+[data-theme="museum"] header { row-gap: 2px; padding-bottom: 20px; text-align: center; color: #f8f3ea; background: #6b1f24;
+  border-bottom: 6px solid #2b2420; }
+[data-theme="museum"] header h1 { font-weight: 300; font-size: clamp(1.3rem, 6vw, 2.6rem); letter-spacing: 0; }
+[data-theme="museum"] .date { color: #f8f3ea; }
+/* the wall label with the name */
+[data-theme="museum"] #detail { justify-self: center; max-width: 100%; margin-top: 14px; padding: 9px 20px 10px; color: var(--text);
+  font-size: 1.05rem; line-height: 1.4; text-align: left; background: #f6f3ec; box-shadow: 0 6px 14px rgba(0,0,0,.35); }
+[data-theme="museum"] #nav { margin-top: 8px; }
+[data-theme="museum"] #pill { top: auto; bottom: 0; height: 3px; }
+[data-theme="museum"] #nav a.on { color: var(--link); font-weight: 600; }
+/* the menu is the floor guide: a plan of rooms with doorways, the entrance hall across the top */
+[data-theme="museum"] #menu { border: 1px solid #2b2420; border-radius: 2px; box-shadow: 0 20px 50px rgba(30,20,10,.4); }
+[data-theme="museum"] .menu-brand { font-weight: 300; font-size: 1.35rem; }
+[data-theme="museum"] .menu-list { display: grid; gap: 3px; padding: 3px; }
+[data-theme="museum"] #menu .menu-list a { position: relative; flex-direction: column; justify-content: center; gap: 0; min-height: 62px;
+  padding: 8px 8px 10px; color: var(--text); text-align: center; line-height: 1.3; border-radius: 0; background: #e8e3d9;
+  box-shadow: 0 0 0 3px #2b2420; }
+[data-theme="museum"] #menu .menu-list a:first-child, [data-theme="museum"] #menu .menu-list a:last-child:nth-child(even) { grid-column: 1 / -1; }
+/* the doorway: a gap in the wall between a room and the one below */
+[data-theme="museum"] #menu .menu-list a::after { content: ""; position: absolute; z-index: 1; left: calc(50% - 13px); bottom: -3px; width: 26px; height: 3px; background: #e8e3d9; }
+[data-theme="museum"] #menu .menu-list a:hover { background: #fff; }
+[data-theme="museum"] #menu .menu-list a[aria-current] { color: var(--on-accent); background: #6b1f24; }
+[data-theme="museum"] #menu .menu-list a[aria-current]::after { background: #6b1f24; }
+@media (min-width: 960px) { [data-theme="museum"] #menu { border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; } }
+[data-theme="museum"] h2 { display: block; text-align: center; font-weight: 300; font-size: clamp(1.7rem, 6vw, 2.5rem); letter-spacing: .01em; }
+[data-theme="museum"] h2::after { display: block; width: 56px; height: 3px; margin: 10px auto 0; transform-origin: 50% 50%; }
+/* each story is an exhibit: the picture in its frame, then the label */
+[data-theme="museum"] .cards { gap: 46px 30px; }
+[data-theme="museum"] article { overflow: visible; border: 0; background: none; padding: 0 6px; }
+[data-theme="museum"] article.in:hover { transform: none; }
+[data-theme="museum"] .media { overflow: visible; }
+[data-theme="museum"] .has-pic .media { aspect-ratio: auto; background: none; }
+[data-theme="museum"] .media img { position: static; flex: none; height: auto; aspect-ratio: 4 / 3; background: #c9c2b6; border: 14px solid #fdfcf9;
+  outline: 6px solid #2b2420; box-shadow: 0 0 0 6px #2b2420, 0 22px 30px 4px rgba(50,35,20,.35); }
+[data-theme="museum"] article:hover .media img { transform: none; }
+[data-theme="museum"] .has-pic .meta { top: 22px; left: 22px; right: 22px; }
+[data-theme="museum"] article h3 { font-weight: 500; font-size: 1.3rem; line-height: 1.3; letter-spacing: 0; }
+[data-theme="museum"] .has-pic h3 { margin: 26px 6px 0; padding: 14px 16px 0; color: var(--text); background: var(--card); text-shadow: none; }
+[data-theme="museum"] .txt { margin: 0 6px; padding: 8px 16px 14px; background: var(--card); box-shadow: 0 8px 14px rgba(50,35,20,.18); }
+/* with no picture the headline is painted on an oxblood wall panel */
+[data-theme="museum"] .no-pic .media { min-height: 230px; padding: 58px 22px 22px; color: #f8f3ea; border: 0; outline: 6px solid #2b2420;
+  box-shadow: 0 0 0 6px #2b2420, 0 22px 30px 4px rgba(50,35,20,.35); }
+[data-theme="museum"] .no-pic .media::before { display: none; }
+[data-theme="museum"] .no-pic h3 { font-weight: 300; font-size: 1.75rem; line-height: 1.22; }
+[data-theme="museum"] .no-pic .txt { margin-top: 20px; }
+[data-theme="museum"] .no-pic .meta .tag { color: #6b1f24; background: #f8f3ea; }
+[data-theme="museum"] .src::before { width: 8px; height: 8px; background: currentColor; }
+@media (min-width: 720px) { [data-theme="museum"] #top article:first-child h3, [data-theme="museum"] body[data-view="category"] article:first-child h3 { font-size: 2rem; } }
+/* settings and profile: a label mounted on the wall, and a framed portrait */
+[data-theme="museum"] .panel { box-shadow: 0 14px 28px rgba(50,35,20,.22); }
+[data-theme="museum"] .panel h2.sub { font-weight: 500; }
+[data-theme="museum"] .links .name { font-weight: 300; font-size: 1.45rem; }
+[data-theme="museum"] .hero .avatar.big { border-radius: 0; margin: 12px 0; border: 10px solid #fdfcf9; box-shadow: 0 0 0 7px #2b2420, 0 18px 26px 7px rgba(50,35,20,.35); }
+[data-theme="museum"] .panel .hero .who { padding: 8px 22px; font-weight: 300; background: var(--card2); border-left: 4px solid #6b1f24;
+  font-size: min(1.8rem, calc((min(100vw, 590px) - 120px) / var(--word, 1) / .6)); }

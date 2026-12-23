@@ -112,6 +112,44 @@
 @keyframes g-key { from { opacity: 0; } }
 @keyframes g-cursor { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0; } }
 
+/* Photojournalism: the shutter opens on a print */
+[data-type="shutter"] .g-card { padding: 40px 18px 34px; color: #000; background: #fff; animation: g-shutter 1s cubic-bezier(.5,0,.2,1) both;
+  clip-path: polygon(50% -150%, 175% -25%, 175% 125%, 50% 250%, -75% 125%, -75% -25%); }
+[data-type="shutter"] .g-hello { font-weight: 900; letter-spacing: -.04em;
+  font-size: min(clamp(2rem, 9vw, 4rem), calc((min(100vw, 608px) - 88px) / max(var(--word, 10), 10) / .66)); }
+[data-type="shutter"] .g-date { color: #333; }
+@keyframes g-shutter { from { clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%, 50% 50%, 50% 50%); } }
+
+/* Museum exhibition: a spotlight comes on in a dark room */
+#greeting[data-type="spotlight"] { color: #f8f3ea; background: #171210; }
+[data-type="spotlight"] .g-card { padding: 60px 8px; isolation: isolate; animation: g-spot 1.2s ease-out both; }
+[data-type="spotlight"] .g-card::before { content: ""; position: absolute; z-index: -1; inset: -30% -20%;
+  background: radial-gradient(closest-side, rgba(255,236,196,.3), rgba(255,236,196,.14) 65%, transparent); }
+[data-type="spotlight"] .g-hello { font-weight: 300; letter-spacing: 0;
+  font-size: min(clamp(2rem, 9vw, 4rem), calc((min(100vw, 608px) - 64px) / max(var(--word, 10), 10) / .6)); }
+[data-type="spotlight"] .g-date { color: #e0d3bf; }
+@keyframes g-spot { from { clip-path: circle(0 at 50% 0); opacity: 0; } 30% { opacity: 1; } to { clip-path: circle(150% at 50% 0); } }
+
+/* Retro glass: a shine passes across a glossy plate */
+[data-type="shine"] .g-card { overflow: hidden; padding: 40px 18px; border-radius: 26px; border: 1px solid #a8e2ff; animation: g-fade .4s both;
+  background: linear-gradient(#2b6aae, #154a8c 50%, #052352 50%, #0c3a78); box-shadow: inset 0 1px 0 #fff, 0 20px 46px rgba(0,0,0,.5); }
+[data-type="shine"] .g-card::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 35%; opacity: 0; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); animation: g-shine 1.1s .25s ease-in-out; }
+[data-type="shine"] .g-hello { font-weight: 700; text-shadow: 0 -1px 0 #000;
+  font-size: min(clamp(1.7rem, 8vw, 3.4rem), calc((min(100vw, 608px) - 90px) / max(var(--word, 10), 10) / .66)); }
+[data-type="shine"] .g-date { color: #d6ebff; }
+@keyframes g-shine { from { transform: translateX(-160%) skewX(-18deg); opacity: 1; } to { transform: translateX(420%) skewX(-18deg); opacity: 1; } }
+
+/* Colour: three colours merge above the words */
+[data-type="merge"] .g-art { display: block; width: 220px; height: 160px; margin: 0 auto 26px; background-repeat: no-repeat; background-blend-mode: screen;
+  background-image: radial-gradient(circle closest-side, #3b7ef0 98%, transparent), radial-gradient(circle closest-side, #e2557f 98%, transparent),
+    radial-gradient(circle closest-side, #2faf6a 98%, transparent);
+  background-size: 108px 108px; background-position: 50% 0, 22% 100%, 78% 100%; animation: g-merge 1.2s cubic-bezier(.3,.8,.3,1) both; }
+[data-type="merge"] .g-hello { font-weight: 800; letter-spacing: -.03em;
+  font-size: min(clamp(2rem, 9vw, 4rem), calc((min(100vw, 608px) - 48px) / max(var(--word, 10), 10) / .66)); }
+[data-type="merge"] .g-hello, [data-type="merge"] .g-date { animation: g-fade .6s .5s both; }
+@keyframes g-merge { from { background-position: 50% -160px, -200px 260px, 420px 260px; } }
+
 /* a phone held sideways: everything smaller, so a long name fits */
 @media (max-height: 500px) {
   #greeting { padding: 12px 24px; }
@@ -119,7 +157,9 @@
   .g-date { margin-top: 8px; }
   [data-type="sunrise"] .g-art { height: 56px; margin-bottom: 12px; }
   [data-type="sunrise"] .g-art::before { width: 80px; height: 80px; margin-top: 16px; }
-  [data-type="sweep"] .g-art { display: none; }
+  [data-type="sweep"] .g-art, [data-type="merge"] .g-art { display: none; }
+  [data-type="shutter"] .g-hello, [data-type="spotlight"] .g-hello, [data-type="shine"] .g-hello, [data-type="merge"] .g-hello { font-size: clamp(1.2rem, 8vh, 2rem); }
+  [data-type="shutter"] .g-card, [data-type="spotlight"] .g-card, [data-type="shine"] .g-card { padding-top: 16px; padding-bottom: 16px; }
   [data-type="sweep"] .g-hello, [data-type="write"] .g-hello, [data-type="typeset"] .g-hello, [data-type="type"] .g-hello {
     font-size: clamp(1.2rem, 7vh, 1.9rem); line-height: 1.25; }
   [data-type="write"] .g-card, [data-type="typeset"] .g-card { padding-top: 16px; padding-bottom: 16px; }
