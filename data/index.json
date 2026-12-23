@@ -1,39 +1,143 @@
 {
-  "updated": "2026-12-23T00:44:03+02:00",
-  "seeded": true,
+  "updated": "2026-12-23T11:21:54+02:00",
   "categories": [
     {
       "key": "aviation",
       "label": "Aviation",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "stale": false,
-      "count": 3
+      "count": 8
     },
     {
       "key": "defence",
       "label": "Defence",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "stale": false,
-      "count": 3
+      "count": 5
     },
     {
       "key": "technology",
       "label": "Technology",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "stale": false,
-      "count": 5
+      "count": 6
     },
     {
       "key": "general",
       "label": "General",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "stale": false,
-      "count": 5
+      "count": 9
     },
     {
       "key": "bulgaria",
       "label": "Bulgaria",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "politics",
+      "label": "Politics",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 10
+    },
+    {
+      "key": "business",
+      "label": "Business",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 10
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 8
+    },
+    {
+      "key": "maritime",
+      "label": "Maritime",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 3
+    },
+    {
+      "key": "space",
+      "label": "Space",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "cars",
+      "label": "Cars",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "sports",
+      "label": "Sports",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 10
+    },
+    {
+      "key": "cinema",
+      "label": "Cinema",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 4
+    },
+    {
+      "key": "pop",
+      "label": "Pop",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "gaming",
+      "label": "Gaming",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "biology",
+      "label": "Biology",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 3
+    },
+    {
+      "key": "chemistry",
+      "label": "Chemistry",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 3
+    },
+    {
+      "key": "health",
+      "label": "Health",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "climate",
+      "label": "Climate",
+      "date": "2026-12-23",
+      "stale": false,
+      "count": 5
+    },
+    {
+      "key": "animals",
+      "label": "Animals",
+      "date": "2026-12-23",
       "stale": false,
       "count": 3
     }

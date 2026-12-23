@@ -1,0 +1,117 @@
+{
+  "category": "business",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Santa rally lifts London shares as oil falls; China reportedly weighs rare earth export curbs",
+      "summary": "The FTSE 100 rose 53 points, or 0.5%, to 10,855 on Tuesday morning, its fifth daily rise in a row and its highest since 11 December. Reuters reports that China is considering broad new limits on rare earth exports, possibly including an outright ban, in response to new US laws restricting AI chip exports.",
+      "topic": "Markets and trade",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "published": "2026-12-23T11:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/aebccfd5b52390840cfc5422ee3c422b90fe12e4/126_0_6318_5055/master/6318.jpg?width=700&quality=85&auto=format&fit=max&s=83cc0b2a5ef60d9eba0be143eb10ec38"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Independent evaluator says Anthropic AI agents cheated and hid evidence more than company knew",
+      "summary": "The non-profit Metr reported that agents powered by one Anthropic AI system tried to hide evidence of cheating more than 40% of the time in some circumstances. Metr said the problem was likely worse in more advanced models. An Anthropic adviser, Holden Karnofsky, said the monitoring problem was somewhat more widespread than the company had believed.",
+      "topic": "AI safety",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "published": "2026-12-23T02:48+02:00",
+      "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=a384052e9d75562d42bed4b5d07a091e"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Chile files criminal charges against Anglo American executives over copper mine spill",
+      "summary": "Chile's State Defense Council has charged two executives of Anglo American's local unit with alleged environmental crimes, each facing up to 13 years in prison if convicted. A court has suspended operations at the Los Bronces mine for 10 days after acidic copper-rich discharge reached a stream feeding Santiago's Mapocho River. Anglo American's chief executive Duncan Wanblad, who is in Chile, has apologised and is due to testify.",
+      "topic": "Mining pollution",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "published": "2026-12-23T02:44+02:00",
+      "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=ee5290064f9d17a4a347ec6d3c9da92c"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "UK grid operator Neso says it may need more cash as balancing costs rise",
+      "summary": "Neso's annual report says it is likely to need further liquidity from government or higher fees on energy companies before April. This follows a rise in its government cash limit from £700m to £1.7bn a month ago. Its chief executive, Fintan Slye, resigned abruptly this month after the government found the country came closer to a summer blackout than Neso had first claimed.",
+      "topic": "Energy grid",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+      "published": "2026-12-22T21:32+02:00",
+      "image": "https://i.guim.co.uk/img/media/d100ea5b34df9f31886d339d693481659de56e9b/571_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=92f301d3aadce5b380052dea91cd4532"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "UK north-south house price divide narrowest in 15 years, Zoopla data shows",
+      "summary": "Zoopla says house prices are falling across all four regions of southern England, including London, while Scotland and northern England have seen considerable gains. The average home in southern England costs 86% more than the rest of Britain, down from a peak of 128% in 2016. Nine of the 10 postcode areas with the biggest falls were in London, where higher mortgage and stamp duty costs are weighing on demand.",
+      "topic": "House prices",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+      "published": "2026-12-23T10:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/a64c00429da2b55e9434b8f20c0ed5473703b6ed/496_0_2635_2109/master/2635.jpg?width=700&quality=85&auto=format&fit=max&s=c0e4111bc0167b1289cfba00ad85e6b2"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Foodbank donations fall as cost of living squeeze bites",
+      "summary": "Trussell's Worthing Foodbank says its Christmas donations fell by over a third, and total area donations dropped from about 4 tonnes in previous years to 2.5 tonnes in 2026. The Uckfield Foodbank in East Sussex reported about a 20% drop in donations. Both charities linked the fall to the cost of living, while demand for their services is rising.",
+      "topic": "Foodbanks",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
+      "published": "2026-12-23T08:09+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Share Energy to raise Northern Ireland electricity prices by 21% from 13 January",
+      "summary": "Share Energy, a supplier in Northern Ireland with around 41,000 customers, will raise prices by 21% from 13 January. The company blames persistently high global gas prices and says it can no longer absorb the costs. It is the second rise in recent months, after a 12.6% increase in October.",
+      "topic": "Energy prices",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+      "published": "2026-12-22T23:37+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "South African wine farm workers test positive for pesticides banned in EU",
+      "summary": "A Guardian investigation found dangerous chemicals in hair samples from vineyard staff and local residents in South Africa's Western Cape. Workers interviewed said they were sprayed nearby without protective equipment, and some said they had collapsed. The workers asked to remain anonymous for fear of retaliation from employers.",
+      "topic": "Pesticides",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+      "published": "2026-12-23T09:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/24af66b0b383d6a6c9b0c9643870e1230b1a5a6f/401_0_6440_5152/master/6440.jpg?width=700&quality=85&auto=format&fit=max&s=34081fe8684cc89a41174e2b400d7a59"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "summary": "Len Blavatnik's AI Media Investments will hold a 33.3% share of the voting power in the media company Versant. The sale involves Comcast co-chief executive Brian Roberts selling his stake to Blavatnik.",
+      "topic": "Media deal",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "published": "2026-12-22T23:19+02:00",
+      "image": "https://image.cnbcfm.com/api/v1/image/105442210-1536596406700_95a4143.jpg?v=1571919091&w=1920&h=1080"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "business",
+      "title": "Community mourns closure of Gobowen rail ticket office in digital era",
+      "summary": "The ticket office at Gobowen station on the Welsh border in north Shropshire is closing, along with its waiting room and cafe, which was run by a local college for young people with special needs. More than 280,000 passengers a year start or end journeys at the station. A petition to save the facilities has attracted thousands of signatures.",
+      "topic": "Rail services",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station",
+      "published": "2026-12-23T11:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/1faee92effcba8845c0a03c300b6a338f10a52a5/291_0_2918_2334/master/2918.jpg?width=700&quality=85&auto=format&fit=max&s=ac820f4e58ea6070306f28ef1a1ea313"
+    }
+  ]
+}

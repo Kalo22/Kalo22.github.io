@@ -1,0 +1,51 @@
+{
+  "category": "cinema",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "Clint Eastwood, Oscar-winning director and Dirty Harry star, dies at 96",
+      "summary": "Clint Eastwood died of natural causes at his home in Carmel, California, at age 96, according to his representative. He won four Academy Awards from 11 nominations, including best director and best picture for Unforgiven and Million Dollar Baby. He was known for Westerns and for the Dirty Harry films.",
+      "topic": "Clint Eastwood",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/",
+      "published": "2026-12-23T03:46+02:00",
+      "image": "https://www.indiewire.com/wp-content/uploads/2020/06/1810D07_UH003.jpg?w=650"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "US domestic box office passes $10 billion for the first time since 2019",
+      "summary": "According to Rentrak data, the 2026 US domestic box office stood at $9.99 billion on Monday and was expected to pass $10 billion on Tuesday. That would be the first time since 2019 that the total has reached this level. Summer 2026 also set a record at $4.765 billion.",
+      "topic": "Box office",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
+      "published": "2026-12-23T02:16+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/V1-0001_bnd_itlrA_t_4k_rec709_full.89513-H-2026.jpg?w=1296&h=730&crop=1"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "Nocturne creator says killer Jurek Walter may have survived the season 1 finale",
+      "summary": "In the Apple TV series Nocturne's season 1 finale, Jurek Walter is shot several times and falls into a freezing river. Creator Rowan Joffé said that, given how resilient the character is, he may have survived, and that future seasons could reveal more. Lead actor Stephen Graham said viewers would have to see whether a body washes up.",
+      "topic": "Nocturne TV",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
+      "published": "2026-12-23T10:00+02:00",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Nocturne_Photo_011001.jpg?w=650"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "Daniel Radcliffe says he does not want to return as Harry Potter in Cursed Child",
+      "summary": "Daniel Radcliffe said on Sam Roberts' Show that he does not have the desire to reprise his role as Harry Potter in the Broadway stage production Harry Potter and the Cursed Child. His former co-stars Rupert Grint and Tom Felton are reprising their roles in the production.",
+      "topic": "Harry Potter",
+      "source": "Deadline Film",
+      "url": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
+      "published": "2026-12-23T04:18+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/daniel-radcliffe-harry-potter.jpg"
+    }
+  ]
+}

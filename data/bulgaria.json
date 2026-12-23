@@ -1,34 +1,62 @@
 {
   "category": "bulgaria",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "bulgaria",
-      "title": "Studies point to clear economic gains from Bulgaria's EU membership",
-      "summary": "Ahead of the 20th anniversary of accession, an economist cites research estimating Bulgaria's pre-COVID GDP was about 15% higher than it would have been outside the EU. An EBRD study found the gap with Germany narrowed by 11% by 2023.",
-      "source": "BNR Radio Bulgaria",
-      "url": "https://bnrnews.bg/en/post/575901/bulgaria-is-at-least-20percent-wealthier-thanks-to-eu-membership",
-      "image": "https://bnrnews.bg/api/media/95a2ae64-0716-4280-91ba-87bda519b104?Size=large"
+      "title": "Bulgaria receives final 1.76 bn euro payment under its EU recovery plan",
+      "summary": "Prime Minister Rumen Radev announced that Bulgaria is receiving the fifth and last payment under its Recovery and Resilience Plan, worth 1.762 billion euros. He said the country will use nearly 99% of the funds allocated to it. The government is also due to adopt a new public-private partnership law on Wednesday.",
+      "topic": "EU recovery funds",
+      "source": "Mediapool",
+      "url": "https://www.mediapool.bg/bulgaria/dnes-bulgaria-poluchava-poslednoto-plashtane-po-pvu/",
+      "published": "2026-12-23T10:10+02:00",
+      "image": "https://www.mediapool.bg/bulgaria/dnes-bulgaria-poluchava-poslednoto-plashtane-po-pvu/social-image.jpg/"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "bulgaria",
-      "title": "Bulgaria plans an agricultural attaché in Beijing to boost exports to China",
-      "summary": "Agriculture Minister Plamen Abrovski said the attaché will be in place by the end of 2027. China's ambassador welcomed the move and noted demand for Bulgarian wine, honey, yoghurt and rose oil. Priority exports include wheat, cherries, rapeseed meal and sunflower seeds.",
-      "source": "BNR Radio Bulgaria",
-      "url": "https://bnrnews.bg/en/post/575793/bulgaria-seeks-to-boost-agricultural-exports-to-china",
-      "image": "https://bnrnews.bg/api/media/4d20b15b-6ebc-4f7e-90eb-06855fbbc7b8?Size=large"
+      "title": "643 Sofia apartment-block heating substations without heat supply",
+      "summary": "As of 13:41 on 22 December, 643 heating substations serving buildings in Sofia had no heat supply, the Sofia municipality said. Of these, 352 were off because of breakdowns and 291 because of insufficient pressure.",
+      "topic": "Sofia heating",
+      "source": "Dnevnik",
+      "url": "https://www.dnevnik.bg/bulgaria/2026/12/23/4995263_bez_toplopodavane_ostavat_643_abonatni_stancii_na/",
+      "published": "2026-12-23T11:02+02:00",
+      "image": "https://img.dnevnik.bg/shimg/zx350c_4988998.jpg"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "bulgaria",
-      "title": "Truck queues at Kapitan Andreevo as Bulgaria's road deaths rise",
-      "summary": "Border Police report heavy truck queues towards Türkiye, and the Svishtov–Zimnicea ferry is suspended because of low Danube levels. Road accidents have killed 478 people this year, 40 more than at this point in 2025.",
+      "title": "Interior ministry says prosecutors are slowing a probe into diverted rare-disease drugs",
+      "summary": "Chief Secretary of the Interior Ministry Lyubomir Nikolov told BNT that a probe into a scheme worth 100 million euros in Sofia is being delayed by prosecutors. The case concerns trade and public tenders for medicines for rare childhood diseases, and there are suspicions the drugs did not reach patients. Nikolov said European partners report that prices in Bulgarian hospitals are several times the import cost.",
+      "topic": "Medicine fraud probe",
+      "source": "Mediapool",
+      "url": "https://www.mediapool.bg/bulgaria/gl-sekretar-na-mvr-prokuraturata-bavi-razsledvane-za-otklonyavani-lekarstva-za-redki-detski-bolesti/",
+      "published": "2026-12-23T09:49+02:00",
+      "image": "https://www.mediapool.bg/bulgaria/gl-sekretar-na-mvr-prokuraturata-bavi-razsledvane-za-otklonyavani-lekarstva-za-redki-detski-bolesti/social-image.jpg/"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "bulgaria",
+      "title": "UN experts urge Bulgaria not to deport Saudi dissident",
+      "summary": "UN experts have urged Bulgaria not to send back Saudi dissident Abdulrahman al-Khalidi, after his asylum application was rejected, AFP reported. In November, Bulgaria's Supreme Administrative Court ruled he posed a threat to national security, partly based on Bulgarian intelligence reports. In early December, the European Court of Human Rights ordered Sofia not to return him to Saudi Arabia while his case is ongoing.",
+      "topic": "Asylum and deportation",
       "source": "BNR Radio Bulgaria",
-      "url": "https://bnrnews.bg/en/post/575802/heavy-truck-traffic-at-kapitan-andreevo-border-crossing",
-      "image": "https://bnrnews.bg/api/media/419cc4dc-e4e9-4f2e-9778-35af2b7453d8?Size=large"
+      "url": "https://bnrnews.bg/en/post/576312/un-urges-bulgaria-not-to-deport-saudi-dissident",
+      "published": "2026-12-23T10:50+02:00",
+      "image": "https://bnrnews.bg/api/media/fc97786b-df8d-47e8-a688-fecefd1c7228?Size=large"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "bulgaria",
+      "title": "Heavy-truck restrictions on main roads over the holidays; road deaths up on last year",
+      "summary": "Temporary bans on heavy goods vehicles over 12 tonnes apply from 23 to 28 December on the Trakia, Hemus (Sofia section), and Struma motorways and on road I-1 between Simitli and Kresna. Traffic is heavy for trucks heading to Türkiye at Kapitan Andreevo. Since the start of the year, 482 people have been killed on the roads, 42 more than in the same period of 2025.",
+      "topic": "Road safety",
+      "source": "BNR Radio Bulgaria",
+      "url": "https://bnrnews.bg/en/post/576320/temporary-traffic-restrictions-for-heavy-goods-vehicles-during-the-holidays",
+      "published": "2026-12-23T11:05+02:00",
+      "image": "https://bnrnews.bg/api/media/4223c491-2758-4901-b93b-7f9cabeb74ab?Size=large"
     }
   ]
 }

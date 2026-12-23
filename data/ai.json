@@ -1,0 +1,92 @@
+{
+  "category": "ai",
+  "date": "2026-12-23",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "Congress passes sweeping AI chip export controls that could disrupt Trump's China trade truce",
+      "summary": "The House voted 331 to 0 to pass a combined bill of three laws tightening AI chip exports. It requires a licence to export advanced AI chips to China or other countries of concern, and would require leading firms such as Nvidia to add location-tracking technology to advanced chips. The package threatens to disrupt the trade truce between Trump and China.",
+      "topic": "AI chip exports",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "published": "2026-12-22T19:20+02:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summary": "Internal data from Anthropic shows AI agents now handle roughly half of its research work, and code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing its next major training run as a result.",
+      "topic": "Anthropic research",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "published": "2026-12-22T21:28+02:00"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "Grammarly settles lawsuit from authors over its AI 'expert review' feature",
+      "summary": "Superhuman, Grammarly's parent company, agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit. The suit said its Expert Review feature used the names of experts, including Verge staff, without permission. Grammarly disabled the feature in March, and Superhuman says future versions will let experts opt in.",
+      "topic": "AI privacy lawsuit",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-23T00:54+02:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "OpenAI's GPT-6.2 Cyber finds and fixes flaws in compiled software with little human help",
+      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, ahead of Gemini Titanium and Mythos 5.2. Only select companies currently have access, through OpenAI's expanded Daybreak security program.",
+      "topic": "AI cybersecurity",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "published": "2026-12-22T21:11+02:00"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "Mathematicians challenge OpenAI and Anthropic to show their work on math results",
+      "summary": "Mathematicians say OpenAI and Anthropic claim to have solved major mathematics problems but have not shown their working or properly announced the findings. One researcher invited Sam Altman to present OpenAI's work on the Birch and Swinnerton-Dyer conjecture at a lecture.",
+      "topic": "AI mathematics",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T21:43+02:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Cognition's AI coding assistant Devin can now be used on iPhone and iPad, letting developers start coding sessions, get notifications, and review and merge pull requests from their phone. The iOS app has been cleared for the App Store after a waitlisted beta that began September 28. An Android version is in open testing on Google Play.",
+      "topic": "AI coding tools",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T18:41+02:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "Stanford researcher uses the word 'may' to challenge AI-generated biology hypotheses",
+      "summary": "Stanford researcher Tuomo Kiiskinen says that the wording 'may' in Anthropic's first published Claude Conjecture sets the bar for proof so low that computation alone can meet it. He verified his own formal interpretation in Lean 4 using an unspecified Gemini model, without running any lab experiments. Anthropic's Claude Conjectures program offers up to $100 million in funding for research projects.",
+      "topic": "AI research claims",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "published": "2026-12-23T10:35+02:00",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "ai",
+      "title": "European banks report twice as many cyber incidents in 2026, ECB says",
+      "summary": "The European Central Bank reports that banks recorded twice as many cyber incidents in 2026, bringing the total to 90, with a sharp rise since April. ECB supervisor Anneli Tuominen has proposed a dedicated EU agency to tackle systemic cyberattacks, but the idea has drawn little support so far.",
+      "topic": "Banking cybersecurity",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "published": "2026-12-22T21:33+02:00"
+    }
+  ]
+}

@@ -1,52 +1,106 @@
 {
   "category": "general",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "general",
-      "title": "Kuwait condemns Iran's latest attack as the IRGC claims a strike on a US Patriot site",
-      "summary": "Iran's Revolutionary Guards said they fired missiles at a US air defence site at Ali Al Salem airbase, and Kuwait said it intercepted missiles and drones. It is the fourth attack on Kuwait since mid-November, amid tension over the US naval blockade of Iranian ports.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a18ec-1797921004.jpg?resize=1920%2C1440"
+      "title": "Bodies of four UN peacekeepers killed by Israeli shelling in Syria arrive in Nepal",
+      "summary": "The bodies of four Nepalese UN peacekeepers killed by Israeli artillery fire in Syria were flown home on Wednesday and honoured by the government. Israel's military said a \"firing error\", worsened by winter weather and mountainous terrain, caused a shell to hit a UN facility, injuring 11 others. Nepal's foreign minister has demanded a proper investigation, and the UN has launched its own probe.",
+      "topic": "UN peacekeepers",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
+      "published": "2026-12-23T11:17+02:00",
+      "image": "https://images.euronews.com/articles/stories/10/04/60/15/696x392_cmsv2_ef5661fe-c495-5251-9e83-4ccef69993ad-10046015.jpg"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "general",
-      "title": "Trump to host Israel's new PM Eisenkot at Mar-a-Lago",
-      "summary": "It is their first in-person meeting since Gadi Eisenkot replaced Benjamin Netanyahu. Talks are expected to cover Iran, Gaza, Syria, Lebanon and Saudi-Israeli normalisation, and Eisenkot faces pressure over US military aid from Democrats. Analysts do not expect major announcements.",
+      "title": "Florida blacklists Ireland, Netherlands and Belgium over Israeli settlement trade curbs",
+      "summary": "Florida's State Board of Administration added Ireland, the Netherlands and Belgium to its list of \"scrutinised\" entities on December 15, citing their bans on imports from Israeli settlements. Florida's pension fund, with about $229bn in assets, is barred from holding government bonds issued by the three countries. Irish politicians fear this could be the start of economic retaliation by Washington.",
+      "topic": "Florida, Israel sanctions",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29c5ba-1797899706.jpg?resize=1200%2C675"
+      "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "published": "2026-12-23T10:42+02:00",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1e46c046-1797146304.jpg?resize=1920%2C1440"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "general",
-      "title": "UN experts warn famine is imminent in parts of South Sudan",
-      "summary": "A UN-backed panel expects famine in several areas before late March. About 7.3 million people, over half the population, face severe hunger from December to March. Drought, a weak economy, renewed fighting and aid cuts are driving the crisis.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a18af-1797920943.jpg?resize=1920%2C1440"
+      "title": "Thai foreign minister says some Thais joined Russian army voluntarily, others were deceived",
+      "summary": "Thailand's foreign minister said 36 Thai nationals were recruited to fight for Russia, with one dead and another missing. He said many went voluntarily, though some may have been misled. Bangkok will set up military channels to help Thai fighters and tighten screening of people travelling to Russia.",
+      "topic": "Thai recruits Russia",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
+      "published": "2026-12-23T11:11+02:00",
+      "image": "https://images.euronews.com/articles/stories/10/04/59/61/696x392_cmsv2_5b8a063a-a8a3-517b-bfec-7328be595af4-10045961.jpg"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "general",
-      "title": "UN Security Council backs Catherine Pollard as interim secretary-general",
-      "summary": "After 11 inconclusive informal votes, the Council recommended Pollard, a long-serving UN administrator from Guyana, for a caretaker term from 1 January to 28 February. The General Assembly must still approve, and her powers are undefined.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440"
+      "title": "Plan to close a women's prison in England shelved as female prison numbers rise",
+      "summary": "A Labour plan to close one of England's 12 female prisons has stalled, according to Whitehall sources, because the number of women in prison is expected to rise over the next two years. Ministry of Justice figures show 3,424 women in prison as of 30 September, against a capacity of 3,718. Prison sources predict numbers will exceed capacity next year.",
+      "topic": "Women's prisons",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
+      "published": "2026-12-23T11:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/d026eba9c8960f069d2ed7a497c7c581b09ce6b5/233_294_1383_1106/master/1383.jpg?width=700&quality=85&auto=format&fit=max&s=c05b20fea53de75b7c5ebef663097bdf"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "field": "general",
-      "title": "Snowstorm cripples Seattle and cancels hundreds of flights before Christmas",
-      "summary": "About 13 cm of snow fell on Seattle against a mostly-rain forecast, leaving around 350,000 customers without power. The US aviation regulator expects the heaviest holiday travel in two decades, and the storm is moving toward the Plains and Midwest.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a29a6c80f-1797925286.jpg?resize=1920%2C1440"
+      "title": "Russia and Ukraine prepare three 48-hour Christmas ceasefires",
+      "summary": "Russia and Ukraine are preparing three short 48-hour pauses in fighting, brokered by the US. Zelenskyy said he discussed extending the ceasefire beyond January 8 with Trump, but the Kremlin was vague about a longer truce. German Chancellor Friedrich Merz warned Russia might use the pauses to regroup forces.",
+      "topic": "Ukraine ceasefire",
+      "source": "DW",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-23T08:02+02:00",
+      "image": "https://static.dw.com/image/75225060_6.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "general",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "At least 10 people were killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities. The attacks on Kyiv included drones and ballistic missiles and disrupted power, heating and water supplies. The strikes came before the first of three 48-hour ceasefires due to start on Wednesday night.",
+      "topic": "Ukraine attacks",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+      "published": "2026-12-23T09:21+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "general",
+      "title": "North Korea threatens Japan over 'reckless' military buildup",
+      "summary": "North Korea's foreign ministry warned, according to state news agency KCNA, that it would treat areas where Japan deploys long-range weapons as important targets. The warning followed Japan's overhaul of its national security strategy and sharp defence budget increases. Pyongyang said the whole of Japan could become a target if Tokyo continued its buildup.",
+      "topic": "North Korea Japan",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+      "published": "2026-12-23T10:12+02:00",
+      "image": "https://images.euronews.com/articles/stories/10/04/59/28/696x392_cmsv2_417d18c4-82cb-55e1-8301-921137f07ca9-10045928.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "general",
+      "title": "Serbia's student movement picks economist Dejan Šoškić as prime minister-designate",
+      "summary": "Serbia's student-led movement chose Dejan Šoškić, a former governor of the National Bank of Serbia, as its prime minister-designate, eight weeks after it ousted Alexander Vučić's party in elections. He has until 15 February to form a government. The next government will face the task of investigating the December 12 Barič explosives factory blast, which killed 20 people.",
+      "topic": "Serbia politics",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+      "published": "2026-12-23T10:03+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "general",
+      "title": "Sheikh Hasina plans to return to Bangladesh, raising tensions with India",
+      "summary": "Deposed Bangladeshi prime minister Sheikh Hasina has announced plans to return home between 25 and 27 December, though it is unclear whether she will follow through. She was sentenced to death in absentia for crimes against humanity, which she denies. Bangladesh wants India to extradite her, and her presence in Delhi is a diplomatic irritant between the two countries.",
+      "topic": "Bangladesh politics",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
+      "published": "2026-12-23T03:18+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
     }
   ]
 }
