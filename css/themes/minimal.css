@@ -1,22 +1,48 @@
-/* Minimal theme: white, black, hairlines and space. No decoration. */
+/* Minimal theme: white, black, Helvetica and space. Its one ornament is the day of the month, set very large. */
 [data-theme="minimal"] {
   --bg: #ffffff; --card: #ffffff; --card2: #f4f4f4; --text: #111111; --muted: #555555;
   --line: #e4e4e4; --link: #111111; --fill: linear-gradient(#111111, #111111); --on-accent: #ffffff;
-  --page: none; --nopic: #f4f4f4; --scrim: 0, 0, 0; --radius: 6px; --statusbar: #111111;
+  --page: none; --nopic: #ffffff; --scrim: 0, 0, 0; --radius: 2px; --statusbar: #111111;
   --display: "Helvetica Neue", Helvetica, Arial, sans-serif; --body: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color-scheme: light;
 }
 [data-theme="minimal"] #bar { height: 2px; }
-[data-theme="minimal"] header h1 { font-weight: 300; letter-spacing: -.03em; font-size: clamp(1.3rem, 6vw, 2.8rem); }
+[data-theme="minimal"] header h1 { font-weight: 300; letter-spacing: -.02em; font-size: clamp(1.1rem, 4.8vw, 1.7rem); }
+[data-theme="minimal"] header[data-day]::after { content: attr(data-day); grid-area: detail; justify-self: start;
+  padding: 16px 4px 0; font: 100 clamp(8rem, 42vw, 14rem)/.8 var(--display); letter-spacing: -.07em;
+  font-variant-numeric: lining-nums; }
+[data-theme="minimal"] #menu-button { border-color: transparent; background: #fff; }
 [data-theme="minimal"] #nav { border-width: 0 0 1px; border-radius: 0; }
-[data-theme="minimal"] h2 { font-size: .85rem; font-weight: 600; letter-spacing: .22em; }
+/* the menu is a plain large list */
+[data-theme="minimal"] #menu { gap: 18px; border-radius: 2px; box-shadow: 0 20px 60px rgba(0,0,0,.14); }
+[data-theme="minimal"] .menu-brand { font-weight: 400; }
+[data-theme="minimal"] .menu-brand svg { display: none; }
+[data-theme="minimal"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+[data-theme="minimal"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; min-height: 48px; font-size: 1.7rem; font-weight: 300;
+  letter-spacing: -.02em; color: var(--text); background: none; }
+[data-theme="minimal"] #menu .menu-list a[aria-current] { font-weight: 700; color: var(--text); background: none; }
+[data-theme="minimal"] #menu .menu-list a:hover { background: var(--card2); }
+[data-theme="minimal"] #menu .menu-list small { font-weight: 400; letter-spacing: 0; }
+[data-theme="minimal"] #menu .menu-foot a[aria-current] { color: #fff; }
+[data-theme="minimal"] #menu .menu-foot a[aria-current] .avatar { background: #fff; color: #111; }
+@media (min-width: 960px) {
+  [data-theme="minimal"] #menu { box-shadow: none; }
+  [data-theme="minimal"] #menu .menu-list a { font-size: 1.25rem; min-height: 44px; }
+}
+[data-theme="minimal"] h2 { font-size: 1.5rem; font-weight: 300; }
 [data-theme="minimal"] h2::after { height: 1px; background: var(--line); }
-[data-theme="minimal"] article { border: 0; border-radius: 0; }
-[data-theme="minimal"] .media { border-radius: var(--radius); }
+[data-theme="minimal"] article { border: 0; border-top: 1px solid var(--text); border-radius: 0; }
+[data-theme="minimal"] .media { border-radius: 0; }
 [data-theme="minimal"] article.in:hover { transform: none; }
 [data-theme="minimal"] article h3 { font-weight: 500; }
-[data-theme="minimal"] .no-pic .media { border: 0; }
+[data-theme="minimal"] .no-pic .media { min-height: 0; padding: 48px 0 0; border: 0; }
 [data-theme="minimal"] .no-pic .media::before { display: none; }
+[data-theme="minimal"] .no-pic .meta { left: 0; }
 [data-theme="minimal"] .txt { padding: 14px 0 0; }
 [data-theme="minimal"] .src { color: var(--muted); }
 [data-theme="minimal"] .src::before { display: none; }
+/* settings and profile: no boxes, only rules */
+[data-theme="minimal"] .panel { border-width: 1px 0 0; border-color: var(--text); border-radius: 0; padding-left: 0; padding-right: 0; }
+[data-theme="minimal"] .links .name { font-weight: 400; font-size: 1.5rem; }
+[data-theme="minimal"] .hero .avatar { box-shadow: none; }
+[data-theme="minimal"] .panel .hero .who { font-weight: 100; font-size: 2.8rem; letter-spacing: -.03em; }

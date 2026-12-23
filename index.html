@@ -34,6 +34,7 @@
 <header>
   <h1 id="title" tabindex="-1">Loading…</h1>
   <p class="date" id="date" hidden></p>
+  <p id="detail"></p>
   <a id="me" href="#/profile" aria-label="Your profile"></a>
 </header>
 <nav id="nav" aria-label="Sections"><span id="pill"></span></nav>
@@ -57,6 +58,11 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.addEventListener("controllerchange", () => { waiting = hadWorker; reload(); });
   addEventListener("viewchange", reload);
   addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }));
+  // the first visit loads its fonts before the service worker is in charge: put them in its font cache too
+  new PerformanceObserver(list => list.getEntries().forEach(({ name }) => {
+    if (name.endsWith(".woff2")) navigator.serviceWorker.ready.then(() => caches.open("morning-scout-fonts"))
+      .then(cache => cache.match(name).then(hit => hit || cache.add(name))).catch(() => {});
+  })).observe({ type: "resource", buffered: true });
 }
 </script>
 </body>

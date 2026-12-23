@@ -147,6 +147,10 @@ function route(moved) {
     (one ? one.label : dateText);
   dateEl.textContent = dateText;
   dateEl.hidden = !(view === "category");
+  // the day of the month shown, for a theme that sets it large
+  const head = title.parentElement;
+  if (latest && (view === "feed" || view === "category")) head.dataset.day = Number(latest.slice(8));
+  else delete head.dataset.day;
   closeMenu();
   const address = view === "feed" ? "#/" : settings ? "#/settings" : hash;
   menuFor(address);

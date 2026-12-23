@@ -65,4 +65,8 @@ export function renderMenu(categories, hasNews, current) {
   foot.append(mine, link("#/settings", "Settings"));
   menu.replaceChildren(brand, list, foot);
   me.replaceChildren(avatar("small"));
+  // the theme's personal line under the date
+  const s = getSettings();
+  sizeName(s.name.trim());
+  document.getElementById("detail").textContent = themeOf(s.theme).detail(s.name.trim());
 }

@@ -1,8 +1,11 @@
 // Morning Scout service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261223-105207";
+const CACHE = "morning-scout-20261223-113710";
 // the news is kept apart, so that a new release does not throw away the copy used offline
 const DATA = "morning-scout-data";
+// fonts too: they are saved when a theme first uses them and kept across releases.
+// A changed font needs a new file name.
+const FONTS = "morning-scout-fonts";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "categories.json",
   "css/base.css", "css/themes/morning.css", "css/themes/newspaper.css", "css/themes/broadcast.css", "css/themes/minimal.css", "css/themes/y2k.css", "css/themes/aero.css", "css/themes/seventies.css", "css/greeting.css",
   "js/themes.js", "js/greeting.js", "js/app.js", "js/feed.js", "js/store.js",
@@ -24,7 +27,7 @@ self.addEventListener("install", e => {
 
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== DATA).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => ![CACHE, DATA, FONTS].includes(k)).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -38,6 +41,14 @@ self.addEventListener("fetch", e => {
       save(req, res, DATA);
       return res;
     }).catch(() => caches.match(req)));
+    return;
+  }
+  if (url.pathname.endsWith(".woff2")) {
+    e.respondWith(caches.open(FONTS).then(c => c.match(req)).then(hit => hit ||
+      fetch(req).then(res => {
+        save(req, res, FONTS);
+        return res;
+      })));
     return;
   }
   // shell files: always the copy saved with this release, so files from two releases are never mixed

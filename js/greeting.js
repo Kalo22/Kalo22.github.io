@@ -27,6 +27,7 @@ window.greet = () => {
   const now = new Date(), hour = now.getHours();
   const hello = hour >= 5 && hour < 12 ? "Good morning" : hour >= 12 && hour < 18 ? "Good afternoon" : "Good evening";
   const name = typeof s?.name === "string" ? s.name.trim().slice(0, 40) : "";
+  sizeName(name);
   const card = document.createElement("div");
   card.className = "g-card";
   const art = document.createElement("span");
