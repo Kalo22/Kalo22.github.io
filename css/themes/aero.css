@@ -1,32 +1,57 @@
-/* Frutiger aero theme: sky, grass and water, glass panels with a glossy shine, bubbles. */
+/* Glass theme: pale blue light behind frosted panes. Only the header and the menu blur what is under them. */
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap;
+  src: url("../../fonts/figtree-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 [data-theme="aero"] {
-  --bg: #bfe6fb; --card: #f4fbff; --card2: #e2f3fd; --text: #06304a; --muted: #2c4d66;
-  --line: #a9d6ef; --link: #00588f; --fill: linear-gradient(#0a78ba 0%, #00679f 50%, #005a8c 51%, #006da8 100%); --on-accent: #ffffff;
-  --page: radial-gradient(circle at 12% 18%, rgba(255,255,255,.9) 0 2px, rgba(255,255,255,.25) 40px, transparent 42px),
-          radial-gradient(circle at 86% 30%, rgba(255,255,255,.85) 0 3px, rgba(255,255,255,.22) 70px, transparent 72px),
-          radial-gradient(circle at 70% 72%, rgba(255,255,255,.8) 0 2px, rgba(255,255,255,.2) 30px, transparent 32px),
-          radial-gradient(140% 55% at 20% 108%, #5cbb3f 0 45%, #a6e27a 60%, transparent 61%),
-          linear-gradient(#7ecbf5, #cdeefd 45%, #eefbe6);
-  --nopic: radial-gradient(circle at 80% 15%, #fff, transparent 45%), linear-gradient(#bfe8ff, #d8f5cf);
-  --scrim: 2, 30, 52; --radius: 18px; --statusbar: #06304a;
-  --display: "Frutiger", "Segoe UI", "Myriad Pro", "Lucida Grande", "Trebuchet MS", sans-serif;
-  --body: "Frutiger", "Segoe UI", "Lucida Grande", "Trebuchet MS", sans-serif;
+  --bg: #dcebfa; --card: rgba(255,255,255,.66); --card2: rgba(255,255,255,.82); --text: #0f2440; --muted: #354a66;
+  --line: rgba(255,255,255,.95); --link: #1a45b8; --fill: linear-gradient(#2456d6, #1a45b8); --on-accent: #ffffff;
+  --page: radial-gradient(circle at 8% 12%, #9fc8ff 0, transparent 34%), radial-gradient(circle at 96% 24%, #cdbbff 0, transparent 30%),
+          radial-gradient(circle at 20% 78%, #a9eadd 0, transparent 32%), radial-gradient(circle at 85% 92%, #a8d2ff 0, transparent 34%);
+  --nopic: linear-gradient(140deg, rgba(255,255,255,.9), rgba(190,216,255,.6)); --scrim: 8, 25, 55; --radius: 24px; --statusbar: #0f2440;
+  --display: "Figtree", system-ui, sans-serif; --body: "Figtree", system-ui, sans-serif;
   color-scheme: light;
 }
-[data-theme="aero"] header h1 { font-weight: 600; text-shadow: 0 1px 0 #fff, 0 0 18px #fff; }
-[data-theme="aero"] .date, [data-theme="aero"] footer { color: var(--text); }
-[data-theme="aero"] #nav { background: rgba(244,251,255,.78); backdrop-filter: blur(12px) saturate(1.6); border-color: #fff;
-  border-radius: 999px; box-shadow: inset 0 1px 0 #fff, 0 8px 22px rgba(0,80,130,.2); }
-[data-theme="aero"] #nav a, [data-theme="aero"] #pill, [data-theme="aero"] .meta span, [data-theme="aero"] #menu-button,
-[data-theme="aero"] .panel button { border-radius: 999px; }
-[data-theme="aero"] h2 { text-transform: none; letter-spacing: 0; font-weight: 600; text-shadow: 0 1px 0 #fff; }
-[data-theme="aero"] h2::after { height: 8px; border-radius: 8px; box-shadow: inset 0 1px 0 rgba(255,255,255,.7); }
-[data-theme="aero"] article { background: linear-gradient(#ffffff, var(--card) 70%, var(--card2)); border: 3px solid rgba(255,255,255,.9);
-  box-shadow: 0 10px 26px rgba(0,70,120,.22); }
-[data-theme="aero"] article.in:hover { box-shadow: 0 16px 34px rgba(0,70,120,.3); }
-/* the glass shine across the top of each card */
-[data-theme="aero"] .media::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 36%; pointer-events: none;
-  background: linear-gradient(rgba(255,255,255,.42), rgba(255,255,255,.08)); border-radius: 0 0 50% 50% / 0 0 40% 40%; }
-[data-theme="aero"] .main-button { box-shadow: inset 0 1px 0 rgba(255,255,255,.6); }
-/* a darker blue: the link sits straight on the sky */
-[data-theme="aero"] .back { color: #004a75; }
+[data-theme="aero"] header h1 { font-weight: 700; letter-spacing: -.025em; }
+/* the name on a frosted card */
+[data-theme="aero"] #detail { margin-top: 16px; padding: 22px 22px 20px; font: 600 2rem/1.2 var(--display); letter-spacing: -.02em;
+  background: linear-gradient(135deg, rgba(255,255,255,.75), rgba(255,255,255,.35)); border: 1px solid #fff; border-radius: 28px;
+  backdrop-filter: blur(16px) saturate(1.6); -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  box-shadow: 0 16px 40px rgba(29,78,160,.16); }
+[data-theme="aero"] #menu-button, [data-theme="aero"] #nav { background: rgba(255,255,255,.66); border: 1px solid #fff;
+  backdrop-filter: blur(16px) saturate(1.6); -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  box-shadow: 0 8px 24px rgba(29,78,160,.16); }
+[data-theme="aero"] #nav, [data-theme="aero"] #nav a, [data-theme="aero"] #pill, [data-theme="aero"] .meta span,
+[data-theme="aero"] #menu-button, [data-theme="aero"] .panel button, [data-theme="aero"] .panel input[type="text"] { border-radius: 999px; }
+/* the menu is a frosted sheet with a pane for each section */
+[data-theme="aero"] #menu { width: calc(100% - 12px); max-width: 420px; border: 1px solid #fff; border-radius: 34px;
+  background: rgba(236,245,255,.74); backdrop-filter: blur(24px) saturate(1.8); -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: 0 24px 60px rgba(15,50,110,.25); }
+[data-theme="aero"] .menu-list { gap: 6px; }
+[data-theme="aero"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; min-height: 52px; color: var(--text);
+  background: rgba(255,255,255,.62); border: 1px solid #fff; border-radius: 18px; font-weight: 600; }
+[data-theme="aero"] #menu .menu-list a[aria-current] { color: #fff; background: var(--fill); }
+[data-theme="aero"] #shade { background: rgba(15,36,64,.3); }
+@media (min-width: 960px) {
+  [data-theme="aero"] #menu { width: 232px; border-width: 0 1px 0 0; border-radius: 0; box-shadow: none; }
+  [data-theme="aero"] #menu .menu-list a { flex: none; min-height: 44px; }
+}
+[data-theme="aero"] h2 { font-weight: 700; }
+[data-theme="aero"] h2::after { height: 2px; background: linear-gradient(90deg, #fff, transparent); }
+[data-theme="aero"] article { box-shadow: 0 14px 34px rgba(29,78,160,.14); }
+[data-theme="aero"] article.in:hover { box-shadow: 0 20px 44px rgba(29,78,160,.22); }
+[data-theme="aero"] .has-pic .media { margin: 8px 8px 0; border-radius: 18px; }
+/* the headline floats on its own pane over the photo */
+[data-theme="aero"] .has-pic h3 { margin: 0 8px 8px; padding: 11px 14px; color: var(--text); text-shadow: none;
+  background: rgba(255,255,255,.88); border: 1px solid #fff; border-radius: 14px; }
+[data-theme="aero"] .has-pic .meta { left: 10px; top: 10px; }
+[data-theme="aero"] .no-pic .media { border-bottom-color: #fff; }
+[data-theme="aero"] .no-pic .media::before { border: 1px solid #fff; background: rgba(255,255,255,.5); opacity: 1; }
+[data-theme="aero"] .src::before { display: none; }
+/* a darker blue: the link sits straight on the coloured light */
+[data-theme="aero"] .back { color: #12338a; }
+/* settings and profile */
+[data-theme="aero"] .panel { border-radius: 30px; box-shadow: 0 16px 40px rgba(29,78,160,.14); }
+[data-theme="aero"] .links li + li { border-top-color: #fff; }
+[data-theme="aero"] .hero .avatar { box-shadow: 0 0 0 6px rgba(255,255,255,.85), 0 14px 30px 4px rgba(29,78,160,.25); }
+[data-theme="aero"] .panel .hero .who { align-self: stretch; padding: 12px; background: rgba(255,255,255,.7); border: 1px solid #fff;
+  border-radius: 18px; }
+@media (min-width: 960px) { [data-theme="aero"] #detail { justify-self: start; min-width: 360px; max-width: 100%; } }

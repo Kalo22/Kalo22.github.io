@@ -1,26 +1,51 @@
-/* News broadcast theme: studio navy, red and white bars, condensed capitals, lower-third headlines. */
+/* News broadcast theme: studio navy, red and white bars, condensed type, the reader's name on the lower third. */
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 400 900; font-display: swap;
+  src: url("../../fonts/barlow-condensed-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 [data-theme="broadcast"] {
   --bg: #06122a; --card: #0d2149; --card2: #15306a; --text: #f4f7ff; --muted: #b9c6e4;
   --line: #2b4a8c; --link: #ffd23f; --fill: linear-gradient(#d0122f, #a80c24); --on-accent: #ffffff;
   --page: linear-gradient(115deg, transparent 0 58%, rgba(60,120,255,.13) 58% 68%, transparent 68% 72%, rgba(60,120,255,.09) 72% 76%, transparent 76%),
           radial-gradient(900px 600px at 80% 0, #173a80, transparent 70%);
   --nopic: linear-gradient(115deg, #15306a 55%, #1d3f88 55% 70%, #15306a 70%); --scrim: 3, 10, 28; --radius: 2px;
-  --display: "HelveticaNeue-CondensedBold", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif-condensed, sans-serif;
+  --display: "Barlow Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
   --body: "Helvetica Neue", Arial, sans-serif;
   color-scheme: dark;
 }
-[data-theme="broadcast"] header h1 { justify-self: start; padding: 4px 14px 6px; color: #0a1a3d; background: #fff;
-  text-transform: uppercase; letter-spacing: 0; border-right: 10px solid #d0122f; }
+[data-theme="broadcast"] header h1 { justify-self: start; padding: 4px 12px 6px; font-size: clamp(1.3rem, 6vw, 2.3rem);
+  letter-spacing: 0; border-bottom: 3px solid #ffd23f; }
 [data-theme="broadcast"] .date { justify-self: start; padding: 3px 14px; color: #0a1a3d; background: #ffd23f; font-weight: 700; }
+/* the lower third: a red flag, the name on white, and the stripe running on under it */
+[data-theme="broadcast"] #detail { justify-self: start; max-width: 100%; margin-top: 14px; padding: 5px 30px 7px 18px;
+  font: 700 1.9rem/1.1 var(--display); color: #0a1a3d; background: #fff; border-left: 22px solid #d0122f;
+  box-shadow: 0 6px 0 -1px #d0122f; clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, calc(100% - 16px) calc(100% + 6px), 0 calc(100% + 6px)); }
 [data-theme="broadcast"] #nav { border-top: 3px solid #d0122f; }
-[data-theme="broadcast"] #menu { border-top: 6px solid #d0122f; }
-[data-theme="broadcast"] #nav a { text-transform: uppercase; font-weight: 700; letter-spacing: .04em; }
-[data-theme="broadcast"] h2 { gap: 0; letter-spacing: .03em; }
+[data-theme="broadcast"] #nav a { font: 700 1.1rem/1.2 var(--display); }
+/* the menu is the programme rundown: one numbered item after another */
+[data-theme="broadcast"] #menu { gap: 6px; border-top: 6px solid #d0122f; border-radius: 4px; }
+[data-theme="broadcast"] .menu-brand { font-size: 1.5rem; }
+[data-theme="broadcast"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; counter-reset: run; }
+[data-theme="broadcast"] #menu .menu-list a { justify-content: flex-start; gap: 12px; padding-left: 0; color: var(--text);
+  border-bottom: 1px solid var(--line); border-radius: 0; font: 700 1.3rem/1.2 var(--display); }
+[data-theme="broadcast"] #menu .menu-list a::before { counter-increment: run; content: counter(run); flex: none; width: 38px;
+  align-self: stretch; display: grid; place-items: center; color: #fff; background: #15306a; font-variant-numeric: tabular-nums; }
+[data-theme="broadcast"] #menu .menu-list a[aria-current] { color: #0a1a3d; background: #fff; }
+[data-theme="broadcast"] #menu .menu-list a[aria-current]::before { background: #d0122f; }
+[data-theme="broadcast"] #menu .menu-list small { margin-left: auto; font-family: var(--body); }
+[data-theme="broadcast"] h2 { gap: 0; font-size: clamp(1.8rem, 6vw, 2.4rem); }
 [data-theme="broadcast"] h2::before { content: ""; align-self: stretch; width: 12px; margin-right: 12px; background: var(--fill); }
 [data-theme="broadcast"] h2::after { height: 6px; margin-left: 16px; background: linear-gradient(90deg, #d0122f 0 40%, #fff 40% 43%, #2b4a8c 43%); }
 [data-theme="broadcast"] article { border-bottom: 5px solid #d0122f; }
-[data-theme="broadcast"] article h3 { text-transform: uppercase; letter-spacing: .01em; }
+[data-theme="broadcast"] article h3 { font-size: 1.6rem; line-height: 1.15; letter-spacing: 0; }
 [data-theme="broadcast"] .has-pic h3 { border-bottom: 3px solid #ffd23f; text-shadow: none; }
 [data-theme="broadcast"] .meta { gap: 0; }
 [data-theme="broadcast"] .meta .age { color: #0a1a3d; background: #fff; }
 [data-theme="broadcast"] .src::before { width: 8px; height: 8px; background: #ff3b52; }
+@media (min-width: 720px) {
+  [data-theme="broadcast"] body[data-view] article:first-child h3 { font-size: 2.4rem; }
+}
+/* settings and profile: studio graphics */
+[data-theme="broadcast"] .panel { border-top: 6px solid #d0122f; }
+[data-theme="broadcast"] .links .name { font-size: 1.45rem; }
+[data-theme="broadcast"] .hero .avatar.big { border-radius: 4px; box-shadow: 0 0 0 3px #fff; }
+[data-theme="broadcast"] .panel .hero .who { align-self: stretch; padding: 6px 14px; color: #0a1a3d; background: #fff;
+  border-left: 18px solid #d0122f; border-bottom: 5px solid #ffd23f; font-size: 2rem; text-align: left; }
