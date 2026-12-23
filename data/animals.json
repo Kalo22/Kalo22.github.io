@@ -6,35 +6,38 @@
     {
       "date": "2026-12-23",
       "field": "animals",
-      "title": "Microplastics found in sea turtle eggs, with more contamination in eggs that failed to develop",
-      "summary": "Microplastics were found in more than three-quarters of olive ridley sea turtle eggs collected at two Pacific coast sites in Panama, according to a study published on Tuesday. Eggs that did not develop contained more than twice as much microplastic as the others. The authors say exposure may begin as early as egg formation, a threat to a species listed as vulnerable.",
+      "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
+      "summary": "About 247 sea turtles have washed up dead in central Philippines since November 27, according to local media, which call it the largest recorded mass turtle die-off in the country. The dead turtles, mostly green turtles and critically endangered hawksbills, were found in 10 municipalities in Romblon province. Officials say the carcasses probably drifted from waters off Sibuyan and Burias islands, and the Romblon governor said there is not yet a scientifically established cause.",
       "topic": "Sea turtles",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/",
+      "published": "2026-12-23T17:34+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23062236/Tortuga_carey_Eretmochelys_imbricata_Anilao_Filipinas_2023-08-21_DD_27_optimized_4000-768x512.jpg",
+      "colour": "#013e6d"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "animals",
+      "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+      "summary": "A study published this week found microplastics in more than three-quarters of olive ridley sea turtle eggs collected at two Pacific coast sites in Panama. Eggs that failed to develop contained more than twice as much microplastic as the others. The researchers, from the UK and Panama, say the findings suggest that exposure to plastic may begin at egg formation.",
+      "topic": "Sea turtles, plastic",
       "source": "The Guardian Animals",
       "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
       "published": "2026-12-22T18:53+02:00",
-      "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=700&quality=85&auto=format&fit=max&s=d5d87aee472ed10938d5c19b07de1751"
+      "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=700&quality=85&auto=format&fit=max&s=d5d87aee472ed10938d5c19b07de1751",
+      "colour": "#54534f"
     },
     {
       "date": "2026-12-23",
       "field": "animals",
-      "title": "Young Maasai warriors take part in Olympic-style sports instead of killing lions",
-      "summary": "At least 140 young Maasai men attended the seventh Maasai Olympics in Kimana, Kenya, choosing to protect lions rather than kill one to mark their coming of age. The biennial event, run by the Big Life Foundation, offers events such as javelin, rungu throwing and running as an alternative way to prove strength and courage. Kenya's 2025 Wildlife Census counted 2,512 lions, down from 2,589 in 2021.",
-      "topic": "Lions and conservation",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
-      "published": "2026-12-22T20:34+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22182801/Maasai-Jump-768x512.png"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "animals",
-      "title": "Social boundaries between spotted hyena clans leave a genetic signature",
-      "summary": "A study in PLOS Biology of spotted hyenas in Tanzania's Ngorongoro Crater, using nearly 30 years of data, found that male movement between clans predicted genetic differences between neighbouring groups better than geographic distance did. The researchers also found that additive genetic variance in fitness differed among clans, which suggests differences in their ability to adapt. Hyenas with more ancestry from outside the crater lived longer and had more offspring.",
-      "topic": "Hyena genetics",
-      "source": "Phys.org Plants and Animals",
-      "url": "https://phys.org/news/2026-12-sociality-genetic-hyena-clans.html",
-      "published": "2026-12-22T21:30+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spotted-hyenas-in-the.jpg"
+      "title": "'I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years",
+      "summary": "Researchers have identified the Miipʉvʉchi shrew (Sorex miipuvuchi), the first land mammal discovered in the United States since 1938. A new species is one that science has not previously described.",
+      "topic": "New species",
+      "source": "Live Science",
+      "url": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years",
+      "published": "2026-12-22T20:58+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/XqoMy2PRJ2zjLgyDEkS52X-1920-80.jpg",
+      "colour": "#040404"
     }
   ]
 }

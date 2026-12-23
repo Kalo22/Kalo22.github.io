@@ -6,35 +6,38 @@
     {
       "date": "2026-12-23",
       "field": "chemistry",
-      "title": "Room-temperature process turns surplus sulfur into polymers without a catalyst",
-      "summary": "University of Osaka researchers developed a green method that makes polymers (long-chain materials) from surplus sulfur in water at room temperature, without a catalyst, which is a substance that speeds up a reaction. The method gave 1.2 times as much polymer per unit of sulfur as the previous method, and hydrogen sulfide was below the detection limit. Sulfur is a refining byproduct, with a surplus of about 7 million metric tons each year. The work is published in ACS Sustainable Chemistry & Engineering.",
-      "topic": "Green polymers",
-      "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
-      "published": "2026-12-23T07:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surplus-sulfur-transfo.jpg"
+      "title": "AI model identifies superconductors and predicts their critical temperature, with one prediction confirmed in the lab",
+      "summary": "Researchers have built an artificial intelligence model that identifies superconductors, which conduct electricity with no resistance, and predicts the temperature below which they become superconducting. The team tested its prediction that PtPb3Bi becomes superconducting below about 3 K and confirmed it experimentally. The work was published in Nature Materials.",
+      "topic": "Superconductors, AI",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/materials/electronic-materials/ai-superconductor-chemical-bonding-crystal-structure/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-23T17:37+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/New-AI-model-uncovers-chemical-clues-to-superconductivity---722950:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#4e4b4a"
     },
     {
       "date": "2026-12-23",
       "field": "chemistry",
-      "title": "Aluminum catalyst makes long-chain, recyclable sulfur-containing plastics",
-      "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology used an aluminum catalyst to produce sulfur-containing plastics with unusually long polymer chains. Simulations indicated that aluminum resisted sulfur-related deactivation better than chromium, cobalt or zinc catalysts. The plastics could be made into fibers and foams, 3D printed and chemically broken down, and the findings appear in Angewandte Chemie.",
-      "topic": "Catalysts, plastics",
-      "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
-      "published": "2026-12-23T05:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg"
+      "title": "Mitsubishi Chemical considers spinning off its methyl methacrylate business by fiscal 2027",
+      "summary": "Mitsubishi Chemical Group is considering spinning off its methyl methacrylate (MMA) business, in which it holds the world's largest market share, and aims to complete the move during fiscal 2027. The company says the business faces difficult market conditions and growing competition from China. The unit had annual sales of close to $2 billion and an operating loss in fiscal 2025, and its operating profit margin is expected to be just 3% in fiscal 2026.",
+      "topic": "Chemical business",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/business/petrochemicals/mitsubishi-spin-off-mma-acrylic/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-23T13:00+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/Mitsubishi-to-spin-off-its-world-number-one-MMA-business---722803:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#3d8ec5"
     },
     {
       "date": "2026-12-23",
       "field": "chemistry",
-      "title": "Ball mill speeds up amide synthesis and cuts solvent use",
-      "summary": "Hokkaido University researchers used a ball mill, a grinding device, to make amide compounds, which are found in proteins and many medicines. Reaction time fell from up to 48 hours to 60 minutes, or to as little as 3 minutes at higher catalyst loading. The method used about one-sixth as much organic solvent as conventional methods, according to the study in Angewandte Chemie International Edition.",
-      "topic": "Sustainable synthesis",
+      "title": "Light-responsive dyes change hair colour within minutes in lab tests",
+      "summary": "Scientists from NTU Singapore and Procter & Gamble developed dyes that turned human hair samples magenta or cyan within minutes under ultraviolet light. The colours lasted a few hours under normal lighting and returned to colourless under intense white light. No cytotoxicity or phototoxicity was detected under the conditions tested, but the researchers say further safety testing is needed before cosmetic use.",
+      "topic": "Hair dyes",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html",
-      "published": "2026-12-22T20:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/making-amide-synthesis.jpg"
+      "url": "https://phys.org/news/2026-12-eco-friendly-responsive-dyes-hair.html",
+      "published": "2026-12-23T18:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ecofriendly-light-resp.jpg",
+      "colour": "#755351"
     }
   ]
 }

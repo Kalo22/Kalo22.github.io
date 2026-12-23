@@ -6,57 +6,83 @@
     {
       "date": "2026-12-23",
       "field": "defence",
-      "title": "SpaceX, Anduril and Palantir win Pentagon drone-swarm software contest",
-      "summary": "On December 11, SpaceX, Anduril and Palantir won a Defense Innovation Unit contest to demonstrate software that could control a mixed fleet of drones. They will now join the Autonomous Vehicle Orchestrator programme to turn the prototype into a production-ready system. Lawmakers and allied officials are wary of SpaceX's dependence on CEO Elon Musk, after his decisions to limit services the Ukrainian military relied on.",
-      "topic": "Drone warfare",
-      "source": "Defense One",
-      "url": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
-      "published": "2026-12-22T20:59+02:00",
-      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/22/GettyImages_2275029244/large.jpg"
+      "title": "US clears potential arms sales to Saudi Arabia, Canada and UK",
+      "summary": "The State Department approved a series of potential foreign military sales on Monday. The largest is a ballistic missile warning and satellite communications system for Saudi Arabia, valued at up to $12 billion, though a prime contractor still has to be chosen through competition. Canada was also cleared to buy up to 16 UH-60M Black Hawk helicopters, in a deal worth up to roughly $1.3 billion.",
+      "topic": "Arms sales",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+      "published": "2026-12-22T21:13+02:00"
     },
     {
       "date": "2026-12-23",
       "field": "defence",
-      "title": "Greenland seeks economic gains from growing US and Danish military presence",
-      "summary": "Greenland wants its growing Danish and US military presence to become a new base for its economy, which now relies on fishing and Danish grants. A September security deal lets the US build two new bases and commits the US to award military contracts to Greenlandic firms \"to the maximum possible extent\". Prime Minister Jens-Frederik Nielsen said this could support growth, but Greenland has few large companies, and housing and hotel space are limited.",
-      "topic": "Greenland defence",
+      "title": "Mark Rutte says the US is not pulling away from NATO, but Trump's rhetoric undermines this",
+      "summary": "Breaking Defense's year-in-review describes 2026 as a year when Russia's war in Ukraine kept Europe's security under pressure. It reports that Denmark's prime minister warned in January that a US attack on Greenland would end NATO, and that an Arctic security compromise followed eight months later. It also reports the death of the Franco-German-Spanish FCAS fighter programme.",
+      "topic": "NATO and Europe",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
+      "published": "2026-12-23T19:00+02:00",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/SACEUR-e1791826926453-1024x577.avif"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "defence",
+      "title": "Analysis: the world enters 2027 with several wars unfinished",
+      "summary": "Analysts writing from Dubai say ceasefires in Ukraine, Iran, Gaza and Lebanon remain fragile, and that military strength has not produced lasting political gains for the US, Israel or Russia. They expect the coming year to test whether US President Donald Trump can turn military pressure into diplomatic results. The main risk they describe is a long limbo of ceasefires standing in for peace.",
+      "topic": "Global conflicts",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-      "published": "2026-12-22T20:00+02:00",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/7459705-1.jpg.jpg"
+      "url": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "published": "2026-12-23T18:47+02:00",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-23T144634Z_1_LYNXMPEMBM158_RTROPTP_4_IRAN-CRISIS-YEARENDER.jpg",
+      "colour": "#45332b"
     },
     {
       "date": "2026-12-23",
       "field": "defence",
-      "title": "Airshow China 2026 showcases new Chinese military aircraft, drones and sensors",
-      "summary": "Airshow China 2026 in Zhuhai displayed new military platforms, weapons and sensors, according to Janes analysts' imagery. The seven-day event in December, its 30th anniversary, reportedly drew more than 1,100 exhibitors from nearly 50 countries and regions, according to Chinese state media. The J-20A stealth fighter and Y-20B strategic transport made their Airshow China debut.",
-      "topic": "Airshow China",
+      "title": "Japan to build new base on Iwo Jima for drones and fighter jets",
+      "summary": "Japan's government has approved new military fortifications on Iwo Jima, according to the Yomiuri Shimbun. The base will house Air Self-Defense Force fighter jets and MQ-9B SeaGuardian drones, which Japan plans to use for long-range surveillance and ocean patrols. The stated aim is to deter Chinese aggression and defend the Japanese home islands.",
+      "topic": "Japan defence",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+      "published": "2026-12-23T17:43+02:00",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/7255385.jpg",
+      "colour": "#574d3d"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "defence",
+      "title": "US Navy awards Lockheed Martin $192.8 million to upgrade F-35 Block 4 jets",
+      "summary": "The US Navy has expanded a Lockheed Martin retrofit order worth $192.8 million for F-35 Block 4 upgrades against evolving air defence threats. About $108.3 million of the award, roughly 56%, is for international partners and foreign military sales customers. Work is expected to run through June 2033.",
+      "topic": "F-35 upgrades",
+      "source": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-awards-192-8-million-deal-to-expand-f-35-block-4-stealth-fighter-upgrades",
+      "published": "2026-12-23T11:58+02:00",
+      "image": "https://www.armyrecognition.com/images/stories/news/2026/december/U.S._Navy_Awards_192.8_Million_Deal_to_Expand_F-35_Block_4_Stealth_Fighter_Upgrades_1920_001.jpg",
+      "colour": "#3882be"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "defence",
+      "title": "South Korea takes delivery of second KDX-III Batch II Aegis destroyer",
+      "summary": "The Republic of Korea Navy has received its second KDX-III Batch II Aegis destroyer, Dasan Jeong Yak-yong, according to South Korea's Defense Acquisition Program Administration. The ship has the latest Aegis combat system and enhanced ballistic missile detection and anti-submarine capability. The third and final ship in the class is scheduled for delivery in December 2027.",
+      "topic": "Naval shipbuilding",
       "source": "Janes",
-      "url": "https://www.janes.com/defence-intelligence-insights/defence-and-national-security-analysis/special-report-airshow-china-2026-through-the-lens",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/south-korea-receives-second-kdx-iii-batch-ii-aegis-destroyer",
       "published": "2026-12-23T12:00+02:00",
-      "image": "https://www.janes.com/images/default-source/4.-insights/janes-analysis/a-j16-aircraft-on-display-at-airshow-china-2026.jpg?sfvrsn=af857c51_1"
+      "image": "https://www.janes.com/images/default-source/news-images/bsp_129089-jdw-40211.jpeg?sfvrsn=b306607f_0",
+      "colour": "#c1d8e8"
     },
     {
       "date": "2026-12-23",
       "field": "defence",
-      "title": "Pentagon expands AI use across air, land and sea in 2026",
-      "summary": "In January, Defense Secretary Pete Hegseth reorganised Pentagon research and development to speed up artificial intelligence, centralising authority over several AI-related offices. Breaking Defense's year-end review says the military also applied AI to physical systems on air, land and sea. The review describes the pace and breadth of AI and autonomy adoption during the year.",
-      "topic": "Military AI",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
-      "published": "2026-12-22T22:00+02:00",
-      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/07/SecDef-Hegseth-Emil-Michael-RE-with-Kratos-XQ-58-at-Pentagon-Drone-Day-250716-D-PM193-1138K-scaled-e1752860021751-1024x577.jpeg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "defence",
-      "title": "Defence spending surges across the Indo-Pacific as China concerns grow",
-      "summary": "Breaking Defense's 2026 review says China continued to dominate security concerns in the Indo-Pacific. Australia, Japan and Taiwan set new records for defence spending in response to Beijing's assertiveness. Australia also agreed a deal worth about $1.75 billion for Canada to acquire its Over The Horizon Radar, which the review calls Australia's largest ever defence export.",
-      "topic": "Indo-Pacific defence",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
-      "published": "2026-12-22T19:00+02:00",
-      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/ROCAF_F-16-70_6728_chihhang_2026_9-1024x626.jpg"
+      "title": "Australia plans domestic Precision Strike Missile production from 2028",
+      "summary": "Australia's Department of Defence is pursuing options to start domestic production of the Precision Strike Missile in South Australia from 2028, up to four years earlier than previously planned. The plan, released on 21 December, names Avalon in Victoria as the preferred site for a missile manufacturing complex with Lockheed Martin Australia. Defence Industry Minister Pat Conroy said the aim is to reduce dependence on overseas missile supply chains.",
+      "topic": "Missile production",
+      "source": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/special-report-australia-accelerates-missile-production-and-sustainment-plans",
+      "published": "2026-12-23T12:00+02:00",
+      "image": "https://www.janes.com/images/default-source/news-images/bsp_129074-jdw-40206.jpeg?sfvrsn=d825bf08_0",
+      "colour": "#493519"
     }
   ]
 }

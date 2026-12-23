@@ -6,57 +6,62 @@
     {
       "date": "2026-12-23",
       "field": "cars",
-      "title": "BMW ends production of the i4 electric Gran Coupe, with the i3 sedan as successor",
-      "summary": "BMW has ended production of the i4 after the 2026 model year, according to a company spokesperson. The new i3 sedan, built on the dedicated Neue Klasse platform, takes its place. BMW says the i3 has a 108.7 kWh battery and an EPA-estimated range of up to 468 miles.",
-      "topic": "BMW electric cars",
+      "title": "GM rolls out new AI assistant to 2027 Cadillac Lyriq drivers",
+      "summary": "General Motors has begun delivering its AI-powered OnStar Assistant to the 2027 Cadillac Lyriq by over-the-air software update, the first GM vehicle to receive it. Built with Google Cloud and powered by Gemini, it can understand natural requests and carry out vehicle commands. GM says it is included at no extra subscription through OnStar Basic.",
+      "topic": "Connected cars",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more/",
-      "published": "2026-12-22T21:04+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i4-discontinued.jpeg?quality=82&strip=all&w=1400"
+      "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
+      "published": "2026-12-23T00:17+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-OnStar-AI-Assistant.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#2e3524"
     },
     {
       "date": "2026-12-23",
       "field": "cars",
-      "title": "Genesis GV90 reportedly draws about 1,500 orders in 20 days, half for the coach-door version",
-      "summary": "Genesis's first full-size electric flagship, the GV90, reportedly received around 1,500 orders in about 20 days. Half of buyers chose the ultra-luxury Neolun version, which has coach doors. In South Korea, orders opened on November 10, 2026, with the standard seven-seat model priced at 139.5 million won.",
-      "topic": "Genesis GV90",
+      "title": "Genesis GV90 draws about 1,500 orders in 20 days",
+      "summary": "Genesis reportedly received around 1,500 orders for its GV90 electric flagship in about 20 days. Half of buyers chose the ultra-luxury Neolun version with coach doors, which costs about $140,000. The GV90 opened for orders in South Korea on November 10, 2026, starting at 139.5 million won (about $104,000).",
+      "topic": "Electric SUVs",
       "source": "Electrek",
       "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
       "published": "2026-12-22T23:02+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/08/Genesis-GV90-luxury-SUV.jpeg?quality=82&strip=all&w=1400"
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/08/Genesis-GV90-luxury-SUV.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#010227"
     },
     {
       "date": "2026-12-23",
       "field": "cars",
-      "title": "Rimac ends Nevera hypercar production after 71 cars, with no successor planned",
-      "summary": "Rimac has confirmed that production of the Nevera and Nevera R is complete. Only 71 cars were built, less than half of the 190 originally planned. The company calls the Nevera the bestselling all-electric hypercar.",
-      "topic": "Rimac Nevera",
+      "title": "Kia's PV5 electric van passes 70,000 global sales",
+      "summary": "According to Kia, the PV5 reached 71,074 cumulative sales through October 2026, with 55,221 deliveries this year. In Europe it held a 32.2% share of the C-segment electric van market from January to October. Kia expects more than 80,000 sales by the end of 2026.",
+      "topic": "Electric vans",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/",
+      "published": "2026-12-23T16:57+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-PV5-sales-2026.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#aca39b"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cars",
+      "title": "Tested: New Nissan Rogue Hybrid compared with Honda CR-V and Toyota RAV4",
+      "summary": "Car and Driver tested the redesigned fourth-generation Nissan Rogue hybrid, which debuts for 2027, against a hybrid Honda CR-V and Toyota RAV4. The new Rogue gets a hybrid powertrain, and a nonhybrid version follows from the 2028 model year. The outgoing internal-combustion Rogue remains on sale through 2027.",
+      "topic": "Compact SUVs",
       "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/news/a74774574/rimac-nevera-electric-hypercar-end-production/",
-      "published": "2026-12-22T23:42+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/rimac-nevera-high-res-21-1660738839.jpg"
+      "url": "https://www.caranddriver.com/reviews/comparison-test/a74735174/2027-nissan-rogue-honda-cr-v-toyota-rav4-hybrid-compact-suv-comparison-test/",
+      "published": "2026-12-23T19:00+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/0d75b0d7-4739-4c08-93e5-5f1358006310.jpg",
+      "colour": "#97b7cd"
     },
     {
       "date": "2026-12-23",
       "field": "cars",
-      "title": "Geely brings 1,000 E5 electric SUVs to Canada before year end, with price still unannounced",
-      "summary": "Geely says more than 1,000 of its 2027 E5 electric SUVs will reach Canada before the end of 2026. The price has not been announced, and sales start in 2027. The E5 has its public debut at the Montreal auto show on January 15.",
-      "topic": "Geely E5 Canada",
+      "title": "US clean energy investment announcements top all of 2025 in nine months",
+      "summary": "According to nonpartisan business group E2, companies announced 186 US clean energy projects worth $57.7 billion through September 2026, against $32 billion across 157 projects in 2025. Cancellations fell to 14 projects in the third quarter, the lowest since 2024. E2 says the projects are expected to create nearly 34,000 jobs.",
+      "topic": "Clean energy",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/",
-      "published": "2026-12-22T19:35+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-1000-shipment.jpg?quality=82&strip=all&w=1600"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cars",
-      "title": "Toyota says all-solid-state EV batteries are on track for 2027 or 2028",
-      "summary": "Toyota says it has overcome a key durability problem with its all-solid-state batteries and is moving toward production. It reiterated a market launch in 2027 to 2028 but shared no new battery specifications. In 2023, it had claimed a range of up to 745 miles.",
-      "topic": "Toyota batteries",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-      "published": "2026-12-22T19:29+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-all-solid-state-EV-battery-timeline.jpeg?quality=82&strip=all&w=1400"
+      "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
+      "published": "2026-12-23T02:33+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Swan-Energy-Center-MO.jpg?quality=82&strip=all&w=1000",
+      "colour": "#4b90bd"
     }
   ]
 }

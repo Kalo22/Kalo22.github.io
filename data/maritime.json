@@ -6,35 +6,38 @@
     {
       "date": "2026-12-23",
       "field": "maritime",
-      "title": "U.S. Forces Disable Panama-Flagged Cargo Ship Violating Iran Blockade",
-      "summary": "U.S. forces struck and disabled the Panama-flagged cargo vessel Ken G in the Gulf of Oman on Tuesday after its crew ignored warnings and tried to evade the U.S. naval blockade of Iran, according to U.S. Central Command. No crew were harmed. It is the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated the blockade, and CENTCOM says it has redirected 175 commercial vessels.",
-      "topic": "Iran blockade",
+      "title": "Drone Attacks on Tankers Off Iraq Continue as Gulf Shipping Comes Under Repeated Strikes",
+      "summary": "UK Maritime Trade Operations issued three new attack warnings for incidents on December 22 and 23, including two involving tankers near Iraq's southern oil export terminals. Iraqi authorities confirmed that the tankers Flora and Wildebeest were targeted by drones south of Basra, with no casualties reported. Qatari shipping company Nakilat also confirmed that its LNG carrier Al Shamal was struck in the Persian Gulf on Tuesday, with no crew injured.",
+      "topic": "Gulf shipping attacks",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+      "published": "2026-12-23T18:45+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
+      "colour": "#506475"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "maritime",
+      "title": "U.S. Forces Disable Panama-Flagged Cargo Ship in Gulf of Oman During Iran Blockade",
+      "summary": "U.S. Central Command said a U.S. military aircraft struck the Panama-flagged cargo vessel Ken G on December 22, fully disabling its propulsion without harming the crew. The ship had left the Iranian port of Bandar Abbas and tried several times to evade U.S. forces enforcing the naval blockade of Iran. The Ken G is the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated the blockade, and CENTCOM says it has redirected 175 vessels.",
+      "topic": "U.S. Iran blockade",
       "source": "gCaptain",
       "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
       "published": "2026-12-22T23:26+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.22.51-PM-800x475.jpg"
+      "image": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.22.51-PM-800x475.jpg",
+      "colour": "#7a7b7a"
     },
     {
       "date": "2026-12-23",
       "field": "maritime",
-      "title": "Four Oil Tankers Struck Off Iraq and UAE in One Week",
-      "summary": "At least four oil tankers have been hit in separate attacks off Iraq and the United Arab Emirates this week, according to Reuters. The Panama-flagged OPHELIA1 was hit by a projectile in the port of Basra, with no reported injuries and only shattered glass. Iraq's military said the tanker MT TRIDENT 9 was struck by a drone, and a suspected unexploded bomb was found on its deck.",
-      "topic": "Gulf tanker attacks",
-      "source": "MarineLink",
-      "url": "https://www.marinelink.com/news/four-tankers-struck-offshore-iraq-uae-545285",
-      "published": "2026-12-22T20:40+02:00",
-      "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockyellow-boat-175792.jpeg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "maritime",
-      "title": "Two LNG Tankers Attacked Near Hormuz, Lifting European Gas Prices",
-      "summary": "Two liquefied natural gas (LNG) tankers were attacked near the Strait of Hormuz on Tuesday, and European gas futures rose as much as 2.6% on Wednesday. UK Maritime Trade Operations said one carrier was struck by a projectile near Khor Fakkan in the UAE, causing a fire that was put out. The Al Shamal, jointly owned by Qatar Transport Co., was hit by an unidentified object in the Persian Gulf and damaged, but no crew were injured.",
-      "topic": "LNG tanker attacks",
+      "title": "Supertanker Freight Rates Stay at Historic Highs After 2026 Surge",
+      "summary": "Rates for very large crude carriers shipping oil from the Gulf to China stood at 700 on the Worldscale measure on December 21, nearly 10 times their 2025 average of 73, according to shipbroker SSY. Rates had peaked at 1,423 in October. Analysts say ship-to-ship transfers and dark crossings keep many tankers tied up in the region, and expect rates to stay above pre-war levels in 2027.",
+      "topic": "Tanker freight rates",
       "source": "gCaptain",
-      "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
-      "published": "2026-12-23T10:55+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-800x467.jpg"
+      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+      "published": "2026-12-22T22:09+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
+      "colour": "#133450"
     }
   ]
 }

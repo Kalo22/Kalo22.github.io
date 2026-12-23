@@ -6,57 +6,62 @@
     {
       "date": "2026-12-23",
       "field": "health",
-      "title": "Source of three Mers virus cases in China, including one death, remains unexplained",
-      "summary": "China reported three lab-confirmed Mers infections to the World Health Organisation, the first in the country for over 10 years. None of the infected people appear to be linked by close contact, travel or contact with camels, where the virus usually circulates. The WHO said it will update its risk assessment based on ongoing investigations in China.",
-      "topic": "Mers virus",
-      "source": "BBC Health",
-      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
-      "published": "2026-12-22T20:28+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "health",
-      "title": "US measles elimination plan says regaining status could take three to seven years",
-      "summary": "The US has outlined a plan to eliminate measles again as the outbreak worsens and at least 22 people have died, according to The Guardian. The plan does not make vaccination its central focus, listing \"rebuilding population immunity\" as its third of five pillars. The CDC director said a more detailed report will follow in February.",
-      "topic": "Measles outbreak",
-      "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
-      "published": "2026-12-22T18:44+02:00",
-      "image": "https://i.guim.co.uk/img/media/871f663fc5c799a92f719400762c6084a6253c81/461_0_4875_3901/master/4875.jpg?width=700&quality=85&auto=format&fit=max&s=e0f90e36e505a3562c37c7c9c77b29bf"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "health",
-      "title": "US life expectancy rose to 79.3 years in 2025",
-      "summary": "Life expectancy for the US population rose by 0.3 years from 2024 to 2025, according to a National Center for Health Statistics data brief. The age-adjusted death rate fell 4.5%, from 722.1 to 689.7 deaths per 100,000 people. Heart disease, cancer and unintentional injuries remained the three leading causes of death.",
-      "topic": "US life expectancy",
+      "title": "Opioid painkillers still prescribed months after surgery for 1 in 8 patients in England",
+      "summary": "A University of Manchester study of NHS and GP records found that 1 in 8 patients in England received opioid prescriptions three to six months after leaving hospital. The researchers say this raises concerns about the risks of prolonged use.",
+      "topic": "Opioid prescribing",
       "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-life-years-population.html",
-      "published": "2026-12-23T02:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/older-couple.jpg"
+      "url": "https://medicalxpress.com/news/2026-12-opioid-persists-months-major-surgery.html",
+      "published": "2026-12-23T18:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pain-killer.jpg",
+      "colour": "#5a4136"
     },
     {
       "date": "2026-12-23",
       "field": "health",
-      "title": "FTC settlement requires anaesthesia firm USAP to scale back its Texas hospital contracts",
-      "summary": "The Federal Trade Commission and U.S. Anesthesia Partners have announced a settlement that requires the private-equity-backed practice to end exclusive contracts at five Houston and five Dallas hospitals. Antitrust officials said the contracts led to higher prices and fewer choices for patients. USAP must also release 245 doctors and clinicians from noncompete contracts and get FTC approval before future anaesthesiology group acquisitions.",
-      "topic": "Anaesthesia business",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
-      "published": "2026-12-22T19:36+02:00",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_514731003-1024x576.jpeg"
+      "title": "Early trial of intravenous Huntington's therapy shows signs of benefit",
+      "summary": "In a first-in-human trial of 10 people with early Huntington's disease, intravenous ER2001 lowered the mutant huntingtin protein in spinal fluid, and some participants showed improved motor scores from week 3. No dose-limiting toxicities or deaths occurred, but placebo-controlled trials are needed to show whether the therapy improves symptoms.",
+      "topic": "Huntington's disease",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
+      "published": "2026-12-23T18:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/intravenous.jpg",
+      "colour": "#bccdd7"
     },
     {
       "date": "2026-12-23",
       "field": "health",
-      "title": "Private prescriptions for medical cannabis in the UK more than doubled between 2023 and 2024",
-      "summary": "Private prescriptions for medical cannabis rose from about 283,000 in 2023 to 659,000 in 2024, and exceeded 830,000 in 2025. Figures from the NHS Business Services Authority show 1,967,268 separate prescriptions between June 2025 and May this year. A report calling for urgent clinical trials could pave the way for GP prescriptions on the NHS.",
-      "topic": "Medical cannabis",
+      "title": "Skin mites help immune cells make cancer drugs more effective in mice",
+      "summary": "In mice, skin mites improved how resistant tumours responded to immune checkpoint drugs, which unleash the immune system against cancer. The mites raised levels of immune cells that entered tumours, and whether this happens in humans is unknown.",
+      "topic": "Cancer immunotherapy",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-skin-mites-awaken-immune-cells.html",
+      "published": "2026-12-23T19:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/skin-mites-awaken-immu.jpg",
+      "colour": "#c6c5c7"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "health",
+      "title": "Alcohol sachet bans in Malawi and Uganda did not durably limit cheap alcohol",
+      "summary": "A University of Stirling study found that bans on alcohol sachets in Malawi and Uganda did not keep cheap alcohol out of reach in the long term. Focus group participants said drinkers switched to small bottles of spirits and unrecorded alcohol.",
+      "topic": "Alcohol regulation",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html",
+      "published": "2026-12-23T18:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2019/3-alcohol.jpg",
+      "colour": "#83795c"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "health",
+      "title": "Community scheme in Fleetwood linked to 59% fall in under-16s mental health A&E visits",
+      "summary": "Thrive Fleetwood, a community-led initiative in the Lancashire seaside town, has seen A&E attendances for mental health in under-16s drop by 59%. The town faces high deprivation, and young people there are more likely to have poor mental health than those inland.",
+      "topic": "Children's mental health",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-      "published": "2026-12-23T08:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/3e678b13ad4bb9230c18ded8f50ae84cd09577d7/293_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=62f096154c7fa237269fe5fd5fe0f0fc"
+      "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+      "published": "2026-12-23T14:39+02:00",
+      "image": "https://i.guim.co.uk/img/media/3731fe1f1459ecedb9265ba4e9b1faed54830ebb/721_0_10726_8585/master/10726.jpg?width=700&quality=85&auto=format&fit=max&s=b2485eca00743f0a0794ab79b7f389bd",
+      "colour": "#acbdd1"
     }
   ]
 }
