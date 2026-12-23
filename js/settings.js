@@ -1,6 +1,7 @@
 // The settings pages and the first-opening category picker.
 import { getSettings, myCategories, updateSettings } from "./store.js";
 import { renderCategories } from "./categories.js";
+import { renderNotifications } from "./push.js";
 
 export const el = (tag, className, text) => {
   const e = document.createElement(tag);
@@ -102,11 +103,12 @@ function greeting(panel, changed) {
 function about(panel) {
   panel.append(
     el("p", "", "Morning Scout collects the news every weekday morning. Each story is a short summary with a link to the publisher."),
-    el("p", "", "Your settings, name and photo are saved on this device only. Nothing is uploaded."),
+    el("p", "", "Your settings, name and photo are saved on this device only."),
+    el("p", "", "If you turn on notifications, the maker of your browser, such as Apple or Google, delivers them. You save a code for this device on GitHub."),
     el("p", "", "Story photos load straight from the publishers' own sites."));
 }
 
-export const SETTINGS_PAGES = { categories: "Categories", themes: "Themes", greeting: "Greeting", about: "About" };
+export const SETTINGS_PAGES = { categories: "Categories", themes: "Themes", greeting: "Greeting", notifications: "Notifications", about: "About" };
 
 export function backToSettings() {
   const a = el("a", "back", "Settings");
@@ -123,6 +125,7 @@ function menuList(page, categories) {
     ["#/settings/themes", "Themes", themeOf(s.theme).name],
     ["#/profile", "Profile", s.name.trim() || "Name and picture"],
     ["#/settings/greeting", "Greeting", s.greet ? "On" : "Off"],
+    ["#/settings/notifications", "Notifications", "When the news is ready"],
     ["#/settings/about", "About", "How the news is made"]];
   for (const [href, name, value] of rows) {
     const a = el("a");
@@ -141,6 +144,7 @@ export function renderSettings(page, sub, categories, hasNews, changed) {
   if (sub === "categories") renderCategories(panel, categories, hasNews, changed);
   else if (sub === "themes") themes(panel, changed);
   else if (sub === "greeting") greeting(panel, changed);
+  else if (sub === "notifications") renderNotifications(panel);
   else about(panel);
   page.append(backToSettings(), panel);
 }

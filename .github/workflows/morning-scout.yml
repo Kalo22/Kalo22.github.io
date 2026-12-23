@@ -18,7 +18,7 @@ permissions:
 jobs:
   scout:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     steps:
       - name: Check out the site
         uses: actions/checkout@v4
@@ -90,6 +90,8 @@ jobs:
           git commit -m "Morning Scout news for $TODAY"
           # take in what was pushed to main during the run, before sw.js is touched
           git fetch origin main
+          # notify only on the first publish of the day: main has no category dated today yet
+          FIRST=$(git show origin/main:data/index.json | python3 -c "import json,sys;print('false' if any(c['date']=='$TODAY' for c in json.load(sys.stdin)['categories']) else 'true')" || echo false)
           git merge origin/main --no-edit
           # new cache name, so phones and browsers drop the old saved copy of the site
           python3 scout/stamp.py
@@ -99,9 +101,11 @@ jobs:
           # both or neither, and never forced: an earlier news branch of today is already part of main
           git push --atomic origin main "news/$TODAY"
           echo "published=true" >> "$GITHUB_OUTPUT"
+          echo "first=$FIRST" >> "$GITHUB_OUTPUT"
 
       - name: Check the live site
         if: steps.ship.outputs.published == 'true'
+        timeout-minutes: 6
         run: |
           UPDATED=$(python3 -c "import json;print(json.load(open('data/index.json'))['updated'])")
           for i in 1 2 3 4 5 6; do
@@ -109,3 +113,24 @@ jobs:
             if curl -s https://kalo22.github.io/data/index.json | grep -qF "$UPDATED"; then echo "Live site updated"; exit 0; fi
           done
           echo "::warning::The live site did not show today's news after 4 minutes"
+
+      # The news is already published here: a failed notification must not fail the run.
+      - name: Get the notification library
+        if: ${{ !cancelled() && steps.ship.outputs.published == 'true' && steps.ship.outputs.first == 'true' }}
+        timeout-minutes: 3
+        continue-on-error: true
+        run: |
+          python3 -m venv "$RUNNER_TEMP/push"
+          "$RUNNER_TEMP/push/bin/pip" install --quiet --require-hashes --only-binary=:all: -r scout/push-requirements.txt
+
+      - name: Send the notification
+        if: ${{ !cancelled() && steps.ship.outputs.published == 'true' && steps.ship.outputs.first == 'true' }}
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
+          PUSH_SUBSCRIPTIONS_2: ${{ secrets.PUSH_SUBSCRIPTIONS_2 }}
+          PUSH_SUBSCRIPTIONS_3: ${{ secrets.PUSH_SUBSCRIPTIONS_3 }}
+          PUSH_SUBSCRIPTIONS_4: ${{ secrets.PUSH_SUBSCRIPTIONS_4 }}
+        run: '"$RUNNER_TEMP/push/bin/python" scout/notify.py'
