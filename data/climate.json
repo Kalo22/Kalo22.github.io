@@ -6,57 +6,62 @@
     {
       "date": "2026-12-23",
       "field": "climate",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
-      "summary": "At least 23 people have died and dozens have been injured after a mudslide buried vehicles on a road in Peru's Puno region on Monday night, a government official said. The disaster came five days after another mudslide killed at least 25 people in Huancavelica. Peru is under a state of emergency over flooding linked to this year's strongest-ever El Niño.",
+      "title": "Mudslide kills at least 31 in Peru, days after another deadly landslide",
+      "summary": "A mudslide buried several vehicles on a road in Peru's Andes on Monday night, killing at least 31 people, according to a government official. Rescue teams are still searching for people who may be trapped in the mud and rocks. It came five days after another mudslide killed at least 25 people in Huancavelica, and Peru is under a state of emergency over heavy rain linked to this year's strongest-ever El Niño.",
       "topic": "Peru mudslides",
       "source": "BBC Science and Environment",
       "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-      "published": "2026-12-22T20:26+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg"
+      "published": "2026-12-23T12:18+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+      "colour": "#5f5548"
     },
     {
       "date": "2026-12-23",
       "field": "climate",
-      "title": "How this monster El Niño is scrambling the animal kingdom",
-      "summary": "The El Niño warming of the Pacific Ocean is driving changes to wildlife along the California coast, where a researcher counted 52 dead birds on one beach walk. Species are fleeing, dying as their prey moves, or moving into areas they usually cannot live in. Researchers say the conditions seen today could become the new normal as oceans keep warming.",
-      "topic": "El Niño wildlife",
+      "title": "Storms disrupt US Christmas travel as blizzards and tornadoes hit",
+      "summary": "Thunderstorms, tornadoes and blizzard conditions are disrupting travel across the US before Wednesday, one of the year's busiest travel days. One tornado killed at least one person in Texas, and many people on the West Coast lost power after days of snow and rain. The National Weather Service expects poor conditions to reach the East Coast by Christmas Eve.",
+      "topic": "US weather",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
+      "published": "2026-12-23T14:54+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
+      "colour": "#282e28"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "climate",
+      "title": "North Carolina appeals court sides with residents in zoning case over LNG plant",
+      "summary": "On 18 December, the North Carolina Court of Appeals unanimously ruled for residents who sued Person County over its rezoning of 485 acres of forest for the $400 million Moriah Energy Center, a liquefied natural gas plant owned by Enbridge. The court overturned a 2024 ruling that had dismissed the case. The judges did not decide whether the plant should be built, only that the county failed to follow zoning principles and notification requirements.",
+      "topic": "Gas plant zoning",
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
+      "published": "2026-12-22T18:35+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/moriah-energy-center-2-1024x683.jpg",
+      "colour": "#78aada"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "climate",
+      "title": "Court upholds EPA block on Pebble Mine to protect Bristol Bay salmon",
+      "summary": "On 1 December, a US federal court in Alaska upheld a 2023 EPA decision that uses the Clean Water Act to block discharges from the proposed Pebble Mine. That provision lets the EPA restrict waterways from being used for dumping dredged material. The Environmental Protection Agency has found the mine would destroy 8.5 miles of streams used by fish and wetlands that support them, and fishing groups called the ruling a huge win.",
+      "topic": "Bristol Bay mining",
       "source": "Grist",
-      "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
-      "published": "2026-12-23T11:15+02:00",
-      "image": "https://grist.org/wp-content/uploads/2026/12/InShot_20261221_143800728.jpg"
+      "url": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood/",
+      "published": "2026-12-23T11:30+02:00",
+      "image": "https://grist.org/wp-content/uploads/2026/12/BAAJA-permitting-reform-Congress-fishing-fisheries-fishermen-impact-ocean-.jpeg",
+      "colour": "#c5dcea"
     },
     {
       "date": "2026-12-23",
       "field": "climate",
-      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-      "summary": "Severe thunderstorms and damaging winds hit Sydney less than a day after heatwave temperatures in south-eastern Australia. The New South Wales State Emergency Service received 437 requests for help, about 300 of them from Sydney, mostly for storm damage such as fallen trees. Rain and cooler air also helped firefighters tackle grassfires in regional Victoria.",
+      "title": "Sydney battered by damaging winds and heavy rain after heatwave",
+      "summary": "Severe thunderstorms and damaging winds hit Sydney less than a day after heatwave temperatures across south-eastern Australia. The New South Wales State Emergency Service received 437 requests for help on Wednesday between midday and 5.30pm, about 300 of them from Sydney, mostly for storm damage such as fallen trees. Cooler weather and rain also helped firefighters battling grassfires in regional Victoria.",
       "topic": "Australia storms",
       "source": "The Guardian Climate",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
       "published": "2026-12-23T08:42+02:00",
-      "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=700&quality=85&auto=format&fit=max&s=1e39e5c5ab7a885a2afa05b1fb9c4c2c"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "climate",
-      "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-      "summary": "Chiffchaff numbers in Scotland have risen by 1,442.9% since 1994, according to data from Scotland's environmental regulator. The small songbird, which normally winters in southern Europe or north-west Africa, is now found wintering in the UK as winters grow milder. The RSPB says the trend is still a concern, and it notes that the increase starts from a low base.",
-      "topic": "Scottish birds",
-      "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-      "published": "2026-12-23T10:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=700&quality=85&auto=format&fit=max&s=d44a123d4f448f26b94c93a5181be37f"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "climate",
-      "title": "How climate change is helping trees fight climate change",
-      "summary": "Carbon isotopes in tree rings show that global photosynthesis rates rose by roughly 25% between 1901 and 2014. Researchers link this to higher atmospheric CO2, which gives trees more carbon to use. The lead author of a new Oregon State University paper says faster photosynthesis does not necessarily mean more long-term carbon storage.",
-      "topic": "Forests and carbon",
-      "source": "Grist",
-      "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
-      "published": "2026-12-23T11:00+02:00",
-      "image": "https://grist.org/wp-content/uploads/2026/12/GettyImages-1279557461s.jpeg"
+      "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=700&quality=85&auto=format&fit=max&s=1e39e5c5ab7a885a2afa05b1fb9c4c2c",
+      "colour": "#5292c5"
     }
   ]
 }

@@ -6,68 +6,98 @@
     {
       "date": "2026-12-23",
       "field": "technology",
-      "title": "Fake AI coding 'skills' spread Windows malware after attackers topped trending lists",
-      "summary": "Researchers found a campaign that published almost 10,000 malicious skills, which are reusable instruction packages for AI coding agents, disguised as popular legitimate ones. The fake skills were designed to install Windows infostealers that take passwords, cookies and crypto wallet data. Attackers may have inflated install counts to push them to the top of the skills.sh trending lists, and Vercel has removed the surge.sh copies while still investigating GitHub-hosted ones.",
-      "topic": "AI security",
+      "title": "Fake AI coding skills spread Windows infostealers through trending lists",
+      "summary": "Researchers found a campaign that published almost 10,000 malicious AI agent skills using the names of legitimate ones. The attackers pushed them to the top of the skills.sh trending lists, and they were designed to steal passwords, cookies and crypto wallet data. Vercel has removed the copies hosted on surge.sh and is still investigating the GitHub copies.",
+      "topic": "Malware campaign",
       "source": "Computerworld",
       "url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html",
       "published": "2026-12-23T04:16+02:00",
-      "image": "https://www.computerworld.com/wp-content/uploads/2025/05/3987062-0-55339900-1747347489-shutterstock_2471042165.jpg?quality=50&strip=all"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "Eight-year-old Linux kernel flaw 'Dirty Wrap' lets local users gain root access",
-      "summary": "A vulnerability called Dirty Wrap, tracked as CVE-2026-145930 and rated 7.8 (high), lets unprivileged local users gain root privileges within seconds. Attackers need an existing foothold on the system, and the bug is not a standalone remote exploit. The flaw dates to 2018, a public exploit was disclosed on December 16, and testing found it worked across several Linux distributions, with many Ubuntu installs still vulnerable.",
-      "topic": "Linux security",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "published": "2026-12-22T22:30+02:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "US unseals charges against two alleged ShinyHunters hackers",
-      "summary": "The Justice Department unsealed a grand jury indictment naming two French men, Adel Zohair El Mainy and Rafael Lenoir, who are alleged to have hacked over 60 companies in 2020 and 2021. From 2023 to 2025 they are also accused of running BreachForums, a criminal marketplace for hacked data, and El Mainy is accused of extorting at least 30 victims. Both are facing trial in France after an arrest last year.",
-      "topic": "Cybercrime",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "published": "2026-12-22T21:55+02:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "Xbox Live outage disrupts sign-ins and online play, now resolved",
-      "summary": "An Xbox Live outage on Tuesday morning stopped many players from signing in and blocked access to games, with reports coming in globally. Microsoft said around noon ET that the problem was fixed. Xbox CTO Scott Van Vliet said some cloud servers fell out of sync, and recovery was gradual because the fix had to reach each service individually.",
-      "topic": "Gaming outage",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "published": "2026-12-22T21:33+02:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "image": "https://www.computerworld.com/wp-content/uploads/2025/05/3987062-0-55339900-1747347489-shutterstock_2471042165.jpg?quality=50&strip=all",
+      "colour": "#245778"
     },
     {
       "date": "2026-12-23",
       "field": "technology",
       "title": "Uber and WeRide expand self-driving partnership to London",
-      "summary": "Uber said WeRide will begin mapping and testing its self-driving vehicles in London, with its GXR vehicles expected in the coming weeks. The pilot is part of the UK government's plan to trial self-driving vehicles. London does not yet have a commercial robotaxi service, though the government is moving closer to issuing the first permits.",
-      "topic": "Autonomous vehicles",
+      "summary": "WeRide will begin mapping and testing self-driving vehicles in London, and its GXR vehicles are expected in the coming weeks. The pilot is part of the UK government's plan to start trials of self-driving vehicles. London does not yet have a commercial robotaxi service, though the government is moving toward issuing the first permits.",
+      "topic": "Self-driving cars",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
       "published": "2026-12-22T19:21+02:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700"
+      "image": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700",
+      "colour": "#cadde8"
     },
     {
       "date": "2026-12-23",
       "field": "technology",
-      "title": "New York transit agency hires helicopters with saw blades to trim trees by rail tracks",
-      "summary": "New York's Metropolitan Transit Authority hired certified pilots from Livewire Aviation to cut back overgrown branches near Metro-North Railroad tracks. Helicopters carrying circular saw blades have been used for tree trimming for over 40 years. Japanese rail companies have also been using a remotely controlled robot with a chainsaw since 2024, and both methods still need human operators and ground crews.",
-      "topic": "Rail maintenance",
+      "title": "Slate starts truck production in Indiana, with deliveries due before year end",
+      "summary": "Slate Auto has started production of its electric pickup at its factory in Warsaw, Indiana, according to its social media accounts. The two-seat truck starts at $24,950 plus a $1,450 destination charge and has a claimed range of 205 miles. The company had said deliveries would begin before the end of 2026.",
+      "topic": "Electric trucks",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "published": "2026-12-22T22:54+02:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg"
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "published": "2026-12-23T16:41+02:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+      "colour": "#826c4e"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "technology",
+      "title": "ProPublica finds crypto transactions moving hundreds of millions to Trump and his sons",
+      "summary": "ProPublica used public crypto transaction records to show that World Liberty Financial has moved hundreds of millions of dollars to accounts linked to President Trump and his family. In one example, three days after a $80 million investment, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. Neither the firm nor the president has explained who the funds came from.",
+      "topic": "Crypto and politics",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "published": "2026-12-23T17:30+02:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "colour": "#6e4c03"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "technology",
+      "title": "Samsung's new induction cooktop lowers heat automatically before water boils over",
+      "summary": "Samsung has announced an induction cooktop with a Boiling Alert feature that detects changes in vibration as water nears boiling and lowers the heat. The feature works only with pots of water, and Samsung says other food types are not supported. The announcement came ahead of CES 2027, which starts in about two weeks.",
+      "topic": "Smart appliances",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "published": "2026-12-23T18:46+02:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "colour": "#2c5366"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "technology",
+      "title": "Apple is now a standard choice for enterprises, with Macs in most large firms",
+      "summary": "According to an IDC survey from June 2026, 85% of enterprises run some Macs. Apple's enterprise shipments grew 2% across the first three quarters of 2026, while the total business-to-business market fell 7%. Analysts say Apple is now seen as a standard choice rather than an unusual one.",
+      "topic": "Apple in business",
+      "source": "Computerworld",
+      "url": "https://www.computerworld.com/article/4263524/apple-won-the-enterprise-argument-now-the-work-begins.html",
+      "published": "2026-12-23T13:03+02:00",
+      "image": "https://www.computerworld.com/wp-content/uploads/2026/12/4263524-0-00390100-1798023796-Apple-MacBook-Neo-hero-260304.jpg?quality=50&strip=all",
+      "colour": "#c6e38d"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "technology",
+      "title": "Lucid builds its Gravity robotaxi alongside the regular car in Arizona",
+      "summary": "Lucid's Casa Grande factory in Arizona builds the Gravity robotaxi and the regular Gravity EV through nearly identical steps, differing only at a few points such as a camera hole in the robotaxi's front fender. Lucid's chief digital officer said Uber chose Lucid because its vehicle does not need major modifications to reach L4, a level where the car drives itself in certain conditions.",
+      "topic": "Electric vehicles",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "published": "2026-12-23T16:24+02:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
+      "colour": "#35587d"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "technology",
+      "title": "UK's National Physical Laboratory focuses on sovereign timekeeping",
+      "summary": "The National Physical Laboratory near London maintains and distributes the UK's time, which is based on atomic clocks rather than the Sun's position. The UK government is spending £180 million on timing technology and research. The laboratory's principal engineer described the shift to atomic time as a move away from relying on Greenwich Mean Time.",
+      "topic": "Timekeeping",
+      "source": "The Register",
+      "url": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
+      "published": "2026-12-23T11:30+02:00",
+      "image": "https://image.theregister.com/?imageId=5317386&width=800",
+      "colour": "#422c21"
     }
   ]
 }

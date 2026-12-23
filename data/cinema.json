@@ -6,46 +6,50 @@
     {
       "date": "2026-12-23",
       "field": "cinema",
-      "title": "Clint Eastwood, Oscar-winning director and Dirty Harry star, dies at 96",
-      "summary": "Clint Eastwood died of natural causes at his home in Carmel, California, at age 96, according to his representative. He won four Academy Awards from 11 nominations, including best director and best picture for Unforgiven and Million Dollar Baby. He was known for Westerns and for the Dirty Harry films.",
-      "topic": "Clint Eastwood",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/",
-      "published": "2026-12-23T03:46+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2020/06/1810D07_UH003.jpg?w=650"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cinema",
-      "title": "US domestic box office passes $10 billion for the first time since 2019",
-      "summary": "According to Rentrak data, the 2026 US domestic box office stood at $9.99 billion on Monday and was expected to pass $10 billion on Tuesday. That would be the first time since 2019 that the total has reached this level. Summer 2026 also set a record at $4.765 billion.",
-      "topic": "Box office",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/",
-      "published": "2026-12-23T02:16+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/V1-0001_bnd_itlrA_t_4k_rec709_full.89513-H-2026.jpg?w=1296&h=730&crop=1"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cinema",
-      "title": "Nocturne creator says killer Jurek Walter may have survived the season 1 finale",
-      "summary": "In the Apple TV series Nocturne's season 1 finale, Jurek Walter is shot several times and falls into a freezing river. Creator Rowan Joffé said that, given how resilient the character is, he may have survived, and that future seasons could reveal more. Lead actor Stephen Graham said viewers would have to see whether a body washes up.",
-      "topic": "Nocturne TV",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
-      "published": "2026-12-23T10:00+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Nocturne_Photo_011001.jpg?w=650"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cinema",
-      "title": "Daniel Radcliffe says he does not want to return as Harry Potter in Cursed Child",
-      "summary": "Daniel Radcliffe said on Sam Roberts' Show that he does not have the desire to reprise his role as Harry Potter in the Broadway stage production Harry Potter and the Cursed Child. His former co-stars Rupert Grint and Tom Felton are reprising their roles in the production.",
-      "topic": "Harry Potter",
+      "title": "Goodfellas to launch Suzanne Lindon's 'L'Équipe' at Unifrance Paris market",
+      "summary": "Sales firm Goodfellas has acquired international rights to L'Équipe, a family drama by Suzanne Lindon starring Pierfrancesco Favino. The film will be launched for sales at the Unifrance Rendez-vous in Paris in January. Favino plays a former footballer turned coach who confesses to his eight-year-old daughter that he has an unwanted son.",
+      "topic": "Film sales",
       "source": "Deadline Film",
-      "url": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
-      "published": "2026-12-23T04:18+02:00",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/daniel-radcliffe-harry-potter.jpg"
+      "url": "https://deadline.com/2026/12/goodfellas-suzanne-lindon-equipe-far-right-paris-rdv-1237257206/",
+      "published": "2026-12-23T19:10+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/LEquipe-Suzanne-Lindon-Ad-Vitam-Films.jpg",
+      "colour": "#4c240a"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "Robert Eggers' 'Werwulf' is a muddy, bloody folk horror that could have bitten harder",
+      "summary": "The Guardian's critic finds Werwulf, Robert Eggers' medieval werewolf film, tiring, with a washed-out palette and abstract violence. It is described as arty and handsome but allegorical, and the review says it could have used more bite. Aaron Taylor-Johnson stars.",
+      "topic": "Film review",
+      "source": "The Guardian Film",
+      "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+      "published": "2026-12-23T17:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/7fa05684486597046848ed6e06c33de25c5d2dac/299_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=3ea3570829295f7c5e35ded166dda4c7",
+      "colour": "#23251f"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "Avengers: Doomsday and The Odyssey each pass $1 billion at the global box office",
+      "summary": "Marvel's Avengers: Doomsday crossed $1 billion worldwide in six days, tying Spider-Man: Brand New Day as the second-fastest film to reach that mark, behind Avengers: Endgame. Christopher Nolan's The Odyssey also passed $1 billion worldwide. The report is a list of the 66 films that have made over $1 billion.",
+      "topic": "Box office",
+      "source": "Deadline Film",
+      "url": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
+      "published": "2026-12-23T18:20+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/08/Billion-Dollar.jpg",
+      "colour": "#513835"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "cinema",
+      "title": "Russo brothers say no longer Avengers: Doomsday cut exists and no studio runtime mandate",
+      "summary": "Joe and Anthony Russo say the two-hour-30-minute theatrical version of Avengers: Doomsday is their director's cut and no longer version exists. They told Collider that the runtime was their choice and that Disney never mandated one. They said they wanted a propulsive thriller rather than a three-and-a-half-hour film.",
+      "topic": "Marvel films",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+      "published": "2026-12-23T18:29+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD043_a7c7b8.jpg",
+      "colour": "#ecd4b5"
     }
   ]
 }

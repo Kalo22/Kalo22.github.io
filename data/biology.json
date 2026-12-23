@@ -6,35 +6,36 @@
     {
       "date": "2026-12-23",
       "field": "biology",
-      "title": "Asgard archaea move fats between membranes, suggesting the ability predates complex cells",
-      "summary": "Researchers at UC San Diego found that Asgard archaea, considered the closest simple-celled relatives of complex cells, carry a conserved group of proteins that move lipids (fatty molecules that build membranes) between membranes. These proteins work much like the lipid transporters in complex cells. The finding suggests such machinery may have evolved before complex cells with organelles appeared.",
-      "topic": "Cell evolution",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
-      "published": "2026-12-23T04:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enlarged-image-of-asga.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "biology",
-      "title": "Nanoparticles built inside tumour cells trigger lasting anti-tumour immunity in mice",
-      "summary": "Chinese researchers from the Hefei Institutes of Physical Science and the University of Science and Technology of China built functional nanoparticles directly inside the mitochondria (energy-producing parts) of tumour cells. This triggered pyroptosis, an inflammatory form of cell death, and activated long-lasting anti-tumour immunity. The study was published in Nature Nanotechnology on 2 December.",
+      "title": "Nanoparticles built inside tumour cells may trigger lasting anti-tumour immunity",
+      "summary": "Chinese researchers have built functional nanoparticles directly inside the mitochondria of tumour cells, the parts that supply energy to the cell. This triggers pyroptosis, a form of inflammatory cell death, and activates long-lasting antitumour immunity. The work, led by Professor Han Wei of the Hefei Institutes of Physical Science, was published in Nature Nanotechnology on 2 December.",
       "topic": "Cancer immunotherapy",
       "source": "Phys.org Biology",
       "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
       "published": "2026-12-23T02:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg"
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg",
+      "colour": "#d5d4d8"
     },
     {
       "date": "2026-12-23",
       "field": "biology",
-      "title": "New method maps which viruses infect which bacteria in a freshwater lake",
-      "summary": "A Spanish-Swedish team used a method called MetaHi-C to directly link more than 100 bacteriophages (viruses that infect bacteria) to their bacterial hosts in a freshwater reservoir. Some phages infected several bacterial hosts, and individual cells carried more than one phage. The researchers suggest the patterns indicate that phages may keep dominant bacteria in check and help maintain microbial diversity. The study was published in Nature Communications.",
-      "topic": "Freshwater microbes",
+      "title": "Lost gene function helps hospital fungus C. auris stick to surfaces and spread",
+      "summary": "Researchers studied isolates of Candidozyma auris, an emerging fungal pathogen, from multi-facility clinical outbreaks. Loss-of-function mutations in a gene called RBA1 arose independently several times within these outbreaks. In laboratory tests, losing RBA1 increased the fungus's adhesion to plastic and human skin cells, boosted biofilm formation, and worsened infection in a mouse model of catheter-associated urinary tract infection.",
+      "topic": "Fungal pathogens",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41467-026-80527-3",
+      "published": "2026-12-23T02:00+02:00"
+    },
+    {
+      "date": "2026-12-23",
+      "field": "biology",
+      "title": "AI shows promise in diagnosing lymphoma in dogs from smartphone microscope images",
+      "summary": "Researchers at Texas A&M's veterinary college trained an AI system to count cells in smartphone images of canine lymph node samples. In a study in Veterinary Pathology, it correctly separated lymphoma from non-lymphoma in every sample of its independent test set. The team says clinical use would first need validation across several institutions and a wider range of diseases.",
+      "topic": "Veterinary diagnosis",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-viruses-method-infects-freshwater-microbial.html",
-      "published": "2026-12-23T00:10+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/catching-viruses-in-th.jpg"
+      "url": "https://phys.org/news/2026-12-ai-lymphoma-dogs.html",
+      "published": "2026-12-23T19:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-researchers-looks-in.jpg",
+      "colour": "#b1a79c"
     }
   ]
 }

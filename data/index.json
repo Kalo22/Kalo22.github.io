@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:21:54+02:00",
+  "updated": "2026-12-23T19:14:37+02:00",
   "categories": [
     {
       "key": "aviation",
@@ -13,21 +13,21 @@
       "label": "Defence",
       "date": "2026-12-23",
       "stale": false,
-      "count": 5
+      "count": 7
     },
     {
       "key": "technology",
       "label": "Technology",
       "date": "2026-12-23",
       "stale": false,
-      "count": 6
+      "count": 8
     },
     {
       "key": "general",
       "label": "General",
       "date": "2026-12-23",
       "stale": false,
-      "count": 9
+      "count": 10
     },
     {
       "key": "bulgaria",
@@ -55,7 +55,7 @@
       "label": "AI",
       "date": "2026-12-23",
       "stale": false,
-      "count": 8
+      "count": 9
     },
     {
       "key": "maritime",
@@ -83,7 +83,7 @@
       "label": "Sports",
       "date": "2026-12-23",
       "stale": false,
-      "count": 10
+      "count": 9
     },
     {
       "key": "cinema",
