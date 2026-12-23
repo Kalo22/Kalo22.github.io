@@ -7,8 +7,7 @@
   color-scheme: light;
 }
 [data-theme="minimal"] #bar { height: 2px; }
-[data-theme="minimal"] .kicker { color: var(--muted); }
-[data-theme="minimal"] header h1 { font-weight: 300; letter-spacing: -.04em; }
+[data-theme="minimal"] header h1 { font-weight: 300; letter-spacing: -.03em; font-size: clamp(1.3rem, 6vw, 2.8rem); }
 [data-theme="minimal"] #nav { border-width: 0 0 1px; border-radius: 0; }
 [data-theme="minimal"] h2 { font-size: .85rem; font-weight: 600; letter-spacing: .22em; }
 [data-theme="minimal"] h2::after { height: 1px; background: var(--line); }

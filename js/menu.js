@@ -1,4 +1,4 @@
-// The menu: a sidebar on wide screens, a slide-out panel on narrow ones.
+// The menu: a sidebar on wide screens, on narrow ones a bubble that grows from the button.
 import { getSettings, myCategories } from "./store.js";
 import { avatar } from "./profile.js";
 import { el } from "./settings.js";
@@ -20,7 +20,7 @@ export const closeMenu = () => { if (isOpen()) toggle(false); };
 
 button.addEventListener("click", () => {
   toggle(!isOpen());
-  if (isOpen()) menu.querySelector("a")?.focus();
+  if (isOpen()) menu.querySelector("a")?.focus({ preventScroll: true });
 });
 shade.addEventListener("click", () => { closeMenu(); button.focus(); });
 addEventListener("keydown", e => {
@@ -35,18 +35,22 @@ menu.addEventListener("click", e => {
 });
 wide.addEventListener("change", closeMenu);
 
-export const refreshAvatar = () => menu.querySelector(".avatar")?.replaceWith(avatar("small"));
+const me = document.getElementById("me");
+export const refreshAvatar = () => {
+  me.replaceChildren(avatar("small"));
+  menu.querySelector(".avatar")?.replaceWith(avatar("small"));
+};
 
 export function renderMenu(categories, hasNews, current) {
   const link = (href, text, className) => {
     const a = el("a", className, text);
     a.href = href;
-    if (href === current) a.setAttribute("aria-current", "page");
+    // "true" marks Settings while one of its pages is open
+    if (href === current) a.setAttribute("aria-current", href === location.hash || href === "#/" ? "page" : "true");
     return a;
   };
-  const me = link("#/profile", "", "me");
-  me.removeAttribute("aria-current");
-  me.append(avatar("small"), el("span", "", getSettings().name.trim() || "Your profile"));
+  const brand = el("p", "menu-brand");
+  brand.append(themeIcon(getSettings().theme), "Morning Scout");
 
   const list = el("div", "menu-list");
   list.append(link("#/", "Today"));
@@ -55,7 +59,10 @@ export function renderMenu(categories, hasNews, current) {
     if (hasNews && !hasNews.has(c.key)) a.append(el("small", "", "no news yet"));
     list.append(a);
   }
+  const mine = link("#/profile", "", "me");
+  mine.append(avatar("small"), el("span", "", getSettings().name.trim() || "Your profile"));
   const foot = el("div", "menu-foot");
-  foot.append(link("#/settings", "Settings"), link("#/profile", "Profile"));
-  menu.replaceChildren(me, list, foot);
+  foot.append(mine, link("#/settings", "Settings"));
+  menu.replaceChildren(brand, list, foot);
+  me.replaceChildren(avatar("small"));
 }

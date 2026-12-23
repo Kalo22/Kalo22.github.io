@@ -9,12 +9,17 @@
   --body: Georgia, "Times New Roman", "Noto Serif", serif;
   color-scheme: light;
 }
-[data-theme="newspaper"] header { text-align: center; }
-[data-theme="newspaper"] .kicker { display: block; padding: 6px 0; border-top: 4px double var(--text);
-  border-bottom: 1px solid var(--text); color: var(--text); }
+[data-theme="newspaper"] header { text-align: center; row-gap: 4px; border-bottom: 4px double var(--text); margin-bottom: 8px; }
 [data-theme="newspaper"] header h1 { letter-spacing: -.01em; }
-[data-theme="newspaper"] .date { padding: 5px 0; border-top: 1px solid var(--text); border-bottom: 4px double var(--text);
-  font-style: italic; }
+[data-theme="newspaper"] .date { font-style: italic; }
+/* the menu is a section divider: a sheet with double rules and ruled entries */
+[data-theme="newspaper"] #menu { border: 1px solid var(--text); box-shadow: inset 0 0 0 4px var(--card), inset 0 0 0 5px var(--text); padding: 10px 14px 14px; }
+[data-theme="newspaper"] .menu-brand { justify-content: center; min-height: 44px; margin-right: 0; border-bottom: 4px double var(--text);
+  font-style: italic; font-size: 1.3rem; }
+[data-theme="newspaper"] .menu-list a { border-bottom: 1px solid var(--line); color: var(--text); }
+[data-theme="newspaper"] .menu-list a[aria-current] { color: var(--on-accent); }
+[data-theme="newspaper"] .menu-foot { border-top: 4px double var(--text); }
+@media (min-width: 960px) { [data-theme="newspaper"] #menu { border-width: 0 1px 0 0; box-shadow: none; } }
 [data-theme="newspaper"] #nav { border-width: 1px 0; border-color: var(--text); }
 [data-theme="newspaper"] h2 { justify-content: center; letter-spacing: .06em; }
 [data-theme="newspaper"] h2::before { content: ""; flex: 1; border-top: 4px double var(--text); }

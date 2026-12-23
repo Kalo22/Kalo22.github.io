@@ -47,8 +47,12 @@ function clean(raw) {
     order: strings(d.order) || [],
     count,
     name: typeof d.name === "string" ? d.name.slice(0, 40) : "",
-    // THEMES is set by the script in the head of index.html
-    theme: THEMES.some(([key]) => key === d.theme) ? d.theme : "morning"
+    // THEMES is set by js/themes.js
+    theme: THEMES.some(t => t.key === d.theme) ? d.theme : "morning",
+    // "" means not chosen yet: the photo if there is one, else the letter
+    look: ["letter", "avatar", "photo"].includes(d.look) ? d.look : "",
+    avatar: [0, 1, 2, 3].includes(d.avatar) ? d.avatar : 0,
+    greet: d.greet !== false
   };
 }
 

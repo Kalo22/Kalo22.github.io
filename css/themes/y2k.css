@@ -9,11 +9,10 @@
   --display: Verdana, Tahoma, Geneva, sans-serif; --body: Tahoma, Verdana, Geneva, sans-serif;
   color-scheme: dark;
 }
-[data-theme="y2k"] .kicker { color: #14104a; background: linear-gradient(#ffffff, #b8c2d8 45%, #7d89a8 55%, #dfe5f2); padding: 3px 14px;
-  border: 2px outset #dfe5f2; font-weight: 700; }
-[data-theme="y2k"] header h1 { font-style: italic; letter-spacing: -.04em; font-size: clamp(2rem, 8.5vw, 4rem);
-  text-shadow: 3px 3px 0 #000, -1px -1px 0 #5ff2ff; }
-[data-theme="y2k"] .date { color: #fff36b; font-family: "Courier New", Courier, monospace; font-weight: 700; text-transform: uppercase; }
+[data-theme="y2k"] header h1 { font-style: italic; letter-spacing: -.03em; font-size: clamp(1.15rem, 5.2vw, 2.2rem);
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #5ff2ff; }
+[data-theme="y2k"] .date { color: #fff36b; font-family: "Courier New", Courier, monospace; font-weight: 700; }
+[data-theme="y2k"] #menu { border: 4px outset #c6d0ea; }
 [data-theme="y2k"] #nav, [data-theme="y2k"] #menu-button { border: 3px outset #c6d0ea; }
 [data-theme="y2k"] #nav a, [data-theme="y2k"] #pill { border-radius: 2px; }
 [data-theme="y2k"] h2 { font-style: italic; color: #fff36b; text-shadow: 3px 3px 0 #000; letter-spacing: .04em; }

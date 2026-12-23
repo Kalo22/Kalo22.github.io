@@ -11,11 +11,10 @@
 }
 /* text that sits straight on the brown cabinet is cream */
 [data-theme="seventies"] header, [data-theme="seventies"] h2, [data-theme="seventies"] footer { color: #f6e7c4; }
-[data-theme="seventies"] .kicker { color: #f3b63a; }
 [data-theme="seventies"] .date { color: #e6d2a6; }
-[data-theme="seventies"] header h1 { letter-spacing: 0; color: #f3b63a; text-shadow: 3px 3px 0 #d1601d, 6px 6px 0 #8a3208; }
-[data-theme="seventies"] header::after { content: ""; display: block; height: 22px; margin-top: 20px; border-radius: 22px;
-  background: linear-gradient(#e9a825 0 6px, transparent 6px 8px, #d1601d 8px 14px, transparent 14px 16px, #7c8a32 16px); }
+[data-theme="seventies"] header h1 { letter-spacing: 0; color: #f3b63a; text-shadow: 2px 2px 0 #d1601d, 4px 4px 0 #8a3208; }
+[data-theme="seventies"] header::after { content: ""; grid-column: 1 / -1; height: 14px; margin-top: 12px; border-radius: 14px;
+  background: linear-gradient(#e9a825 0 4px, transparent 4px 5px, #d1601d 5px 9px, transparent 9px 10px, #7c8a32 10px); }
 [data-theme="seventies"] #bar { height: 5px; }
 [data-theme="seventies"] #nav { border: 3px solid #a8792f; border-radius: 999px; }
 [data-theme="seventies"] #nav a, [data-theme="seventies"] #pill, [data-theme="seventies"] .meta span,
@@ -32,3 +31,4 @@
 [data-theme="seventies"] article h3 { font-weight: 700; }
 [data-theme="seventies"] .no-pic .media { padding-top: 58px; }
 .swatch[data-theme="seventies"] .sw-title { color: #f3b63a; }
+[data-theme="seventies"] .back { color: #f3b63a; }

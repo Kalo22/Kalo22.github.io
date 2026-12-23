@@ -1,6 +1,6 @@
-// The single local profile: username in the settings, photo in IndexedDB. Nothing is uploaded.
+// The single local profile: name and picture choice in the settings, photo in IndexedDB. Nothing is uploaded.
 import { getSettings, updateSettings, photoChanged } from "./store.js";
-import { el, NOT_SAVED } from "./settings.js";
+import { el, button, backToSettings, NOT_SAVED } from "./settings.js";
 
 const SIZE = 256; // the photo is shrunk to a square of this many pixels
 
@@ -57,58 +57,99 @@ function shrink(file) {
   })).finally(() => URL.revokeObjectURL(url));
 }
 
-// the photo, or the first letter of the name
+// which kind of picture is shown; settings saved before the choice existed keep showing their photo
+const look = s => s.look || (photoUrl ? "photo" : "letter");
+
+const letter = s => (Array.from(s.name.trim())[0] || "?").toUpperCase();
+
+// the drawing at this position in the current theme
+const drawn = (s, position) => drawing(themeOf(s.theme).avatars[position].slice(1), 64, 3);
+
+// the reader's picture: a drawing, the photo, or the first letter of the name
 export function avatar(className) {
   const box = el("span", "avatar " + className);
   box.setAttribute("aria-hidden", "true");
-  if (photoUrl) {
+  const s = getSettings(), kind = look(s);
+  if (kind === "avatar") box.append(drawn(s, s.avatar));
+  else if (kind === "photo" && photoUrl) {
     const img = el("img");
     img.alt = ""; img.src = photoUrl;
     box.append(img);
   } else {
-    box.textContent = (Array.from(getSettings().name.trim())[0] || "?").toUpperCase();
+    box.textContent = letter(s);
   }
   return box;
 }
 
+// a set of radio buttons drawn as tiles
+function radios(legend, name, options, chosen, pick) {
+  const set = el("fieldset", name);
+  set.append(el("legend", "", legend));
+  for (const [value, text, picture] of options) {
+    const label = el("label");
+    const radio = el("input");
+    radio.type = "radio"; radio.name = name; radio.value = value; radio.checked = value === chosen;
+    radio.addEventListener("change", () => pick(value));
+    const tile = el("span", "tile");
+    if (picture) tile.append(picture, el("span", "sr", text));
+    else tile.textContent = text;
+    label.append(radio, tile);
+    set.append(label);
+  }
+  return set;
+}
+
 export function renderProfile(page, changed) {
   const panel = el("div", "panel profile");
-  panel.append(el("p", "", "Your name and photo stay on this device. Nothing is uploaded."));
-
   let picture = avatar("big");
+  const who = el("p", "who");
+  const hero = el("div", "hero");
+  hero.append(picture, who);
   const status = el("p", "warning");
   status.setAttribute("role", "status");
 
-  const nameLabel = el("label", "field", "Username");
+  const nameLabel = el("label", "field", "Your name");
   const name = el("input");
   name.type = "text"; name.maxLength = 40; name.autocomplete = "off";
   name.value = getSettings().name;
   nameLabel.append(name);
 
-  const fileLabel = el("label", "field", "Photo");
+  const fileLabel = el("label", "field", "Photo from this device");
   const file = el("input");
   file.type = "file"; file.accept = "image/*";
   fileLabel.append(file);
+  const removePhoto = button("", "Remove photo");
+  const photoPane = el("div", "pane");
+  photoPane.append(fileLabel, removePhoto);
 
-  const removePhoto = el("button", "", "Remove photo"), removeAll = el("button", "", "Remove profile");
-  removePhoto.type = removeAll.type = "button";
-  const buttons = el("div", "buttons");
-  buttons.append(removePhoto, removeAll);
+  const set = change => {
+    status.textContent = updateSettings(change) ? "" : NOT_SAVED;
+    refresh();
+  };
+  const theme = themeOf(getSettings().theme);
+  const drawings = radios(`Avatars for the ${theme.name} theme`, "drawings",
+    theme.avatars.map((a, n) => [String(n), a[0], drawn(getSettings(), n)]),
+    String(getSettings().avatar), n => set(s => { s.avatar = Number(n); }));
+  const kinds = radios("Picture", "kinds", [["letter", "Letter"], ["avatar", "Avatar"], ["photo", "Photo"]],
+    look(getSettings()), kind => set(s => { s.look = kind; }));
+
+  const removeAll = button("quiet", "Remove profile");
 
   const refresh = () => {
+    const s = getSettings(), kind = look(s);
     const next = avatar("big");
     picture.replaceWith(next);
     picture = next;
+    who.textContent = s.name.trim() || "Add your name";
+    kinds.querySelector(`[value="${kind}"]`).checked = true;
+    drawings.hidden = kind !== "avatar";
+    photoPane.hidden = kind !== "photo";
     removePhoto.disabled = !photoUrl;
-    removeAll.disabled = !photoUrl && !name.value;
-    // the reader may have left the page while the photo was being saved: update only the picture in the menu
-    if (panel.isConnected) changed();
-    else document.querySelector("#menu .avatar")?.replaceWith(avatar("small"));
+    removeAll.disabled = !photoUrl && !name.value && !s.look;
+    // the reader may have left the page while the photo was being saved: update the pictures elsewhere all the same
+    changed();
   };
-  const saveName = () => {
-    status.textContent = updateSettings(s => { s.name = name.value; }) ? "" : NOT_SAVED;
-    refresh();
-  };
+  const saveName = () => set(s => { s.name = name.value; });
 
   name.addEventListener("input", saveName);
   file.addEventListener("change", async () => {
@@ -122,9 +163,10 @@ export function renderProfile(page, changed) {
     let small;
     try { small = await shrink(chosen); }
     catch { status.textContent = "This file could not be read as a picture. Try a JPG or PNG."; return; }
-    status.textContent = await setPhoto(small) ? "Photo saved." : NOT_SAVED;
+    const saved = await setPhoto(small);
+    set(s => { s.look = "photo"; });
+    status.textContent = saved ? "Photo saved." : NOT_SAVED;
     file.value = "";
-    refresh();
   });
   removePhoto.addEventListener("click", async () => {
     status.textContent = await setPhoto(null) ? "Photo removed." : "The photo could not be removed from this device.";
@@ -133,15 +175,17 @@ export function renderProfile(page, changed) {
   });
   removeAll.addEventListener("click", async () => {
     name.value = "";
-    saveName();
+    set(s => { s.name = ""; s.look = ""; s.avatar = 0; });
     const ok = await setPhoto(null);
     status.textContent = ok ? "Profile removed." : "The photo could not be removed from this device.";
+    drawings.querySelector("input").checked = true;
     refresh();
     name.focus();
   });
 
-  panel.append(picture, nameLabel, fileLabel, buttons, status);
-  page.append(panel);
+  panel.append(hero, nameLabel, kinds, drawings, photoPane, status,
+    el("p", "", "Your name and photo stay on this device. Nothing is uploaded."), removeAll);
+  page.append(backToSettings(), panel);
   refresh();
   loadPhoto().then(() => { if (panel.isConnected) refresh(); });
 }
