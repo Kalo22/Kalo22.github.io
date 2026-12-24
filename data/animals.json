@@ -1,43 +1,43 @@
 {
   "category": "animals",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "animals",
-      "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
-      "summary": "About 247 sea turtles have washed up dead in central Philippines since November 27, according to local media, which call it the largest recorded mass turtle die-off in the country. The dead turtles, mostly green turtles and critically endangered hawksbills, were found in 10 municipalities in Romblon province. Officials say the carcasses probably drifted from waters off Sibuyan and Burias islands, and the Romblon governor said there is not yet a scientifically established cause.",
-      "topic": "Sea turtles",
+      "title": "Human-made noise changes 80% of species studied, researchers find",
+      "summary": "A study published in November in Science reviewed 214 noise experiments on 177 species, from songbirds and bats to whales and corals. Noise changed at least one behaviour, physiology or development trait in 80% of them. Lead author Hansjoerg Kunc of Queen's University Belfast said the effects appear to be widespread.",
+      "topic": "Noise pollution",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/",
-      "published": "2026-12-23T17:34+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23062236/Tortuga_carey_Eretmochelys_imbricata_Anilao_Filipinas_2023-08-21_DD_27_optimized_4000-768x512.jpg",
-      "colour": "#013e6d"
+      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+      "published": "2026-12-24T13:41+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22224121/a.-Chris-St-Lawrence-Im-Swimmin-Here-768x512.jpg",
+      "colour": "#32628c"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "animals",
-      "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
-      "summary": "A study published this week found microplastics in more than three-quarters of olive ridley sea turtle eggs collected at two Pacific coast sites in Panama. Eggs that failed to develop contained more than twice as much microplastic as the others. The researchers, from the UK and Panama, say the findings suggest that exposure to plastic may begin at egg formation.",
-      "topic": "Sea turtles, plastic",
+      "title": "Undercover footage claims race-fixing at greyhound racing, prompting calls for inquiry",
+      "summary": "Undercover footage obtained by the charity Animal Aid appears to show a handler at Towcester racecourse describing race-fixing, including doping and dogs being put in undersized jackets, according to a new documentary. MPs have called for a Gambling Commission inquiry. Towcester Racecourse said the woman was discussing potential risks in the sport.",
+      "topic": "Greyhound racing",
       "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
-      "published": "2026-12-22T18:53+02:00",
-      "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=700&quality=85&auto=format&fit=max&s=d5d87aee472ed10938d5c19b07de1751",
-      "colour": "#54534f"
+      "url": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
+      "published": "2026-12-24T11:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/e5b59c140764cdff9b1a87d5141bcec8cc2435be/396_35_3641_2913/master/3641.jpg?width=700&quality=85&auto=format&fit=max&s=4974ffb86073371fdefb21edc765ad50",
+      "colour": "#a98567"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "animals",
-      "title": "'I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years",
-      "summary": "Researchers have identified the Miipʉvʉchi shrew (Sorex miipuvuchi), the first land mammal discovered in the United States since 1938. A new species is one that science has not previously described.",
-      "topic": "New species",
-      "source": "Live Science",
-      "url": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years",
-      "published": "2026-12-22T20:58+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/XqoMy2PRJ2zjLgyDEkS52X-1920-80.jpg",
-      "colour": "#040404"
+      "title": "Could toxic air under the snow be driving lemmings out of their tunnels?",
+      "summary": "Scientists in Norway are investigating whether a toxic build-up of carbon dioxide beneath the snow could cause lemmings to leave their winter tunnels en masse. Such exits are linked to population crashes, but their scale has never been measured. The team is fitting camera traps with CO2 sensors to test the idea.",
+      "topic": "Lemming behaviour",
+      "source": "The Guardian Animals",
+      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+      "published": "2026-12-24T13:45+02:00",
+      "image": "https://i.guim.co.uk/img/media/6e5deb2e398fca6189465bb631c696abcaf6fe4f/288_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=d5f8691e54680c34d56bb35e8fde95e8",
+      "colour": "#dce0e5"
     }
   ]
 }

@@ -1,143 +1,143 @@
 {
-  "updated": "2026-12-23T19:14:37+02:00",
+  "updated": "2026-12-24T14:35:13+02:00",
   "categories": [
     {
       "key": "aviation",
       "label": "Aviation",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 8
     },
     {
       "key": "defence",
       "label": "Defence",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
-      "count": 7
+      "count": 5
     },
     {
       "key": "technology",
       "label": "Technology",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
-      "count": 8
+      "count": 7
     },
     {
       "key": "general",
       "label": "General",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
-      "count": 10
+      "count": 9
     },
     {
       "key": "bulgaria",
       "label": "Bulgaria",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 5
     },
     {
       "key": "politics",
       "label": "Politics",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 10
     },
     {
       "key": "business",
       "label": "Business",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 10
     },
     {
       "key": "ai",
       "label": "AI",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 9
     },
     {
       "key": "maritime",
       "label": "Maritime",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 3
     },
     {
       "key": "space",
       "label": "Space",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
-      "count": 5
+      "count": 3
     },
     {
       "key": "cars",
       "label": "Cars",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 5
     },
     {
       "key": "sports",
       "label": "Sports",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 9
     },
     {
       "key": "cinema",
       "label": "Cinema",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 4
     },
     {
       "key": "pop",
       "label": "Pop",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 5
     },
     {
       "key": "gaming",
       "label": "Gaming",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 5
     },
     {
       "key": "biology",
       "label": "Biology",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 3
     },
     {
       "key": "chemistry",
       "label": "Chemistry",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 3
     },
     {
       "key": "health",
       "label": "Health",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 5
     },
     {
       "key": "climate",
       "label": "Climate",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 5
     },
     {
       "key": "animals",
       "label": "Animals",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stale": false,
       "count": 3
     }

@@ -1,67 +1,67 @@
 {
   "category": "gaming",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "gaming",
-      "title": "US regulator sues Roblox over child safety and privacy",
-      "summary": "The US Federal Trade Commission, along with the states of Utah and Pennsylvania, is suing Roblox Corporation. They accuse the company of putting children at risk of online sexual predation, deceiving users about safety and control features, and violating children's privacy.",
-      "topic": "Roblox lawsuit",
+      "title": "Call of Duty: Modern Warfare 4 is the year's fifth best-selling game despite strong reviews",
+      "summary": "Modern Warfare 4 has received the franchise's best reviews in over a decade, but it is currently the fifth best-selling game of the year. Call of Duty had been the number one or number two seller every year from 2009 to 2024, and it fell to fifth in 2025. Activision says the new game delivered \"meaningful\" year-over-year growth for the franchise.",
+      "topic": "Call of Duty sales",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+      "published": "2026-12-24T01:15+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png",
+      "colour": "#222128"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "gaming",
+      "title": "Resident Evil Requiem's Echoes of Spencer DLC stars new character Canine, not Chris Redfield",
+      "summary": "Capcom revealed the story DLC Echoes of Spencer at The Game Awards 2026, and it introduces Canine, a member of Chris Redfield's Hound Wolf Squad, as the protagonist. Producer Masato Kumazawa said the team chose one squad member for a more focused survival horror story. Chris Redfield is mentioned at the end of the reveal but is not expected to be playable.",
+      "topic": "Resident Evil Requiem",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+      "published": "2026-12-23T22:45+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
+      "colour": "#272d37"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "gaming",
+      "title": "Hollow Knight: Silksong gets a second free expansion, Steelslayer, next year",
+      "summary": "Team Cherry has announced Steelslayer, a second expansion for Hollow Knight: Silksong coming next year. It will be free for all players, and it follows the Sea of Sorrow expansion released weeks earlier. The developer says it adds new lethal boss fights and new tools.",
+      "topic": "Hollow Knight Silksong",
       "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "published": "2026-12-23T14:21+02:00",
-      "image": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=690&quality=85&format=jpg&auto=webp",
-      "colour": "#203822"
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "published": "2026-12-23T20:53+02:00",
+      "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=690&quality=85&format=jpg&auto=webp",
+      "colour": "#01030d"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "gaming",
-      "title": "Streamer xQc responds to solo developer who said his game was cloned with AI on stream",
-      "summary": "Félix \"xQc\" Lengyel cloned the physics sandbox game Basement to the Sky with AI during a livestream. Developer June said they were \"very disappointed\" by his actions. xQc replied on Twitch that he is only testing an AI model, has no plans to release the game, and prompted the AI to build something inspired by it rather than copying its code.",
-      "topic": "AI game cloning",
+      "title": "Crimson Desert is coming to Switch 2, and Pearl Abyss is making a new \"Desert MMO\"",
+      "summary": "Pearl Abyss CEO Heo Jin-young announced that the studio's next project is another MMO set in the Desert franchise. The announcement follows the success of the single-player open-world RPG Crimson Desert, which is also coming to Switch 2. The studio also runs the long-running Black Desert Online.",
+      "topic": "Pearl Abyss games",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "published": "2026-12-24T12:00+02:00",
+      "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "colour": "#312420"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "gaming",
+      "title": "Fan-made LEGO Racers recreation Step On It adds four new tracks, 27 years after launch",
+      "summary": "The team behind Step On It, a fan-made recreation of the 1999 game LEGO Racers, has added four new tracks, a vehicle builder and eight-player multiplayer. The team worked with members of the original development team, and one track, Monkey Head Mountain, is drawn from original development files that never made it into the final game. The project is not officially connected to the LEGO company.",
+      "topic": "LEGO Racers",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
-      "published": "2026-12-23T15:00+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/23/zqc-1798029055978.jpg",
-      "colour": "#2a2c3b"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "gaming",
-      "title": "Cliff Bleszinski says almost every developer uses AI but few admit it",
-      "summary": "Former Gears of War designer Cliff Bleszinski said on the Indie Game Joe podcast that \"almost every developer\" he knows uses AI in their workflow. He compared the secrecy to Hollywood's cosmetic surgery and weight-loss drugs. He said he dislikes AI in game development but expects more games to use it, and he would like such games labelled \"AI-assisted\".",
-      "topic": "AI in game development",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
-      "published": "2026-12-23T14:54+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/23/gettyimages-1234739799-1798030424486.jpg",
-      "colour": "#151434"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "gaming",
-      "title": "PlatinumGames CEO has no regrets as superhero game Project GG is put on hold",
-      "summary": "PlatinumGames CEO Atsushi Inaba said in a studio interview that he has no regrets about decisions that led to the departure of top staff, including Hideki Kamiya. He confirmed that Kamiya's superhero title Project GG has suspended development. Inaba said the studio will now make decisions earlier when a project is not working, instead of stalling mid-development.",
-      "topic": "PlatinumGames",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
-      "published": "2026-12-23T13:57+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/23/inaba-1798027046790.png",
-      "colour": "#bfba94"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "gaming",
-      "title": "Polygon lists 13 live-service games cancelled in 2026",
-      "summary": "Polygon has published a list of the live-service games that will not continue into 2027, including several high-profile console and PC titles and mobile games based on major franchises. Anthem was shut down on January 12, 2026, about seven years after its launch. Call of Duty: Warzone Mobile, which launched in March 2024, is also on the list.",
-      "topic": "Live-service shutdowns",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/live-service-games-canceled-in-2026/",
-      "published": "2026-12-23T19:00+02:00",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/highguard-atticus.png?w=1000",
-      "colour": "#503b33"
+      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+      "published": "2026-12-24T03:35+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/24/lego-racers-1280-1798075820317.jpg",
+      "colour": "#3d511d"
     }
   ]
 }

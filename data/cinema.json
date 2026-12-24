@@ -1,55 +1,55 @@
 {
   "category": "cinema",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "cinema",
-      "title": "Goodfellas to launch Suzanne Lindon's 'L'Équipe' at Unifrance Paris market",
-      "summary": "Sales firm Goodfellas has acquired international rights to L'Équipe, a family drama by Suzanne Lindon starring Pierfrancesco Favino. The film will be launched for sales at the Unifrance Rendez-vous in Paris in January. Favino plays a former footballer turned coach who confesses to his eight-year-old daughter that he has an unwanted son.",
-      "topic": "Film sales",
-      "source": "Deadline Film",
-      "url": "https://deadline.com/2026/12/goodfellas-suzanne-lindon-equipe-far-right-paris-rdv-1237257206/",
-      "published": "2026-12-23T19:10+02:00",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/LEquipe-Suzanne-Lindon-Ad-Vitam-Films.jpg",
-      "colour": "#4c240a"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cinema",
-      "title": "Robert Eggers' 'Werwulf' is a muddy, bloody folk horror that could have bitten harder",
-      "summary": "The Guardian's critic finds Werwulf, Robert Eggers' medieval werewolf film, tiring, with a washed-out palette and abstract violence. It is described as arty and handsome but allegorical, and the review says it could have used more bite. Aaron Taylor-Johnson stars.",
-      "topic": "Film review",
-      "source": "The Guardian Film",
-      "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
-      "published": "2026-12-23T17:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/7fa05684486597046848ed6e06c33de25c5d2dac/299_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=3ea3570829295f7c5e35ded166dda4c7",
-      "colour": "#23251f"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cinema",
-      "title": "Avengers: Doomsday and The Odyssey each pass $1 billion at the global box office",
-      "summary": "Marvel's Avengers: Doomsday crossed $1 billion worldwide in six days, tying Spider-Man: Brand New Day as the second-fastest film to reach that mark, behind Avengers: Endgame. Christopher Nolan's The Odyssey also passed $1 billion worldwide. The report is a list of the 66 films that have made over $1 billion.",
-      "topic": "Box office",
-      "source": "Deadline Film",
-      "url": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
-      "published": "2026-12-23T18:20+02:00",
-      "image": "https://deadline.com/wp-content/uploads/2026/08/Billion-Dollar.jpg",
-      "colour": "#513835"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cinema",
-      "title": "Russo brothers say no longer Avengers: Doomsday cut exists and no studio runtime mandate",
-      "summary": "Joe and Anthony Russo say the two-hour-30-minute theatrical version of Avengers: Doomsday is their director's cut and no longer version exists. They told Collider that the runtime was their choice and that Disney never mandated one. They said they wanted a propulsive thriller rather than a three-and-a-half-hour film.",
-      "topic": "Marvel films",
+      "title": "Avengers: Doomsday post-credits scene confusion angers Marvel fans",
+      "summary": "Some UK cinemas showed a post-credits scene in Avengers: Doomsday, but only in screenings with Disney's new Infinity Vision branding, which costs more. Standard-ticket viewers watched to the end and found nothing, and Disney confirmed the restriction only the day before release.",
+      "topic": "Avengers: Doomsday",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
-      "published": "2026-12-23T18:29+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD043_a7c7b8.jpg",
-      "colour": "#ecd4b5"
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
+      "published": "2026-12-24T11:56+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg",
+      "colour": "#11352b"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "cinema",
+      "title": "India's box office hits a record year as multiplex chains expect more Hollywood growth",
+      "summary": "Films released January to November grossed INR14,471 crore ($1.56 billion), up 24% on the same period of 2025, according to consultancy Ormax Media. Avengers: Doomsday set Hollywood opening-day and opening-weekend records in India, and the year is expected to rise further with December releases.",
+      "topic": "Indian box office",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
+      "published": "2026-12-24T06:08+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2019/09/gettyimages-459823298-h_2019.jpg?w=1296&h=730&crop=1",
+      "colour": "#bfaa9e"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "cinema",
+      "title": "Shah Rukh Khan's film King opens in India to large fan turnouts",
+      "summary": "The action thriller King, Shah Rukh Khan's first release after a three-year break, opened in Indian cinemas on Thursday. Fans held dawn screenings and celebrations in cities and villages across India.",
+      "topic": "Shah Rukh Khan",
+      "source": "Deadline Film",
+      "url": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
+      "published": "2026-12-24T03:08+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/avengers-secret-wars-russo-brothers.jpg",
+      "colour": "#33241a"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "cinema",
+      "title": "Werwulf opens to mixed reviews, with a 79% critics' score on Rotten Tomatoes",
+      "summary": "Robert Eggers' folk horror film Werwulf, starring Aaron Taylor-Johnson, opens in cinemas on Christmas Day. The Hollywood Reporter found it atmospheric but glummer than it is scary, and it holds a 79 percent critics' score as of publication.",
+      "topic": "Werwulf",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
+      "published": "2026-12-23T23:30+02:00",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/178562_0563_4f75972f.jpeg?w=650",
+      "colour": "#322826"
     }
   ]
 }

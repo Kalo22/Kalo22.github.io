@@ -1,43 +1,39 @@
 {
   "category": "maritime",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "maritime",
-      "title": "Drone Attacks on Tankers Off Iraq Continue as Gulf Shipping Comes Under Repeated Strikes",
-      "summary": "UK Maritime Trade Operations issued three new attack warnings for incidents on December 22 and 23, including two involving tankers near Iraq's southern oil export terminals. Iraqi authorities confirmed that the tankers Flora and Wildebeest were targeted by drones south of Basra, with no casualties reported. Qatari shipping company Nakilat also confirmed that its LNG carrier Al Shamal was struck in the Persian Gulf on Tuesday, with no crew injured.",
-      "topic": "Gulf shipping attacks",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
-      "published": "2026-12-23T18:45+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
-      "colour": "#506475"
+      "title": "Two Filipino Seafarers Injured in Houthi Strike on Saudi Port of Jizan",
+      "summary": "Two Filipino crew members were hurt when a Houthi munition hit the tanker Elka Cosmos at Jizan, Saudi Arabia, according to the Philippines' Department of Migrant Workers. The ship was discharging cargo when the strike hit near its manifold, the pipe connection used for loading and unloading. One injured seafarer has returned to Manila, and the agency says his crewing agency will cover his medical costs. The extent of the damage to the ship has not been disclosed.",
+      "topic": "Red Sea attacks",
+      "source": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan",
+      "published": "2026-12-24T06:09+02:00"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "maritime",
-      "title": "U.S. Forces Disable Panama-Flagged Cargo Ship in Gulf of Oman During Iran Blockade",
-      "summary": "U.S. Central Command said a U.S. military aircraft struck the Panama-flagged cargo vessel Ken G on December 22, fully disabling its propulsion without harming the crew. The ship had left the Iranian port of Bandar Abbas and tried several times to evade U.S. forces enforcing the naval blockade of Iran. The Ken G is the eighth commercial vessel disabled by U.S. forces since July, when Washington reinstated the blockade, and CENTCOM says it has redirected 175 vessels.",
-      "topic": "U.S. Iran blockade",
+      "title": "Attacks on Middle East LNG Tankers Threaten Gas Export Recovery",
+      "summary": "Two LNG tankers were attacked on Tuesday, bringing the number of such vessels struck this month to at least five, according to Bloomberg. Many of the roughly 50 older carriers now used to ship gas from the Persian Gulf would normally be scrapped, but they are kept in service because they cost less to insure. Their use has helped Gulf LNG exports recover to about half of pre-war levels, and analysts warn that a shortage of safe ships could slow that recovery as winter demand rises.",
+      "topic": "LNG shipping",
       "source": "gCaptain",
-      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
-      "published": "2026-12-22T23:26+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.22.51-PM-800x475.jpg",
-      "colour": "#7a7b7a"
+      "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+      "published": "2026-12-23T20:36+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
+      "colour": "#c2cba1"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "maritime",
-      "title": "Supertanker Freight Rates Stay at Historic Highs After 2026 Surge",
-      "summary": "Rates for very large crude carriers shipping oil from the Gulf to China stood at 700 on the Worldscale measure on December 21, nearly 10 times their 2025 average of 73, according to shipbroker SSY. Rates had peaked at 1,423 in October. Analysts say ship-to-ship transfers and dark crossings keep many tankers tied up in the region, and expect rates to stay above pre-war levels in 2027.",
-      "topic": "Tanker freight rates",
+      "title": "Woodside Ships First LNG Cargo from $12.5 Billion Scarborough Project to Japan",
+      "summary": "Australia's Woodside Energy has shipped the first LNG cargo from its Scarborough project, loaded at the Pluto LNG facility in Western Australia and bound for Japan. Japanese partners confirmed the cargo was sold on the spot market to Tokyo Gas. Woodside's chief executive said the project reached first cargo on schedule and within its US$12.5 billion budget, and the project is designed to produce up to 8 million tonnes of LNG a year.",
+      "topic": "LNG supply",
       "source": "gCaptain",
-      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
-      "published": "2026-12-22T22:09+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg",
-      "colour": "#133450"
+      "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
+      "published": "2026-12-23T18:38+02:00"
     }
   ]
 }
