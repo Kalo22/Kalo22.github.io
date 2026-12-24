@@ -1,67 +1,43 @@
 {
   "category": "space",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "space",
-      "title": "SpaceX catches both stages of its Starship rocket, a first for an orbital launch",
-      "summary": "SpaceX caught the Starship upper stage on Tuesday, about 22 hours after catching the booster that had powered it, and the rocket's first flight came back to the launch pad a day earlier. The company says no orbital rocket had ever been recovered in full before. SpaceX plans to use Starship to deploy its next Starlink satellites and to cut the cost of reaching orbit.",
-      "topic": "SpaceX Starship",
+      "title": "Hubble finds a planet's atmosphere being pulled toward its star by magnetic forces",
+      "summary": "Astronomers using NASA's Hubble Space Telescope found that the atmosphere of DS Tucanae A b, a warm, Neptune-sized planet, is being blown away by its young, Sun-like star and funnelled towards it by the star's magnetic field. NASA says this is a never-before-seen example of magnetic siphoning. The planet orbits its star every eight days, and the finding was published on Thursday in Nature Astronomy.",
+      "topic": "Exoplanets",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "published": "2026-12-24T12:00+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=1024&h=576&fit=clip",
+      "colour": "#956d61"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "space",
+      "title": "NASA's MoonFall lunar drone mission takes shape at JPL",
+      "summary": "NASA's Jet Propulsion Laboratory is building MoonFall, a mission to send three three-legged flying drones to the Moon's South Pole region by the end of 2028. Each drone is about 2 metres across and 1.2 metres tall, and a fourth will stay on Earth as a spare. The first drone is expected to be complete in about a year, and the mission will launch on a Blue Origin New Glenn rocket from Florida.",
+      "topic": "Lunar exploration",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "published": "2026-12-23T19:00+02:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+      "colour": "#344552"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "space",
+      "title": "Launch of Metop-SGB1 weather satellite delayed until January",
+      "summary": "Arianespace has stood down its Ariane 6 launch campaign for the Metop-SGB1 weather satellite until early January, after repeated delays from poor weather and ground system problems at French Guiana. The satellite, developed by the European Space Agency and operated by Eumetsat, is due to enter a polar orbit about 800 km above Earth.",
+      "topic": "Launch delay",
       "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-      "published": "2026-12-23T01:26+02:00",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-      "colour": "#6b99cd"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "space",
-      "title": "NASA's Curiosity rover becomes the longest-operating surface mission on Mars",
-      "summary": "On Wednesday, NASA's Curiosity rover passed the record for the longest-running mission on the Martian surface, with 5,112 sols (Martian days) since landing in 2012. That is one more sol than NASA's Opportunity rover managed. The rover is now climbing the foothills of Mount Sharp, which rises about 3 miles (5 kilometers) from the floor of Gale Crater.",
-      "topic": "Mars rover",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "published": "2026-12-23T18:02+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-      "colour": "#e9c8b7"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "space",
-      "title": "NASA sets Dec. 28 rollout of Artemis III rocket to launch pad for tanking test",
-      "summary": "NASA plans to roll the SLS rocket's core stage and solid rocket boosters, without the upper stage, from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center, Florida. The trip of about 4 miles takes up to 12 hours, and the agency targets no earlier than 6 a.m. Eastern on Monday, Dec. 28. Teams will then load cryogenic (very cold) propellants into the core stage tanks to test the rocket, and the schedule may change because of technical preparations or weather.",
-      "topic": "Artemis III",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "published": "2026-12-23T00:28+02:00",
-      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~medium.jpg",
-      "colour": "#988361"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "space",
-      "title": "NASA to broadcast spacewalks to repair cooling loop on the International Space Station",
-      "summary": "One of the station's two external cooling loops, which help regulate temperatures, shut down unexpectedly on Dec. 21. NASA says the crew is safe and the station is stable on the second loop. The first spacewalk, to replace a faulty pump with a spare already on the station, is scheduled for 7:30 a.m. Eastern on Thursday, Dec. 24, with NASA coverage from 6 a.m.",
-      "topic": "ISS repairs",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "published": "2026-12-22T23:57+02:00",
-      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~medium.jpg",
-      "colour": "#57585d"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "space",
-      "title": "NASA's X-59 quiet supersonic jet completes its 50th flight",
-      "summary": "NASA's X-59 research aircraft, designed to fly faster than sound with a quieter sonic boom, took off for its 50th time on Dec. 15 from Edwards, California. The flight was made from NASA's Armstrong Flight Research Center.",
-      "topic": "X-59 aircraft",
-      "source": "Space.com",
-      "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
-      "published": "2026-12-23T18:25+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/AWPKig4Bpr8HM9oNtaandQ-1920-80.jpg",
-      "colour": "#5b7ca1"
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+      "published": "2026-12-21T01:40+02:00",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+      "colour": "#41557a"
     }
   ]
 }

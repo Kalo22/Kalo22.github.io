@@ -1,41 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "biology",
-      "title": "Nanoparticles built inside tumour cells may trigger lasting anti-tumour immunity",
-      "summary": "Chinese researchers have built functional nanoparticles directly inside the mitochondria of tumour cells, the parts that supply energy to the cell. This triggers pyroptosis, a form of inflammatory cell death, and activates long-lasting antitumour immunity. The work, led by Professor Han Wei of the Hefei Institutes of Physical Science, was published in Nature Nanotechnology on 2 December.",
-      "topic": "Cancer immunotherapy",
+      "title": "Arizona to host sterile fly centre to fight flesh-eating screwworm",
+      "summary": "The US Department of Agriculture said the next line of defence against the New World screwworm outbreak will be a new sterile fly dispersal centre in Arizona. The centre fills a geographic gap as the agency works to eradicate the flesh-eating parasite.",
+      "topic": "Screwworm outbreak",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-      "published": "2026-12-23T02:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg",
-      "colour": "#d5d4d8"
+      "url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+      "published": "2026-12-24T09:24+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/screwworm-sterile-flie.jpg",
+      "colour": "#3a824c"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "biology",
-      "title": "Lost gene function helps hospital fungus C. auris stick to surfaces and spread",
-      "summary": "Researchers studied isolates of Candidozyma auris, an emerging fungal pathogen, from multi-facility clinical outbreaks. Loss-of-function mutations in a gene called RBA1 arose independently several times within these outbreaks. In laboratory tests, losing RBA1 increased the fungus's adhesion to plastic and human skin cells, boosted biofilm formation, and worsened infection in a mouse model of catheter-associated urinary tract infection.",
-      "topic": "Fungal pathogens",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/s41467-026-80527-3",
-      "published": "2026-12-23T02:00+02:00"
+      "title": "Turning plastic waste into food ingredients",
+      "summary": "The United States produces more than 40 million metric tons of plastic waste each year. A team of MIT engineers is working on converting some of that plastic into something that can be eaten.",
+      "topic": "Plastic recycling",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+      "published": "2026-12-24T12:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/plastic-waste-1.jpg",
+      "colour": "#206a7d"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "biology",
-      "title": "AI shows promise in diagnosing lymphoma in dogs from smartphone microscope images",
-      "summary": "Researchers at Texas A&M's veterinary college trained an AI system to count cells in smartphone images of canine lymph node samples. In a study in Veterinary Pathology, it correctly separated lymphoma from non-lymphoma in every sample of its independent test set. The team says clinical use would first need validation across several institutions and a wider range of diseases.",
-      "topic": "Veterinary diagnosis",
+      "title": "Drought-tolerant cacao tree variants found in the Amazon",
+      "summary": "Researchers have found drought-tolerant variants of cacao trees in the Amazon. Cacao farms have a limited ability to adapt to climate change and are being hit by persistent diseases, which have caused a global shortage of cacao seeds used to make chocolate.",
+      "topic": "Cacao crops",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-ai-lymphoma-dogs.html",
-      "published": "2026-12-23T19:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-researchers-looks-in.jpg",
-      "colour": "#b1a79c"
+      "url": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
+      "published": "2026-12-23T18:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chocolate-threatened-b.jpg",
+      "colour": "#475a32"
     }
   ]
 }

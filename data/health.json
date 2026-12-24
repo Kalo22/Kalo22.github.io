@@ -1,67 +1,67 @@
 {
   "category": "health",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "health",
-      "title": "Opioid painkillers still prescribed months after surgery for 1 in 8 patients in England",
-      "summary": "A University of Manchester study of NHS and GP records found that 1 in 8 patients in England received opioid prescriptions three to six months after leaving hospital. The researchers say this raises concerns about the risks of prolonged use.",
-      "topic": "Opioid prescribing",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-opioid-persists-months-major-surgery.html",
-      "published": "2026-12-23T18:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pain-killer.jpg",
-      "colour": "#5a4136"
+      "title": "Flu patients in English hospitals ease before Christmas but remain high",
+      "summary": "The number of people in hospital with flu in England is falling, with an average of just over 5,300 patients a day there last week. The previous two weeks had the highest recorded figures since records began in 2021. Covid hospital numbers fell 10% over the same week to just below 2,000 a day.",
+      "topic": "Flu and winter NHS",
+      "source": "BBC Health",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o",
+      "published": "2026-12-24T14:08+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+      "colour": "#304973"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "health",
-      "title": "Early trial of intravenous Huntington's therapy shows signs of benefit",
-      "summary": "In a first-in-human trial of 10 people with early Huntington's disease, intravenous ER2001 lowered the mutant huntingtin protein in spinal fluid, and some participants showed improved motor scores from week 3. No dose-limiting toxicities or deaths occurred, but placebo-controlled trials are needed to show whether the therapy improves symptoms.",
-      "topic": "Huntington's disease",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html",
-      "published": "2026-12-23T18:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/intravenous.jpg",
-      "colour": "#bccdd7"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "health",
-      "title": "Skin mites help immune cells make cancer drugs more effective in mice",
-      "summary": "In mice, skin mites improved how resistant tumours responded to immune checkpoint drugs, which unleash the immune system against cancer. The mites raised levels of immune cells that entered tumours, and whether this happens in humans is unknown.",
-      "topic": "Cancer immunotherapy",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-skin-mites-awaken-immune-cells.html",
-      "published": "2026-12-23T19:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/skin-mites-awaken-immu.jpg",
-      "colour": "#c6c5c7"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "health",
-      "title": "Alcohol sachet bans in Malawi and Uganda did not durably limit cheap alcohol",
-      "summary": "A University of Stirling study found that bans on alcohol sachets in Malawi and Uganda did not keep cheap alcohol out of reach in the long term. Focus group participants said drinkers switched to small bottles of spirits and unrecorded alcohol.",
-      "topic": "Alcohol regulation",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-african-alcohol-sachet-sustain-reductions.html",
-      "published": "2026-12-23T18:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2019/3-alcohol.jpg",
-      "colour": "#83795c"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "health",
-      "title": "Community scheme in Fleetwood linked to 59% fall in under-16s mental health A&E visits",
-      "summary": "Thrive Fleetwood, a community-led initiative in the Lancashire seaside town, has seen A&E attendances for mental health in under-16s drop by 59%. The town faces high deprivation, and young people there are more likely to have poor mental health than those inland.",
-      "topic": "Children's mental health",
+      "title": "Gaza neonatal ward struggles with too few incubators as babies wait for intensive care",
+      "summary": "Al-Sahaba is one of the few working neonatal intensive care units in Gaza, with nine incubators and one ventilator, and every space was in use on the day reported. Before the war, Gaza had eight such units with 178 incubators. Unicef data cited in the report shows 134 incubators in total now.",
+      "topic": "Gaza neonatal care",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
-      "published": "2026-12-23T14:39+02:00",
-      "image": "https://i.guim.co.uk/img/media/3731fe1f1459ecedb9265ba4e9b1faed54830ebb/721_0_10726_8585/master/10726.jpg?width=700&quality=85&auto=format&fit=max&s=b2485eca00743f0a0794ab79b7f389bd",
-      "colour": "#acbdd1"
+      "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+      "published": "2026-12-24T14:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/c6f1b7261600847447e5fc25d7cabb46f52a483f/257_0_3839_3072/master/3839.jpg?width=700&quality=85&auto=format&fit=max&s=2e8272cebc3b4fcd9196f9a85600513a",
+      "colour": "#a9a6a2"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "health",
+      "title": "Northern Ireland ambulance service raises pressure level as demand and response times rise",
+      "summary": "The Northern Ireland Ambulance Service has escalated its Clinical Safety Plan to level 4, the highest tier of operational pressure. Its medical director, Dr Nigel Ruddell, said demand is 8% higher than last year and the average wait for the highest-priority calls is 11 to 12 minutes, against a target of eight. He said winter pressures such as respiratory infections are among the causes, and that advising people to make their own way to hospital is a judgement call.",
+      "topic": "Ambulance pressures",
+      "source": "BBC Health",
+      "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o",
+      "published": "2026-12-24T13:22+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0ea4/live/600d2e20-cf29-11ef-99b1-bd7a3c687a06.jpg",
+      "colour": "#2d3a49"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "health",
+      "title": "UN urges action on hormone-disrupting chemicals linked to infertility and cancer",
+      "summary": "A report by the UN Environment Programme and the World Health Organization says endocrine-disrupting chemicals are linked to rising rates of low semen quality, early puberty, obesity, type 2 diabetes and some cancers. The report says the evidence is strong enough in many cases to conclude that these chemicals cause these problems. The UN environment chief, Inger Andersen, called for governments to act.",
+      "topic": "Hormone-disrupting chemicals",
+      "source": "The Guardian Health",
+      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+      "published": "2026-12-24T10:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/ce7d4fa3c894488a4b62e8da3b0fc8b7bd5548fb/542_0_5658_4525/master/5658.jpg?width=700&quality=85&auto=format&fit=max&s=e089405816416216ca890872a748c80f",
+      "colour": "#2088ad"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "health",
+      "title": "Experimental vaccine targeting Helicobacter pylori may prevent stomach cancer, mouse study suggests",
+      "summary": "Researchers at Umeå University in Sweden found that the body makes antibodies that block a protein, BabA, which the H. pylori bacterium uses to attach to the stomach lining. They built on this to develop a vaccine that may prevent stomach cancer, and the work was tested in mice. The study was published in Science Translational Medicine.",
+      "topic": "Stomach cancer vaccine",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+      "published": "2026-12-23T21:00+02:00",
+      "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_183521010-1024x576.jpeg",
+      "colour": "#543559"
     }
   ]
 }

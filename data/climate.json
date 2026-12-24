@@ -1,67 +1,67 @@
 {
   "category": "climate",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "climate",
-      "title": "Mudslide kills at least 31 in Peru, days after another deadly landslide",
-      "summary": "A mudslide buried several vehicles on a road in Peru's Andes on Monday night, killing at least 31 people, according to a government official. Rescue teams are still searching for people who may be trapped in the mud and rocks. It came five days after another mudslide killed at least 25 people in Huancavelica, and Peru is under a state of emergency over heavy rain linked to this year's strongest-ever El Niño.",
-      "topic": "Peru mudslides",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-      "published": "2026-12-23T12:18+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-      "colour": "#5f5548"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "climate",
-      "title": "Storms disrupt US Christmas travel as blizzards and tornadoes hit",
-      "summary": "Thunderstorms, tornadoes and blizzard conditions are disrupting travel across the US before Wednesday, one of the year's busiest travel days. One tornado killed at least one person in Texas, and many people on the West Coast lost power after days of snow and rain. The National Weather Service expects poor conditions to reach the East Coast by Christmas Eve.",
-      "topic": "US weather",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
-      "published": "2026-12-23T14:54+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
-      "colour": "#282e28"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "climate",
-      "title": "North Carolina appeals court sides with residents in zoning case over LNG plant",
-      "summary": "On 18 December, the North Carolina Court of Appeals unanimously ruled for residents who sued Person County over its rezoning of 485 acres of forest for the $400 million Moriah Energy Center, a liquefied natural gas plant owned by Enbridge. The court overturned a 2024 ruling that had dismissed the case. The judges did not decide whether the plant should be built, only that the county failed to follow zoning principles and notification requirements.",
-      "topic": "Gas plant zoning",
+      "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+      "summary": "Inside Climate News reports that in 2026 the planet crossed an average temperature threshold that scientists have long warned would trigger worsening climate impacts. The Trump administration rolled back climate-friendly rules on cars and power plants, and UN climate talks in Turkey ended without agreement on phasing out fossil fuels. Renewables, batteries and electric vehicles kept gaining popularity worldwide.",
+      "topic": "Global climate",
       "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
-      "published": "2026-12-22T18:35+02:00",
-      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/moriah-energy-center-2-1024x683.jpg",
-      "colour": "#78aada"
+      "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+      "published": "2026-12-23T12:00+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283878007.jpg",
+      "colour": "#423229"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "climate",
-      "title": "Court upholds EPA block on Pebble Mine to protect Bristol Bay salmon",
-      "summary": "On 1 December, a US federal court in Alaska upheld a 2023 EPA decision that uses the Clean Water Act to block discharges from the proposed Pebble Mine. That provision lets the EPA restrict waterways from being used for dumping dredged material. The Environmental Protection Agency has found the mine would destroy 8.5 miles of streams used by fish and wetlands that support them, and fishing groups called the ruling a huge win.",
-      "topic": "Bristol Bay mining",
-      "source": "Grist",
-      "url": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood/",
-      "published": "2026-12-23T11:30+02:00",
-      "image": "https://grist.org/wp-content/uploads/2026/12/BAAJA-permitting-reform-Congress-fishing-fisheries-fishermen-impact-ocean-.jpeg",
-      "colour": "#c5dcea"
+      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+      "summary": "After Hurricane Lala hit Hawai‘i in August, winds and waves tore coral colonies from the reef, and loose corals pulverised the surrounding reef into rubble, according to The Nature Conservancy. The charity's coral reef insurance policy, bought four years ago as the first of its kind in the US, pays out predetermined sums quickly after a severe storm, rather than after damage is assessed. Hawai‘i has now received its first payouts from the policy.",
+      "topic": "Coral reefs",
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+      "published": "2026-12-24T12:00+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/i-cdvnJGb-X3.jpg",
+      "colour": "#035da2"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "climate",
-      "title": "Sydney battered by damaging winds and heavy rain after heatwave",
-      "summary": "Severe thunderstorms and damaging winds hit Sydney less than a day after heatwave temperatures across south-eastern Australia. The New South Wales State Emergency Service received 437 requests for help on Wednesday between midday and 5.30pm, about 300 of them from Sydney, mostly for storm damage such as fallen trees. Cooler weather and rain also helped firefighters battling grassfires in regional Victoria.",
-      "topic": "Australia storms",
+      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "summary": "Companies building floating datacenters say moving them to sea could avoid the harms of land-based sites, which often use gas-powered electricity and large amounts of fresh water for cooling. Experts say ocean-powered datacenters carry local risks to birds and whales, depending on location, but argue their overall harm is lower than fossil-fuel powered ones. A pilot floating node, Ocean-3, has completed preliminary trials in the Salish Sea.",
+      "topic": "Ocean datacenters",
       "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "published": "2026-12-23T08:42+02:00",
-      "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=700&quality=85&auto=format&fit=max&s=1e39e5c5ab7a885a2afa05b1fb9c4c2c",
-      "colour": "#5292c5"
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "published": "2026-12-24T14:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=7a31fa724192975e6c5477069ac4fad7",
+      "colour": "#dbab2c"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "climate",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "summary": "Denmark's growth minister, Lars Aagaard, says the country's pursuit of its climate target is not holding back its economy. He points to near-record employment, growth well above the European average and low public debt this year. Denmark aims to cut planet-heating pollution by 70% from 1990 levels by 2030, slightly more ambitious than the UK's 68% plan.",
+      "topic": "Denmark climate policy",
+      "source": "The Guardian Climate",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "published": "2026-12-24T08:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=90f8fba878ffe4b4b28070864967d6fc",
+      "colour": "#9db0b7"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "climate",
+      "title": "California Governor Gavin Newsom’s complicated climate legacy",
+      "summary": "Grist reports that Governor Gavin Newsom led California towards its target of carbon neutrality by 2045. His policies came with trade-offs, as gas prices in California are among the highest in the nation and some oil refineries shut down. Renewable energy and electric vehicle use rose steadily during his tenure.",
+      "topic": "California climate",
+      "source": "Grist",
+      "url": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy/",
+      "published": "2026-12-23T11:45+02:00",
+      "image": "https://grist.org/wp-content/uploads/2026/12/GettyImages-1248360972.jpg",
+      "colour": "#798fa3"
     }
   ]
 }

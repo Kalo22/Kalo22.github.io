@@ -1,344 +1,310 @@
 {
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "aviation",
-      "title": "Three killed in helicopter crash in the Catalan Pyrenees",
-      "summary": "A helicopter crashed near the Baqueira-Beret ski resort in the Catalan Pyrenees while doing avalanche mitigation work, killing the pilot and two avalanche technicians. The aircraft belonged to Helitrans Pyrenees and was working for the Aran Valley General Council. The cause is not yet known, though some media reports suggest a bell used to trigger avalanches may have caught in tree branches.",
+      "title": "Air India to add 22 international routes from Mumbai from April 2027",
+      "summary": "Air India plans to make Mumbai its second international hub after Delhi, according to Tata Sons chairman Natarajan Chandrasekaran. From April 2027 the airline will add 22 international services from Mumbai, raising long-haul flights, mostly to Europe, from seven to 16. Short-haul flights to the Middle East and Southeast Asia will rise from 14 to 27.",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/three-killed-in-pyrenees-helicopter-crash-during-avalanche-risk-inspection",
-      "image": "https://www.aerotime.aero/images/2026/10/copilot-pilot-metge-infermera-hems-sabadell-metrosud-xaviblanco-img-8838-1200x675.jpg"
+      "url": "https://www.aerotime.aero/articles/air-india-plans-to-double-its-international-services-out-of-mumbai",
+      "image": "https://www.aerotime.aero/images/2026/08/Air-India-Boeing-787-9-VT-AWC.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "aviation",
-      "title": "AAR becomes majority shareholder of MRO Holdings",
-      "summary": "AAR Corp. closed its deal to buy 65% of privately held MRO Holdings on December 22, giving it a controlling stake valued at about $1.7 billion. AAR has the option to buy the remaining 35% over four years and says it intends to do so. The acquisition raises AAR's aircraft maintenance facilities to 12 from seven and its maintenance lines to 189 from 74.",
-      "source": "Aviation Week",
-      "url": "https://aviationweek.com/mro/aircraft-propulsion/aar-becomes-majority-shareholder-mro-holdings",
-      "image": "https://aviationweek.com/sites/default/files/2026-12/aeroman_2_2.png"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "aviation",
-      "title": "airBaltic receives second financing tranche after US court approval",
-      "summary": "Latvian carrier airBaltic has received a second tranche of its debtor-in-possession financing, worth €125 million ($136 million), after US Bankruptcy Court approval. The airline called it another milestone in its Chapter 11 restructuring. Earlier this month, the European Commission approved Latvia's plan for up to €175 million in rescue aid through a state guarantee to keep the airline operating for six months.",
+      "title": "EVA Air board approves order for 16 Boeing 787-9 Dreamliners worth up to $6.76B",
+      "summary": "Taiwan's EVA Air's board approved the purchase of 16 Boeing 787-9s on December 23, 2026, in a deal worth up to $6.76 billion. The airline also bought four spare GE Aerospace engines worth up to $239 million. The airline did not say when it expects to take delivery of the jets.",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/airbaltic-second-tranche-finance-chapter-11-bankruptcy-court",
-      "image": "https://www.aerotime.aero/images/2025/07/AB2.jpg"
+      "url": "https://www.aerotime.aero/articles/eva-air-boeing-787-9-dreamliner-order-16-aircraft",
+      "image": "https://www.aerotime.aero/images/2025/10/EVA-Air-Boeing-787-9-Dreamliner.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "aviation",
-      "title": "Fatal accidents involving US amateur-built aircraft hit record low in fiscal 2026",
-      "summary": "According to the Experimental Aircraft Association, amateur-built aircraft were involved in 24 fatal accidents in the US between October 2025 and September 2026. That is down from 29 the previous fiscal year and the lowest annual total on record, even as flight hours in the experimental category rose. The association says fatal accidents in amateur-built aircraft have dropped more than 25% over the past decade.",
+      "title": "Norse Atlantic UK collapse leaves creditors facing $171.3M shortfall",
+      "summary": "Creditors of Norse Atlantic Airways' UK subsidiary face an estimated shortfall of $171.3 million, according to a statement of affairs signed on December 15, 2026. The unit lost $56.1 million in the first 10 months of 2026, more than three times its 2025 loss. Advance ticket sales outstanding were $39.3 million, and the directors said payment processors held enough funds to cover future bookings.",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/fatal-accidents-involving-us-amateur-built-aircraft-fall-to-record-low-in-fy2026",
-      "image": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-13-1-80x80.jpeg"
+      "url": "https://www.aerotime.aero/articles/norse-atlantic-uk-collapse-creditors-171-million",
+      "image": "https://www.aerotime.aero/images/Norse-Atlantic-Airways-Boeing-787-on-the-apron-of-Oslo-Airport-OSL.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "aviation",
-      "title": "Côte d'Ivoire ratifies €53 million loan for Air Côte d'Ivoire maintenance centre",
-      "summary": "The government of Côte d'Ivoire has approved a €53 million ($56 million) loan from the West African Development Bank to partly fund a maintenance, repair and overhaul centre in Abidjan for national carrier Air Côte d'Ivoire. The government approved the loan on December 16. The centre is intended to let the airline handle its own maintenance and potentially attract third-party work.",
-      "source": "Aviation Week",
-      "url": "https://aviationweek.com/air-transport/maintenance-training/eu53-million-loan-help-finance-air-cote-divoire-mro-center",
-      "image": "https://aviationweek.com/sites/default/files/2026-12/3a95gf6.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "aviation",
-      "title": "American Airlines lifts holiday accessory ban for flight attendants after criticism",
-      "summary": "American Airlines has reversed a restriction on holiday accessories for uniformed flight attendants after criticism on social media. In a new memo, managers acknowledged that the earlier message had \"missed the mark\" and said staff may wear tasteful holiday accessories. The memo did not specify which items are now permitted.",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/american-airlines-drops-holiday-accessory-ban-for-flight-attendants-after-uproar",
-      "image": "https://www.aerotime.aero/images/2025/12/AA-A321XLR-80x80.jpg.webp"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "aviation",
-      "title": "Delta adds one-off nonstop Las Vegas to Hong Kong flight for CES",
-      "summary": "Delta Air Lines will operate a single round trip between Las Vegas and Hong Kong in January 2027 to serve the Consumer Electronics Show. The Airbus A350 departs Las Vegas shortly before midnight on January 10 and takes nearly 16 hours over about 7,326 miles. The outbound leg from Hong Kong is flight DL22 on January 4.",
+      "title": "Honolulu airport starts 11-gate expansion with employee parking garage",
+      "summary": "Honolulu's airport began construction on an eight-level employee parking garage on December 17, 2026, the first milestone of its planned expansion. The garage will cost about $268.6 million and provide 3,500 spaces, and will free land at the Diamond Head end of Terminal 2 for a new passenger concourse. The airport ranked next-to-last among large US airports in the 2026 J.D. Power passenger satisfaction study.",
       "source": "Simple Flying",
-      "url": "https://simpleflying.com/delta-launches-rare-16-hour-nonstop-route-in-january/",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta_a350_takeoff_1920x1080-1.jpg?w=1000"
+      "url": "https://simpleflying.com/honolulu-airport-ranks-next-last-large-us-airports-11-gate-expansion-starts-employee-garage/",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797925695898.png?w=1000"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "aviation",
-      "title": "United leads US airlines by capacity in 2026 as fuel costs climb",
-      "summary": "United Airlines had the largest capacity of US airlines in the first nine months of 2026, at 253.5 billion available seat miles, up 2.7%. American Airlines was second with 234.5 billion, up 4.3%. Airlines flew only slightly more than last year but paid roughly 50% to 60% more for fuel, forcing them to rethink schedules.",
+      "title": "Qantas launches first nonstop Sydney to Las Vegas flights on December 29",
+      "summary": "Qantas begins its first scheduled nonstop flights between Sydney and Las Vegas on December 29, running three times weekly on a Boeing 787 through March 12, 2027. The route covers about 7,720 miles, and the jet has 236 seats across three cabins. Without a joint-venture partner hub connection in Las Vegas, the airline must fill seats mainly with point-to-point passengers.",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/qantas-launches-new-15-hour-nonstop-route-in-5-days/",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2822397477.jpg?w=1000"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "aviation",
+      "title": "American Airlines offers up to $8,000 to passengers on oversold Shanghai flight",
+      "summary": "Around 50 passengers gave up their seats on American Airlines flight AA127 from Dallas/Fort Worth to Shanghai on December 18, 2026, after the offer rose from $3,000 to as much as $8,000. Volunteers were promised a seat on the next day's flight, but their replacement flight was delayed by nearly 24 hours and made a fuel stop in Los Angeles. The reported amount is almost four times the $2,150 maximum US airlines must pay involuntarily bumped passengers.",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-787-9-close-up-from-the-front.jpg?w=1000"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "aviation",
+      "title": "ITA Airways repays €90 million bank loan two years early",
+      "summary": "ITA Airways said on December 23, 2026, that it had repaid a €90 million ($96.1 million) loan ahead of schedule. The loan had a six-year term but was repaid in two years. The airline credited the early repayment to its progress since 2024, including synergies with the Lufthansa Group.",
       "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/largest-us-airlines-capacity-2026-united-american-delta",
-      "image": "https://www.aerotime.aero/images/allegiant_airbus_takes_off_from_phoenix-1024x682.jpg"
+      "url": "https://www.aerotime.aero/articles/ita-airways-settles-96-million-loan-early-buoyed-by-progressive-two-years",
+      "image": "https://www.aerotime.aero/images/ITA-320.jpg"
     },
     {
-      "date": "2026-12-23",
-      "field": "defence",
-      "title": "US clears potential arms sales to Saudi Arabia, Canada and UK",
-      "summary": "The State Department approved a series of potential foreign military sales on Monday. The largest is a ballistic missile warning and satellite communications system for Saudi Arabia, valued at up to $12 billion, though a prime contractor still has to be chosen through competition. Canada was also cleared to buy up to 16 UH-60M Black Hawk helicopters, in a deal worth up to roughly $1.3 billion.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/"
+      "date": "2026-12-24",
+      "field": "aviation",
+      "title": "Italian Air Force selects six Airbus A330 MRTT tankers in $1.5 billion deal",
+      "summary": "The Italian Air Force signed a contract in April for six Airbus A330 MRTT tanker aircraft, worth about $1.5 billion, after cancelling its earlier Boeing KC-46A order. The Air Force said the Airbus tanker offers about 15% more fuel and 50% more cargo payload than the Boeing alternative. The A330 MRTT carries 245,000 lb of fuel in its existing wing and centre tanks.",
+      "source": "Simple Flying",
+      "url": "https://simpleflying.com/how-airbus-a330-245000-lb-fuel-capacity-sells-successful-military-jet/",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797923592563.png?w=1000"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "defence",
-      "title": "Mark Rutte says the US is not pulling away from NATO, but Trump's rhetoric undermines this",
-      "summary": "Breaking Defense's year-in-review describes 2026 as a year when Russia's war in Ukraine kept Europe's security under pressure. It reports that Denmark's prime minister warned in January that a US attack on Greenland would end NATO, and that an Arctic security compromise followed eight months later. It also reports the death of the Franco-German-Spanish FCAS fighter programme.",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
-      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/SACEUR-e1791826926453-1024x577.avif"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "defence",
-      "title": "Analysis: the world enters 2027 with several wars unfinished",
-      "summary": "Analysts writing from Dubai say ceasefires in Ukraine, Iran, Gaza and Lebanon remain fragile, and that military strength has not produced lasting political gains for the US, Israel or Russia. They expect the coming year to test whether US President Donald Trump can turn military pressure into diplomatic results. The main risk they describe is a long limbo of ceasefires standing in for peace.",
+      "title": "Ukraine says its homemade FP-7 ballistic missile hit a Russian military target for the first time",
+      "summary": "President Zelenskyy and the missile's maker, Fire Point, said Ukraine's FP-7 ballistic missile struck a Russian military target, the first such strike. Zelenskyy shared a video of the hit but did not say where it happened. The FP-7 has a reported range of up to 250 kilometres, and the strike came just before a holiday ceasefire and a large Russian overnight attack.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-23T144634Z_1_LYNXMPEMBM158_RTROPTP_4_IRAN-CRISIS-YEARENDER.jpg"
+      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/fp7_horizontal.jpg.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "defence",
-      "title": "Japan to build new base on Iwo Jima for drones and fighter jets",
-      "summary": "Japan's government has approved new military fortifications on Iwo Jima, according to the Yomiuri Shimbun. The base will house Air Self-Defense Force fighter jets and MQ-9B SeaGuardian drones, which Japan plans to use for long-range surveillance and ocean patrols. The stated aim is to deter Chinese aggression and defend the Japanese home islands.",
+      "title": "SpaceX admits slowing Starshield speeds in Ukraine, citing contract violations",
+      "summary": "SpaceX said in a statement that it slowed Starlink-based communications in Ukraine after finding that military links bought through the US Air Force were being used for drone warfare. The company said its contract states that Starshield is not available for use on aircraft, and it set the default speed to 80 mph. SpaceX said the Air Force has confirmed to it and to lawmakers that the changes were consistent with the contract.",
+      "source": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/ukraine_starlink-scaled-e1675884833187-1024x575.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "defence",
+      "title": "Italy used its Golden Power rules on defence and aerospace firms 71% more in 2026",
+      "summary": "According to a report by the Golden Power Observatory, Rome intervened 12 times in the defence and aerospace sector in 2026, up from seven in each of 2024 and 2025. Golden Power lets the government block or set conditions on purchases of local defence firms. The researchers said the government reviewed 154 deals in the sector in 2025, up from 55 in 2023.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/7255385.jpg"
+      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2278905765.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "defence",
-      "title": "US Navy awards Lockheed Martin $192.8 million to upgrade F-35 Block 4 jets",
-      "summary": "The US Navy has expanded a Lockheed Martin retrofit order worth $192.8 million for F-35 Block 4 upgrades against evolving air defence threats. About $108.3 million of the award, roughly 56%, is for international partners and foreign military sales customers. Work is expected to run through June 2033.",
-      "source": "Army Recognition",
-      "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-awards-192-8-million-deal-to-expand-f-35-block-4-stealth-fighter-upgrades",
-      "image": "https://www.armyrecognition.com/images/stories/news/2026/december/U.S._Navy_Awards_192.8_Million_Deal_to_Expand_F-35_Block_4_Stealth_Fighter_Upgrades_1920_001.jpg"
+      "title": "New US counter-drone handbook sets out lessons from recent wars and problems still unsolved",
+      "summary": "An Army-led task force, JIATF-401, has published its first counter-drone doctrine, the Counter-Small Unmanned Aircraft Systems Fundamentals Handbook. It describes the types of small drones, how they are used, the threats they pose, and who is responsible for shooting them down in different situations. The guidance draws on examples from Ukraine and recent attacks on US troops in the Middle East.",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
+      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2239940591/large.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "defence",
-      "title": "South Korea takes delivery of second KDX-III Batch II Aegis destroyer",
-      "summary": "The Republic of Korea Navy has received its second KDX-III Batch II Aegis destroyer, Dasan Jeong Yak-yong, according to South Korea's Defense Acquisition Program Administration. The ship has the latest Aegis combat system and enhanced ballistic missile detection and anti-submarine capability. The third and final ship in the class is scheduled for delivery in December 2027.",
-      "source": "Janes",
-      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/south-korea-receives-second-kdx-iii-batch-ii-aegis-destroyer",
-      "image": "https://www.janes.com/images/default-source/news-images/bsp_129089-jdw-40211.jpeg?sfvrsn=b306607f_0"
+      "title": "Pentagon's AI strategy from last year has unclear results as 2026 ends",
+      "summary": "A year after Pete Hegseth issued a Pentagon AI strategy, it is unclear what has been achieved, according to Defense One. The Government Accountability Office said in October that the department had not defined responsibilities for AI collaboration. The Super Intelligence Office has cited nearly two million users of the GenAI.mil platform but has not given figures on time saved or mistakes avoided.",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
+      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/23/hegseth_desk_250220_D_PM193_1192-1/large.jpg"
     },
     {
-      "date": "2026-12-23",
-      "field": "defence",
-      "title": "Australia plans domestic Precision Strike Missile production from 2028",
-      "summary": "Australia's Department of Defence is pursuing options to start domestic production of the Precision Strike Missile in South Australia from 2028, up to four years earlier than previously planned. The plan, released on 21 December, names Avalon in Victoria as the preferred site for a missile manufacturing complex with Lockheed Martin Australia. Defence Industry Minister Pat Conroy said the aim is to reduce dependence on overseas missile supply chains.",
-      "source": "Janes",
-      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/special-report-australia-accelerates-missile-production-and-sustainment-plans",
-      "image": "https://www.janes.com/images/default-source/news-images/bsp_129074-jdw-40206.jpeg?sfvrsn=d825bf08_0"
-    },
-    {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "technology",
-      "title": "Fake AI coding skills spread Windows infostealers through trending lists",
-      "summary": "Researchers found a campaign that published almost 10,000 malicious AI agent skills using the names of legitimate ones. The attackers pushed them to the top of the skills.sh trending lists, and they were designed to steal passwords, cookies and crypto wallet data. Vercel has removed the copies hosted on surge.sh and is still investigating the GitHub copies.",
-      "source": "Computerworld",
-      "url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html",
-      "image": "https://www.computerworld.com/wp-content/uploads/2025/05/3987062-0-55339900-1747347489-shutterstock_2471042165.jpg?quality=50&strip=all"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "Uber and WeRide expand self-driving partnership to London",
-      "summary": "WeRide will begin mapping and testing self-driving vehicles in London, and its GXR vehicles are expected in the coming weeks. The pilot is part of the UK government's plan to start trials of self-driving vehicles. London does not yet have a commercial robotaxi service, though the government is moving toward issuing the first permits.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "Slate starts truck production in Indiana, with deliveries due before year end",
-      "summary": "Slate Auto has started production of its electric pickup at its factory in Warsaw, Indiana, according to its social media accounts. The two-seat truck starts at $24,950 plus a $1,450 destination charge and has a claimed range of 205 miles. The company had said deliveries would begin before the end of 2026.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "ProPublica finds crypto transactions moving hundreds of millions to Trump and his sons",
-      "summary": "ProPublica used public crypto transaction records to show that World Liberty Financial has moved hundreds of millions of dollars to accounts linked to President Trump and his family. In one example, three days after a $80 million investment, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. Neither the firm nor the president has explained who the funds came from.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "Samsung's new induction cooktop lowers heat automatically before water boils over",
-      "summary": "Samsung has announced an induction cooktop with a Boiling Alert feature that detects changes in vibration as water nears boiling and lowers the heat. The feature works only with pots of water, and Samsung says other food types are not supported. The announcement came ahead of CES 2027, which starts in about two weeks.",
+      "title": "FCC bans nine 'DJI white-label' drone and camera brands from US sale",
+      "summary": "The US Federal Communications Commission has ordered a ban on products from nine companies it calls 'DJI white-label entities', including Xtra cameras and Skyrover drones. The ban is retroactive, covering products previously approved, and sellers and retailers have 60 days to comply. The FCC says the companies' products are rebranded DJI technology.",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6,0,94,95.799934373975"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "technology",
-      "title": "Apple is now a standard choice for enterprises, with Macs in most large firms",
-      "summary": "According to an IDC survey from June 2026, 85% of enterprises run some Macs. Apple's enterprise shipments grew 2% across the first three quarters of 2026, while the total business-to-business market fell 7%. Analysts say Apple is now seen as a standard choice rather than an unusual one.",
-      "source": "Computerworld",
-      "url": "https://www.computerworld.com/article/4263524/apple-won-the-enterprise-argument-now-the-work-begins.html",
-      "image": "https://www.computerworld.com/wp-content/uploads/2026/12/4263524-0-00390100-1798023796-Apple-MacBook-Neo-hero-260304.jpg?quality=50&strip=all"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "Lucid builds its Gravity robotaxi alongside the regular car in Arizona",
-      "summary": "Lucid's Casa Grande factory in Arizona builds the Gravity robotaxi and the regular Gravity EV through nearly identical steps, differing only at a few points such as a camera hole in the robotaxi's front fender. Lucid's chief digital officer said Uber chose Lucid because its vehicle does not need major modifications to reach L4, a level where the car drives itself in certain conditions.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "technology",
-      "title": "UK's National Physical Laboratory focuses on sovereign timekeeping",
-      "summary": "The National Physical Laboratory near London maintains and distributes the UK's time, which is based on atomic clocks rather than the Sun's position. The UK government is spending £180 million on timing technology and research. The laboratory's principal engineer described the shift to atomic time as a move away from relying on Greenwich Mean Time.",
+      "title": "Nvidia creates interim crisis team to keep running if Jensen Huang is unavailable",
+      "summary": "Nvidia's board has created an 'interim chief operating team' that would keep the company running if CEO Jensen Huang were suddenly unable to work, Huang said on the No Priors podcast. The move follows Huang's resignation in November and his reinstatement 11 days later, which caused a sharp fall in the share price. Huang said the team is not a replacement for a succession plan.",
       "source": "The Register",
-      "url": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
-      "image": "https://image.theregister.com/?imageId=5317386&width=800"
+      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "image": "https://image.theregister.com/?imageId=5311670&width=800"
     },
     {
-      "date": "2026-12-23",
-      "field": "general",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Hezbollah supporters have blocked roads in Beirut with rubble and burning tyres, halting traffic and interrupting access to the airport. The protests, now three weeks old, aim to make the government reverse decisions targeting Hezbollah's military activities. The government says it will not back down and that Hezbollah must be disarmed, in what is the worst confrontation between them in almost two decades.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
+      "date": "2026-12-24",
+      "field": "technology",
+      "title": "BepiColombo's European orbiter failed to jettison its sunshield after reaching Mercury",
+      "summary": "The European Space Agency says its BepiColombo spacecraft failed to release a sunshield after arriving in orbit around Mercury in November. The problem could limit some planned science work on the $2 billion mission. Engineers are studying the issue but may not have answers for several weeks, and radio contact will be interrupted while Mercury passes behind the Sun.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
+      "field": "technology",
+      "title": "HPE says nearly 2,800 customers now run its VME virtualisation software",
+      "summary": "According to HPE, nearly 2,800 customers run its VM Essentials (VME) software on roughly 1.8 million processor cores, sold through more than 1,100 resale partners. VME is a virtual machine product built on a kernel-based hypervisor and Morpheus management software, and HPE says it is targeting customers leaving VMware after Broadcom's 2023 acquisition. HPE also says more VMware customers, including some large names, are in its sales pipeline.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+      "image": "https://image.theregister.com/?imageId=5317370&width=800"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "technology",
+      "title": "Neighbours sue Microsoft over noise from New Jersey data centre",
+      "summary": "Neighbours of a large Microsoft data centre in New Jersey are suing the company, alleging serious physical harm from noise and low-frequency vibrations. They also complain of lower property values and higher energy costs. These complaints conflict with Microsoft's January 2026 pledge to be a good neighbour in communities where it builds data centres.",
+      "source": "Computerworld",
+      "url": "https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html",
+      "image": "https://www.computerworld.com/wp-content/uploads/2026/12/4264588-0-28571400-1798110174-shutterstock_2502153963.jpg?quality=50&strip=all"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "technology",
+      "title": "Hundreds of scientific papers appear to use randomly generated data presented as real experiments",
+      "summary": "Two science sleuths have found hundreds of papers that claim to present data from real experiments, but whose data appears to be randomly generated from simple seeds such as 42, 0 or 123. Some findings have caused controversy, while others were simple mix-ups that authors agreed to fix without changing their conclusions.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "technology",
+      "title": "Wellington station departure board shows a Windows Update prompt",
+      "summary": "A Register reader spotted a Windows Update prompt on digital signage at Wellington Station in New Zealand, where passengers look up train departures. The Register says the display's old system was described as unreliable, and questions whether the signage should run Windows at all.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
+      "image": "https://image.theregister.com/?imageId=5318291&width=800"
+    },
+    {
+      "date": "2026-12-24",
       "field": "general",
-      "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
-      "summary": "Iran's Revolutionary Guard (IRGC) says three oil tankers exploded and caught fire in the Strait of Hormuz after hitting sea mines. The IRGC also claims it shot down another US drone, and the US military and UK maritime centre have not commented on these claims.",
+      "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+      "summary": "Iran says four more oil tankers caught fire after hitting sea mines in the eastern Strait of Hormuz between Wednesday evening and Thursday morning. Iran says the ships had switched off their tracking systems and ignored its passage rules. By Iran's count, 11 tankers and other craft have hit mines in the area in the past two days.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
-      "image": "https://images.euronews.com/articles/stories/10/04/59/32/696x392_cmsv2_4c5c3b17-3fa4-5871-8fa7-9a8613365921-10045932.jpg"
+      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+      "image": "https://images.euronews.com/articles/stories/10/04/69/72/696x392_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "general",
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-      "summary": "Authorities say at least 14 people have been killed and two dozen injured in Russian air attacks in Ukraine. The attacks came ahead of the first of three 48-hour ceasefires, which was set to begin on Wednesday night. In Zaporizhzhia, a drone hit an apartment building and killed at least seven people, including a mother and her two daughters.",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Zelensky has proposed joining the three short truces into one continuous ceasefire. The UK, France, Germany, Italy, Poland and the European Commission have backed a full ceasefire from December 24 to January 8. They say it could be extended further.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "general",
-      "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
-      "summary": "Afghan officials say Pakistani airstrikes killed 12 civilians, mostly women and children, in eastern Afghanistan. Pakistan's information minister says the strikes targeted militant hideouts and killed 19 fighters. The casualty claims could not be independently verified.",
+      "title": "António Guterres leaves UN after a decade between diplomacy and the limits of power",
+      "summary": "António Guterres ends his second and final term as UN secretary-general on December 31, 2026. His appeals often failed because governments lacked political will. Euronews profiles his career from Portugal to the UN.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
-      "image": "https://images.euronews.com/articles/stories/10/04/59/60/696x392_cmsv2_9b713348-9841-5ed8-9cc3-a75e046279a3-10045960.jpg"
+      "url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power",
+      "image": "https://images.euronews.com/articles/stories/10/04/41/53/696x392_cmsv2_31935ea8-5a96-51fe-addb-5ee4aefb4982-10044153.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "general",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Finland's Air Force shot down an aerial object that crossed the eastern border from Russia, likely an unmanned aircraft or missile. It was destroyed in a sparsely populated area with no injuries reported. Officials declined to say whether it came from Russia, and it is thought to be the first unidentified object shot down over Finnish airspace since World War Two.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "general",
-      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "summary": "Kenya's Health Ministry has declared the country Ebola-free after 42 days without a new case. Kenya recorded nine cases, including two deaths, linked to its first patient, and the ministry will keep enhanced border surveillance for a further 90 days.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "general",
-      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-      "summary": "The head of the World Health Organization has called for humanitarian truces in eastern DR Congo, saying fighting is undermining the Ebola response. The outbreak has killed about 6,800 people among 13,566 recorded cases, according to government data. Insecurity and displacement have hampered efforts to track infections.",
-      "source": "DW",
-      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
-      "image": "https://static.dw.com/image/79742779_6.jpg"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "general",
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "summary": "Spain's broadcaster RTVE has announced it will not take part in Eurovision 2027 in protest against Israel's war on Gaza. Spain is the third country to boycott next year's contest, following Ireland and the Netherlands.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/getty_6a08c7c42c-1778960324.jpg?resize=1920%2C1440"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "general",
-      "title": "Greek court orders detention of PM's former aide over wiretapping scandal",
-      "summary": "A Greek court ordered the detention of Grigoris Dimitriadis, a former aide to Prime Minister Kyriakos Mitsotakis, for refusing to answer questions as a witness in a wiretapping trial. He was released later the same day because lawyers cannot be detained over misdemeanours without a separate procedure. The government denies any involvement in the spyware scandal.",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "summary": "Twenty-six miners were rescued from a flooded goldmine in Sorata, Bolivia, after nearly two days underground. One miner died. Flash floods linked to El Niño blocked the exit, and military divers located the workers and brought them out one by one.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-      "image": "https://i.guim.co.uk/img/media/b63564a53d2babfe067d0f6e411974dacd0abe50/2069_338_2439_1952/master/2439.jpg?width=700&quality=85&auto=format&fit=max&s=82403832c031a7902c8c012eb79bfbe7"
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=700&quality=85&auto=format&fit=max&s=a41e65ed3e82f83de60d7cae8f0673e1"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "general",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "summary": "Russia and Ukraine are preparing to pause fighting for three 48-hour periods, a ceasefire brokered by the US. Zelensky has discussed extending it beyond January 8 with Trump, but the Kremlin has been non-committal, and both sides keep expectations low.",
-      "source": "DW",
-      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-      "image": "https://static.dw.com/image/75225060_6.jpg"
+      "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+      "summary": "A landslide on the Interoceanic Highway in Peru killed at least 56 people, according to the public prosecutor, and 60 others were reported injured. Heavy El Niño rains triggered it, and about 60 people are still missing. President Keiko Fujimori cancelled a US trip to oversee the response.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
+      "image": "https://images.euronews.com/articles/stories/10/04/71/56/696x392_cmsv2_c6d34d92-ea73-50c4-b0fa-cbea1d780d75-10047156.jpg"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
+      "field": "general",
+      "title": "Turkiye begins transfer of Russian S-400 missile systems",
+      "summary": "Turkiye's Defence Ministry says it has started transferring ownership of its Russian S-400 air defence systems. The move aims to clear the way for a planned US F-35 purchase. Once the transfer is complete, the US can lift the related CAATSA sanctions.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2238878931-1777806734-1790252679.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "general",
+      "title": "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
+      "summary": "Iranian Foreign Minister Abbas Araghchi said economic pressure and sanctions will not force Tehran to surrender. He said the US has returned to a failed strategy, and that Iran can meet its needs despite trade and transport restrictions. He spoke in Tashkent, Uzbekistan.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/us-pressure-will-not-force-iran-to-surrender-foreign-minister-araghchi-tells-euronews",
+      "image": "https://images.euronews.com/articles/stories/10/04/73/22/696x392_cmsv2_e29edc57-1a32-5141-9465-3b2b614e85da-10047322.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "general",
+      "title": "Israeli strike kills two in Gaza as children's hospital generator fails",
+      "summary": "An Israeli strike on a house in Khan Younis killed a Palestinian man and his wife, according to medical sources at Nasser Hospital. The Health Ministry says a second generator at al-Rantisi children's hospital stopped for lack of oil and filters. The hospital now relies on a small generator that cannot power many vital departments.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T075523Z_1563241756_RC27EPAZRSGN_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1798109529.jpg?resize=1920%2C1440"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "general",
+      "title": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
+      "summary": "A two-day Santa Claus Village event took place in Goma, the M23-controlled capital of North Kivu. It offered children baking, painting and performances. Fighting has intensified across North Kivu in recent weeks and caused fresh displacement.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/24/dr-congo-christmas-brings-a-rare-moment-of-joy-to-war-hit-goma",
+      "image": "https://images.euronews.com/articles/stories/10/04/71/18/696x392_cmsv2_92fc516f-20c7-56f3-af92-f151fab3411d-10047118.jpg"
+    },
+    {
+      "date": "2026-12-24",
       "field": "bulgaria",
-      "title": "Central bank cuts Bulgaria's growth forecast and raises inflation outlook",
-      "summary": "The Bulgarian National Bank now expects real GDP growth of 2.7% in 2026 and 2.3% in 2027, down from its September forecasts of 2.8% and 2.5%. The bank blames slower investment and government spending. It projects annual inflation of 6.1% at the end of 2026, up from 3.5% a year earlier.",
+      "title": "Bulgaria's Customs Agency revenue tops €8 billion for the first time",
+      "summary": "The Customs Agency reports record revenue of €8.043 billion from the start of 2026 to 22 December, up 10.2% (€743.3 million) on the same period of 2025. Of this growth, €657 million came after the new government took office on 8 May 2026. Import VAT reached €3.974 billion, up 18%, and the agency expects it to pass €4 billion by the end of the year.",
       "source": "BNR Radio Bulgaria",
-      "url": "https://bnrnews.bg/en/post/576582/bulgarias-central-bank-cuts-growth-outlook-as-inflation-accelerates",
-      "image": "https://bnrnews.bg/api/media/5258f04d-326e-4cae-92a9-040e9a196670?Size=large"
+      "url": "https://bnrnews.bg/en/post/576972/bulgarias-customs-agency-revenue-exceeds-euro8-billion-for-the-first-time",
+      "image": "https://bnrnews.bg/api/media/59471f86-a06a-4708-8dc5-253d0546e027?Size=large"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "bulgaria",
-      "title": "Government proposes private capital for large public projects under new partnership law",
-      "summary": "The government has proposed a draft public-private partnership law that would bring private money into state projects worth over 5 million euros and municipal projects worth over 1 million euros. The state would keep a blocking stake to protect national interests. The bill will go to parliament, and Deputy Prime Minister Aleksandar Pulev says each project will be checked closely.",
+      "title": "Court keeps sportsman Simeon Stankovich in custody over kidnapping and assault charges",
+      "summary": "The Sofia City Court ordered that Simeon Stankovich remain in custody. He is charged with abduction, assault, threatening to kill a woman and unlawfully depriving her of liberty. The ruling can be appealed within three days, and Stankovich says he is innocent, while his lawyer argues the evidence is not yet strong enough for the strictest measure.",
+      "source": "24 Chasa",
+      "url": "https://www.24chasa.bg/bulgaria/article/24157974",
+      "image": "https://cache2.24chasa.bg/Images/Cache/996/IMAGE_24157996_2_0.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "bulgaria",
+      "title": "Former health fund official Mavrov was registered as a lawyer a week before his arrest",
+      "summary": "Momchil Mavrov, former head and deputy head of the National Health Insurance Fund, was arrested in the Plovdiv oncology drugs scandal. According to the Plovdiv bar register, he was admitted as a lawyer from 8 December, a week before his arrest on 16 December. Prosecutors say he organised a criminal group that drained the health fund, which he denies, and the civic group Advocates for a Free Bulgaria questions how he was admitted.",
+      "source": "24 Chasa",
+      "url": "https://www.24chasa.bg/bulgaria/article/24157747",
+      "image": "https://cache1.24chasa.bg/Images/Cache/771/IMAGE_24157771_2_0.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "bulgaria",
+      "title": "National Children's Hospital groundbreaking planned for October 2027",
+      "summary": "Health Minister Katya Ivkova has announced that construction of the National Children's Hospital will begin with a groundbreaking ceremony in October 2027. The site in Sofia's Gorna Banya district is ready. The hospital will be a highly specialised national centre for children up to 18, working alongside existing facilities; the idea dates back about 50 years.",
       "source": "BNR Radio Bulgaria",
-      "url": "https://bnrnews.bg/en/post/576625/bulgaria-proposes-private-investment-in-major-public-projects",
-      "image": "https://bnrnews.bg/api/media/a20fa2a4-5b47-4136-9ce9-9ee5da80ee24?Size=large"
+      "url": "https://bnrnews.bg/en/post/576764/construction-of-the-national-childrens-hospital-due-to-begin-in-october-2027",
+      "image": "https://bnrnews.bg/api/media/6fee705c-363e-4bb3-a4db-20ab78e32a2a?Size=large"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "bulgaria",
-      "title": "Bulgaria receives final EUR 1.76 billion payment under recovery plan",
-      "summary": "Bulgaria has received the fifth and final payment under its National Recovery and Resilience Plan, worth EUR 1.762 billion, Prime Minister Rumen Radev announced. He said the country has absorbed nearly 99% of the funding allocated under the plan. Radev also said the new public-private partnership law is due to be adopted that day.",
-      "source": "BNR Radio Bulgaria",
-      "url": "https://bnrnews.bg/en/post/576441/bulgaria-receives-final-payment-under-national-recovery-and-resilience-plan",
-      "image": "https://bnrnews.bg/api/media/61d9d039-4562-4484-8889-428aebbbf2a8?Size=large"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "bulgaria",
-      "title": "Building permit issued for Sofia metro extension in Lyulin",
-      "summary": "Sofia's metro will expand southeast in 2027, after a building permit was issued for a 2 km extension under Tsarica Yoanna Boulevard. Construction is planned to start in spring 2027, with two stations and a buffer car park near the Ring Road. The extension is expected to add over 30,000 passengers a day, and contracts for the section are worth nearly 139 million euros.",
+      "title": "Power cuts hit parts of central Sofia and Radomir before Christmas Eve",
+      "summary": "Before Christmas Eve, parts of central Sofia, the Poduyane, Reduta and Slatina districts, the villages of Chepintsi and Podgumer, and Radomir were without power, according to BNR. The electricity distributor ERM Zapad says the situation in western Bulgaria is calm, with only single outages in Sofia and the Pernik region, and has 150 duty crews on standby for the holidays.",
       "source": "Mediapool",
-      "url": "https://www.mediapool.bg/bulgaria/ima-razreshenie-za-stroezh-na-razshirenieto-na-metroto-v-lyulin/",
-      "image": "https://www.mediapool.bg/bulgaria/ima-razreshenie-za-stroezh-na-razshirenieto-na-metroto-v-lyulin/social-image.jpg/"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "bulgaria",
-      "title": "Court upholds house arrest for Belitsa mayor Radoslav Revanski",
-      "summary": "The Burgas Regional Court has upheld house arrest for the mayor of Belitsa, Radoslav Revanski. He is charged with criminal conspiracy and trading in influence to win public contracts, along with the mayor of Sungurlare, Dimitar Gavazov, and the DPS leader in Burgas, Hristo Shirokov. The prosecutor said there is no evidence so far of misuse of public contract funds.",
-      "source": "Mediapool",
-      "url": "https://www.mediapool.bg/bulgaria/burgaskiyat-okrazhen-sad-potvardi-domashniya-arest-za-kmeta-na-belitsa-revanski/"
+      "url": "https://www.mediapool.bg/bulgaria/ima-prekasvaniya-na-toka-v-chast-ot-sofiya/",
+      "image": "https://www.mediapool.bg/bulgaria/ima-prekasvaniya-na-toka-v-chast-ot-sofiya/social-image.jpg/"
     }
   ]
 }

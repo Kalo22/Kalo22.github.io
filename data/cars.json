@@ -1,67 +1,67 @@
 {
   "category": "cars",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "cars",
-      "title": "GM rolls out new AI assistant to 2027 Cadillac Lyriq drivers",
-      "summary": "General Motors has begun delivering its AI-powered OnStar Assistant to the 2027 Cadillac Lyriq by over-the-air software update, the first GM vehicle to receive it. Built with Google Cloud and powered by Gemini, it can understand natural requests and carry out vehicle commands. GM says it is included at no extra subscription through OnStar Basic.",
-      "topic": "Connected cars",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
-      "published": "2026-12-23T00:17+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-OnStar-AI-Assistant.jpeg?quality=82&strip=all&w=1000",
-      "colour": "#2e3524"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cars",
-      "title": "Genesis GV90 draws about 1,500 orders in 20 days",
-      "summary": "Genesis reportedly received around 1,500 orders for its GV90 electric flagship in about 20 days. Half of buyers chose the ultra-luxury Neolun version with coach doors, which costs about $140,000. The GV90 opened for orders in South Korea on November 10, 2026, starting at 139.5 million won (about $104,000).",
-      "topic": "Electric SUVs",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
-      "published": "2026-12-22T23:02+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/08/Genesis-GV90-luxury-SUV.jpeg?quality=82&strip=all&w=1000",
-      "colour": "#010227"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cars",
-      "title": "Kia's PV5 electric van passes 70,000 global sales",
-      "summary": "According to Kia, the PV5 reached 71,074 cumulative sales through October 2026, with 55,221 deliveries this year. In Europe it held a 32.2% share of the C-segment electric van market from January to October. Kia expects more than 80,000 sales by the end of 2026.",
-      "topic": "Electric vans",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/",
-      "published": "2026-12-23T16:57+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-PV5-sales-2026.jpeg?quality=82&strip=all&w=1000",
-      "colour": "#aca39b"
-    },
-    {
-      "date": "2026-12-23",
-      "field": "cars",
-      "title": "Tested: New Nissan Rogue Hybrid compared with Honda CR-V and Toyota RAV4",
-      "summary": "Car and Driver tested the redesigned fourth-generation Nissan Rogue hybrid, which debuts for 2027, against a hybrid Honda CR-V and Toyota RAV4. The new Rogue gets a hybrid powertrain, and a nonhybrid version follows from the 2028 model year. The outgoing internal-combustion Rogue remains on sale through 2027.",
-      "topic": "Compact SUVs",
+      "title": "Honda Ranked Most Reliable Automaker in Consumer Reports Survey; Ram Ranked Least Reliable",
+      "summary": "Consumer Reports' 2027 Auto Report Card ranks Honda first for reliability, based on survey data from about 320,000 vehicles. Toyota, Lexus and Acura took the next three places, so Japanese automakers held the top four spots. Subaru fell to fifth, which the report attributes to below-average reliability for the Solterra and Trailseeker.",
+      "topic": "Car reliability",
       "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/reviews/comparison-test/a74735174/2027-nissan-rogue-honda-cr-v-toyota-rav4-hybrid-compact-suv-comparison-test/",
-      "published": "2026-12-23T19:00+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/0d75b0d7-4739-4c08-93e5-5f1358006310.jpg",
-      "colour": "#97b7cd"
+      "url": "https://www.caranddriver.com/news/a74776939/most-least-reliable-car-brands-survey-2027/",
+      "published": "2026-12-24T00:00+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/a95f40b4-77ed-45ee-bdd2-ae83ca40a0e2.jpg",
+      "colour": "#393a40"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "field": "cars",
-      "title": "US clean energy investment announcements top all of 2025 in nine months",
-      "summary": "According to nonpartisan business group E2, companies announced 186 US clean energy projects worth $57.7 billion through September 2026, against $32 billion across 157 projects in 2025. Cancellations fell to 14 projects in the third quarter, the lowest since 2024. E2 says the projects are expected to create nearly 34,000 jobs.",
-      "topic": "Clean energy",
+      "title": "All 19 Chinese Cars Tested in 2026 Earn Five Stars from Euro NCAP",
+      "summary": "All 19 Chinese models tested by Euro NCAP in its 2026 annual results scored the top five-star safety rating. Electrek notes that Euro NCAP's tests are significantly stricter than the US NHTSA tests, which let automakers self-certify compliance.",
+      "topic": "Car safety",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
-      "published": "2026-12-23T02:33+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Swan-Energy-Center-MO.jpg?quality=82&strip=all&w=1000",
-      "colour": "#4b90bd"
+      "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+      "published": "2026-12-24T02:48+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/china_NCAP.jpg?quality=82&strip=all&w=1000",
+      "colour": "#271f21"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "cars",
+      "title": "Tesla Says First Cybercab Delivered to a Private Customer in Austin, Driving Itself to His Home",
+      "summary": "Tesla has delivered its first Cybercab, a two-seat vehicle priced at $29,990, to a private customer in Austin, and says the car drove itself to the buyer's home. The buyer later moved it into his driveway using a joystick on the touchscreen, a feature the screen warns is not intended for use on public roads. Tesla did a similar self-driving delivery of a Model Y in June 2025.",
+      "topic": "Tesla Cybercab",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+      "published": "2026-12-23T20:42+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#8b4d22"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "cars",
+      "title": "Nissan Reportedly Considering Hybrid Engines From Toyota",
+      "summary": "According to a Nikkei Asia report, Toyota and Nissan are considering a deal in which Toyota would supply Nissan with gas-electric hybrid systems through a company in which Toyota holds a stake. Toyota already supplies powertrains to Mazda, Subaru, Suzuki and Daihatsu. The report says such a deal could help Nissan, which has been behind on hybrid development, boost hybrid profits.",
+      "topic": "Hybrid powertrains",
+      "source": "Car and Driver",
+      "url": "https://www.caranddriver.com/news/a74784856/toyota-nissan-consider-hybrid-engine-partnership/",
+      "published": "2026-12-23T23:20+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/54f443a5-d241-4910-a6a1-cf9b35b7f65f.jpg",
+      "colour": "#61571c"
+    },
+    {
+      "date": "2026-12-24",
+      "field": "cars",
+      "title": "Honda Confirms HRC Civic Type R Is Going Into Production, Debuting in Tokyo in January",
+      "summary": "Honda has confirmed that the HRC Civic Type R, developed from a concept shown at the 2026 Tokyo Auto Salon, is heading to production. It will be showcased at the Tokyo Auto Salon next month. Honda says the car is also being developed with the US market in mind.",
+      "topic": "Honda Civic Type R",
+      "source": "Carscoops",
+      "url": "https://www.carscoops.com/2356091/honda-civic-type-r-hrc-production/",
+      "published": "2026-12-24T07:08+02:00",
+      "image": "https://www.carscoops.com/img/gallery/hondas-hrc-civic-type-r-is-headed-for-production-and-it-debuts-in-january/l-intro-1798088752.jpg",
+      "colour": "#16323e"
     }
   ]
 }
