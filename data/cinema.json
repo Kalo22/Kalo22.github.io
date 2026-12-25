@@ -1,55 +1,67 @@
 {
   "category": "cinema",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "cinema",
-      "title": "Avengers: Doomsday post-credits scene confusion angers Marvel fans",
-      "summary": "Some UK cinemas showed a post-credits scene in Avengers: Doomsday, but only in screenings with Disney's new Infinity Vision branding, which costs more. Standard-ticket viewers watched to the end and found nothing, and Disney confirmed the restriction only the day before release.",
-      "topic": "Avengers: Doomsday",
-      "source": "Variety Film",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
-      "published": "2026-12-24T11:56+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg",
-      "colour": "#11352b"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "cinema",
-      "title": "India's box office hits a record year as multiplex chains expect more Hollywood growth",
-      "summary": "Films released January to November grossed INR14,471 crore ($1.56 billion), up 24% on the same period of 2025, according to consultancy Ormax Media. Avengers: Doomsday set Hollywood opening-day and opening-weekend records in India, and the year is expected to rise further with December releases.",
-      "topic": "Indian box office",
+      "title": "Jumanji: Open World Expected to Open to About $45 Million Over Christmas Weekend",
+      "summary": "Sony releases Jumanji: Open World in 3,757 North American theaters on Friday, with a three-day weekend projected at around $45 million, in line with early tracking. Avengers: Doomsday is expected to stay at the top of the box office. The film already has the lowest Rotten Tomatoes score of the franchise, at 44 percent.",
+      "topic": "Box office",
       "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
-      "published": "2026-12-24T06:08+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2019/09/gettyimages-459823298-h_2019.jpg?w=1296&h=730&crop=1",
-      "colour": "#bfaa9e"
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
+      "published": "2026-12-24T23:27+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP010-H-2026.jpg?w=1296&h=730&crop=1",
+      "colour": "#42545b"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "cinema",
-      "title": "Shah Rukh Khan's film King opens in India to large fan turnouts",
-      "summary": "The action thriller King, Shah Rukh Khan's first release after a three-year break, opened in Indian cinemas on Thursday. Fans held dawn screenings and celebrations in cities and villages across India.",
-      "topic": "Shah Rukh Khan",
+      "title": "Amazon Dropped 'Artificial' After CEO Andy Jassy Watched It, WSJ Reports",
+      "summary": "Amazon MGM Studios dropped Luca Guadagnino's film Artificial after CEO Andy Jassy watched a cut, according to the Wall Street Journal. The film, which portrays OpenAI CEO Sam Altman, was dropped months after Amazon invested $50 billion in OpenAI. Independent distributor Neon has taken it on and releases it widely this month.",
+      "topic": "Film distribution",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
+      "published": "2026-12-24T18:30+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/02/GettyImages-2188101054.jpg?w=1296&h=730&crop=1",
+      "colour": "#0174f1"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "title": "Márta Mészáros, Hungarian Director of Films on Women's Lives, Dies Aged 95",
+      "summary": "Hungarian film director Márta Mészáros has died aged 95. She was praised for intimate films about women's lives and her homeland's history, including the Diary trilogy. She was one of the few women in European cinema behind the Iron Curtain to explore political and personal life from a woman's point of view.",
+      "topic": "Obituary",
+      "source": "The Guardian Film",
+      "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+      "published": "2026-12-24T18:23+02:00",
+      "image": "https://i.guim.co.uk/img/media/db8fbc04ac2371fe904c54c55175c1227497b307/134_0_2772_2217/master/2772.jpg?width=700&quality=85&auto=format&fit=max&s=a7932d930662378f27fd8243179b41ac",
+      "colour": "#67605a"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "title": "Scott Eastwood Thanks Fans for Support After Death of Father Clint Eastwood",
+      "summary": "Actor Scott Eastwood, son of Clint Eastwood, posted his first public comment since the Hollywood icon's death. On Instagram on Christmas Eve, he thanked fans for their love and support, which he said his family could feel.",
+      "topic": "Clint Eastwood",
       "source": "Deadline Film",
-      "url": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
-      "published": "2026-12-24T03:08+02:00",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/avengers-secret-wars-russo-brothers.jpg",
-      "colour": "#33241a"
+      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+      "published": "2026-12-25T08:14+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/ClintScottEastwood.jpg",
+      "colour": "#d7c8bb"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "cinema",
-      "title": "Werwulf opens to mixed reviews, with a 79% critics' score on Rotten Tomatoes",
-      "summary": "Robert Eggers' folk horror film Werwulf, starring Aaron Taylor-Johnson, opens in cinemas on Christmas Day. The Hollywood Reporter found it atmospheric but glummer than it is scary, and it holds a 79 percent critics' score as of publication.",
-      "topic": "Werwulf",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
-      "published": "2026-12-23T23:30+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/178562_0563_4f75972f.jpeg?w=650",
-      "colour": "#322826"
+      "title": "Curry Barker's 'Anything But Ghosts' Trailer Becomes Focus Features' Most-Watched Debut",
+      "summary": "Focus Features says the trailer for Curry Barker's horror film Anything But Ghosts passed 45 million views in its first 24 hours online. This makes it the specialty label's most-watched trailer debut of all time. The film follows wannabe ghost hunters who find themselves in over their heads.",
+      "topic": "Horror film",
+      "source": "Deadline Film",
+      "url": "https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
+      "published": "2026-12-24T22:58+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/4263_ABG_TP_00001r.jpg",
+      "colour": "#3e281b"
     }
   ]
 }

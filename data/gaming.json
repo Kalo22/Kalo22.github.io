@@ -1,67 +1,67 @@
 {
   "category": "gaming",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "gaming",
-      "title": "Call of Duty: Modern Warfare 4 is the year's fifth best-selling game despite strong reviews",
-      "summary": "Modern Warfare 4 has received the franchise's best reviews in over a decade, but it is currently the fifth best-selling game of the year. Call of Duty had been the number one or number two seller every year from 2009 to 2024, and it fell to fifth in 2025. Activision says the new game delivered \"meaningful\" year-over-year growth for the franchise.",
-      "topic": "Call of Duty sales",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "summary": "Fortnite players are receiving a further $48 million in refunds from the US government. The payout is the latest round from Epic's settlement with the Federal Trade Commission over COPPA violations (breaches of US children's online privacy rules) and 'dark patterns' (misleading designs that steer players into spending).",
+      "topic": "Fortnite, Epic Games",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "published": "2026-12-24T21:33+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg",
+      "colour": "#6b2f27"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "title": "Bloodborne 2 is not happening, but the Soulslike Prison of Husks launches January 27",
+      "summary": "Glass Head Dolls' debut game, Prison of Husks, launches on January 27 for PlayStation 5 and Windows PC. Soulslikes are tough action role-playing games known for hard bosses and frequent deaths. The player is a doll searching for a lost loved one through a crumbling afterlife, and an adrenaline bar boosts damage.",
+      "topic": "Prison of Husks",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/prison-of-husks-fyi/",
+      "published": "2026-12-25T04:00+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/prison-of-husks-art.jpg?w=1000",
+      "colour": "#423f37"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "title": "Fable lets players marry many NPCs secretly, but spouses finding out could be costly",
+      "summary": "Playground Games has confirmed that Fable will let players marry several NPCs without their knowledge. Speaking to Game Informer, associate narrative director Craig Owens said there is no in-game cap on spouses, while co-founder Ralph Fulton said the marriage mechanics might make marrying every NPC physically impossible. If spouses discover each other, the player could pay a heavy price.",
+      "topic": "Fable",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-      "published": "2026-12-24T01:15+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png",
-      "colour": "#222128"
+      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+      "published": "2026-12-24T20:26+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/09/02/fable-character-blog-1788365010109.jpg",
+      "colour": "#626042"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "gaming",
-      "title": "Resident Evil Requiem's Echoes of Spencer DLC stars new character Canine, not Chris Redfield",
-      "summary": "Capcom revealed the story DLC Echoes of Spencer at The Game Awards 2026, and it introduces Canine, a member of Chris Redfield's Hound Wolf Squad, as the protagonist. Producer Masato Kumazawa said the team chose one squad member for a more focused survival horror story. Chris Redfield is mentioned at the end of the reveal but is not expected to be playable.",
-      "topic": "Resident Evil Requiem",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-      "published": "2026-12-23T22:45+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
-      "colour": "#272d37"
+      "title": "Knights of the Old Republic remake took five years to resurface, Saber CEO says",
+      "summary": "According to Saber's CEO, the Knights of the Old Republic remake took five years to resurface because the project 'was too big' for its original developers. The ambitious remake of the classic role-playing game may now finally come out, PC Gamer reports.",
+      "topic": "Knights of the Old Republic",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "published": "2026-12-24T23:55+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+      "colour": "#7c5c3b"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "gaming",
-      "title": "Hollow Knight: Silksong gets a second free expansion, Steelslayer, next year",
-      "summary": "Team Cherry has announced Steelslayer, a second expansion for Hollow Knight: Silksong coming next year. It will be free for all players, and it follows the Sea of Sorrow expansion released weeks earlier. The developer says it adds new lethal boss fights and new tools.",
-      "topic": "Hollow Knight Silksong",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-      "published": "2026-12-23T20:53+02:00",
-      "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=690&quality=85&format=jpg&auto=webp",
-      "colour": "#01030d"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "gaming",
-      "title": "Crimson Desert is coming to Switch 2, and Pearl Abyss is making a new \"Desert MMO\"",
-      "summary": "Pearl Abyss CEO Heo Jin-young announced that the studio's next project is another MMO set in the Desert franchise. The announcement follows the success of the single-player open-world RPG Crimson Desert, which is also coming to Switch 2. The studio also runs the long-running Black Desert Online.",
-      "topic": "Pearl Abyss games",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "published": "2026-12-24T12:00+02:00",
-      "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "colour": "#312420"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "gaming",
-      "title": "Fan-made LEGO Racers recreation Step On It adds four new tracks, 27 years after launch",
-      "summary": "The team behind Step On It, a fan-made recreation of the 1999 game LEGO Racers, has added four new tracks, a vehicle builder and eight-player multiplayer. The team worked with members of the original development team, and one track, Monkey Head Mountain, is drawn from original development files that never made it into the final game. The project is not officially connected to the LEGO company.",
-      "topic": "LEGO Racers",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
-      "published": "2026-12-24T03:35+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/24/lego-racers-1280-1798075820317.jpg",
-      "colour": "#3d511d"
+      "title": "Razer Blade 16 named best gaming laptop of 2026 in PC Gamer Hardware Awards",
+      "summary": "The Razer Blade 16 has been named the best gaming laptop of 2026 in the PC Gamer Hardware Awards. It is the second year running that Razer has won the category.",
+      "topic": "Gaming hardware",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "published": "2026-12-25T14:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/6vmtptbUDX3dUWZGDcb2da-1920-80.png",
+      "colour": "#192d2a"
     }
   ]
 }

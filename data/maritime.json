@@ -1,39 +1,43 @@
 {
   "category": "maritime",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "maritime",
-      "title": "Two Filipino Seafarers Injured in Houthi Strike on Saudi Port of Jizan",
-      "summary": "Two Filipino crew members were hurt when a Houthi munition hit the tanker Elka Cosmos at Jizan, Saudi Arabia, according to the Philippines' Department of Migrant Workers. The ship was discharging cargo when the strike hit near its manifold, the pipe connection used for loading and unloading. One injured seafarer has returned to Manila, and the agency says his crewing agency will cover his medical costs. The extent of the damage to the ship has not been disclosed.",
-      "topic": "Red Sea attacks",
+      "title": "South Korea Battles Oil Spill After Two Tankers Collide Off Jindo",
+      "summary": "Two tankers collided off South Korea's southwest coast, tearing a 3.5 by 2.5 metre hole in a 7,333-ton oil products tanker. The ruptured tank held an estimated 648,000 litres of bunker C, a heavy fuel oil, and authorities have not yet determined how much leaked. Strong winds and high waves hampered the response, and no casualties were reported among the 35 crew.",
+      "topic": "Oil spill",
+      "source": "MarineLink",
+      "url": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
+      "published": "2026-12-25T13:34+02:00",
+      "image": "https://images.marinelink.com/images/maritime/w150/illustration-yellow-boat-adobe-stock-175851.jpeg",
+      "colour": "#20323d"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "maritime",
+      "title": "Two Indian Seafarers Missing After Tanker Struck Off Oman",
+      "summary": "India's Ministry of External Affairs says two of the 13 Indian seafarers aboard the tanker Al Tarf are missing, after the vessel was struck 22 nautical miles north of Sohar, Oman. Eight crew were evacuated and three were injured and receiving treatment, and Omani authorities are running a search and rescue operation. Separately, a tug assisting a tanker near Shinas, Oman, was also hit, and Iran claims vessels are hitting mines in the Strait of Hormuz.",
+      "topic": "Middle East shipping",
       "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan",
-      "published": "2026-12-24T06:09+02:00"
+      "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
+      "published": "2026-12-24T19:31+02:00",
+      "image": "https://maritime-executive.com/media/images/article/Photos/Wreckage_Salvage/Tanker-on-fire-off-Oman-FSUI.jpg",
+      "colour": "#3e6791"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "maritime",
-      "title": "Attacks on Middle East LNG Tankers Threaten Gas Export Recovery",
-      "summary": "Two LNG tankers were attacked on Tuesday, bringing the number of such vessels struck this month to at least five, according to Bloomberg. Many of the roughly 50 older carriers now used to ship gas from the Persian Gulf would normally be scrapped, but they are kept in service because they cost less to insure. Their use has helped Gulf LNG exports recover to about half of pre-war levels, and analysts warn that a shortage of safe ships could slow that recovery as winter demand rises.",
-      "topic": "LNG shipping",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
-      "published": "2026-12-23T20:36+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2018/06/shutterstock_38556556.jpg",
-      "colour": "#c2cba1"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "maritime",
-      "title": "Woodside Ships First LNG Cargo from $12.5 Billion Scarborough Project to Japan",
-      "summary": "Australia's Woodside Energy has shipped the first LNG cargo from its Scarborough project, loaded at the Pluto LNG facility in Western Australia and bound for Japan. Japanese partners confirmed the cargo was sold on the spot market to Tokyo Gas. Woodside's chief executive said the project reached first cargo on schedule and within its US$12.5 billion budget, and the project is designed to produce up to 8 million tonnes of LNG a year.",
-      "topic": "LNG supply",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
-      "published": "2026-12-23T18:38+02:00"
+      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
+      "summary": "President Donald Trump has signed congressional resolutions that roll back two California shipping emissions rules. One is the Commercial Harbor Craft rule, which required local tugs and harbour craft to use the cleanest engines or emission controls. The other is the At-Berth Regulation, which required most ships in the San Pedro Bay complex to plug into shore power while docked.",
+      "topic": "Maritime emissions",
+      "source": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
+      "published": "2026-12-25T06:43+02:00",
+      "image": "https://maritime-executive.com/media/images/article/Photos/Ports/Port-of-Los-Angeles-tug-assist.jpg",
+      "colour": "#154f5f"
     }
   ]
 }

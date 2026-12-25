@@ -1,43 +1,65 @@
 {
   "category": "space",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "space",
-      "title": "Hubble finds a planet's atmosphere being pulled toward its star by magnetic forces",
-      "summary": "Astronomers using NASA's Hubble Space Telescope found that the atmosphere of DS Tucanae A b, a warm, Neptune-sized planet, is being blown away by its young, Sun-like star and funnelled towards it by the star's magnetic field. NASA says this is a never-before-seen example of magnetic siphoning. The planet orbits its star every eight days, and the finding was published on Thursday in Nature Astronomy.",
-      "topic": "Exoplanets",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "published": "2026-12-24T12:00+02:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=1024&h=576&fit=clip",
-      "colour": "#956d61"
+      "title": "Astronauts' Christmas Eve spacewalk to fix ISS cooling pump stalled by stuck fluid line",
+      "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began a Christmas Eve spacewalk outside the International Space Station to start replacing a failed coolant pump. A stuck fluid line stopped the work from going further.",
+      "topic": "ISS spacewalk",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "published": "2026-12-24T21:08+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/M6t7EwYnCCcq2fDm8K2kgU-1920-80.jpg",
+      "colour": "#423f39"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "space",
-      "title": "NASA's MoonFall lunar drone mission takes shape at JPL",
-      "summary": "NASA's Jet Propulsion Laboratory is building MoonFall, a mission to send three three-legged flying drones to the Moon's South Pole region by the end of 2028. Each drone is about 2 metres across and 1.2 metres tall, and a fourth will stay on Earth as a spare. The first drone is expected to be complete in about a year, and the mission will launch on a Blue Origin New Glenn rocket from Florida.",
-      "topic": "Lunar exploration",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "published": "2026-12-23T19:00+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-      "colour": "#344552"
+      "title": "Europe pushes for greater autonomy in space, less reliance on the US",
+      "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs more independence in space. Europe is moving toward this as a major policy shift.",
+      "topic": "European space policy",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "published": "2026-12-24T21:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/4tyQCztJb8meieV8znS9jX-1920-80.jpg",
+      "colour": "#2a303f"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "space",
-      "title": "Launch of Metop-SGB1 weather satellite delayed until January",
-      "summary": "Arianespace has stood down its Ariane 6 launch campaign for the Metop-SGB1 weather satellite until early January, after repeated delays from poor weather and ground system problems at French Guiana. The satellite, developed by the European Space Agency and operated by Eumetsat, is due to enter a polar orbit about 800 km above Earth.",
-      "topic": "Launch delay",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-      "published": "2026-12-21T01:40+02:00",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-      "colour": "#41557a"
+      "title": "Air-breathing low-orbit satellites could help ease space's sustainability crisis",
+      "summary": "Future satellites could fly low enough to take in thin air from the atmosphere and use it to refill their fuel, instead of carrying all their fuel from Earth. The idea is presented as a possible way to address the sustainability problem in space.",
+      "topic": "satellite refuelling",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+      "published": "2026-12-24T20:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
+      "colour": "#182c3f"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "title": "Airbus Netherlands completes first geostationary flight wing for SWISSto12's HummingSat",
+      "summary": "Airbus Netherlands has finished the first geostationary flight wing of its standard smallsat solar array and tested its first deployment. The array is for the HummingSat telecoms satellite made by Swiss maker SWISSto12. Geostationary orbit is a high orbit where satellites stay over one point on Earth.",
+      "topic": "satellite solar arrays",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+      "published": "2026-12-22T17:00+02:00"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "title": "Hubble and Subaru image shows star-forming region S106 shaped like a snow angel",
+      "summary": "A new image of the star-forming region S106, taken by NASA's Hubble Space Telescope and the Subaru Telescope in Hawaii, shows gas shaped like wings. The shape is caused by the light of a massive young star, IRS4, which is about 20 times the Sun's mass, about 2,000 light-years away, and roughly 100,000 years old.",
+      "topic": "star formation",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "published": "2026-12-25T07:05+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "colour": "#3c272d"
     }
   ]
 }

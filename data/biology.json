@@ -1,43 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "biology",
-      "title": "Arizona to host sterile fly centre to fight flesh-eating screwworm",
-      "summary": "The US Department of Agriculture said the next line of defence against the New World screwworm outbreak will be a new sterile fly dispersal centre in Arizona. The centre fills a geographic gap as the agency works to eradicate the flesh-eating parasite.",
-      "topic": "Screwworm outbreak",
+      "title": "Parasite Toxoplasma fine-tunes protein production differently from human cells",
+      "summary": "Researchers at the Whitehead Institute found that the single-celled parasite Toxoplasma gondii controls protein production in a different way from human cells. Some RNA sequences that strongly suppress protein production in human cells have a more gradual effect in the parasite, which lets it fine-tune output. The study was published in Molecular Cell on December 24.",
+      "topic": "Gene regulation",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
-      "published": "2026-12-24T09:24+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/screwworm-sterile-flie.jpg",
-      "colour": "#3a824c"
+      "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+      "published": "2026-12-24T20:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-parasite-rewrite.jpg",
+      "colour": "#a8a8a8"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "biology",
-      "title": "Turning plastic waste into food ingredients",
-      "summary": "The United States produces more than 40 million metric tons of plastic waste each year. A team of MIT engineers is working on converting some of that plastic into something that can be eaten.",
-      "topic": "Plastic recycling",
+      "title": "Bacteria share virus defences via plasmids, a possible obstacle for phage therapy",
+      "summary": "A University of Copenhagen analysis of nearly half a million bacterial plasmids, small rings of DNA that can pass between bacteria, found anti-phage defence genes more common than antibiotic resistance genes. Phage defences are genes that protect bacteria against viruses that attack them. The authors say this could limit phage therapy, which uses such viruses to treat infections, without ruling out its effectiveness.",
+      "topic": "Phage therapy",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
-      "published": "2026-12-24T12:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/plastic-waste-1.jpg",
-      "colour": "#206a7d"
+      "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
+      "published": "2026-12-24T18:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/antibiotics-2.jpg",
+      "colour": "#6bb0e8"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "biology",
-      "title": "Drought-tolerant cacao tree variants found in the Amazon",
-      "summary": "Researchers have found drought-tolerant variants of cacao trees in the Amazon. Cacao farms have a limited ability to adapt to climate change and are being hit by persistent diseases, which have caused a global shortage of cacao seeds used to make chocolate.",
-      "topic": "Cacao crops",
+      "title": "Study of over 700 mammals finds little support for old explanations of vertical pupils",
+      "summary": "A new study of more than 700 mammal species found little evidence for two long-held explanations of vertical pupils. One idea was that they protect the retinas of nocturnal animals from bright light, and the other was that they help ambush predators judge distance to prey. The researchers have proposed another idea, which the report summary does not describe.",
+      "topic": "Animal eyes",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
-      "published": "2026-12-23T18:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chocolate-threatened-b.jpg",
-      "colour": "#475a32"
+      "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+      "published": "2026-12-24T19:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cat-eye-1.jpg",
+      "colour": "#33313c"
     }
   ]
 }

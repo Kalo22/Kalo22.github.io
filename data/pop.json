@@ -1,65 +1,67 @@
 {
   "category": "pop",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "pop",
-      "title": "Samaritans to close music festival service after more than 50 years",
-      "summary": "The suicide prevention charity Samaritans is closing its festival service, which began at Glastonbury in the 1970s, as part of a wider restructuring, according to The Guardian. The festival branch attended 24 events in 2026 and has 134 registered volunteers. Samaritans said it will concentrate its resources on those in greatest need, though it could still attend individual festivals where a specific need is identified.",
-      "topic": "Music festivals",
+      "title": "Jungle Brothers' DJ Sammy B dies at 59",
+      "summary": "DJ Sammy B, a co-founder of the influential hip-hop trio Jungle Brothers, has died aged 59, according to a representative who confirmed the news to Pitchfork on December 24. No cause of death was given. He had left the group in 2024.",
+      "topic": "Hip-hop obituary",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+      "published": "2026-12-25T00:31+02:00",
+      "image": "https://media.pitchfork.com/photos/6b2d97289593ca232e5e184d/master/pass/GettyImages-1574907169.jpg",
+      "colour": "#594dcb"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "title": "Tragedy Khadafi, New York rap architect, dies at 55",
+      "summary": "Tragedy Khadafi, a New York rap figure, has died aged 55. Tributes have been paid by N.O.R.E., Havoc and New York City Mayor Zohran Mamdani.",
+      "topic": "Hip-hop obituary",
+      "source": "Billboard",
+      "url": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/",
+      "published": "2026-12-24T19:47+02:00",
+      "image": "https://www.billboard.com/wp-content/uploads/media/nas-illmatic-cover-billboard-650.jpg?w=237&h=147&crop=1",
+      "colour": "#653d2f"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "title": "Norbert Putnam, acclaimed Nashville session bassist and producer, dies at 84",
+      "summary": "Norbert Putnam, a Nashville session bassist and producer, has died aged 84. He played on recordings by Elvis Presley and produced albums for Joan Baez, Jimmy Buffett, Dan Fogelberg and others.",
+      "topic": "Music obituary",
+      "source": "Billboard",
+      "url": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+      "published": "2026-12-25T02:14+02:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&h=147&crop=1",
+      "colour": "#3d3d3d"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "title": "Rosalía releases 'Lux' tour concert film for Christmas",
+      "summary": "Rosalía has released a concert film of her Lux world tour, available to stream worldwide on Amazon Music and Prime Video from December 25. The film was shot at Miami's Kaseya Center on September 16, the last stop of a tour of 57 arena shows across 17 countries. She co-directed it with her sister Pili Vila Tobella.",
+      "topic": "Rosalía",
       "source": "NME",
-      "url": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
-      "published": "2026-12-24T12:16+02:00"
+      "url": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
+      "published": "2026-12-25T10:04+02:00",
+      "image": "https://www.nme.com/wp-content/uploads/2026/12/rosalia_lux_tour.jpg",
+      "colour": "#abbdf2"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "pop",
-      "title": "Travis Scott releases ‘Burn This Shit Down’ video with GTA VI star Manni L. Perez",
-      "summary": "Travis Scott has released a video for “Burn This Shit Down” featuring Manni L. Perez, who plays Lucia Caminos in Grand Theft Auto VI. The song is on the game’s deluxe soundtrack edition, and the video is styled as an action thriller set in Vice City. Scott’s Grand Theft Auto VI soundtrack song “Rhyno” is also on the main album.",
-      "topic": "Travis Scott",
-      "source": "Rolling Stone",
-      "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
-      "published": "2026-12-24T02:48+02:00",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/TravisandManni.jpg?w=1600&h=900&crop=1",
-      "colour": "#b8e2e5"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "pop",
-      "title": "CMAT and Elton John’s ‘Step Into Christmas’ duet hits No. 1 on UK Singles Chart",
-      "summary": "Irish pop star CMAT and Elton John’s December duet of “Step Into Christmas” has reached No. 1 on the UK Official Singles Chart. Elton’s 1973 solo version never reached the top spot. Variety names CMAT as one of the music breakthroughs of 2026, citing her festival performances and her 2025 album “Euro-Country.”",
-      "topic": "CMAT",
-      "source": "Variety Music",
-      "url": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
-      "published": "2026-12-23T22:43+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/image-e1798057182796.jpeg",
-      "colour": "#fe1912"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "pop",
-      "title": "Thundercat to feature on Jamiroquai’s first new album in 10 years",
-      "summary": "Thundercat has confirmed he will appear on two tracks of Jamiroquai’s ninth studio album, their first since 2017’s “Automaton.” Jay Kay said in August that Thundercat had flown to the UK to record in the studio. Kay suggested the album could be released by March 2027, though the title and release date are not yet confirmed.",
-      "topic": "Jamiroquai",
+      "title": "U2's Bono and The Edge release Christmas special with unseen Glen Hansard performances",
+      "summary": "Bono and The Edge have released a Christmas music special on YouTube, in memory of Glen Hansard, to encourage donations to the Dublin Simon Community homelessness charity. It includes unseen footage from McDaid's pub in Dublin, recorded in 2022, with performances by Hansard and guests including Imelda May and Markéta Irglová.",
+      "topic": "U2",
       "source": "NME",
-      "url": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
-      "published": "2026-12-24T11:33+02:00",
-      "image": "https://www.nme.com/wp-content/uploads/2026/12/Frazer_Harrison_Medios_yMedia.jpg",
-      "colour": "#482421"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "pop",
-      "title": "Tony Iommi recalls Black Sabbath’s earliest days in new documentary",
-      "summary": "A second documentary about Black Sabbath guitarist Tony Iommi, “Tony Iommi: The Godfather of Heavy Metal, Volume Two,” has been released, produced by Gibson Films. The 46-minute film features Iommi, Geezer Butler and Bill Ward recalling the band’s early days, and interviews include Zakk Wylde and Halestorm’s Lzzy Hale. It follows Volume One, released last year.",
-      "topic": "Black Sabbath",
-      "source": "Rolling Stone",
-      "url": "https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/",
-      "published": "2026-12-24T00:34+02:00",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Tony-Iommi-early-days-doc.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-      "colour": "#301818"
+      "url": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+      "published": "2026-12-25T09:12+02:00",
+      "image": "https://www.nme.com/wp-content/uploads/2026/12/bono_glen_hansard.jpg",
+      "colour": "#493e30"
     }
   ]
 }
