@@ -1,67 +1,31 @@
 {
   "category": "defence",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "defence",
-      "title": "Ukraine says its homemade FP-7 ballistic missile hit a Russian military target for the first time",
-      "summary": "President Zelenskyy and the missile's maker, Fire Point, said Ukraine's FP-7 ballistic missile struck a Russian military target, the first such strike. Zelenskyy shared a video of the hit but did not say where it happened. The FP-7 has a reported range of up to 250 kilometres, and the strike came just before a holiday ceasefire and a large Russian overnight attack.",
-      "topic": "Ukraine missiles",
+      "title": "Türkiye reportedly preparing to transfer Russian-made S-400 air defence systems to Indonesia",
+      "summary": "Türkiye is reportedly preparing to transfer its Russian-made S-400 missile systems to Indonesia, which would give Jakarta its first long-range, high-altitude missile shield. The reported deal is linked to Ankara's effort to resolve its dispute with Washington over F-35 fighter purchases. The S-400 is a mobile system, developed by Russia's Almaz-Antey, designed to engage aircraft, cruise missiles and selected ballistic missiles.",
+      "topic": "Air defence",
+      "source": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/tuerkiye-prepares-russian-made-s-400-missile-transfer-to-give-indonesia-first-long-range-air-defense-shield",
+      "published": "2026-12-25T12:47+02:00",
+      "image": "https://www.armyrecognition.com/images/stories/news/2026/december/Turkiye_Prepares_Russian-Made_S-400_Missile_Transfer_to_Give_Indonesia_First_Long-Range_Air_Defense_Shield_1920_001.jpg",
+      "colour": "#99a1a7"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "defence",
+      "title": "Pentagon approves military flights for ICE immigration transfers, according to leaked memo",
+      "summary": "A memo signed on Dec. 21 and reviewed by Military Times approves a Homeland Security request for military flights to move people between US facilities and to an ICE hub in Honduras. It authorises up to 800 flight hours for fiscal year 2027 and up to six flights a week within the contiguous US, subject to the availability of funds. The Pentagon would not confirm the memo's authenticity, and flights within the US will be provided without reimbursement.",
+      "topic": "Military support to ICE",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
-      "published": "2026-12-24T00:54+02:00",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/fp7_horizontal.jpg.jpg",
-      "colour": "#bd916c"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "defence",
-      "title": "SpaceX admits slowing Starshield speeds in Ukraine, citing contract violations",
-      "summary": "SpaceX said in a statement that it slowed Starlink-based communications in Ukraine after finding that military links bought through the US Air Force were being used for drone warfare. The company said its contract states that Starshield is not available for use on aircraft, and it set the default speed to 80 mph. SpaceX said the Air Force has confirmed to it and to lawmakers that the changes were consistent with the contract.",
-      "topic": "SpaceX Ukraine",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-      "published": "2026-12-23T22:42+02:00",
-      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/ukraine_starlink-scaled-e1675884833187-1024x575.jpg",
-      "colour": "#5266cd"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "defence",
-      "title": "Italy used its Golden Power rules on defence and aerospace firms 71% more in 2026",
-      "summary": "According to a report by the Golden Power Observatory, Rome intervened 12 times in the defence and aerospace sector in 2026, up from seven in each of 2024 and 2025. Golden Power lets the government block or set conditions on purchases of local defence firms. The researchers said the government reviewed 154 deals in the sector in 2025, up from 55 in 2023.",
-      "topic": "Italy defence deals",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
-      "published": "2026-12-24T13:53+02:00",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2278905765.jpg",
-      "colour": "#171c28"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "defence",
-      "title": "New US counter-drone handbook sets out lessons from recent wars and problems still unsolved",
-      "summary": "An Army-led task force, JIATF-401, has published its first counter-drone doctrine, the Counter-Small Unmanned Aircraft Systems Fundamentals Handbook. It describes the types of small drones, how they are used, the threats they pose, and who is responsible for shooting them down in different situations. The guidance draws on examples from Ukraine and recent attacks on US troops in the Middle East.",
-      "topic": "Counter-drone defence",
-      "source": "Defense One",
-      "url": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
-      "published": "2026-12-23T20:19+02:00",
-      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2239940591/large.jpg",
-      "colour": "#b5b8bf"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "defence",
-      "title": "Pentagon's AI strategy from last year has unclear results as 2026 ends",
-      "summary": "A year after Pete Hegseth issued a Pentagon AI strategy, it is unclear what has been achieved, according to Defense One. The Government Accountability Office said in October that the department had not defined responsibilities for AI collaboration. The Super Intelligence Office has cited nearly two million users of the GenAI.mil platform but has not given figures on time saved or mistakes avoided.",
-      "topic": "Pentagon AI",
-      "source": "Defense One",
-      "url": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
-      "published": "2026-12-23T19:18+02:00",
-      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/23/hegseth_desk_250220_D_PM193_1192-1/large.jpg",
-      "colour": "#bcbaab"
+      "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+      "published": "2026-12-24T20:20+02:00",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2195715523.jpg",
+      "colour": "#473518"
     }
   ]
 }

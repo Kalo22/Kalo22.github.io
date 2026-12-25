@@ -1,43 +1,41 @@
 {
   "category": "animals",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "animals",
-      "title": "Human-made noise changes 80% of species studied, researchers find",
-      "summary": "A study published in November in Science reviewed 214 noise experiments on 177 species, from songbirds and bats to whales and corals. Noise changed at least one behaviour, physiology or development trait in 80% of them. Lead author Hansjoerg Kunc of Queen's University Belfast said the effects appear to be widespread.",
-      "topic": "Noise pollution",
+      "title": "Brown bear attacks rise in Russia as many hunters are away fighting in Ukraine",
+      "summary": "Russia has seen a wave of deadly brown bear attacks, with 35 people killed since spring, at least twice the usual annual death toll. In the Siberian town of Abaza, residents have been warned against going out after dark, and volunteer patrols now roam the streets at night. The Guardian links the rise to many hunters being away fighting in Ukraine.",
+      "topic": "Bear attacks",
+      "source": "The Guardian Animals",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
+      "published": "2026-12-25T09:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/c9a478af06a3ec5cd0d8863fdb0924cc3819db84/792_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=39c8ee0966e726cb180b270e6e6a3b23",
+      "colour": "#7d878a"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "animals",
+      "title": "Nepal's wild tiger population rises to an estimated 429",
+      "summary": "Officials announced in July that Nepal has an estimated 429 wild tigers, up from 355 four years earlier and nearly four times the number from 16 years ago. Most of the growth is in Nepal's newer national parks, while older parks have fewer tigers. Mongabay reports this could lead to more conflict with local communities that are not used to living alongside big cats.",
+      "topic": "Tigers in Nepal",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-      "published": "2026-12-24T13:41+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22224121/a.-Chris-St-Lawrence-Im-Swimmin-Here-768x512.jpg",
-      "colour": "#32628c"
+      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+      "published": "2026-12-25T13:25+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-768x512.jpg",
+      "colour": "#7c6b57"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "animals",
-      "title": "Undercover footage claims race-fixing at greyhound racing, prompting calls for inquiry",
-      "summary": "Undercover footage obtained by the charity Animal Aid appears to show a handler at Towcester racecourse describing race-fixing, including doping and dogs being put in undersized jackets, according to a new documentary. MPs have called for a Gambling Commission inquiry. Towcester Racecourse said the woman was discussing potential risks in the sport.",
-      "topic": "Greyhound racing",
-      "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
-      "published": "2026-12-24T11:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/e5b59c140764cdff9b1a87d5141bcec8cc2435be/396_35_3641_2913/master/3641.jpg?width=700&quality=85&auto=format&fit=max&s=4974ffb86073371fdefb21edc765ad50",
-      "colour": "#a98567"
-    },
-    {
-      "date": "2026-12-24",
-      "field": "animals",
-      "title": "Could toxic air under the snow be driving lemmings out of their tunnels?",
-      "summary": "Scientists in Norway are investigating whether a toxic build-up of carbon dioxide beneath the snow could cause lemmings to leave their winter tunnels en masse. Such exits are linked to population crashes, but their scale has never been measured. The team is fitting camera traps with CO2 sensors to test the idea.",
-      "topic": "Lemming behaviour",
-      "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-      "published": "2026-12-24T13:45+02:00",
-      "image": "https://i.guim.co.uk/img/media/6e5deb2e398fca6189465bb631c696abcaf6fe4f/288_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=d5f8691e54680c34d56bb35e8fde95e8",
-      "colour": "#dce0e5"
+      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+      "summary": "A manatee, a large plant-eating sea mammal, was seen in Guadeloupe in July 2025, the first free-ranging one confirmed there in about 100 years. She was identified as Taicaraya, a rescued manatee released in Puerto Rico in January 2025, but she was found dead on January 2, 2026. Sightings in the Virgin Islands have risen sharply since 2018, and manatees are turning up across the Lesser Antilles island chain.",
+      "topic": "Manatees in Caribbean",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+      "published": "2026-12-25T09:00+02:00"
     }
   ]
 }

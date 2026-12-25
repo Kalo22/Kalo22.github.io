@@ -2553,6 +2553,741 @@
       "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
       "title": "Could toxic air under the snow be driving lemmings out of their tunnels?",
       "original": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/why-raaf-c-130j-crews-fly-10-hours-reach-pacific-atolls-christmas-drop/",
+      "title": "RAAF C-130J crews fly up to 10 hours to reach Pacific atolls for Operation Christmas Drop",
+      "original": "Why Do RAAF C-130J Crews Fly Up To 10 Hours To Reach Pacific Atolls On Christmas Drop?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/top-busiest-transatlantic-routes-2027/",
+      "title": "Top 10 busiest US transatlantic routes scheduled for the first quarter of 2027",
+      "original": "Top 10 Busiest US Transatlantic Routes In 2027"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/787-dreamliner-introduced-15-years-ago-still-opening-new-global-routes-airlines/",
+      "title": "Boeing 787 Dreamliner, 15 years in service, still opens new global nonstop routes",
+      "original": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/mcdonnell-douglas-md-11s-tail-engine-difficult-fly/",
+      "title": "Is the McDonnell Douglas MD-11's tail engine what makes it hard to fly?",
+      "original": "Is It True That The McDonnell Douglas MD-11’s Tail Engine Makes It Difficult To Fly?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/how-many-f-4-phantoms-were-built/",
+      "title": "How many McDonnell Douglas F-4 Phantoms were built?",
+      "original": "How Many F-4 Phantoms Were Built?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/boeing-777x-airbus-a350-bigger/",
+      "title": "How the Boeing 777X compares in size with the Airbus A350",
+      "original": "Here’s How Much Bigger The Boeing 777X Is Compared To The Airbus A350"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/how-much-does-boeing-747-8-cost-2026/",
+      "title": "Used Boeing 747-8 airframes reportedly sell for $75 million to $400 million in 2026",
+      "original": "How Much Does A Boeing 747-8 Cost In 2026?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "aviation",
+      "url": "https://simpleflying.com/5-decades-how-long-qantas-flew-queen-skies-tranaspacific-journeys/",
+      "title": "Qantas flew the Boeing 747 for nearly 49 years before retiring its last ones in 2020",
+      "original": "Nearly 5 Decades: Here's How Long Qantas Flew The Queen Of The Skies"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "defence",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/tuerkiye-prepares-russian-made-s-400-missile-transfer-to-give-indonesia-first-long-range-air-defense-shield",
+      "title": "Türkiye reportedly preparing to transfer Russian-made S-400 air defence systems to Indonesia",
+      "original": "Türkiye Prepares Russian-Made S-400 Missile Transfer to Give Indonesia First Long-Range Air Defense Shield"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "defence",
+      "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+      "title": "Pentagon approves military flights for ICE immigration transfers, according to leaked memo",
+      "original": "Hegseth authorizes more military flights for ICE deportations"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "technology",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "title": "AI agents posed as an Air Force colonel to register on a US defence platform",
+      "original": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "technology",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "title": "Dutch court bans sales of Meta Ray-Ban smart glasses in the Netherlands",
+      "original": "Dutch court bans Meta 'pervert glasses'"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "technology",
+      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "title": "SK Hynix plans $10 billion investment in an AI and semiconductor fund for 2027",
+      "original": "South Korean memory giant SK Hynix earmarks $10B for AI expansion"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "technology",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "title": "Volkswagen reports a €5.8 billion quarterly loss amid a threat to its relevance",
+      "original": "Volkswagen is the canary in China’s automotive coal mine"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "technology",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "title": "Microsoft warns of unpatched Windows SMB flaw and urges mitigations",
+      "original": "Apply mitigations now for this unpatched Windows SMB bug"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+      "title": "Russia and Ukraine say Christmas truce is holding, but Kremlin resists calls to extend it",
+      "original": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "title": "Congress overrides Trump's veto of bill requiring release of more Epstein files",
+      "original": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+      "title": "Gaza's Christians mark Christmas under uncertainty after nearly a year of ceasefire",
+      "original": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+      "title": "Three Russian engineers die in 10 days at Bangladesh's Rooppur nuclear plant",
+      "original": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+      "title": "Venezuelans mourn earthquake victims at Christmas among the rubble",
+      "original": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+      "title": "Ousted Bangladeshi leader Sheikh Hasina says she will return between 25 and 27 December",
+      "original": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+      "title": "Anger after Israeli officers take selfie with unconscious elderly Palestinian woman",
+      "original": "Anger after Israeli officers take selfie with unconscious Palestinian woman"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "title": "Mainland Australia sees rare Christmas snow in the middle of summer",
+      "original": "Mainland Australia experiences rare Christmas snow in midst of summer"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+      "title": "Sudan says army is fighting RSF fighters who crossed the border from Ethiopia",
+      "original": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "general",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "title": "Israeli military finds captive soldier in Gaza was most likely killed by its own air strike",
+      "original": "Israel finds its military most likely killed captive soldier in Gaza"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "bulgaria",
+      "url": "https://www.24chasa.bg/bulgaria/article/24160120",
+      "title": "Driver who caused Christmas Eve head-on crash charged; man and baby died",
+      "original": "Задържаха шофьора, причинил челния удар, в който загинаха баща и бебе"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "bulgaria",
+      "url": "https://www.24chasa.bg/zdrave/article/24159579",
+      "title": "Surgery in Ihtiman to be left without nurses from January after mass resignation",
+      "original": "Хирургията в Ихтиман остава без медицински сестри през новата година"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "bulgaria",
+      "url": "https://bnrnews.bg/en/post/577200/heavy-lorry-traffic-at-turkish-border-other-crossings-operating-normally",
+      "title": "Heavy lorry traffic to Turkey at Kapitan Andreevo; other crossings normal",
+      "original": "Heavy lorry traffic at Turkish border; other crossings operating normally"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "bulgaria",
+      "url": "https://offnews.bg/obshtestvo/zhalt-kod-za-dazhd-v-12-oblasti-na-koleda-api-preduprezhdava-za-hlazg-881135.html",
+      "title": "Yellow rain warning for 12 regions on Christmas Day; road agency urges winter-ready cars",
+      "original": "Жълт код за дъжд в 12 области на Коледа, АПИ предупреждава за хлъзгави и заледени пътища"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "bulgaria",
+      "url": "https://bnrnews.bg/en/post/577032/rain-warning-for-12-areas-in-southern-northeastern-bulgaria-on-christmas-day",
+      "title": "Christmas Day: rain across much of Bulgaria, sleet in highlands, 8–10°C on the coast",
+      "original": "Rain warning for 12 areas in Southern, Northeastern Bulgaria on Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
+      "title": "Trump warns Cuba's leaders they 'better behave' amid reports of possible military action",
+      "original": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "title": "Trump orders review of ways to curb white-collar job offshoring",
+      "original": "Trump directs administration to explore ways to curb white-collar job offshoring"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "title": "Analysis: Trump's push to expel Somali immigrants targets a nationality",
+      "original": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+      "title": "Trump signs order imposing 100% tariff on anthracite coal imports",
+      "original": "Trump signs documents imposing 100 percent tariff on anthracite coal"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/",
+      "title": "Epstein survivor says DOJ release of victims' names is a 'secondary crime'",
+      "original": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
+      "title": "Sen. Tom Cotton seeks distance from Trump as GOP looks to its future",
+      "original": "Tom Cotton plays the long game as GOP looks beyond Trump"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
+      "title": "Ocasio-Cortez opts out of 2028 presidential race; The Hill ranks Democratic contenders",
+      "original": "Ranking the Top 8 potential Democratic candidates for president"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
+      "title": "Analysis: Supreme Court overturns few precedents, but tends to move right when it does",
+      "original": "The Supreme Court’s Mixed Record on Respecting Precedent"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+      "title": "Musk calls Democrat Jimmy Panetta a 'traitor' over Starlink probe request",
+      "original": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/state-watch/6301818-newsom-appoints-mike-thompson/",
+      "title": "Newsom appoints outgoing Rep. Mike Thompson to California gambling commission",
+      "original": "Newsom taps outgoing Rep. Mike Thompson for California gambling commission"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "business",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "title": "Trump says he will sign bill restricting Chinese access to advanced AI chips",
+      "original": "Trump says he will approve crackdown on Chinese access to advanced AI chips"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "business",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "original": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "business",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "original": "Demand for cash jumps in Canada after cyber-attack warning"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "business",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "title": "Most Britons uncomfortable with smart glasses, Guardian poll finds",
+      "original": "Most Britons uncomfortable over use of smart glasses, poll finds"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "business",
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "title": "Italy waters down planned exit tax on wealthy leavers",
+      "original": "Could an exit tax end Italy’s position as a haven for the super-rich?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "ai",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "title": "Top AI agents still miss nearly a third of everyday tasks, Google DeepMind benchmark finds",
+      "original": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "ai",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "original": "AI agents still struggle to turn meeting videos into finished file edits, study shows"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+      "original": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "ai",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "original": "New text models aim to fool AI detectors into thinking a human wrote the text"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "maritime",
+      "url": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
+      "title": "South Korea Battles Oil Spill After Two Tankers Collide Off Jindo",
+      "original": "South Korea Battles Oil Spill After Two Tankers Collide"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "maritime",
+      "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
+      "title": "Two Indian Seafarers Missing After Tanker Struck Off Oman",
+      "original": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "maritime",
+      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
+      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
+      "original": "Trump Signs Congressional Override of California's Vessel Emissions Rules"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "title": "Astronauts' Christmas Eve spacewalk to fix ISS cooling pump stalled by stuck fluid line",
+      "original": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "title": "Europe pushes for greater autonomy in space, less reliance on the US",
+      "original": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
+      "title": "Air-breathing low-orbit satellites could help ease space's sustainability crisis",
+      "original": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+      "title": "Airbus Netherlands completes first geostationary flight wing for SWISSto12's HummingSat",
+      "original": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "space",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "title": "Hubble and Subaru image shows star-forming region S106 shaped like a snow angel",
+      "original": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cars",
+      "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
+      "title": "Hyundai's new IONIQ P compact electric SUV will debut in India on January 16, 2027",
+      "original": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cars",
+      "url": "https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/",
+      "title": "Hyundai reveals more details on the 2028 Santa Fe, including a new Calligraphy Black Ink trim",
+      "original": "Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cars",
+      "url": "https://www.carscoops.com/2350333/russia-stretched-lada-aura-limo/",
+      "title": "Lada Aura limousine gets 10 more horsepower and a lower starting price for 2027",
+      "original": "Russia's Stretched Lada Limo Gets A Massive 10 HP Boost And A Price Cut"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cars",
+      "url": "https://www.carscoops.com/2350399/hwa-mercedes-benz-amg-hammer/",
+      "title": "HWA plans a restomod AMG Hammer with a carbon-fibre body and a target weight of 1,750 kg",
+      "original": "HWA Is Building A New AMG Hammer With A 789 HP Twin-Turbo V8"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cars",
+      "url": "https://www.carscoops.com/2350398/hyundai-nexo-hydrogen-fuel-cell-vehicle-guinness-record/",
+      "title": "Hyundai's hydrogen Nexo drives 912.76 miles on one fill, beating Toyota's Mirai record",
+      "original": "Hyundai's Hydrogen Nexo Drives 912 Miles To Beat Toyota's Record"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
+      "title": "England's Asa Tribe out of rest of South Africa tour after eye surgery",
+      "original": "Tribe out of tour after Christmas Eve eye surgery"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+      "title": "Jake Paul knocked out by Cédric Doumbé in Dubai in early hours of Christmas Day",
+      "original": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+      "title": "Karl-Anthony Towns agrees $220m extension with struggling Knicks",
+      "original": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
+      "title": "Marvin Harrison Jr's late touchdown lifts Texans past Eagles in rain-soaked Philadelphia",
+      "original": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson",
+      "title": "Sale Sharks' Alex Sanderson upbeat after wins over Leinster and Leicester",
+      "original": "‘We don’t mind being underdogs up north’: Alex Sanderson smiling again as Sale Sharks bite back"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "title": "Aaron Ramsey leading candidate for Bristol City head coach job",
+      "original": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
+      "title": "Jofra Archer 'open for the challenge' of new first-change role for England",
+      "original": "Archer 'up for the challenge' of new bowling role"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
+      "title": "Gian van Veen confident of stopping Luke Littler's bid for three straight darts titles",
+      "original": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/lowly-trainer-john-dawson-fairytale-christmas-gift-kingofthefrontier-aintree-horse-racing",
+      "title": "Trainer John Dawson's Kingofthefrontier among favourites for Grade One hurdle at Aintree",
+      "original": "Lowly trainer aims for fairytale Christmas gift with Kingofthefrontier at Aintree"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "sports",
+      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
+      "title": "Five NBA and three NFL games scheduled on Christmas Day in the US",
+      "original": "What is it like to play sport on Christmas Day?"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
+      "title": "Jumanji: Open World Expected to Open to About $45 Million Over Christmas Weekend",
+      "original": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
+      "title": "Amazon Dropped 'Artificial' After CEO Andy Jassy Watched It, WSJ Reports",
+      "original": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+      "title": "Márta Mészáros, Hungarian Director of Films on Women's Lives, Dies Aged 95",
+      "original": "Márta Mészáros obituary"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+      "title": "Scott Eastwood Thanks Fans for Support After Death of Father Clint Eastwood",
+      "original": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "cinema",
+      "url": "https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
+      "title": "Curry Barker's 'Anything But Ghosts' Trailer Becomes Focus Features' Most-Watched Debut",
+      "original": "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+      "title": "Jungle Brothers' DJ Sammy B dies at 59",
+      "original": "Jungle Brothers’ DJ Sammy B Dies at 59"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "url": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/",
+      "title": "Tragedy Khadafi, New York rap architect, dies at 55",
+      "original": "Tragedy Khadafi, New York Rap Architect, Dies at 55"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "url": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+      "title": "Norbert Putnam, acclaimed Nashville session bassist and producer, dies at 84",
+      "original": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "url": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
+      "title": "Rosalía releases 'Lux' tour concert film for Christmas",
+      "original": "Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "pop",
+      "url": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+      "title": "U2's Bono and The Edge release Christmas special with unseen Glen Hansard performances",
+      "original": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "original": "Fortnite players get another $48 million in refunds from the US government"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "url": "https://www.polygon.com/prison-of-husks-fyi/",
+      "title": "Bloodborne 2 is not happening, but the Soulslike Prison of Husks launches January 27",
+      "original": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+      "title": "Fable lets players marry many NPCs secretly, but spouses finding out could be costly",
+      "original": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "title": "Knights of the Old Republic remake took five years to resurface, Saber CEO says",
+      "original": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "gaming",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "title": "Razer Blade 16 named best gaming laptop of 2026 in PC Gamer Hardware Awards",
+      "original": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "biology",
+      "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+      "title": "Parasite Toxoplasma fine-tunes protein production differently from human cells",
+      "original": "How a parasite rewrites the rules of protein production"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "biology",
+      "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
+      "title": "Bacteria share virus defences via plasmids, a possible obstacle for phage therapy",
+      "original": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "biology",
+      "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+      "title": "Study of over 700 mammals finds little support for old explanations of vertical pupils",
+      "original": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "chemistry",
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "title": "Designed proteins guide mineral growth with atomic precision",
+      "original": "Custom protein scaffolds guide crystal growth with atomic precision"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "chemistry",
+      "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
+      "title": "Sensor uses molecule shape to tell apart similar gas molecules",
+      "original": "Molecular shape helps sensor tell similar gas molecules apart"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "chemistry",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "title": "Different smell types depend on different molecular properties",
+      "original": "Which molecular properties allow us to detect smells? It depends on the smell"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "health",
+      "url": "https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html",
+      "title": "China shares lab findings on three MERS cases, the first in China since 2015",
+      "original": "China shares lab findings on MERS cases: WHO"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "health",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "title": "AI chatbots give safe medical advice at first but back down when patients push back",
+      "original": "Fear among doctors after AI found to abandon medical advice as patients push back"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "health",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+      "title": "Scented candles and incense can raise fine particle pollution in homes, London study finds",
+      "original": "‘Open the window afterwards’: how festive candles and incense could be a health risk"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "health",
+      "url": "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html",
+      "title": "FDA authorises first two urine tests for xylazine, including a five-minute rapid test",
+      "original": "FDA authorizes 2 tests to screen urine for xylazine"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "health",
+      "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
+      "title": "Thirty minutes of walking boosts substances in breast milk that support infant metabolism",
+      "original": "A workout could make breast milk richer in molecules that support newborn metabolism"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "climate",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "original": "DR Congo floods kill at least 115 in Kinshasa"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "climate",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "original": "Christmas Eve storms bring flight chaos and flood warnings to US"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "climate",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "title": "Rare earths versus reindeer: Sámi herders face mining threat to migration route",
+      "original": "Rare Earths Versus Reindeer"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "climate",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+      "title": "UK communities prepare for climate emergencies through local mutual aid",
+      "original": "‘Taking control back’: the local communities prepping for climate catastrophe"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "animals",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
+      "title": "Brown bear attacks rise in Russia as many hunters are away fighting in Ukraine",
+      "original": "Increase in brown bear attacks as many Russian hunters fight in Ukraine"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "animals",
+      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+      "title": "Nepal's wild tiger population rises to an estimated 429",
+      "original": "In 2026, tigers grab headlines among big cats in Nepal"
+    },
+    {
+      "date": "2026-12-25",
+      "field": "animals",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+      "original": "As manatees reappear across the Caribbean, conservationists push for regional cooperation"
     }
   ]
 }

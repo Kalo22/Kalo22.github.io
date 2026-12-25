@@ -1,43 +1,43 @@
 {
   "category": "chemistry",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "chemistry",
-      "title": "Cooling traps captured carbon dioxide in ice-like crystals, a possible route to cheaper carbon capture",
-      "summary": "Researchers in Japan found that carbon dioxide already captured by amines can be held in clathrate hydrates, ice-like cage crystals, by adding tetrahydrofuran and cooling the solution. Several of the crystals had a distinct blue colour. The team says this cooling-based approach could lower the energy cost of carbon capture.",
-      "topic": "Carbon capture",
+      "title": "Designed proteins guide mineral growth with atomic precision",
+      "summary": "Researchers at the UW Medicine Institute for Protein Design created proteins that steer mineral growth at the atomic level, reported in two papers in Science on Dec. 24. The designed proteins confined bone-like hydroxyapatite crystals to cavities, controlling their size and shape, and promoted zinc oxide and hematite formation where control proteins failed. The team says this could support protein-guided manufacturing of materials.",
+      "topic": "Protein materials",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
-      "published": "2026-12-23T22:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/co2-captured-by-amines.jpg",
-      "colour": "#343228"
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "published": "2026-12-24T21:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/protein-scaffolds-hera.jpg",
+      "colour": "#050644"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "chemistry",
-      "title": "New platinum-cobalt electrode makes hydrogen stably at high current with very little platinum",
-      "summary": "Researchers have developed a platinum-cobalt electrode, the component where the reaction takes place, that produces hydrogen efficiently and stably at high current densities. It uses an ultralow amount of platinum. Hydrogen produced this way is a clean fuel when the process is powered by clean electricity.",
-      "topic": "Hydrogen production",
+      "title": "Sensor uses molecule shape to tell apart similar gas molecules",
+      "summary": "Researchers from the University of Tokyo and partner institutions built an all-inorganic sensor that distinguishes three forms of butylamine, a volatile organic compound, in Nature Communications. The sensor works by balancing the forces that attach molecules to its surface. The straight-chain form made more surface contact and left the sensor more slowly than the branched forms, which made the difference detectable.",
+      "topic": "Chemical sensors",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
-      "published": "2026-12-23T19:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schematic-diagram-for.jpg",
-      "colour": "#2a252f"
+      "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
+      "published": "2026-12-24T19:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spot-the-difference-us.jpg",
+      "colour": "#c3c7cb"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "field": "chemistry",
-      "title": "Study sets out design rules for organic materials that glow in the dark for longer",
-      "summary": "In a Nature Communications study, researchers at the Okinawa Institute of Science and Technology identified the design principles needed for efficient organic glow-in-the-dark materials that glow for extended periods. These organic materials could replace rare earth paints, which are costly to mine and harm the environment. The team says the principles can guide materials with better air tolerance and adjustable light colours for safety signs and security markings.",
-      "topic": "Luminescent materials",
-      "source": "ScienceDaily Chemistry",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "published": "2026-12-21T06:01+02:00",
-      "image": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
-      "colour": "#121149"
+      "title": "Different smell types depend on different molecular properties",
+      "summary": "A new study in Physical Review E finds that scientists have long debated which molecular properties produce odour signals. According to the study, different categories of smells rely on different molecular properties for detection. Some categories depend on a distinct combination of those properties.",
+      "topic": "Smell science",
+      "source": "Phys.org Chemistry",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "published": "2026-12-25T14:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/which-molecular-proper.jpg",
+      "colour": "#42105e"
     }
   ]
 }
