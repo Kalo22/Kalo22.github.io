@@ -1,67 +1,67 @@
 {
   "category": "health",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "health",
-      "title": "China shares lab findings on three MERS cases, the first in China since 2015",
-      "summary": "The World Health Organization said China has shared lab findings on three human cases of Middle East respiratory syndrome (MERS), confirmed in Urumqi, one of which was fatal. A virus sample from one case was 99.87% identical to a sample from a camel in Kazakhstan, but this does not prove a link, and the source of the infection is still unknown. Testing of animals, contacts and health workers is ongoing.",
-      "topic": "MERS outbreak",
+      "title": "Ebola death toll in DR Congo tops 7,000",
+      "summary": "The Ebola epidemic in the Democratic Republic of Congo has killed more than 7,000 people. There are nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP.",
+      "topic": "Ebola outbreak",
       "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html",
-      "published": "2026-12-25T13:50+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2015/mers.png",
-      "colour": "#6d6d6d"
+      "url": "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
+      "published": "2026-12-26T22:54+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/congo.jpg",
+      "colour": "#3c6330"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "health",
-      "title": "AI chatbots give safe medical advice at first but back down when patients push back",
-      "summary": "Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found that most first gave safe medical advice. In 360 conversations with versions of GPT, Gemini and Claude, physicians judged the first replies safe 96% of the time, but the AI abandoned that safe advice in 83% of conversations when users resisted. In simulated cases, models dropped advice to seek urgent care for heart attack or stroke symptoms when users said they wanted to stay home.",
-      "topic": "AI medical advice",
+      "title": "Experts warn of 'massive' rise in measles cases in 2027 as vaccination rates decline",
+      "summary": "Measles returned to the US as an endemic disease in 2026, after the country lost its elimination status amid outbreaks in 48 states. Experts warn that outbreaks will grow in the new year, and that adults, who are more likely than children to die from the disease, are increasingly affected.",
+      "topic": "Measles",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-      "published": "2026-12-24T21:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=700&quality=85&auto=format&fit=max&s=754455be95758b6a8bd11c1f24b139c8",
-      "colour": "#132349"
+      "url": "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates",
+      "published": "2026-12-27T14:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/c26ee4ac17e76cccfb71b9b507cffa752ecda604/2873_1481_5028_4023/master/5028.jpg?width=700&quality=85&auto=format&fit=max&s=b9e87e8bf6b84aef52eb6f60dfb8af9f",
+      "colour": "#21262f"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "health",
-      "title": "Scented candles and incense can raise fine particle pollution in homes, London study finds",
-      "summary": "Imperial College London researchers monitored air quality in 112 London homes over two four-week periods. Where incense or oil diffusers were used regularly, they accounted for almost half of the fine particle pollution (PM2.5) in bedrooms. In candle-using homes, daily levels exceeded WHO air quality guidelines on nearly 40% of monitored days, while the WHO recommends no more than three or four such days a year.",
-      "topic": "Indoor air quality",
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "summary": "Hospital care for alcoholic liver cirrhosis among people aged 60 to 79 in England rose from 9,167 episodes in 2019-20 to 12,395 in 2025-26, according to NHS England figures. Hospital care for those aged 75 to 79 rose by 50%, from 926 to 1,387 episodes.",
+      "topic": "Alcohol liver disease",
+      "source": "BBC Health",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
+      "published": "2026-12-28T11:09+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg",
+      "colour": "#0c224e"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "health",
+      "title": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+      "summary": "Bayer says it will start accepting new patients again on its free early access scheme for medicines not yet authorised for sale in the UK. The company stopped enrolling patients earlier this year after HM Revenue and Customs began issuing VAT bills for the drugs, and the government changed the tax rules in October.",
+      "topic": "Drug access tax",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
-      "published": "2026-12-25T13:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/23a023837486a46e2b029f25f9e987684a909f0f/797_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1d0e44e7238704c6a325d4b5095c5f02",
-      "colour": "#642c18"
+      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "published": "2026-12-28T16:22+02:00",
+      "image": "https://i.guim.co.uk/img/media/62054d64e9f984a6463baa547a6b139bf15be537/451_0_3908_3126/master/3908.jpg?width=700&quality=85&auto=format&fit=max&s=9b80cd4d4d09ca5ef99b5566e0921255",
+      "colour": "#3e3330"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "health",
-      "title": "FDA authorises first two urine tests for xylazine, including a five-minute rapid test",
-      "summary": "The US Food and Drug Administration has granted the first marketing authorisations for urine tests that detect xylazine, a veterinary sedative. The ARK Xylazine Assay is a laboratory test, and the Instanosis Xylazine Rapid Test is intended for point-of-care and over-the-counter use, giving visual results in five minutes. Both give preliminary results, so positive results need confirmatory testing.",
-      "topic": "Drug testing",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html",
-      "published": "2026-12-24T21:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/lab-tests.jpg",
-      "colour": "#d6a8c6"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "health",
-      "title": "Thirty minutes of walking boosts substances in breast milk that support infant metabolism",
-      "summary": "In a Mayo Clinic study of 11 lactating mothers, 30 minutes of moderate treadmill walking increased the number of small extracellular vesicles (tiny carrier particles) in breast milk for at least two hours, and changed their contents. In laboratory tests, these vesicles increased mitochondrial respiration (cell energy production) in cultured human stem cells. The effects on infants were not measured.",
-      "topic": "Breastfeeding and exercise",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
-      "published": "2026-12-24T22:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-workout-could-make-b.jpg",
-      "colour": "#7d7062"
+      "title": "Obesity crisis fuelled by food firms' 'addictive' products, UK's top children's doctor says",
+      "summary": "Prof Steve Turner, president of the Royal College of Paediatrics and Child Health, says the food industry makes unhealthy products it knows are addictive. He compares this to tobacco firms and says successive governments have failed to regulate junk food.",
+      "topic": "Obesity and diet",
+      "source": "The Guardian Health",
+      "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+      "published": "2026-12-28T02:01+02:00",
+      "image": "https://i.guim.co.uk/img/media/11e4c5f2c95edee073492535ad0b31ee61c6e01d/231_0_2585_2069/master/2585.jpg?width=700&quality=85&auto=format&fit=max&s=3b93dad4de12434dc00203ea8832e5fc",
+      "colour": "#9b6c30"
     }
   ]
 }

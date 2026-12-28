@@ -1,55 +1,67 @@
 {
   "category": "climate",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "climate",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "summary": "At least 115 people have died this week in severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, local officials say. As many as 81 died in a few hours on Wednesday night, and 12 more are missing. A health ministry report cited by Reuters warns that urgent action is needed to prevent a cholera outbreak.",
-      "topic": "Extreme flooding",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
-      "published": "2026-12-25T01:14+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
-      "colour": "#413935"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "climate",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Winter storms across the US disrupted holiday travel, with more than 1,200 flights cancelled and over 6,800 delayed on Thursday, according to FlightAware. About 185,000 customers had lost power by 20:00 EST, and the National Weather Service issued a flash flood warning for southwestern Connecticut.",
-      "topic": "Extreme weather",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-      "published": "2026-12-25T03:21+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-      "colour": "#3d342e"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "climate",
-      "title": "Rare earths versus reindeer: Sámi herders face mining threat to migration route",
-      "summary": "Sámi reindeer herders in northern Sweden are caught between efforts to limit future warming and protecting herding after temperatures have already risen. The Arctic is warming nearly four times faster than the rest of the planet, by the latest estimates. Their winter migration route could soon be cut near Kiruna, where state-owned miner LKAB plans a mine.",
-      "topic": "Arctic warming",
-      "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
-      "published": "2026-12-25T12:00+02:00",
-      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/renbrottning_Haraldsson-1024x654.jpg",
-      "colour": "#474847"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "climate",
-      "title": "UK communities prepare for climate emergencies through local mutual aid",
-      "summary": "Across the UK, people are forming local groups to build resilience against floods, heatwaves and power cuts that a community charity expects to become more frequent with climate breakdown. In Henley-on-Thames, Greener Henley is asking residents to revive street-level mutual aid groups like those formed during the Covid lockdowns. The effort follows the government's Be Ready campaign, launched in October, which asked households to stock up on emergency supplies.",
-      "topic": "Climate resilience",
+      "title": "Cop31 climate talks in Türkiye end in dispute over fossil fuels",
+      "summary": "The UN climate summit overran by nearly 50 hours before closing on Sunday. The EU, the UK and some developing countries refused to sign the draft deal because it did not mention fossil fuels or how to carry out the earlier pledge to \"transition away\" from them. Saudi Arabia and Russia defended leaving fossil fuels out of the text.",
+      "topic": "UN climate talks",
       "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
-      "published": "2026-12-24T17:10+02:00",
-      "image": "https://i.guim.co.uk/img/media/965fb731d4ba1f7a7329d0700a8d511560cadfc4/207_0_1600_1280/master/1600.jpg?width=700&quality=85&auto=format&fit=max&s=f452c20fbf2fc7acbb2b8252283d18f2",
-      "colour": "#cce4f4"
+      "url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+      "published": "2026-12-27T09:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/ae9ed9a8ec666bcfb5d1242b8e3492dea325639c/909_0_5949_4760/master/5949.jpg?width=700&quality=85&auto=format&fit=max&s=1695a4bef2d8f3387e06f10503fb71bc",
+      "colour": "#b68e5e"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "title": "Guardian review finds 2026 extreme weather death toll already in the tens of thousands",
+      "summary": "After the hottest summer since records began in 1850, the Guardian says the 2026 death toll from extreme weather is already in the high tens of thousands, a conservative estimate. Reported events include Australian heatwaves reaching 50C and Brazilian mudslides that killed 72 people. Scientists predict 2027 will be even hotter.",
+      "topic": "Extreme weather",
+      "source": "The Guardian Climate",
+      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "published": "2026-12-28T11:56+02:00",
+      "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=700&quality=85&auto=format&fit=max&s=db6b9c2f1c08ba2c29ba46b8226bbf3c",
+      "colour": "#18202d"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "Bolivian President Rodrigo Paz said 13 people died in a heatwave in the southern region of Tarija, where temperatures reached 40C in the past week, and linked it to this year's record El Niño. Separately, floods in the capital La Paz caused by heavy rain killed nine people.",
+      "topic": "Heat deaths",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+      "published": "2026-12-27T15:34+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+      "colour": "#98683f"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "title": "China's new sulfur hexafluoride plant could add to the world's most potent greenhouse gas",
+      "summary": "A Chinese plant in Inner Mongolia began producing sulfur hexafluoride (SF6) in September and can make 12,000 tonnes a year. SF6 traps about 24,300 times more heat than carbon dioxide and stays in the air for a millennium. If the plant runs at full capacity and all its output is released, its yearly climate impact would equal that of 68 million cars or 77 coal plants.",
+      "topic": "Greenhouse gases",
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+      "published": "2026-12-27T11:55+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/wayback-snapshot.jpg",
+      "colour": "#ab9f80"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "title": "UK fire control rooms handled up to 800 calls a day during August wildfires",
+      "summary": "On 13 August, the hottest day of a record-hot British summer, the West Midlands fire control room was taking up to 800 calls a day, against about 250 on an ordinary day. Three months of heatwaves and drought had left the countryside very dry, and fire services across the country were at breaking point.",
+      "topic": "UK wildfires",
+      "source": "The Guardian Climate",
+      "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "published": "2026-12-26T08:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=700&quality=85&auto=format&fit=max&s=cb5885ae3cf08f71ff4f26914ab0c321",
+      "colour": "#dc5409"
     }
   ]
 }

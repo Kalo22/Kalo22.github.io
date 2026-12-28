@@ -1,67 +1,67 @@
 {
   "category": "cars",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "cars",
-      "title": "Hyundai's new IONIQ P compact electric SUV will debut in India on January 16, 2027",
-      "summary": "Hyundai has confirmed the IONIQ P will make its official debut in India on January 16, 2027, with sales to follow later in the year. Spy photos show a large central display running the next-generation Pleos Connect system, which is built on Android Automotive OS. Hyundai says the car will also have a Level 2 driver assistance system.",
-      "topic": "Hyundai IONIQ P",
+      "title": "Tesla needs 483,900 deliveries in Q4 to beat its 2023 annual record",
+      "summary": "Tesla must deliver 483,900 vehicles in the fourth quarter to match its 2023 annual record of 1,808,581. Visible Alpha's analyst consensus is 479,600, which would leave Tesla about 4,300 short. Electrek's tally of Tesla's reports shows 1,324,681 deliveries in the first nine months of 2026, up 8.8% on the same period of 2025.",
+      "topic": "Tesla deliveries",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
-      "published": "2026-12-24T20:40+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Hyundai-IONIQ-1-EV-back.jpeg?quality=82&strip=all&w=1000",
-      "colour": "#301a1b"
+      "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+      "published": "2026-12-28T16:14+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&w=1000",
+      "colour": "#b32f2e"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "cars",
-      "title": "Hyundai reveals more details on the 2028 Santa Fe, including a new Calligraphy Black Ink trim",
-      "summary": "According to Hyundai's Korean website, the updated 2028 Santa Fe will get several new features and a blacked-out Calligraphy Black Ink trim with 21-inch black wheels. Hyundai quotes 239 horsepower for the hybrid, up from 231 on the current model. The cabin will have a 17.0-inch touchscreen, and full US specifications are still awaited.",
-      "topic": "Hyundai Santa Fe",
+      "title": "BYD opens its 3,000th highway flash-charging station, in Jilin's cold north-east",
+      "summary": "BYD completed its 3,000th highway flash-charging station on December 26 at the Chagan Lake service area in Songyuan, Jilin province. The station is part of a push of its 1,500 kW megawatt-class charging into China's frigid, high-altitude north-east, according to the company's Weibo post.",
+      "topic": "EV charging",
+      "source": "Carscoops",
+      "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut/",
+      "published": "2026-12-27T21:00+02:00",
+      "image": "https://www.carscoops.com/img/gallery/how-much-the-nissan-skyline-gt-rs-horsepower-has-risen-since-its-1969-debut/l-intro-1797867973.jpg",
+      "colour": "#1d262c"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "title": "Cars built in 2002 become legal to import into the US in 2027",
+      "summary": "Under US federal law, vehicles not made for American roads can be imported once they are 25 years old. From 2027, cars produced in 2002 can be imported and titled in the US, but only from the day they turn 25, so the production date matters. Carscoops lists five cars that become newly eligible, including Honda's NSX-R and Ford's original Focus RS.",
+      "topic": "US car imports",
+      "source": "Carscoops",
+      "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027/",
+      "published": "2026-12-27T22:00+02:00",
+      "image": "https://www.carscoops.com/img/gallery/the-5-coolest-cars-coming-to-america-in-2027/l-intro-1797868158.jpg",
+      "colour": "#173a57"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "title": "Porsche expects three new high-performance 911 models in 2027",
+      "summary": "Car and Driver expects three new 911 models in 2027: a rear-wheel-drive 911 Turbo with a Touring package in spring, a limited-edition revival of the whaletail 930 in summer, and a new 911 GT3 RS that switches to a turbocharged flat-six in autumn. The magazine also says the Mission S concept could reach production in 2029 or 2030 at a tentative starting price above $500,000.",
+      "topic": "Porsche 911",
       "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/",
-      "published": "2026-12-24T22:10+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/a12e572f-7c25-4349-a10e-1f259deb9ee1.jpg",
-      "colour": "#323b34"
+      "url": "https://www.caranddriver.com/news/a74709273/porsche-911-future-expanded-lineup-details/",
+      "published": "2026-12-27T16:00+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/d57b284e-d8d5-4ba9-8507-0d286959c3ed.jpeg",
+      "colour": "#aeb7cb"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "cars",
-      "title": "Lada Aura limousine gets 10 more horsepower and a lower starting price for 2027",
-      "summary": "AvtoVAZ has updated the Lada Aura, a stretched version of the Vesta sedan sold in Russia for government officials and corporate fleets. The 2027 model uses a new 1.8-litre engine producing 132 hp, 10 hp more than before, and drives the front wheels through a CVT. The company also announced a notable cut in the starting price.",
-      "topic": "Lada Aura",
-      "source": "Carscoops",
-      "url": "https://www.carscoops.com/2350333/russia-stretched-lada-aura-limo/",
-      "published": "2026-12-25T12:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/russias-stretched-lada-limo-gets-a-massive-10-hp-boost-and-a-price-cut/l-intro-1797529183.jpg",
-      "colour": "#1e272a"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "cars",
-      "title": "HWA plans a restomod AMG Hammer with a carbon-fibre body and a target weight of 1,750 kg",
-      "summary": "German motorsport specialist HWA has released sketches of its restomod of the AMG Hammer. The car will have a carbon-fibre body that closely follows the original's styling and will be offered as a sedan or a wagon. It will use a new HWA-built chassis with double-wishbone suspension, and HWA is targeting a weight of 1,750 kg.",
-      "topic": "HWA AMG Hammer",
-      "source": "Carscoops",
-      "url": "https://www.carscoops.com/2350399/hwa-mercedes-benz-amg-hammer/",
-      "published": "2026-12-25T01:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/hwa-is-building-a-new-amg-hammer-with-a-789-hp-twin-turbo-v8/l-intro-1797271546.jpg",
-      "colour": "#665c6a"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "cars",
-      "title": "Hyundai's hydrogen Nexo drives 912.76 miles on one fill, beating Toyota's Mirai record",
-      "summary": "A Hyundai Nexo fuel cell car drove 1,468.95 km (912.76 miles) between refuelling stops, a distance Guinness has certified. The drive took place in Japan in early November, and the record beats the 845-mile record Toyota set with the Mirai in 2021. Hyundai says the drive faced rain and steep climbs.",
-      "topic": "Hydrogen car record",
-      "source": "Carscoops",
-      "url": "https://www.carscoops.com/2350398/hyundai-nexo-hydrogen-fuel-cell-vehicle-guinness-record/",
-      "published": "2026-12-24T23:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/hyundais-hydrogen-nexo-drives-912-miles-to-beat-toyotas-record/l-intro-1797464023.jpg",
-      "colour": "#dcd2c7"
+      "title": "Prototype electric BMW M3 beats BMW's M4 GT4 race car in BMW's own test",
+      "summary": "In a BMW M video filmed at the Paul Ricard circuit, a prototype electric M3 and the M4 GT4 EVO race car tied 3-3 across six challenges. The electric M3 won a bonus tiebreaker run on pre-heated M Performance tyres, which are an added-cost option. The car is due to be shown at CES in Las Vegas in early January 2027.",
+      "topic": "BMW electric M3",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+      "published": "2026-12-27T23:53+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_BMW.png?w=1000",
+      "colour": "#aac9ee"
     }
   ]
 }
