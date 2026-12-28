@@ -1,43 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "biology",
-      "title": "Parasite Toxoplasma fine-tunes protein production differently from human cells",
-      "summary": "Researchers at the Whitehead Institute found that the single-celled parasite Toxoplasma gondii controls protein production in a different way from human cells. Some RNA sequences that strongly suppress protein production in human cells have a more gradual effect in the parasite, which lets it fine-tune output. The study was published in Molecular Cell on December 24.",
-      "topic": "Gene regulation",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
-      "published": "2026-12-24T20:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-parasite-rewrite.jpg",
-      "colour": "#a8a8a8"
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "summary": "A study led by the Alfred Wegener Institute, published in Nature Ecology and Evolution, found that the water directly beneath Arctic sea ice is a refuge, feeding ground and nursery for zooplankton all year round. Zooplankton are small drifting animals that feed fish, seals and whales, and they help move carbon toward the seafloor. The research used samples from the MOSAiC expedition.",
+      "topic": "Arctic marine life",
+      "source": "ScienceDaily Biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "published": "2026-12-26T08:29+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/arctic-ocean-polar-cod-zooplankton.webp",
+      "colour": "#2d2920"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "biology",
-      "title": "Bacteria share virus defences via plasmids, a possible obstacle for phage therapy",
-      "summary": "A University of Copenhagen analysis of nearly half a million bacterial plasmids, small rings of DNA that can pass between bacteria, found anti-phage defence genes more common than antibiotic resistance genes. Phage defences are genes that protect bacteria against viruses that attack them. The authors say this could limit phage therapy, which uses such viruses to treat infections, without ruling out its effectiveness.",
-      "topic": "Phage therapy",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
-      "published": "2026-12-24T18:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/antibiotics-2.jpg",
-      "colour": "#6bb0e8"
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "summary": "Researchers found a remarkably preserved flower, named Tomlinsoniella pedicellata, inside a rock collected more than 130 years ago. The flower, smaller than a grain of rice, dates to around 100 million years ago and is an early example of a monocot, a major group of flowering plants alive today. It was found by chance by paleobotanist Steven Manchester while he examined a specimen for a different fossil flower; the study appears in the American Journal of Botany.",
+      "topic": "Fossil flowers",
+      "source": "ScienceDaily Biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "published": "2026-12-26T06:28+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp",
+      "colour": "#8181ff"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "biology",
-      "title": "Study of over 700 mammals finds little support for old explanations of vertical pupils",
-      "summary": "A new study of more than 700 mammal species found little evidence for two long-held explanations of vertical pupils. One idea was that they protect the retinas of nocturnal animals from bright light, and the other was that they help ambush predators judge distance to prey. The researchers have proposed another idea, which the report summary does not describe.",
-      "topic": "Animal eyes",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
-      "published": "2026-12-24T19:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cat-eye-1.jpg",
-      "colour": "#33313c"
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "summary": "Thousands of baleen whales, including fin, humpback and common minke whales, are now feeding in the Greenland Sea off East Greenland, as far north as 70°N. According to researchers from Greenland, Denmark and Iceland, rising ocean temperatures and shrinking sea ice have made this possible, and their study in Frontiers in Marine Science warns of significant effects on the local marine food web.",
+      "topic": "Arctic whales",
+      "source": "ScienceDaily Biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "published": "2026-12-25T17:33+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
+      "colour": "#a4c7d5"
     }
   ]
 }

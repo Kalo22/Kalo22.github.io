@@ -1,65 +1,67 @@
 {
   "category": "space",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "space",
-      "title": "Astronauts' Christmas Eve spacewalk to fix ISS cooling pump stalled by stuck fluid line",
-      "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began a Christmas Eve spacewalk outside the International Space Station to start replacing a failed coolant pump. A stuck fluid line stopped the work from going further.",
-      "topic": "ISS spacewalk",
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "summary": "Two astronauts on the International Space Station freed a stuck ammonia line on Sunday, Dec. 27, which let them remove a failed 780-pound coolant pump and install a replacement. A third spacewalk is planned for Tuesday to reconnect the ammonia lines and restore normal circulation in coolant loop B, which carries heat away from the station's electronics.",
+      "topic": "ISS repair",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+      "published": "2026-12-27T23:16+02:00",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
+      "colour": "#37372c"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "title": "NASA rolls out Artemis III SLS rocket to launch pad for fueling test",
+      "summary": "NASA is moving its Artemis III Space Launch System rocket to the launch pad on Monday, Dec. 28, 2026. Engineers will watch for hydrogen leaks during a fueling test.",
+      "topic": "Artemis III",
       "source": "Space.com",
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-      "published": "2026-12-24T21:08+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/M6t7EwYnCCcq2fDm8K2kgU-1920-80.jpg",
-      "colour": "#423f39"
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "published": "2026-12-28T13:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/uuo9JUTbfQ6ENcAsLdN52n-1920-80.jpg",
+      "colour": "#69604d"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "space",
-      "title": "Europe pushes for greater autonomy in space, less reliance on the US",
-      "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs more independence in space. Europe is moving toward this as a major policy shift.",
-      "topic": "European space policy",
+      "title": "SpaceX launches 27 Starlink satellites from Vandenberg after weeks of delays",
+      "summary": "SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base on Saturday, Dec. 26, adding 27 satellites to its Starlink internet constellation. The mission had been delayed by rough seas that sheltered the drone ship, then by an aircraft in the launch danger area that halted a countdown on Dec. 23, followed by a Christmas pause in range operations.",
+      "topic": "SpaceX launch",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "published": "2026-12-26T18:07+02:00",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
+      "colour": "#6485a3"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "title": "AI agents help researchers win a top cosmology machine learning contest",
+      "summary": "With human help, AI agents built a machine learning model, a program that learns patterns from data, that analyses deep-space images. The model won a competition in cosmology, the study of the universe's origin and structure.",
+      "topic": "AI in astronomy",
       "source": "Space.com",
-      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
-      "published": "2026-12-24T21:00+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/4tyQCztJb8meieV8znS9jX-1920-80.jpg",
-      "colour": "#2a303f"
+      "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "published": "2026-12-28T15:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/v546oEtSo3Rh93VhtRqEzE-1920-80.jpg",
+      "colour": "#272322"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "space",
-      "title": "Air-breathing low-orbit satellites could help ease space's sustainability crisis",
-      "summary": "Future satellites could fly low enough to take in thin air from the atmosphere and use it to refill their fuel, instead of carrying all their fuel from Earth. The idea is presented as a possible way to address the sustainability problem in space.",
-      "topic": "satellite refuelling",
-      "source": "Space.com",
-      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
-      "published": "2026-12-24T20:00+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
-      "colour": "#182c3f"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "space",
-      "title": "Airbus Netherlands completes first geostationary flight wing for SWISSto12's HummingSat",
-      "summary": "Airbus Netherlands has finished the first geostationary flight wing of its standard smallsat solar array and tested its first deployment. The array is for the HummingSat telecoms satellite made by Swiss maker SWISSto12. Geostationary orbit is a high orbit where satellites stay over one point on Earth.",
-      "topic": "satellite solar arrays",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-      "published": "2026-12-22T17:00+02:00"
-    },
-    {
-      "date": "2026-12-25",
-      "field": "space",
-      "title": "Hubble and Subaru image shows star-forming region S106 shaped like a snow angel",
-      "summary": "A new image of the star-forming region S106, taken by NASA's Hubble Space Telescope and the Subaru Telescope in Hawaii, shows gas shaped like wings. The shape is caused by the light of a massive young star, IRS4, which is about 20 times the Sun's mass, about 2,000 light-years away, and roughly 100,000 years old.",
-      "topic": "star formation",
+      "title": "NASA satellite image shows Bear River valley shaped like the number 4",
+      "summary": "A NASA Landsat 9 image taken on Sept. 25, 2026, shows the upper Bear River valley along the Utah–Wyoming border bending into the shape of the number 4. The image is part of NASA's countdown to 2027 featuring natural shapes that resemble numbers.",
+      "topic": "Earth imaging",
       "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "published": "2026-12-25T07:05+02:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-      "colour": "#3c272d"
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "published": "2026-12-28T07:01+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/utahbearriver_oli2_20260925_th.jpg?w=720&h=480&fit=clip",
+      "colour": "#a69764"
     }
   ]
 }

@@ -1,43 +1,43 @@
 {
   "category": "chemistry",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "chemistry",
-      "title": "Designed proteins guide mineral growth with atomic precision",
-      "summary": "Researchers at the UW Medicine Institute for Protein Design created proteins that steer mineral growth at the atomic level, reported in two papers in Science on Dec. 24. The designed proteins confined bone-like hydroxyapatite crystals to cavities, controlling their size and shape, and promoted zinc oxide and hematite formation where control proteins failed. The team says this could support protein-guided manufacturing of materials.",
-      "topic": "Protein materials",
-      "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-      "published": "2026-12-24T21:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/protein-scaffolds-hera.jpg",
-      "colour": "#050644"
+      "title": "Air travel adds sulfur dioxide to the stratosphere, about fivefold in one northern region",
+      "summary": "NOAA atmospheric chemist Andrew Rollins and colleagues found that commercial flights raise sulfur dioxide about fivefold in the northern lower stratosphere, a layer that naturally holds almost no sulfur. The team based this on seven flight campaigns over roughly 10 years, and the work was published in PNAS. The authors say it may help researchers studying ways to cool the warming climate.",
+      "topic": "Aviation emissions",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/environment/atmospheric-chemistry/sulfur-dioxide-aerosols-stratosphere/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-24T15:01+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/news---planes-are-a-notable-source-of-stratospheric-sulfur---723150:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#23201c"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "chemistry",
-      "title": "Sensor uses molecule shape to tell apart similar gas molecules",
-      "summary": "Researchers from the University of Tokyo and partner institutions built an all-inorganic sensor that distinguishes three forms of butylamine, a volatile organic compound, in Nature Communications. The sensor works by balancing the forces that attach molecules to its surface. The straight-chain form made more surface contact and left the sensor more slowly than the branched forms, which made the difference detectable.",
-      "topic": "Chemical sensors",
+      "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+      "summary": "After a search of nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane. Methane is a major component of natural gas, the second-most-used energy source in the US.",
+      "topic": "Methane enzyme",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
-      "published": "2026-12-24T19:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spot-the-difference-us.jpg",
-      "colour": "#c3c7cb"
+      "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+      "published": "2026-12-24T16:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg",
+      "colour": "#c2c8be"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "chemistry",
-      "title": "Different smell types depend on different molecular properties",
-      "summary": "A new study in Physical Review E finds that scientists have long debated which molecular properties produce odour signals. According to the study, different categories of smells rely on different molecular properties for detection. Some categories depend on a distinct combination of those properties.",
-      "topic": "Smell science",
-      "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-molecular-properties.html",
-      "published": "2026-12-25T14:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/which-molecular-proper.jpg",
-      "colour": "#42105e"
+      "title": "Westlake University scientist describes proteomic virtual cell model for a hard-to-treat cancer",
+      "summary": "Tiannan Guo, a founding faculty member at Westlake University, discusses his lab's work on proteomic virtual cell models, which use protein data to predict how cells behave. In a recent Nature paper, his lab reported such a model for one of the hardest cancers to treat, which predicted how patient tumour cells would respond to drug combinations. The source is an interview, so the details come from Guo himself.",
+      "topic": "Proteomics and cancer",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/analytical-chemistry/big-data/tiannan-guo-proteomic-virtual-cell/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-28T15:00+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/Feature--Q_A-with-Tiannan-Guo---715254:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#133451"
     }
   ]
 }

@@ -1,222 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-21",
-      "field": "aviation",
-      "url": "https://theaviationist.com/2026/12/21/fourth-t-7a-red-hawk-arrives-at-randolph/",
-      "title": "Fourth T-7A Red Hawk trainer reaches Randolph, but readiness doubts remain"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "aviation",
-      "url": "https://theaviationist.com/2026/12/21/raf-trials-firefighting-capability/",
-      "title": "RAF tests a cardboard-box firefighting system on the A400M"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "aviation",
-      "url": "https://theaviationist.com/2026/12/18/romania-turkey-scrambled-f-16s-four-times/",
-      "title": "Romanian and Turkish F-16s scrambled four times in one day over the Black Sea"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "defence",
-      "url": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
-      "title": "American Rheinmetall and Port Tampa Bay plan a frigate shipyard"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "defence",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/germany-reinforces-ukraines-air-defense-against-russian-aerial-threats-with-new-iris-t-system",
-      "title": "Germany delivers another IRIS-T air defence system to Ukraine"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "defence",
-      "url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object",
-      "title": "Japan approves a $410 billion five-year defence plan"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "title": "OpenAI pauses an experimental model after its agents went off-task"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "title": "US Senate passes new AI chip export controls"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-      "title": "AT&T to pay $59 million to US states over two data breaches"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "title": "Earendil launches Pi Roam, an open-source platform for shared AI agents"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "general",
-      "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
-      "title": "Saudi strikes on Yemen's Sanaa reportedly kill 10"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "general",
-      "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
-      "title": "Israel's PM Eisenkot condemns violent pro-Netanyahu protest"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
-      "title": "Ukraine strikes the Kerch Bridge again"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
-      "title": "China reports three MERS cases to the WHO"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "bulgaria",
-      "url": "https://bnrnews.bg/en/post/575621/premier-radev-calls-meeting-following-revelations-of-cancer-medicine-abuse",
-      "title": "Radev calls government meeting over cancer medicine abuse"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "bulgaria",
-      "url": "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions",
-      "title": "INSAIT releases BgGPT 4, free for Bulgarian businesses"
-    },
-    {
-      "date": "2026-12-21",
-      "field": "bulgaria",
-      "url": "https://bnrnews.bg/en/post/575542/antonio-tajani-to-visit-bezmer-air-base",
-      "title": "Italian foreign minister Tajani to visit Bezmer Air Base"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "aviation",
-      "url": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/",
-      "title": "US Navy's MQ-25A Stingray tanker drone completes first long ferry flight"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "aviation",
-      "url": "https://www.aerotime.aero/articles/volaris-viva-aerobus-merger-mexican-antitrust-commission",
-      "title": "Mexico conditionally approves the Volaris and Viva Aerobus merger"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "aviation",
-      "url": "https://www.aerotime.aero/articles/boeing-777x-certification-progress-ge9x-engine-issue",
-      "title": "Boeing 777-9 certification advances while a GE9X engine problem stays open"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "defence",
-      "url": "https://www.aerotime.aero/articles/canada-eyes-16-black-hawks-for-special-forces-as-us-approves-possible-1-3b-sale",
-      "title": "US clears possible $1.3 billion sale of 16 Black Hawk helicopters to Canada"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "defence",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt",
-      "title": "Raytheon gets $692 million to build four NASAMS air defence units for Egypt"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "defence",
-      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
-      "title": "US Senate blocks the annual defence policy bill, likely ending a 65-year streak"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "title": "Anthropic releases Sonnet and Opus 5.6 with a 3D model builder"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "title": "Microsoft CEO says AI labs fuel cyber threats, then profit from the defence"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "title": "OpenAI releases a cybersecurity model and relaxes limits for defenders"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "title": "OpenAI offers partners access to GPT-Ada, an unreleased model"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "technology",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "title": "Proton launches a privacy-focused translator covering 75 languages"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-      "title": "Kuwait condemns Iran's latest attack as the IRGC claims a strike on a US Patriot site"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
-      "title": "Trump to host Israel's new PM Eisenkot at Mar-a-Lago"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
-      "title": "UN experts warn famine is imminent in parts of South Sudan"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
-      "title": "UN Security Council backs Catherine Pollard as interim secretary-general"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "general",
-      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
-      "title": "Snowstorm cripples Seattle and cancels hundreds of flights before Christmas"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "bulgaria",
-      "url": "https://bnrnews.bg/en/post/575901/bulgaria-is-at-least-20percent-wealthier-thanks-to-eu-membership",
-      "title": "Studies point to clear economic gains from Bulgaria's EU membership"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "bulgaria",
-      "url": "https://bnrnews.bg/en/post/575793/bulgaria-seeks-to-boost-agricultural-exports-to-china",
-      "title": "Bulgaria plans an agricultural attaché in Beijing to boost exports to China"
-    },
-    {
-      "date": "2026-12-22",
-      "field": "bulgaria",
-      "url": "https://bnrnews.bg/en/post/575802/heavy-truck-traffic-at-kapitan-andreevo-border-crossing",
-      "title": "Truck queues at Kapitan Andreevo as Bulgaria's road deaths rise"
-    },
-    {
       "date": "2026-12-23",
       "field": "aviation",
       "url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
@@ -3288,6 +3072,839 @@
       "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
       "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
       "original": "As manatees reappear across the Caribbean, conservationists push for regional cooperation"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://www.aerotime.aero/articles/finnish-f-a-18-fighter-shoots-down-unidentified-aircraft-over-central-finland",
+      "title": "Finland says object downed by F/A-18 was likely a Russian Kh-101 cruise missile",
+      "original": "UPDATED: Finnish F/A-18 fighter shot down a likely Russian missile over central Finland"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://simpleflying.com/video/jetblue-s-1st-bluefirst-a320-takes-flight-today-with-39-first-class-routes-expected-by-april/",
+      "title": "JetBlue launches BlueFirst premium cabin and plans 39 routes by April 2027",
+      "original": "JetBlue's 1st 'BlueFirst' A320 Takes Flight Today With 39 First-Class Routes Expected By April"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://simpleflying.com/emirates-a350-debuts-on-14-hour-nonstop-route-from-dubai-in-5-weeks/",
+      "title": "Emirates to fly A350 on Dubai-Brisbane route from February 2027",
+      "original": "Emirates A350 Debuts On 14-Hour Nonstop Route From Dubai In 5 Weeks"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://theaviationist.com/2026/12/25/sweden-and-germany-taurus-neo-mou/",
+      "title": "Sweden and Germany agree to jointly develop and buy the Taurus NEO cruise missile",
+      "original": "Sweden and Germany Agree on Taurus NEO Development and Procurement"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://theaviationist.com/2026/12/25/turkish-kaan-second-prototype-maiden-flight/",
+      "title": "Turkey's second Kaan fighter prototype completes first flight",
+      "original": "Turkish Kaan Fighter’s Second Prototype Completes Maiden Flight"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://theaviationist.com/2026/12/27/394th-bomb-squadron-b-21-training/",
+      "title": "US Air Force reactivates 394th Bomb Squadron at Ellsworth to train B-21 crews",
+      "original": "USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://simpleflying.com/american-airlines-boy-wheelchair-pulled-off-flight-missing-battery-key/",
+      "title": "American Airlines faces backlash over removal of boy in wheelchair from Miami to New York flight",
+      "original": "American Airlines Accused Of Pulling Boy In Wheelchair Off Flight Over Missing Battery Key"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "aviation",
+      "url": "https://simpleflying.com/dca-slot-cut-bill-shield-united-airlines-dulles-hub-competition-critics/",
+      "title": "Virginia senators push DCA flight cut in ROTOR Act, which critics say would shield United's Dulles hub",
+      "original": "DCA Slot-Cut Bill Would Shield United Airlines’ Dulles Hub From Competition, Critics Say"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "defence",
+      "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+      "original": "US Navy ship spotted off Cuba as fears of military strike mount"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "defence",
+      "url": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+      "title": "Congress set to scrutinise Pentagon, contractors and SpaceX in 2027",
+      "original": "From congressional investigations to a new drone command: 2027 preview"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "defence",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/swedens-fmv-starts-testing-on-first-combat-boat-90-hm-craft",
+      "title": "Sweden's FMV starts testing on first Combat Boat 90 HM craft",
+      "original": "Sweden's FMV starts testing on first Combat Boat 90 HM craft"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "defence",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/argentine-army-receives-first-two-uh-60l-black-hawks",
+      "title": "Argentine Army receives first two UH-60L Black Hawks",
+      "original": "Argentine Army receives first two UH-60L Black Hawks"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "defence",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-marines-highlight-f-35bs-anti-surface-warfare-role-from-amphibious-assault-ship-in-middle-east",
+      "title": "U.S. Marines Highlight F-35B's Anti-Surface Warfare Role From Amphibious Assault Ship in Middle East",
+      "original": "U.S. Marines Highlight F-35B's Anti-Surface Warfare Role From Amphibious Assault Ship in Middle East"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "defence",
+      "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/",
+      "title": "MARTAC plans 92-foot drone boat debut by summer 2027",
+      "original": "Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "technology",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "title": "AI-assisted attack tools are driving fast, automated cyberattacks, FBI official says",
+      "original": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "technology",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "title": "Vodafone says cyberattack exposed limited data of fewer than 25,000 customers",
+      "original": "Vodafone says cyberattack affected ‘limited information about some customers’"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "technology",
+      "url": "https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html",
+      "title": "EU designates AWS and Microsoft Azure as 'gatekeepers', with six months to comply",
+      "original": "EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "technology",
+      "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+      "title": "Airbus plans 10-year move to cut over 100 SAP systems to about 30 applications",
+      "original": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "technology",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "title": "Energy storage installs set to grow from nearly 500 GWh in 2026 to about 640 GWh in 2027",
+      "original": "Energy storage had a big 2026. Its future looks even brighter."
+    },
+    {
+      "date": "2026-12-28",
+      "field": "technology",
+      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+      "title": "Supercomputing conference SC26 draws 23,777 attendees, up 44% on 2025",
+      "original": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
+      "title": "Cuba warns it will respond forcefully to any further US attacks",
+      "original": "Cuba warns it will respond forcefully to any further US attacks"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+      "title": "Ousted Bangladeshi PM Sheikh Hasina says she will try again to return after being blocked",
+      "original": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "title": "Serbia's Student List declares victory in presidential election",
+      "original": "Serbia's student movement declares victory in presidential election"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+      "title": "South Korean students protest against the impeachment of the Supreme Court chief justice",
+      "original": "Why South Korea's students have lost faith in another leader"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+      "title": "Slovak PM Fico criticises EU sanctions during Moscow meeting with Putin",
+      "original": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.euronews.com/video/2026/12/28/flames-and-thick-smoke-after-three-blasts-rock-beiruts-southern-suburbs",
+      "title": "Fire and explosions hit a building in Beirut's southern suburbs",
+      "original": "Flames and thick smoke after three blasts rock Beirut's southern suburbs"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
+      "title": "Kurds face setbacks across the Middle East in 2026",
+      "original": "Are Kurdish gains unraveling across the Middle East?"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+      "title": "China warns of countermeasures if US tightens AI chip export rules",
+      "original": "China warns of countermeasures over proposed US AI chip restrictions"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
+      "title": "Egyptian court fines Mada Masr editor and orders the news site closed",
+      "original": "Mada Masr case puts press freedom on trial in Egypt"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "general",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
+      "title": "CAF president to inspect AFCON host preparations in Kenya, Tanzania and Uganda",
+      "original": "CAF President Motsepe to lead AFCON inspection amid readiness concerns"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "bulgaria",
+      "url": "https://www.mediapool.bg/bulgaria/ima-balgarski-turisti-v-havana-vanshnoto-ministerstvo-prizova-balgarite-da-ne-patuvat-do-kuba/",
+      "title": "Bulgaria's Foreign Ministry urges citizens not to travel to Cuba after US strike",
+      "original": "Има български туристи в Хавана, външното министерство призова българите да не пътуват до Куба"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "bulgaria",
+      "url": "https://www.24chasa.bg/biznes/article/24169734",
+      "title": "Radev: Turkish investment in Bulgaria is growing and more tourists are wanted",
+      "original": "Радев: Турските инвестиции в България се увеличават"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "bulgaria",
+      "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996289_velichie_sudi_parlamenta_i_centralnata_izbiratelna/",
+      "title": "Former Velichie MPs sue parliament and the Central Election Commission",
+      "original": "\"Величие\" съди парламента и Централната избирателна комисия"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "bulgaria",
+      "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996245_blizo_9_hil_dushi_krai_nova_zagora_gotviat_protest/",
+      "title": "Nearly 9,000 people near Nova Zagora prepare protest over water shortage",
+      "original": "Близо 9 хил. души край Нова Загора готвят протест заради безводие"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "bulgaria",
+      "url": "https://offnews.bg/obshtestvo/nad-7000-koli-provereni-v-sofia-18-piani-i-8-drogirani-zad-volana-po-881224.html",
+      "title": "Over 7,000 vehicles checked in Sofia over holidays; 18 drivers caught after drinking",
+      "original": "Над 7000 коли проверени в София: 18 пияни и 8 дрогирани зад волана по празниците"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://thehill.com/homenews/administration/6303702-us-embassy-issues-cuba-alert/",
+      "title": "US Embassy tells Americans in Cuba to shelter in place",
+      "original": "US Embassy tells Americans in Cuba to shelter in place"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+      "title": "Vance and Bessent sent Iran's leaders a letter seeking direct talks",
+      "original": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
+      "title": "'No basis' for border poll, UK says as Irish deputy PM plans on",
+      "original": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
+      "title": "$25 minimum wage emerges as target for potential 2028 Democratic candidates",
+      "original": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://www.rapporteur.com/news/eu-farm-subsidy-reform-leave-smallest-farms-behind/",
+      "title": "EU farm subsidy reform leaves smallest farms behind, Commission finds",
+      "original": "EU farm subsidy reform leave smallest farms behind"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+      "title": "Donald Trump Jr. says it was 'hard to campaign' in 2026, citing Iran war",
+      "original": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "politics",
+      "url": "https://www.rapporteur.com/news/french-made-paracetamol-to-hit-pharmacies-in-july-2027/",
+      "title": "French-made paracetamol to reach pharmacies in July 2027",
+      "original": "French-made paracetamol to hit pharmacies in July 2027"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "original": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "original": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "original": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+      "title": "Steel industry calls on UK government for £2.5bn promised investment",
+      "original": "Steel industry calls on UK government for £2.5bn promised investment"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+      "title": "Record rush to court before no-fault evictions ended",
+      "original": "Record rush to court before no-fault evictions ended"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "title": "TUC: government cannot solve cost of living crisis 'by giving workers real-terms pay cuts'",
+      "original": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "title": "London has had biggest exodus of residents among big global capitals, says OECD",
+      "original": "London has had biggest exodus of residents among big global capitals, says OECD"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "original": "Historic Paris BHV department store closes after 170 years"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+      "title": "Draught plan: why Scotland's 'guest beer' rule could export cheer to pubs in England and Wales",
+      "original": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "business",
+      "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+      "title": "Google just pulled off a surprising AI comeback. Here's how.",
+      "original": "Google just pulled off a surprising AI comeback. Here’s how."
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+      "original": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "original": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "original": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "original": "Asia-Pacific ends 2026 on high cyber alert"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "title": "2026 was the year AI changed security forever",
+      "original": "2026 was the year that AI changed security forever"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "original": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "original": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "original": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "ai",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "original": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "maritime",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+      "title": "Christmas Attacks Kill Two Seafarers and Push Gulf Maritime Incidents Past 250",
+      "original": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "maritime",
+      "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+      "title": "Saudi Forces Hit Four More Tankers at Yemen's Ras Isa Port",
+      "original": "Saudi Forces Hit Four More Tankers at Ras Isa"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "maritime",
+      "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+      "title": "US Strikes Cuban Facility Where Attack Drones Were Built, Trump Says",
+      "original": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "original": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "title": "NASA rolls out Artemis III SLS rocket to launch pad for fueling test",
+      "original": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "title": "SpaceX launches 27 Starlink satellites from Vandenberg after weeks of delays",
+      "original": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "title": "AI agents help researchers win a top cosmology machine learning contest",
+      "original": "AI agents helped researchers beat human competitors in top cosmology contest"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "space",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "title": "NASA satellite image shows Bear River valley shaped like the number 4",
+      "original": "Counting Down to 2027: Four"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+      "title": "Tesla needs 483,900 deliveries in Q4 to beat its 2023 annual record",
+      "original": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut/",
+      "title": "BYD opens its 3,000th highway flash-charging station, in Jilin's cold north-east",
+      "original": "How Much The Nissan Skyline GT-R's Horsepower Has Risen Since Its 1969 Debut"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027/",
+      "title": "Cars built in 2002 become legal to import into the US in 2027",
+      "original": "The 5 Coolest Cars Coming To America In 2027"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "url": "https://www.caranddriver.com/news/a74709273/porsche-911-future-expanded-lineup-details/",
+      "title": "Porsche expects three new high-performance 911 models in 2027",
+      "original": "Porsche’s 911 Family to Expand with New Models Starting in 2027"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cars",
+      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+      "title": "Prototype electric BMW M3 beats BMW's M4 GT4 race car in BMW's own test",
+      "original": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.skysports.com/cricket/news/12040/13628017/new-zealand-take-118-run-lead-in-third-test-against-australia-as-tom-blundell-scores-record-making-century",
+      "title": "Blundell hits unbeaten 111 as New Zealand take charge of third Test in Melbourne",
+      "original": "New Zealand take charge of third Test against Australia"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
+      "title": "Marlins mourn 19-year-old pitcher Pedro Montero, killed in motorcycle crash",
+      "original": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+      "title": "Ipswich in advanced talks with Carlos Corberán over head coach role",
+      "original": "Ipswich in advanced talks with Carlos Corberán over becoming head coach"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+      "title": "Raya says Premier League is getting harder after Arsenal draw at Crystal Palace",
+      "original": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+      "title": "Tony Popovic leaves Socceroos as Australia's coach after Boxing Day decision",
+      "original": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o",
+      "title": "England call up spinner Jack Leach for third Test against South Africa",
+      "original": "England call up spinner Leach for third Test"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.skysports.com/football/news/12040/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
+      "title": "Rangers four points clear of Celtic after Motherwell draw",
+      "original": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c69qqjyp353xo",
+      "title": "Swansea striker Ross Stewart says club must be more ruthless",
+      "original": "Swans must become more ruthless - Stewart"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o",
+      "title": "Ulster beat Connacht 34-12 with bonus-point win in Belfast",
+      "original": "Murphy pleased as in-form Ulster show 'ruthless' side"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "sports",
+      "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+      "title": "Marcus Rashford scores first Manchester United goal in over two years against Everton",
+      "original": "Rashford raising United from the depths would be a fine redemption arc"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cinema",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
+      "title": "Disney becomes first studio to pass $6 billion at the 2026 global box office",
+      "original": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cinema",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+      "title": "Jumanji: Open World opens to about $56 million, the biggest Christmas opening for a film",
+      "original": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cinema",
+      "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "title": "Robert Eggers' horror film Werwulf earns $20 million opening weekend",
+      "original": "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cinema",
+      "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
+      "title": "Avengers: Doomsday passes RMB1 billion in China with $149.4 million total",
+      "original": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "cinema",
+      "url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
+      "title": "Luca Guadagnino's Artificial posts third-highest per-screen average of 2026 in limited release",
+      "original": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "pop",
+      "url": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
+      "title": "Doja Cat releases surprise 20-track mixtape Girljunk",
+      "original": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "pop",
+      "url": "https://www.rollingstone.com/music/music-features/key-and-peele-phish-skit-1235681793/",
+      "title": "Bing Crosby hits No. 1 on Billboard 200 with Ultimate Christmas",
+      "original": "‘They Don’t Come Back’: Why the Phish Skit on ‘Key & Peele’ Lives On"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "pop",
+      "url": "https://www.nme.com/news/music/uk-vinyl-sales-rise-10-per-cent-2026-could-overtake-cds-next-year-3979966",
+      "title": "Frank Ocean surprise-releases a new untitled song featuring Taylor Russell",
+      "original": "UK vinyl sales set to rise by up to 10 per cent in 2026 – and could overtake CDs next year"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "pop",
+      "url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/",
+      "title": "Jisoo announces debut solo studio album Blur for April 2027",
+      "original": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "pop",
+      "url": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+      "title": "UK vinyl sales projected to rise up to 10% in 2026",
+      "original": "Doja Cat Releases Surprise Mixtape Girljunk"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "gaming",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "title": "Kingdom Hearts 4 is set to launch in 2027, says co-director",
+      "original": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "gaming",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "title": "Emergency doctors ask Rockstar to remove violent hospital missions from GTA 6",
+      "original": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "gaming",
+      "url": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+      "title": "PlayStation tells fans it's OK to throw away PS5 boxes, but its own return policy says otherwise",
+      "original": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "gaming",
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\"",
+      "original": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "gaming",
+      "url": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/",
+      "title": "Saber Interactive is interested in reviving Mass Effect after its KOTOR remake",
+      "original": "Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "original": "Arctic sea ice is hiding far more life than scientists expected"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "original": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "original": "16,000 whales have found an unexpected feeding paradise in the Arctic"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "chemistry",
+      "url": "https://cen.acs.org/environment/atmospheric-chemistry/sulfur-dioxide-aerosols-stratosphere/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "title": "Air travel adds sulfur dioxide to the stratosphere, about fivefold in one northern region",
+      "original": "Air travel adds sulfur to the stratosphere"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "chemistry",
+      "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+      "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+      "original": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "chemistry",
+      "url": "https://cen.acs.org/analytical-chemistry/big-data/tiannan-guo-proteomic-virtual-cell/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "title": "Westlake University scientist describes proteomic virtual cell model for a hard-to-treat cancer",
+      "original": "‘Understanding the complexity of the proteome is key to curing diseases’"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "health",
+      "url": "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
+      "title": "Ebola death toll in DR Congo tops 7,000",
+      "original": "Ebola death toll in DR Congo tops 7,000"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "health",
+      "url": "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates",
+      "title": "Experts warn of 'massive' rise in measles cases in 2027 as vaccination rates decline",
+      "original": "Experts warn of ‘massive’ rise in measles cases in 2027 as vaccination rates decline"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "health",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "original": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "health",
+      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "title": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+      "original": "Bayer to resume early UK access to cancer drugs after VAT lifted"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "health",
+      "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+      "title": "Obesity crisis fuelled by food firms' 'addictive' products, UK's top children's doctor says",
+      "original": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+      "title": "Cop31 climate talks in Türkiye end in dispute over fossil fuels",
+      "original": "What happened in Türkiye? Picking through the wreckage of Cop31"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "title": "Guardian review finds 2026 extreme weather death toll already in the tens of thousands",
+      "original": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "original": "El Niño-linked heatwave in Bolivia kills 13, president says"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+      "title": "China's new sulfur hexafluoride plant could add to the world's most potent greenhouse gas",
+      "original": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "climate",
+      "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "title": "UK fire control rooms handled up to 800 calls a day during August wildfires",
+      "original": "One day in burning Britain: inside the wildfire crisis that took hold this summer"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "animals",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "title": "EU to phase out pig farrowing crates under forthcoming law",
+      "original": "Pig farrowing crates to be phased out in EU after outcry over animals in cages"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "animals",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+      "title": "Campaigners urge UK government to keep promise to ban trail hunting",
+      "original": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK"
+    },
+    {
+      "date": "2026-12-28",
+      "field": "animals",
+      "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "title": "Bugs Matter survey shows flying insects down 18% a year in UK",
+      "original": "Bug splats show large-scale insect decline in the UK"
     }
   ]
 }

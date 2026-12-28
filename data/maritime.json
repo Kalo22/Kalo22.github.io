@@ -1,43 +1,43 @@
 {
   "category": "maritime",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "maritime",
-      "title": "South Korea Battles Oil Spill After Two Tankers Collide Off Jindo",
-      "summary": "Two tankers collided off South Korea's southwest coast, tearing a 3.5 by 2.5 metre hole in a 7,333-ton oil products tanker. The ruptured tank held an estimated 648,000 litres of bunker C, a heavy fuel oil, and authorities have not yet determined how much leaked. Strong winds and high waves hampered the response, and no casualties were reported among the 35 crew.",
-      "topic": "Oil spill",
-      "source": "MarineLink",
-      "url": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
-      "published": "2026-12-25T13:34+02:00",
-      "image": "https://images.marinelink.com/images/maritime/w150/illustration-yellow-boat-adobe-stock-175851.jpeg",
-      "colour": "#20323d"
+      "title": "Christmas Attacks Kill Two Seafarers and Push Gulf Maritime Incidents Past 250",
+      "summary": "Attacks on commercial shipping continued over Christmas, with two seafarers killed and three injured aboard the Nicaragua-flagged tanker Al Tarf after it was struck in the Gulf of Oman on Christmas Eve, according to the IMO. The Joint Maritime Information Center confirmed six more attacks, bringing confirmed vessel-related security incidents since March 1 to 251.",
+      "topic": "Gulf shipping attacks",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+      "published": "2026-12-27T20:17+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-17T181208Z_959225504_RC237PANVP6E_RTRMADP_3_IRAN-CRISIS-HORMUZ.jpg",
+      "colour": "#4a5f77"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "maritime",
-      "title": "Two Indian Seafarers Missing After Tanker Struck Off Oman",
-      "summary": "India's Ministry of External Affairs says two of the 13 Indian seafarers aboard the tanker Al Tarf are missing, after the vessel was struck 22 nautical miles north of Sohar, Oman. Eight crew were evacuated and three were injured and receiving treatment, and Omani authorities are running a search and rescue operation. Separately, a tug assisting a tanker near Shinas, Oman, was also hit, and Iran claims vessels are hitting mines in the Strait of Hormuz.",
-      "topic": "Middle East shipping",
+      "title": "Saudi Forces Hit Four More Tankers at Yemen's Ras Isa Port",
+      "summary": "Saudi forces struck and damaged four more product tankers at Ras Isa, a fuel port in Houthi-controlled northwestern Yemen, according to satellite imagery obtained by Windward on December 26. Houthi claims say two seafarers died and others were injured in the strikes.",
+      "topic": "Red Sea strikes",
       "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
-      "published": "2026-12-24T19:31+02:00",
-      "image": "https://maritime-executive.com/media/images/article/Photos/Wreckage_Salvage/Tanker-on-fire-off-Oman-FSUI.jpg",
-      "colour": "#3e6791"
+      "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+      "published": "2026-12-27T22:35+02:00",
+      "image": "https://maritime-executive.com/media/images/article/1798404005_6b3177a5bb549.png",
+      "colour": "#939393"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "field": "maritime",
-      "title": "Trump Signs Congressional Override of California's Vessel Emissions Rules",
-      "summary": "President Donald Trump has signed congressional resolutions that roll back two California shipping emissions rules. One is the Commercial Harbor Craft rule, which required local tugs and harbour craft to use the cleanest engines or emission controls. The other is the At-Berth Regulation, which required most ships in the San Pedro Bay complex to plug into shore power while docked.",
-      "topic": "Maritime emissions",
-      "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
-      "published": "2026-12-25T06:43+02:00",
-      "image": "https://maritime-executive.com/media/images/article/Photos/Ports/Port-of-Los-Angeles-tug-assist.jpg",
-      "colour": "#154f5f"
+      "title": "US Strikes Cuban Facility Where Attack Drones Were Built, Trump Says",
+      "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in pressure on Cuba's government. President Trump said on social media that a facility in Havana had been destroyed and warned of a much more powerful attack if Cuba makes any move against the US.",
+      "topic": "US-Cuba strikes",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+      "published": "2026-12-28T11:23+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-28T084904Z_136372689_RC2WGPAX6F8C_RTRMADP_3_CUBA-CRISIS-USA.jpg",
+      "colour": "#2f2f2f"
     }
   ]
 }
