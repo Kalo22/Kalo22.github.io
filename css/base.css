@@ -23,26 +23,25 @@ header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/
 /* the theme's personal line, on the news pages only */
 #detail { grid-area: detail; margin: 8px 0 0; min-width: 0; overflow-wrap: anywhere; }
 #detail:empty, body:not([data-view="feed"], [data-view="category"]) #detail { display: none; }
-/* the logo, top left: a folded news page with a compass needle */
+/* the logo, top left: the lens */
 #logo { position: absolute; z-index: 6; top: max(10px, env(safe-area-inset-top)); left: 12px; display: flex; align-items: center;
         justify-content: center; gap: 10px; min-width: 48px; height: 48px; text-decoration: none; color: var(--text);
-        font: 800 1.1rem/1 var(--display); }
-#logo svg { width: 34px; height: 34px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
-        stroke-linejoin: round; color: var(--link); }
-.logo-north { fill: currentColor; stroke: none; }
-.logo-south { stroke-width: 1.4; }
+        font: 800 1.15rem/1 var(--display); }
+#logo svg { width: 42px; height: 42px; flex: none; overflow: visible; fill: currentColor; color: var(--text); }
+#logo .ring { fill: var(--link); }
 #logo span { display: none; }
 #to-top { display: none; }
 .only-post { display: none; }
 
-/* category chips: at the top on wide screens, a bar at the bottom on phones */
-#nav { position: sticky; top: max(10px, env(safe-area-inset-top)); z-index: 5; width: fit-content;
-       max-width: calc(100% - 24px); margin: 0 auto; display: flex; gap: 4px; padding: 3px; overflow-x: auto;
-       scrollbar-width: none; -webkit-overflow-scrolling: touch; background: var(--card); border: 1px solid var(--line);
-       border-radius: var(--radius); transition: box-shadow .4s, border-color .4s; }
+/* category chips: a bar at the bottom, beside the menu button */
+:root { --edge: max(12px, env(safe-area-inset-left)); --edge-r: max(12px, env(safe-area-inset-right)); --foot: max(10px, env(safe-area-inset-bottom)); }
+html[data-theme] #nav { position: fixed; z-index: 5; bottom: var(--foot); right: calc(var(--edge-r) + 56px); width: fit-content;
+       max-width: calc(100% - var(--edge-r) - 68px); height: 48px; margin: 0; display: flex; align-items: stretch; gap: 4px; padding: 2px 3px;
+       overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+#nav { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); transition: box-shadow .4s, border-color .4s; }
 #nav::-webkit-scrollbar { display: none; }
-#nav a { position: relative; z-index: 1; flex: none; display: inline-flex; align-items: center; min-height: 40px;
-         padding: 8px 16px; text-decoration: none; font-size: .9rem; white-space: nowrap; color: var(--muted);
+#nav a { position: relative; z-index: 1; flex: none; display: inline-flex; align-items: center;
+         padding: 0 16px; text-decoration: none; font-size: .9rem; white-space: nowrap; color: var(--muted);
          border-radius: var(--radius); transition: color .3s; }
 #nav a:hover { color: var(--text); }
 #nav a.on { color: var(--on-accent); font-weight: 600; }
@@ -97,6 +96,8 @@ article p { margin: 0; font-size: .97rem; color: var(--muted); overflow-wrap: an
 .src { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 12px; font-size: .8rem;
        color: var(--link); }
 .src::before { content: ""; width: 18px; height: 1px; flex: none; background: currentColor; }
+/* the padding makes the link easier to tap without moving anything */
+.src a { padding: 6px 0; color: inherit; text-underline-offset: 3px; }
 /* the first story of "Top stories" and of a category page is bigger */
 @media (min-width: 720px) {
   #top article:first-child, body[data-view="category"] article:first-child { grid-column: span 2; }
@@ -108,30 +109,33 @@ article p { margin: 0; font-size: .97rem; color: var(--muted); overflow-wrap: an
   section { margin-top: 52px; }
   h2 { margin-bottom: 18px; }
   .cards { gap: 18px; }
-  #nav a { padding: 8px 13px; }
+  #nav a { padding: 0 13px; }
 }
-footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var(--muted); }
+footer { text-align: center; font-size: .85rem; padding: 0 16px calc(84px + env(safe-area-inset-bottom)); color: var(--muted); }
+main :is(a, button, input) { scroll-margin-bottom: 72px; }
 
 /* menu: a bubble that grows from the button */
 [hidden] { display: none !important; }
-#menu { position: fixed; z-index: 8; top: calc(max(10px, env(safe-area-inset-top)) + 56px); right: 6px;
-        width: min(380px, calc(100% - 12px)); max-height: calc(100% - max(10px, env(safe-area-inset-top)) - env(safe-area-inset-bottom) - 68px);
+#menu { position: fixed; z-index: 8; bottom: calc(var(--foot) + 56px); right: calc(var(--edge-r) - 6px);
+        width: min(380px, calc(100% - 12px)); max-height: calc(100% - max(10px, env(safe-area-inset-top)) - var(--foot) - 118px);
         display: flex; flex-direction: column; gap: 10px; padding: 10px;
-        visibility: hidden; clip-path: circle(0 at calc(100% - 30px) 0);
+        visibility: hidden; clip-path: circle(0 at calc(100% - 30px) 100%);
         transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s .35s; }
 #menu a { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex: none; min-width: 0; min-height: 44px;
           padding: 4px 12px; text-decoration: none; overflow-wrap: anywhere; }
 .menu-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 2px 6px;
              min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .menu-foot { display: flex; align-items: center; gap: 6px; flex: none; padding-top: 10px; }
+#menu .gear { justify-content: center; width: 48px; min-height: 48px; padding: 0; }
+#menu .gear svg { width: 24px; height: 24px; }
 #menu .me { flex: 1; justify-content: flex-start; gap: 8px; padding: 4px 6px; font-size: .9rem; line-height: 1.35; font-weight: 700; }
 .menu-open { overflow: hidden; }
-.menu-open #menu { visibility: visible; clip-path: circle(150% at calc(100% - 30px) 0);
+.menu-open #menu { visibility: visible; clip-path: circle(150% at calc(100% - 30px) 100%);
                    transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s; }
 #shade { position: fixed; inset: 0; z-index: 7; display: none; }
 .menu-open #shade { display: block; }
 #menu-button { color: var(--text); background: var(--card2); border: 1px solid var(--line); border-radius: var(--radius);
-               position: fixed; top: max(10px, env(safe-area-inset-top)); right: 12px; z-index: 9; width: 48px; height: 48px;
+               position: fixed; bottom: var(--foot); right: var(--edge-r); z-index: 9; width: 48px; height: 48px;
                display: grid; place-items: center; cursor: pointer; }
 #menu-button span, #menu-button span::before, #menu-button span::after { display: block; width: 18px; height: 2px; background: currentColor; }
 #menu-button span { position: relative; }
@@ -143,47 +147,46 @@ footer { text-align: center; font-size: .85rem; padding: 0 16px 40px; color: var
 .menu-open #menu-button span::after { top: 0; transform: rotate(-45deg); background: var(--text); }
 #title:focus { outline: none; }
 @media (max-width: 959px) {
-  #nav { position: fixed; top: auto; bottom: max(10px, env(safe-area-inset-bottom)); left: 0; right: 0; }
-  footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
   main { padding-bottom: 32px; }
 }
 @media (max-width: 959px) {
   #menu .menu-list a.off { display: none; }
 }
-/* wide screens: a header that never moves, with the logo on the left, the category bar and the menu button on the right.
-   They stay three separate fixed elements: a blur on a box around them would break the phone's bottom bar. */
+/* wide screens: the logo never moves; the header starts in its row and scrolls away under a strip */
 @media (min-width: 960px) {
-  body { padding-top: calc(max(10px, env(safe-area-inset-top)) + 58px); }
-  /* a solid strip behind the header, so that no story text shows above or between its parts */
-  body::after { z-index: 4; height: calc(max(10px, env(safe-area-inset-top)) + 58px);
+  :root { --edge: max(24px, env(safe-area-inset-left)); --edge-r: max(24px, env(safe-area-inset-right)); }
+  /* a solid strip behind the logo, so that no story text shows around it */
+  body::after { z-index: 4; height: calc(max(10px, env(safe-area-inset-top)) + 58px); opacity: 0;
                 background: linear-gradient(var(--statusbar, var(--bg)) env(safe-area-inset-top), var(--bg) 0); }
+  body.scrolled::after { opacity: 1; }
   main { padding-left: 24px; padding-right: 24px; }
-  /* keyboard focus moving up the page must not end under the header */
+  /* keyboard focus moving up the page must not end under the logo */
   main :is(a, button, input) { scroll-margin-top: 80px; }
   #logo { position: fixed; left: 24px; width: 220px; justify-content: flex-start; white-space: nowrap; }
   #logo span { display: block; }
-  #menu-button { right: 24px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-  #menu { top: calc(max(10px, env(safe-area-inset-top)) + 56px); right: 24px; width: min(580px, calc(100% - 48px));
-          max-height: calc(100% - max(10px, env(safe-area-inset-top)) - 72px); padding: 14px; }
+  #menu-button { border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+  #menu { width: min(580px, calc(100% - 48px)); padding: 14px; }
   #menu .menu-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  /* the bar ends beside the menu button and scrolls inside itself; "html[data-theme]" is stronger than a theme's margin */
-  html[data-theme] #nav { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 80px; max-width: calc(100% - 340px); margin: 0; }
-  .phone-only { display: none; }
-  #to-top { display: grid; place-items: center; position: fixed; right: 24px; bottom: 24px; z-index: 6; width: 48px; height: 48px;
+  /* the bar stops before the back-to-top button, in the other corner */
+  html[data-theme] #nav { max-width: calc(100% - 2 * var(--edge) - 112px); }
+  #to-top { display: grid; place-items: center; position: fixed; left: 24px; bottom: var(--foot); z-index: 6; width: 48px; height: 48px;
             padding: 0; cursor: pointer; color: var(--text); background: var(--card2); border: 1px solid var(--line);
             border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,.3); animation: arrive .25s ease-out; }
   #to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 }
 @keyframes arrive { from { opacity: 0; transform: translateY(10px); } }
 
-/* the day and the reader's name: one small line, in each theme's own colours */
-html body[data-view="feed"] header, html body[data-view="category"] header {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
-  min-height: 68px; padding-top: max(10px, env(safe-area-inset-top)); padding-bottom: 10px; padding-left: 64px; padding-right: 64px; }
+/* the header's text is on the right, in every theme and on every page; the logo has the room on the left */
+html:root[data-theme] body header { display: flex; flex-flow: row wrap; justify-content: flex-end; align-content: center; align-items: center;
+  gap: 6px 14px; min-height: 68px; padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 10px 72px; text-align: right; }
+@media (min-width: 960px) {
+  html:root[data-theme] body header { padding-left: 260px; padding-right: 24px; }
+}
+html:root[data-theme] body header h1 { min-width: 0; margin: 0; text-align: right; }
 html body[data-view="feed"] header::before, html body[data-view="feed"] header::after,
 html body[data-view="category"] header::before, html body[data-view="category"] header::after { flex: 0 0 100%; }
-html body[data-view="feed"] header h1 { font-size: 1rem; line-height: 1.4; margin: 0; padding: 0; }
-html body[data-view="category"] header h1 { flex: 0 0 100%; text-align: center; }
+html body[data-view="feed"] header h1 { font-size: 1rem; line-height: 1.4; padding: 0; }
+html body[data-view="category"] header h1 { flex: 0 0 100%; }
 html body[data-view="category"] header .date { font-size: .9rem; margin: 0; }
 html body[data-view] header p#detail:is(#detail) { margin: 0; min-width: 0; padding: 2px 10px; font-size: .9rem; line-height: 1.4; letter-spacing: 0; }
 
@@ -194,31 +197,82 @@ html body[data-view] header p#detail:is(#detail) { margin: 0; min-width: 0; padd
 .lang button[aria-pressed="true"] { color: var(--on-accent); background: var(--fill); border-color: transparent; }
 body[data-view="category"] .lang { justify-content: center; }
 
-/* phones, post by post: one story fills the screen */
-@media (max-width: 959px) {
-  html.by-post { scroll-snap-type: y mandatory; scroll-padding-top: calc(env(safe-area-inset-top) + 8px); }
-  .by-post header, .by-post article { scroll-snap-align: start; scroll-snap-stop: always; }
-  .by-post main article { scroll-margin-top: 0; }
-  /* these two themes set the headline at the top of the story: keep it clear of the menu button */
-  html:is([data-theme="newspaper"], [data-theme="terminal"]).by-post main article :is(.meta, h3) { padding-right: 56px; }
-  .by-post main { padding-bottom: 0; }
-  .by-post main h2 { display: none; }
-  .by-post main section { margin-top: 16px; }
-  .by-post .cards { gap: 16px; }
-  .by-post main article { height: calc(100vh - 92px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
-                          height: calc(100svh - 92px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
-  .by-post main article .media.media { flex: 0 1 58%; min-height: 0; aspect-ratio: auto; }
-  .by-post main article .media img { flex: 1 1 0; min-height: 0; aspect-ratio: auto; object-fit: cover; }
-  .by-post main article .txt { flex: 1 1 0; min-height: 0; overflow: hidden; }
-  .by-post main article p { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; flex: none; }
-  .by-post main article .src { flex: none; }
-  /* the language switch comes with the first Bulgaria story, as one screen */
-  .by-post main section#bulgaria .lang { scroll-snap-align: start; scroll-snap-stop: always; height: 48px; margin: 0; }
-  .by-post main section#bulgaria .lang + .cards article:first-child { scroll-snap-align: none;
-    height: calc(100vh - 140px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
-    height: calc(100svh - 140px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
-  .by-post .only-post { display: inline; }
-  .by-post footer { display: none; }
+/* one story at a time: a story fills the screen, and a long one is taller and is scrolled through.
+   --story is the height left by the bars. "html.by-post[data-theme] #news" is stronger than every theme's layout. */
+html.by-post { --story: calc(100vh - 92px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); scroll-snap-type: y mandatory;
+  scroll-padding: calc(env(safe-area-inset-top) + 8px) 0 calc(68px + env(safe-area-inset-bottom)); }
+@supports (height: 100svh) { html.by-post { --story: calc(100svh - 92px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); } }
+.by-post header { scroll-snap-align: start; scroll-snap-stop: always; }
+/* room under the last screen, so that it can reach the top */
+html.by-post main { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+html.by-post[data-theme] #news h2 { display: none; }
+html.by-post[data-theme] #news section { margin-top: 16px; scroll-margin-top: 0; }
+html.by-post[data-theme] #news .cards { display: flex; flex-direction: column; gap: 16px; background: none; border: 0; }
+/* no movement on arrival: the page would stop in the wrong place */
+html.by-post[data-theme] #news article { display: flex; flex-direction: column; min-height: var(--story); transform: none; scroll-margin-top: 0;
+  scroll-snap-align: start; scroll-snap-stop: always; }
+/* the photo takes the room the text leaves, down to about a quarter of the screen */
+html.by-post[data-theme] #news article .media.media { display: flex; flex: 1 0 calc(var(--story) * .25); aspect-ratio: auto; }
+html.by-post[data-theme] #news article .media img { flex: 1 1 0; min-height: calc(var(--story) * .2); aspect-ratio: auto; object-fit: cover; }
+html.by-post[data-theme] #news article .txt { flex: none; }
+html.by-post[data-theme] #news article p { columns: auto; }
+html.by-post[data-theme="intel"] #news article .meta { position: absolute; }
+html.by-post[data-theme="intel"] #news article .media img { height: auto; }
+/* a long headline on this theme's pane must not slide under the labels */
+html.by-post[data-theme="aero"] #news article.has-pic h3 { margin-top: 48px; }
+/* the language switch shares a screen with the first Bulgaria story */
+html.by-post[data-theme] #news .lang { height: 48px; margin: 0; }
+html.by-post[data-theme] #news > .lang + section { margin-top: 0; }
+html.by-post[data-theme] #news .lang + .cards article:first-child,
+html.by-post[data-theme] #news > .lang + section article:first-child { min-height: calc(var(--story) - 48px); scroll-margin-top: 48px; }
+.by-post .only-post { display: inline; }
+.by-post footer, html.by-post #to-top { display: none; }
+.end { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; min-height: var(--story);
+  margin-top: 16px; padding: 24px; text-align: center; scroll-snap-align: start; scroll-snap-stop: always;
+  color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.end p { margin: 0; font: 700 1.5rem/1.3 var(--display); }
+.end button { min-height: 48px; padding: 8px 22px; cursor: pointer; font: 700 1rem/1.3 var(--body); color: var(--on-accent);
+  background: var(--fill); border: 0; border-radius: var(--radius); }
+/* computers and phones held sideways: photo and headline on the left, summary on the right */
+@media (orientation: landscape) and (min-width: 560px) {
+  html.by-post[data-theme] #news article { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto; }
+  html.by-post[data-theme] #news article .media.media { grid-area: 1 / 1; min-height: 0; max-height: var(--story); }
+  html.by-post[data-theme] #news article .txt { grid-area: 1 / 2; min-width: 0; justify-content: center; padding-left: 20px; padding-right: 20px; }
+  html.by-post[data-theme] #news article .src { margin-top: 0; }
+  html.by-post[data-theme] #news article h3 { font-size: clamp(1.15rem, 4.4vmin, 2.1rem); }
+  html.by-post[data-theme] #news article h3 a { -webkit-line-clamp: 4; }
+  html.by-post[data-theme] #news .lang + .cards article:first-child .media.media,
+  html.by-post[data-theme] #news > .lang + section article:first-child .media.media { max-height: calc(var(--story) - 48px); }
+}
+@media (orientation: landscape) and (min-width: 560px) and (max-width: 959px) {
+  /* clear of a phone's notch */
+  html.by-post main { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+}
+@media (min-width: 960px) {
+  html.by-post { --story: calc(100vh - 152px - max(10px, env(safe-area-inset-top)));
+    scroll-padding: calc(max(10px, env(safe-area-inset-top)) + 66px) 0 calc(var(--foot) + 58px); }
+  @supports (height: 100svh) { html.by-post { --story: calc(100svh - 152px - max(10px, env(safe-area-inset-top))); } }
+  html.by-post main { padding-bottom: 86px; }
+}
+
+/* a phone held sideways: the picture fills the left half, headline and summary are on the right.
+   The picture's box steps aside, so that the headline can leave the picture. Stories without one keep their tile. */
+@media (orientation: landscape) and (min-width: 560px) and (max-height: 500px) {
+  html.by-post[data-theme] #news article.has-pic { grid-template-rows: minmax(12px, 1fr) auto auto auto minmax(12px, 1fr); }
+  html.by-post[data-theme] #news article.has-pic .media.media { display: contents; }
+  html.by-post[data-theme] #news article.has-pic .media::before,
+  html.by-post[data-theme] #news article.has-pic .media::after { content: none; }
+  html.by-post[data-theme] #news article.has-pic .media img { position: sticky; top: 8px; grid-area: 1 / 1 / -1 / 2; align-self: start;
+    width: 100%; height: var(--story); min-height: 0; margin: 0; aspect-ratio: auto; object-fit: cover; transform: none; }
+  html.by-post[data-theme] #news article.has-pic .meta { position: static; grid-area: 2 / 2; margin: 0; padding: 0 16px; }
+  html.by-post[data-theme] #news article.has-pic h3 { position: static; grid-area: 3 / 2; min-width: 0; margin: 0; padding: 8px 16px 0;
+    color: inherit; background: none; border: 0; box-shadow: none; text-shadow: none; transform: none; font-size: 1.1rem; line-height: 1.25; }
+  html.by-post[data-theme] #news article.has-pic h3 a { color: inherit; background: none; text-shadow: none; }
+  html.by-post[data-theme] #news article.has-pic .txt { grid-area: 4 / 2; margin: 0; padding: 8px 16px 0; }
+  html.by-post[data-theme] #news article.has-pic p { margin: 0; font-size: .85rem; line-height: 1.45; }
+  html.by-post[data-theme] #news article.has-pic .src { padding-top: 6px; }
+  html.by-post[data-theme] #news .lang + .cards article:first-child.has-pic .media img,
+  html.by-post[data-theme] #news > .lang + section article:first-child.has-pic .media img { height: calc(var(--story) - 48px); }
 }
 
 /* a single category needs no second heading */

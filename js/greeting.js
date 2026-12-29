@@ -12,6 +12,7 @@ window.greet = () => {
     removeEventListener("keydown", skip);
     // a release reload that waited for the greeting can run now
     dispatchEvent(new Event("viewchange"));
+    dispatchEvent(new Event("greeted"));
   };
   // Enter and Space only skip: they must not also press the button underneath, which would bring it back
   const skip = e => {

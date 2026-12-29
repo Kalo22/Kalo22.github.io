@@ -61,7 +61,7 @@ function clean(raw) {
     greet: d.greet !== false,
     // the language of the Bulgaria news
     bulgarian: d.bulgarian === "bg" ? "bg" : "en",
-    // phones: scroll freely, or move one story at a time
+    // scroll freely, or move one story at a time
     scroll: d.scroll === "post" ? "post" : "free"
   };
 }

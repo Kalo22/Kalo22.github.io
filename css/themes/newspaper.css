@@ -66,7 +66,7 @@
 @media (min-width: 960px) {
   [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header { grid-template-columns: 48px minmax(0, 1fr) 48px;
     grid-template-areas: "mast mast mast" "title title title" "date date date" "detail detail detail"; grid-template-rows: auto; }
-  [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header::before { content: "The Morning Scout"; grid-area: mast;
+  [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header::before { content: "The SourceLens"; grid-area: mast;
     font: 700 clamp(2.6rem, 5.4vw, 5rem)/1.15 var(--display); letter-spacing: -.02em; border-bottom: 1px solid var(--text); margin-bottom: 4px; }
   [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) header h1 { font-size: 1.05rem; font-weight: 700; }
   [data-theme="newspaper"] body:is([data-view="feed"], [data-view="category"]) #detail { border-top: 0; padding-top: 0; font-size: 1.05rem; }
@@ -104,3 +104,5 @@
 [data-theme="newspaper"] .hero .avatar.big { border-radius: 0; box-shadow: 0 0 0 4px var(--card), 0 0 0 5px var(--text); }
 [data-theme="newspaper"] .panel .hero .who { font: italic 400 1.9rem/1.2 var(--display); width: 100%; padding-bottom: 10px;
   border-bottom: 4px double var(--text); }
+/* a page that has not turned in yet reaches outside the column: no sideways scroll for it */
+[data-theme="newspaper"] #news { overflow-x: clip; }

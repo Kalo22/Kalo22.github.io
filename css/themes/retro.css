@@ -17,6 +17,7 @@
 [data-theme="retro"] header h1 { font-weight: 700; font-size: clamp(1.05rem, 4.8vw, 1.8rem); text-align: center; color: #fff; text-shadow: 0 -1px 0 #38475e; }
 [data-theme="retro"] #logo { color: #fff; }
 [data-theme="retro"] #logo svg { color: #fff; filter: drop-shadow(0 -1px 0 #38475e); }
+[data-theme="retro"] #logo .ring { fill: #fff; }
 [data-theme="retro"] .date { color: #fff; text-align: center; }
 [data-theme="retro"] #detail { justify-self: center; max-width: 100%; margin: 12px 0 0; padding: 7px 22px; color: #1d2430; font-weight: 700;
   font-size: 1rem; text-shadow: 0 1px 0 #fff; border: 1px solid #5c6b82; border-radius: 999px;
@@ -78,7 +79,10 @@
   -webkit-box-reflect: below 6px linear-gradient(transparent 80%, rgba(255,255,255,.4)); }
 [data-theme="retro"] .panel .hero .who { margin-top: 16px; font-weight: 700; text-shadow: 0 1px 0 #fff;
   font-size: min(1.6rem, calc((min(100vw, 590px) - 80px) / var(--word, 1) / .66)); }
-/* wide screens: the logo stands on the light strip at the top, not on the blue bar */
+/* wide screens: once the blue bar has scrolled by, the logo stands on the light strip */
 @media (min-width: 960px) {
-  [data-theme="retro"] #logo, [data-theme="retro"] #logo svg { color: #2f4364; filter: none; text-shadow: 0 1px 0 #fff; }
+  html:not(.intro)[data-theme="retro"] .scrolled :is(#logo, #logo svg) { color: #2f4364; filter: none; text-shadow: 0 1px 0 #fff; }
+  html:not(.intro)[data-theme="retro"] .scrolled #logo .ring { fill: #2f4364; }
+  html.intro[data-theme="retro"] :is(#logo, #logo svg) { color: #2f4364; filter: none; }
+  html.intro[data-theme="retro"] #logo .ring { fill: #2f4364; }
 }
