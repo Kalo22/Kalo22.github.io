@@ -28,14 +28,14 @@ export function renderNotifications(panel) {
     status.textContent = "";
     body.replaceChildren(...parts.map(p => typeof p === "string" ? el("p", "", p) : p));
   };
-  const blocked = () => show("Notifications are blocked for Morning Scout.", iPhone()
-    ? "Allow them in the Settings app: Notifications, then Scout. Then open this page again."
+  const blocked = () => show("Notifications are blocked for SourceLens.", iPhone()
+    ? "Allow them in the Settings app: Notifications, then SourceLens (Scout, if you added the app before the new name). Then open this page again."
     : "Allow them in your browser's settings for this site, and in your device's notification settings. Then open this page again.");
 
   if (!PUBLIC_KEY) return show("Not set up yet.", "The site owner has to create the keys first.");
   if (iPhone() && !installed()) {
-    return show("On an iPhone or iPad, add Morning Scout to the Home Screen first.",
-      "In Safari, tap Share, then Add to Home Screen. Open Morning Scout from there and come back to this page.",
+    return show("On an iPhone or iPad, add SourceLens to the Home Screen first.",
+      "In Safari, tap Share, then Add to Home Screen. Open SourceLens from there and come back to this page.",
       "This needs iOS 16.4 or later.");
   }
   if (!("serviceWorker" in navigator && "PushManager" in window && "Notification" in window)) {
@@ -118,5 +118,5 @@ export function renderNotifications(panel) {
     }
     if (subscription && Notification.permission === "granted") on(subscription);
     else off();
-  }).catch(() => show("Notifications are not available right now. Close Morning Scout, open it again and retry."));
+  }).catch(() => show("Notifications are not available right now. Close SourceLens, open it again and retry."));
 }

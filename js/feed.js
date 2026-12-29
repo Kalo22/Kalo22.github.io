@@ -51,7 +51,7 @@ function card(i, latest, tag, eager, section) {
   }
   const meta = make("div", "meta");
   if (tag) meta.append(make("span", "tag", tag));
-  // post-by-post scrolling has no section headings on screen: the card names its section
+  // one story at a time has no section headings on screen: the card names its section
   else if (section) meta.append(make("span", "tag only-post", section));
   const old = age(i.date);
   if (old) meta.append(make("span", "age", old));
@@ -63,8 +63,19 @@ function card(i, latest, tag, eager, section) {
   media.append(meta, h3);
   const txt = make("div", "txt");
   txt.append(make("p", "", i.summary));
-  const about = [i.source, i.date < latest && "from " + day(i.date)].filter(Boolean).join(" · ");
-  if (about) txt.append(make("div", "src", about));
+  const older = i.date < latest && "from " + day(i.date);
+  if (i.source || older) {
+    const src = make("div", "src"), line = make("span");
+    if (i.source) {
+      // the source's name opens the story too
+      const from = make(isHttps(i.url) ? "a" : "span", "", i.source);
+      if (isHttps(i.url)) { from.href = i.url; from.target = "_blank"; from.rel = "noopener"; }
+      line.append(from);
+    }
+    if (older) line.append((i.source ? " · " : "") + older);
+    src.append(line);
+    txt.append(src);
+  }
   art.append(media, txt);
   return art;
 }

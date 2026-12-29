@@ -1,12 +1,12 @@
 // make the site installable and usable offline
 // when a new version is deployed, the new service worker deletes the old cache and the page reloads once
-// the reload waits while the greeting, Settings, Profile or the category picker is shown, so nothing is lost while choosing
+// the reload waits while the greeting, the opening animation, Settings, Profile or the category picker is shown, so nothing is lost while choosing
 if ("serviceWorker" in navigator) {
   const hadWorker = !!navigator.serviceWorker.controller;
   let waiting = false, reloaded = false;
   const reload = () => {
     const { view, unsaved } = document.body.dataset;
-    if (waiting && !reloaded && !unsaved && !document.getElementById("greeting") && !["settings", "profile", "picker"].includes(view)) { reloaded = true; location.reload(); }
+    if (waiting && !reloaded && !unsaved && !document.getElementById("greeting") && !document.documentElement.classList.contains("intro") && !["settings", "profile", "picker"].includes(view)) { reloaded = true; location.reload(); }
   };
   navigator.serviceWorker.addEventListener("controllerchange", () => { waiting = hadWorker; reload(); });
   addEventListener("viewchange", reload);

@@ -16,7 +16,7 @@
 [data-theme="intel"] body { font-size: 15px; }
 [data-theme="intel"] header h1 { font-weight: 650; font-size: clamp(1.1rem, 4.8vw, 1.9rem); letter-spacing: -.025em; }
 /* who it is for, with a live dot */
-[data-theme="intel"] #detail { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 12px 0 0; border-top: 1px solid var(--line);
+[data-theme="intel"] #detail { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 12px; padding: 12px 0 0; border-top: 1px solid var(--line);
   color: var(--muted); font-size: .95rem; }
 [data-theme="intel"] body:not([data-view="feed"], [data-view="category"]) #detail { display: none; }
 [data-theme="intel"] #detail::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--link);

@@ -9,7 +9,7 @@ const nav = document.getElementById("nav"), pill = document.getElementById("pill
       main = document.getElementById("news"), page = document.getElementById("page"),
       title = document.getElementById("title"), dateEl = document.getElementById("date"),
       toTop = document.getElementById("to-top");
-const narrow = matchMedia("(max-width: 959px)"), still = matchMedia("(prefers-reduced-motion: reduce)");
+const still = matchMedia("(prefers-reduced-motion: reduce)");
 
 let categories = [], hasNews = null, dateText = "", latest = "";
 // data/index.json as loaded, and the language of the Bulgaria news it was last read for
@@ -70,20 +70,121 @@ addEventListener("resize", () => movePill(links[current]));
 // the chips change width when a theme's font arrives
 document.fonts.addEventListener("loadingdone", () => movePill(links[current]));
 
-// phones, post by post: each story is one screen, and its summary is cut to the lines that fit
-function fitPosts() {
-  const on = narrow.matches && getSettings().scroll === "post" && (view === "feed" || view === "category");
+// one story at a time: each story is one screen, or more if its summary needs it
+const byPost = () => document.documentElement.classList.contains("by-post");
+
+function setMode() {
+  const on = getSettings().scroll === "post" && (view === "feed" || view === "category") && !!main.querySelector("article");
   document.documentElement.classList.toggle("by-post", on);
-  for (const p of main.querySelectorAll("article p")) p.style.webkitLineClamp = "";
+  main.querySelector(".end")?.remove();
   if (!on) return;
-  for (const p of main.querySelectorAll("article p")) {
-    const room = p.parentElement, src = room.querySelector(".src"), box = getComputedStyle(room);
-    const space = room.clientHeight - parseFloat(box.paddingTop) - parseFloat(box.paddingBottom) - (src ? src.offsetHeight : 0);
-    p.style.webkitLineClamp = String(Math.max(1, Math.floor(space / parseFloat(getComputedStyle(p).lineHeight))));
-  }
+  const end = el("div", "end"), back = el("button", "", "Back to the first story");
+  back.type = "button";
+  back.addEventListener("click", () => {
+    scrollTo({ top: span(stops()[1]).start, behavior: still.matches ? "instant" : "smooth" });
+    main.querySelector("article h3 a")?.focus({ preventScroll: true });
+  });
+  end.append(el("p", "", "That is all for today"), back);
+  main.append(end);
 }
-addEventListener("resize", fitPosts);
-document.fonts.addEventListener("loadingdone", fitPosts);
+
+// the places the page stops at: the header, each story and the end
+const stops = () => [title.parentElement, ...main.querySelectorAll("article, .end")];
+// the first and the last scroll position that show a stop; they differ if it is taller than the screen
+function span(e) {
+  const page = getComputedStyle(document.documentElement), box = e.getBoundingClientRect();
+  // never past the last position the page can scroll to
+  const start = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight,
+    box.top + scrollY - (parseFloat(getComputedStyle(e).scrollMarginTop) || 0) - (parseFloat(page.scrollPaddingTop) || 0)));
+  return { start, end: Math.max(start, box.bottom + scrollY - innerHeight + (parseFloat(page.scrollPaddingBottom) || 0)) };
+}
+// the number of the stop on screen
+function stopAt(list, y) {
+  let at = 0;
+  while (at + 1 < list.length && span(list[at + 1]).start <= y + 2) at++;
+  return at;
+}
+
+// where the reader is: the story and how far into it, which outlasts a change of screen size; else the pixels
+function place() {
+  if (!byPost()) return scrollY;
+  const list = stops(), story = stopAt(list, scrollY);
+  return { story, into: scrollY - span(list[story]).start };
+}
+function goTo(saved) {
+  let top = saved || 0;
+  if (typeof top === "object") {
+    const list = stops(), { start, end } = span(list[Math.min(top.story, list.length - 1)]);
+    top = start + Math.max(0, Math.min(top.into, end - start));
+  }
+  scrollTo({ top, behavior: "instant" });
+}
+
+// arrow keys move one story, after the rest of a tall one
+let aim = null, aimTimer = 0;
+addEventListener("keydown", e => {
+  const down = e.key === "ArrowDown";
+  if (!byPost() || (!down && e.key !== "ArrowUp") || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey ||
+    document.body.classList.contains("menu-open") || e.target.closest("input, textarea, select")) return;
+  e.preventDefault();
+  // a key pressed again while the page is still moving counts from where it is going
+  const from = aim ?? scrollY, list = stops(), at = stopAt(list, from), { start, end } = span(list[at]);
+  const step = innerHeight * 0.7;
+  if (down && from < end - 2) glide(Math.min(end, from + step));
+  else if (!down && from > start + 2) glide(Math.max(start, from - step));
+  else glide(neighbour(down, list, at));
+});
+// where the next or the previous story begins
+const neighbour = (down, list, at) => !down ? span(list[Math.max(0, at - 1)]).start
+  : at + 1 < list.length ? span(list[at + 1]).start : span(list[at]).end;
+function glide(to) {
+  aim = to;
+  clearTimeout(aimTimer);
+  aimTimer = setTimeout(() => { aim = null; }, 600);
+  scrollTo({ top: to, behavior: still.matches ? "instant" : "smooth" });
+}
+addEventListener("touchstart", () => { aim = null; }, { passive: true });
+
+// a mouse wheel or trackpad: one gesture moves one story. Events less than 200 ms apart are one gesture,
+// so a trackpad that coasts on cannot skip a story. Touch screens scroll by themselves.
+const mouse = matchMedia("(pointer: fine)");
+let gesture = { time: -Infinity };
+addEventListener("wheel", e => {
+  // sideways, pinching to zoom, a zoomed page, the menu and the category bar are left to the browser
+  if (!byPost() || !mouse.matches || e.ctrlKey || e.metaKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY) ||
+    visualViewport.scale > 1.01 || document.body.classList.contains("menu-open") || e.target.closest?.("#nav, #menu")) return;
+  // the opening animation has taken it, or the greeting still covers the page
+  if (e.defaultPrevented) return;
+  e.preventDefault();
+  if (document.getElementById("greeting")) return;
+  // some browsers count in lines or pages, not pixels
+  const delta = e.deltaY * [1, 16, innerHeight][e.deltaMode], down = delta > 0;
+  const from = aim ?? scrollY, list = stops(), at = stopAt(list, from), { start, end } = span(list[at]);
+  // a gesture that begins with more of a tall story to show only scrolls that story
+  // A new swipe while a trackpad still coasts shows as a clear rise after the speed had fallen.
+  const size = Math.abs(delta);
+  const again = gesture.moved && gesture.low < gesture.peak / 2 && size >= 30 && size > gesture.low * 3;
+  if (again || e.timeStamp - gesture.time > 200 || down !== gesture.down) {
+    gesture = { down, sum: 0, peak: 0, low: 0, moved: false, inside: down ? from < end - 24 : from > start + 24 };
+  }
+  if (size > gesture.peak) gesture.peak = gesture.low = size;
+  else gesture.low = Math.min(gesture.low, size);
+  gesture.time = e.timeStamp;
+  if (gesture.inside) return scrollTo({ top: Math.max(start, Math.min(end, scrollY + delta)), behavior: "instant" });
+  gesture.sum += Math.abs(delta);
+  // a few pixels are a finger resting on the trackpad
+  if (gesture.moved || gesture.sum < 10) return;
+  gesture.moved = true;
+  glide(neighbour(down, list, at));
+}, { passive: false });
+
+// a turned phone: back to the same story (a change of height alone is the browser's own bar moving)
+let width = innerWidth;
+addEventListener("resize", () => {
+  if (innerWidth === width) return;
+  width = innerWidth;
+  if (byPost() && places.has(entry)) goTo(places.get(entry));
+});
 
 toTop.addEventListener("click", () => scrollTo({ top: 0, behavior: still.matches ? "instant" : "smooth" }));
 
@@ -95,10 +196,10 @@ let places = new Map();
 try { places = new Map(JSON.parse(sessionStorage.getItem(PLACES))); } catch { /* start empty */ }
 let entry = "", shown = "";
 addEventListener("pagehide", () => {
-  if (entry) places.set(entry, scrollY);
+  if (entry) places.set(entry, place());
   try { sessionStorage.setItem(PLACES, JSON.stringify([...places].slice(-50))); } catch { /* not saving */ }
 });
-addEventListener("scroll", () => places.set(entry, scrollY), { passive: true });
+addEventListener("scroll", () => places.set(entry, place()), { passive: true });
 // a tap on the link to the current address clears the entry's mark: put it back
 addEventListener("popstate", () => {
   if (!history.state && location.hash === shown) history.replaceState({ entry }, "");
@@ -154,7 +255,7 @@ function addLanguageSwitch() {
     b.setAttribute("aria-pressed", value === chosen);
     b.addEventListener("click", () => {
       if (value === getSettings().bulgarian) return;
-      places.set(entry, scrollY);
+      places.set(entry, place());
       updateSettings(s => { s.bulgarian = value; });
       view = "";
       Promise.resolve(route(false)).then(() => main.querySelector('.lang [aria-pressed="true"]')?.focus({ preventScroll: true }));
@@ -208,7 +309,7 @@ function route(moved) {
   shown = hash;
   // a jump between sections of the feed already on screen: the browser does the scrolling
   if (view === "feed" && anchor && links[anchor]) {
-    if (saved !== undefined) scrollTo({ top: saved, behavior: "instant" });
+    if (saved !== undefined) goTo(saved);
     return;
   }
 
@@ -278,12 +379,12 @@ function route(moved) {
   addLanguageSwitch();
   nav.hidden = !Object.keys(links).length;
   movePill(links[current]);
-  fitPosts();
+  setMode();
 
   const target = view === "feed" && anchor && document.getElementById(anchor);
   if (saved === undefined && target && links[anchor]) target.scrollIntoView({ behavior: "instant" });
   else {
-    scrollTo({ top: saved || 0, behavior: "instant" });
+    goTo(saved);
     if (moved) title.focus({ preventScroll: true });
   }
   spy();
@@ -323,6 +424,6 @@ addEventListener("scroll", () => {
   const h = document.documentElement;
   bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
   toTop.hidden = scrollY < 600;
-  // on wide screens the bar is fixed at the top: it is marked once the page has scrolled
-  nav.classList.toggle("stuck", scrollY > 0 && nav.getBoundingClientRect().top <= parseFloat(getComputedStyle(nav).top) + 1);
+  // on wide screens a strip behind the logo comes in once the header has nearly scrolled by
+  document.body.classList.toggle("scrolled", scrollY > title.parentElement.offsetHeight - 64);
 }, { passive: true });

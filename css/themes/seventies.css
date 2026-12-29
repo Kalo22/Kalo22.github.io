@@ -71,4 +71,5 @@
 [data-theme="seventies"] .panel .hero .who { font-size: min(1.6rem, calc((min(100vw, 590px) - 140px) / var(--word, 1) / .72)); }
 /* the corner logo stands on the dark wood */
 [data-theme="seventies"] #logo { color: #f6e7c4; }
-[data-theme="seventies"] #logo svg { color: #f3b63a; }
+[data-theme="seventies"] #logo svg { color: #f6e7c4; }
+[data-theme="seventies"] #logo .ring { fill: #f3b63a; }

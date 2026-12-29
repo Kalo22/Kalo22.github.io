@@ -77,3 +77,11 @@
 [data-theme="museum"] .hero .avatar.big { border-radius: 0; margin: 12px 0; border: 10px solid #fdfcf9; box-shadow: 0 0 0 7px #2b2420, 0 18px 26px 7px rgba(50,35,20,.35); }
 [data-theme="museum"] .panel .hero .who { padding: 8px 22px; font-weight: 300; background: var(--card2); border-left: 4px solid #6b1f24;
   font-size: min(1.8rem, calc((min(100vw, 590px) - 120px) / var(--word, 1) / .6)); }
+
+/* the logo stands on the dark header; on the strip and in the opening animation it has the text colour */
+html:not(.intro)[data-theme="museum"] body:not(.scrolled) :is(#logo, #logo svg) { color: #f8f3ea; }
+html:not(.intro)[data-theme="museum"] body:not(.scrolled) #logo .ring { fill: #e3b552; }
+@media (max-width: 959px) {
+  html:not(.intro)[data-theme="museum"] :is(#logo, #logo svg) { color: #f8f3ea; }
+  html:not(.intro)[data-theme="museum"] #logo .ring { fill: #e3b552; }
+}

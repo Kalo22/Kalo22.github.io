@@ -73,7 +73,7 @@ def run(mode):
         return False
     body = ("This is a test. Notifications work on this device." if mode == "--test"
             else f"Your news for {now:%A} {now.day} {now:%B} is ready.")
-    fields = {"title": "Morning Scout", "body": body, "date": now.date().isoformat()}
+    fields = {"title": "SourceLens", "body": body, "date": now.date().isoformat()}
     if mode:  # sent by hand: its own tag, so that it does not silently replace the morning one
         fields["tag"] = f"by-hand-{now:%H%M%S}"
     message = json.dumps(fields)

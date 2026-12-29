@@ -124,10 +124,10 @@ function bulgarian(panel, changed) {
 function scrolling(panel, changed) {
   const [warning, save] = saver(changed);
   const set = el("fieldset", "options");
-  set.append(el("legend", "sr", "Scrolling on a phone"));
+  set.append(el("legend", "sr", "Scrolling"));
   const chosen = getSettings().scroll;
   for (const [value, name, note] of [["free", "Free", "Scroll through the stories as you like"],
-                                     ["post", "Post by post", "One story fills the screen, a swipe brings the next"]]) {
+                                     ["post", "One story at a time (like TikTok)", "One story fills the screen, a swipe brings the next"]]) {
     const label = el("label", "choice");
     const radio = el("input");
     radio.type = "radio"; radio.name = "scroll"; radio.value = value; radio.checked = value === chosen;
@@ -137,12 +137,12 @@ function scrolling(panel, changed) {
     label.append(radio, text);
     set.append(label);
   }
-  panel.append(warning, set, el("p", "", "This changes phones only."));
+  panel.append(warning, set);
 }
 
 function about(panel) {
   panel.append(
-    el("p", "", "Morning Scout collects the news every weekday morning. Each story is a short summary with a link to the publisher."),
+    el("p", "", "SourceLens collects the news every weekday morning. Each story is a short summary with a link to the publisher."),
     el("p", "", "Your settings, name and photo are saved on this device only."),
     el("p", "", "If you turn on notifications, the maker of your browser, such as Apple or Google, delivers them. You save a code for this device on GitHub."),
     el("p", "", "Story photos load straight from the publishers' own sites."));
@@ -166,14 +166,14 @@ function menuList(page, categories) {
     ["#/settings/themes", "Themes", themeOf(s.theme).name],
     ["#/profile", "Profile", s.name.trim() || "Name and picture"],
     ["#/settings/greeting", "Greeting", s.greet ? "On" : "Off"],
-    ["#/settings/scrolling", "Scrolling", s.scroll === "post" ? "Post by post" : "Free"],
+    ["#/settings/scrolling", "Scrolling", s.scroll === "post" ? "One story at a time" : "Free"],
     ["#/settings/notifications", "Notifications", "When the news is ready"],
     ["#/settings/about", "About", "How the news is made"]];
   for (const [href, name, value] of rows) {
     const a = el("a");
     a.href = href;
     a.append(el("span", "name", name), el("span", "value", value));
-    const item = el("li", href === "#/settings/scrolling" ? "phone-only" : "");
+    const item = el("li");
     item.append(a);
     list.append(item);
   }

@@ -5,6 +5,7 @@ import { el } from "./settings.js";
 
 const button = document.getElementById("menu-button"), menu = document.getElementById("menu"),
       shade = document.getElementById("shade");
+const GEAR = "M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0M10.3 3h3.4l.5 2.4 1.6.9 2.3-.8 1.7 3-1.8 1.6v1.8l1.8 1.6-1.7 3-2.3-.8-1.6.9-.5 2.4h-3.4l-.5-2.4-1.6-.9-2.3.8-1.7-3 1.8-1.6v-1.8L4.2 8.500l1.7-3 2.3.8 1.6-.9z";
 // everything behind the open panel, so the keyboard cannot reach it
 const behind = document.querySelectorAll("header, #nav, main, footer, #to-top");
 const wide = matchMedia("(min-width: 960px)");
@@ -59,7 +60,11 @@ export function renderMenu(categories, hasNews, current) {
   const mine = link("#/profile", "", "me");
   mine.append(avatar("small"), el("span", "", getSettings().name.trim() || "Your profile"));
   const foot = el("div", "menu-foot");
-  foot.append(mine, link("#/settings", "Settings"));
+  const gear = link("#/settings", "", "gear");
+  gear.setAttribute("aria-label", "Settings");
+  gear.title = "Settings";
+  gear.append(drawing([["scurrentColor", GEAR]], 24, 1.7));
+  foot.append(mine, gear);
   menu.replaceChildren(list, foot);
   // the theme's personal line under the date
   const s = getSettings();

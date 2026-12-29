@@ -1,0 +1,14 @@
+/* The opening animation, after the greeting: the lens opens in the centre and flies to the corner, then the
+   category bar unrolls. js/intro.js sets the classes and moves the logo. */
+#intro { position: fixed; inset: 0; z-index: 18; background: var(--page, none), var(--bg); cursor: pointer; touch-action: none;
+         transition: opacity .6s ease-in; }
+#intro.leaving { opacity: 0; }
+html.intro #logo { position: fixed; z-index: 19; pointer-events: none; }
+html.intro #logo span { opacity: 0; }
+#logo span { transition: opacity .3s; }
+#logo .blade { transition: transform .55s cubic-bezier(.4,0,.2,1); }
+/* along the line that keeps the gaps between the blades even */
+html.lens-open #logo .blade { transform: translate(4.8px, -2.7px); }
+html.nav-wait #nav { visibility: hidden; }
+html.nav-unroll #nav { animation: unroll .35s cubic-bezier(.3,.8,.3,1) both; }
+@keyframes unroll { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }

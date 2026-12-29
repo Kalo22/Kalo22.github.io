@@ -14,7 +14,6 @@
   -webkit-background-clip: text; background-clip: text; color: transparent; }
 [data-theme="morning"] #nav { background: rgba(26, 19, 14, .94); backdrop-filter: blur(14px) saturate(1.4);
   border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
-[data-theme="morning"] #nav.stuck { border-color: #5a3418; box-shadow: 0 10px 40px rgba(255,122,26,.18); }
 [data-theme="morning"] #nav a, [data-theme="morning"] #pill,
 [data-theme="morning"] .meta span, [data-theme="morning"] #menu-button { border-radius: 999px; }
 [data-theme="morning"] #pill { box-shadow: 0 0 18px rgba(255,122,26,.55); }
