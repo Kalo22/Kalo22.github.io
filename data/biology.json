@@ -1,43 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "biology",
-      "title": "Arctic sea ice is hiding far more life than scientists expected",
-      "summary": "A study led by the Alfred Wegener Institute, published in Nature Ecology and Evolution, found that the water directly beneath Arctic sea ice is a refuge, feeding ground and nursery for zooplankton all year round. Zooplankton are small drifting animals that feed fish, seals and whales, and they help move carbon toward the seafloor. The research used samples from the MOSAiC expedition.",
-      "topic": "Arctic marine life",
-      "source": "ScienceDaily Biology",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-      "published": "2026-12-26T08:29+02:00",
-      "image": "https://www.sciencedaily.com/images/1920/arctic-ocean-polar-cod-zooplankton.webp",
-      "colour": "#2d2920"
+      "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment finds",
+      "summary": "In a 56-day experiment in an Ontario lake, floating plastic supported less algal growth and fewer invertebrates than wood. Fathead minnows seemed to prefer plastic for spawning, but eggs in nests on construction foam had a higher share of nonviable eggs. The researchers, from the University of Toronto and partners, published in Proceedings of the Royal Society B.",
+      "topic": "Plastic pollution",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+      "published": "2026-12-29T15:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lake-experiment-explor.jpg",
+      "colour": "#282318"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "biology",
-      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-      "summary": "Researchers found a remarkably preserved flower, named Tomlinsoniella pedicellata, inside a rock collected more than 130 years ago. The flower, smaller than a grain of rice, dates to around 100 million years ago and is an early example of a monocot, a major group of flowering plants alive today. It was found by chance by paleobotanist Steven Manchester while he examined a specimen for a different fossil flower; the study appears in the American Journal of Botany.",
-      "topic": "Fossil flowers",
-      "source": "ScienceDaily Biology",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-      "published": "2026-12-26T06:28+02:00",
-      "image": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp",
-      "colour": "#8181ff"
+      "title": "Engineered gut bacteria can record diet and environmental changes in their DNA",
+      "summary": "A KAIST-led team built a CRISPR-based DNA recorder, a gene-editing tool, that lets gut bacteria store records of their responses over time. The engineered system raised the share of bacteria that recorded information from 12% to 62%. In mice, fecal samples alone revealed past events in the gut, but the system has not been tested in humans.",
+      "topic": "Gut microbiome",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+      "published": "2026-12-28T19:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-technol.jpg",
+      "colour": "#f1e0da"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "biology",
-      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-      "summary": "Thousands of baleen whales, including fin, humpback and common minke whales, are now feeding in the Greenland Sea off East Greenland, as far north as 70°N. According to researchers from Greenland, Denmark and Iceland, rising ocean temperatures and shrinking sea ice have made this possible, and their study in Frontiers in Marine Science warns of significant effects on the local marine food web.",
-      "topic": "Arctic whales",
-      "source": "ScienceDaily Biology",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-      "published": "2026-12-25T17:33+02:00",
-      "image": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
-      "colour": "#a4c7d5"
+      "title": "Protein KLF17 found to drive early development in human embryos",
+      "summary": "A Chinese Academy of Sciences study found that the protein KLF17 helps human embryos switch on a network of genes needed for early development. When researchers reduced KLF17, the first cell divisions proceeded normally, but few embryos developed beyond the eight-cell stage. The study was published in Developmental Cell on Dec. 24.",
+      "topic": "Embryo development",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+      "published": "2026-12-28T18:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-p-18.jpg",
+      "colour": "#c2dbd1"
     }
   ]
 }

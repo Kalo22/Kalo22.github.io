@@ -1,43 +1,43 @@
 {
   "category": "maritime",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "maritime",
-      "title": "Christmas Attacks Kill Two Seafarers and Push Gulf Maritime Incidents Past 250",
-      "summary": "Attacks on commercial shipping continued over Christmas, with two seafarers killed and three injured aboard the Nicaragua-flagged tanker Al Tarf after it was struck in the Gulf of Oman on Christmas Eve, according to the IMO. The Joint Maritime Information Center confirmed six more attacks, bringing confirmed vessel-related security incidents since March 1 to 251.",
-      "topic": "Gulf shipping attacks",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
-      "published": "2026-12-27T20:17+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-17T181208Z_959225504_RC237PANVP6E_RTRMADP_3_IRAN-CRISIS-HORMUZ.jpg",
-      "colour": "#4a5f77"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "maritime",
-      "title": "Saudi Forces Hit Four More Tankers at Yemen's Ras Isa Port",
-      "summary": "Saudi forces struck and damaged four more product tankers at Ras Isa, a fuel port in Houthi-controlled northwestern Yemen, according to satellite imagery obtained by Windward on December 26. Houthi claims say two seafarers died and others were injured in the strikes.",
-      "topic": "Red Sea strikes",
+      "title": "Iran Hits Three More Ships in Strait of Hormuz, No Casualties Reported",
+      "summary": "Iran struck three vessels near the Strait of Hormuz and Gulf of Oman on Sunday night and Monday, according to Orbital Risk Intelligence. The targets included the bulker Ocean Freedom, the VLCC Egypt Prosperity and the tanker An Lan, with no crew casualties, spills or disabled vessels reported. Orbital assesses that Iran has attacked about four dozen ships in December.",
+      "topic": "Strait of Hormuz",
       "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
-      "published": "2026-12-27T22:35+02:00",
-      "image": "https://maritime-executive.com/media/images/article/1798404005_6b3177a5bb549.png",
-      "colour": "#939393"
+      "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
+      "published": "2026-12-29T03:32+02:00",
+      "image": "https://maritime-executive.com/media/images/article/1798508230_6b330ec6b1dbf.png",
+      "colour": "#153b48"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "maritime",
-      "title": "US Strikes Cuban Facility Where Attack Drones Were Built, Trump Says",
-      "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in pressure on Cuba's government. President Trump said on social media that a facility in Havana had been destroyed and warned of a much more powerful attack if Cuba makes any move against the US.",
-      "topic": "US-Cuba strikes",
+      "title": "U.S. Forces Destroy Another Suspected Iranian Mine-Laying Drone in Hormuz",
+      "summary": "U.S. Central Command said its forces destroyed a suspected Iranian mine-laying drone in the Strait of Hormuz on December 28. The unmanned vessel was launched by the Islamic Revolutionary Guard Corps, and the strike follows similar U.S. operations in recent weeks. It came four days after Treasury Secretary Scott Bessent dismissed Iranian claims that tankers were hitting naval mines.",
+      "topic": "Hormuz mines",
       "source": "gCaptain",
-      "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
-      "published": "2026-12-28T11:23+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-28T084904Z_136372689_RC2WGPAX6F8C_RTRMADP_3_CUBA-CRISIS-USA.jpg",
-      "colour": "#2f2f2f"
+      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+      "published": "2026-12-29T01:51+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
+      "colour": "#506475"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "maritime",
+      "title": "Russia Sends Sanctioned LNG Tanker on Midwinter Arctic Voyage Toward Asia",
+      "summary": "The sanctioned icebreaking LNG carrier Christophe de Margerie left Novatek's Arctic LNG 2 project on December 27 and is heading east along Russia's Arctic coast, with an arrival date signalled as January 10. It is the first attempt to deliver LNG from this project to Asia by the eastern Arctic route at this time of year. The voyage comes days before an EU ban on Russian LNG imports under long-term contracts takes effect on January 1.",
+      "topic": "Arctic LNG shipping",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
+      "published": "2026-12-29T11:07+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2026/12/Christophe-de-Margerie-2017-ice-trials-800x545.jpg",
+      "colour": "#a8c2d8"
     }
   ]
 }
