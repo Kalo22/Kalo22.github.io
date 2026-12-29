@@ -1,78 +1,55 @@
 {
   "category": "technology",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "technology",
-      "title": "AI-assisted attack tools are driving fast, automated cyberattacks, FBI official says",
-      "summary": "According to an FBI cyber official quoted by The Register, attackers are using AI attack frameworks such as ARTEX, launched in July 2026, with minimal human involvement. This month, intruders used these tools against thousands of internet-facing Microsoft IIS servers and planted web shells on more than 80 US government servers. The same tools were also used to steal credentials and deploy ransomware and other malware across the globe.",
-      "topic": "Cyber security",
+      "title": "Anthropic admits testing data collection on some Claude Desktop accounts",
+      "summary": "Anthropic has been criticised after reports that Claude Desktop and the Claude Code CLI could collect detailed data about users' systems, including usernames and system configuration. Addy Osmani, an Anthropic staff member, said a test on some Claude Desktop accounts aimed to catch account farms and resellers, which breaks company policy. He said the test did not read users' chats and has been turned off.",
+      "topic": "Anthropic, privacy",
       "source": "The Register",
-      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "published": "2026-12-28T16:01+02:00",
-      "image": "https://image.theregister.com/?imageId=5318372&width=800",
-      "colour": "#405058"
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "published": "2026-12-29T00:03+02:00",
+      "image": "https://image.theregister.com/?imageId=5318509&width=800",
+      "colour": "#010000"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "technology",
-      "title": "Vodafone says cyberattack exposed limited data of fewer than 25,000 customers",
-      "summary": "Vodafone said a cyberattack on December 22 let an unauthorised third party access limited information about some customers. The company says fewer than 25,000 customers were affected, and it has notified them, law enforcement and regulators. Vodafone also said it has detected no further suspicious activity since the incident.",
-      "topic": "Cyber security",
+      "title": "Researchers take full control of Starlink terminal, which SpaceX has since patched",
+      "summary": "Two Vienna University of Technology researchers showed a remote exploit that gave them full control of a Starlink user terminal, without physical access, at the Chaos Communication Congress in Hamburg. They reported the flaw privately, and Starlink patched it in March. The researchers said Russian and Chinese militaries are interested in the network.",
+      "topic": "Starlink, security",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "published": "2026-12-28T22:40+02:00",
+      "image": "https://image.theregister.com/?imageId=243874&width=800",
+      "colour": "#32372d"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "technology",
+      "title": "Scientists produce laser light from neon tetra fish cells",
+      "summary": "The team that earlier found laser emission from peacock feathers has now produced laser light from the cells of neon tetras, a colourful aquarium fish. The findings are reported in a new paper in the journal APL Photonics. The work builds on photonic crystals, materials whose precise structure blocks some wavelengths of light and lets others through.",
+      "topic": "Photonics, biology",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "published": "2026-12-28T21:35+02:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+      "colour": "#86806a"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "technology",
+      "title": "Hinge grows users while rival dating apps lose them",
+      "summary": "Hinge's monthly active users rose 12% year on year, according to Match Group's third-quarter results, while Tinder and Bumble user numbers slipped. Hinge CEO Jackie Jantos told TechCrunch that the app gives AI a supporting role because Gen Z often views the technology negatively. Match Group owns both Hinge and Tinder.",
+      "topic": "Dating apps, AI",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "published": "2026-12-27T19:18+02:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
-      "colour": "#801610"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "technology",
-      "title": "EU designates AWS and Microsoft Azure as 'gatekeepers', with six months to comply",
-      "summary": "The European Commission has designated Amazon Web Services and Microsoft Azure as gatekeepers for cloud computing under the Digital Markets Act. The two providers now have six months to comply with obligations that have not yet been detailed. The Commission says the aim is more choice, lower prices and easier switching to other cloud providers.",
-      "topic": "Cloud computing",
-      "source": "Computerworld",
-      "url": "https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html",
-      "published": "2026-12-28T13:02+02:00",
-      "image": "https://www.computerworld.com/wp-content/uploads/2026/12/4264504-0-29696000-1798455767-lion-gate-pexels-lucastranimages-27375308.jpg?quality=50&strip=all"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "technology",
-      "title": "Airbus plans 10-year move to cut over 100 SAP systems to about 30 applications",
-      "summary": "Airbus executive Catherin Jestin said the company runs more than 100 SAP environments in production. Together with SAP, it plans to reduce these to around 30 applications, moving to S/4HANA and SAP's sovereign cloud being built in Waldorf, Germany. The programme began in July and HR is the first department scheduled to move to the new cloud.",
-      "topic": "Enterprise software",
-      "source": "The Register",
-      "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-      "published": "2026-12-28T13:42+02:00",
-      "image": "https://image.theregister.com/?imageId=5274151&width=800",
-      "colour": "#cea183"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "technology",
-      "title": "Energy storage installs set to grow from nearly 500 GWh in 2026 to about 640 GWh in 2027",
-      "summary": "Benchmark Minerals expects the world to install nearly 500 gigawatt-hours of energy storage in 2026, and BloombergNEF expects nearly 640 gigawatt-hours next year. Lithium-ion batteries make up well over 90% of that capacity. Sodium-ion and iron-air batteries lead the new technologies that can deliver power over dozens of hours, which lithium-ion batteries generally cannot.",
-      "topic": "Energy storage",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-      "published": "2026-12-28T16:04+02:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675",
-      "colour": "#474447"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "technology",
-      "title": "Supercomputing conference SC26 draws 23,777 attendees, up 44% on 2025",
-      "summary": "The SC26 high-performance computing conference in Chicago in November had a final count of 23,777 attendees. That is 44 percent more than the 16,499 at the 2025 event in St Louis and above the previous record of 18,104 in Atlanta in 2024. The Register's author says many new attendees come from commercial AI and enterprise teams, whose AI workloads raise their compute needs.",
-      "topic": "Supercomputing",
-      "source": "The Register",
-      "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "published": "2026-12-27T13:41+02:00",
-      "image": "https://image.theregister.com/?imageId=5313346&width=800",
-      "colour": "#2c2c2b"
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "published": "2026-12-28T21:08+02:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035",
+      "colour": "#fe85fe"
     }
   ]
 }

@@ -1,67 +1,67 @@
 {
   "category": "cinema",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cinema",
-      "title": "Disney becomes first studio to pass $6 billion at the 2026 global box office",
-      "summary": "Disney reached $6 billion in global box office takings for 2026 on Sunday, the first studio to do so this year. This is the sixth time Disney has reached that milestone. The total was driven by Avengers: Doomsday, which took $118 million domestically and $146 million internationally in its second weekend, bringing its global total to $1.545 billion.",
-      "topic": "Box office",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
-      "published": "2026-12-27T22:27+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/TVA2160_comp_trx_v0001.1033-H-2026.jpg?w=1296&h=730&crop=1",
-      "colour": "#19322b"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "cinema",
-      "title": "Jumanji: Open World opens to about $56 million, the biggest Christmas opening for a film",
-      "summary": "Jumanji: Open World earned around $56 million over the three-day weekend, placing second, as Sony released it in 3,757 North American theatres. Its $25.8 million Friday was the highest Christmas Day gross for a film opening on the holiday, and its opening was the second-biggest for the franchise, behind the $59.2 million of Jumanji: The Next Level. The film earned a B+ CinemaScore, below the A- of the three earlier Jumanji films.",
-      "topic": "Box office",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
-      "published": "2026-12-27T19:47+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP010-H-2026.jpg?w=1296&h=730&crop=1",
-      "colour": "#42545b"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "cinema",
-      "title": "Robert Eggers' horror film Werwulf earns $20 million opening weekend",
-      "summary": "Focus Features' Werwulf took $20 million from 2,658 venues in its opening frame over the Christmas weekend, which included previews from Thursday. That is slightly below the $21.6 million that Eggers' 2024 film Nosferatu made over its first full weekend at the same time of year, according to IndieWire.",
+      "title": "'Avengers: Doomsday' overtakes 'The Odyssey' to become second-biggest North American release of 2026",
+      "summary": "Marvel's 'Avengers: Doomsday' earned $117.8 million in its second weekend in North America, taking its domestic total to $637.1 million. That passes Universal's 'The Odyssey' ($629 million), making it the year's second-highest-grossing release in the region after only 10 days. It is also now the 13th-highest-grossing domestic release of all time.",
       "topic": "Box office",
       "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
-      "published": "2026-12-27T19:44+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650",
-      "colour": "#282924"
+      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
+      "published": "2026-12-28T22:29+02:00",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Avengers-Odyssey-Split.jpg?w=650",
+      "colour": "#c7e2fc"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cinema",
-      "title": "Avengers: Doomsday passes RMB1 billion in China with $149.4 million total",
-      "summary": "Avengers: Doomsday took RMB116.2 million ($17.3 million) at the mainland China box office over the Dec. 25–27 weekend, keeping the top spot, according to Artisan Gateway. Its cumulative gross in China is now $149.4 million, past the RMB1 billion mark, and its IMAX takings there reached $34 million.",
-      "topic": "Box office",
+      "title": "Senator Adam Schiff vows to revive Hollywood production tax credit bill in 2027",
+      "summary": "Congress ended 2026 without passing a multibillion-dollar incentive for US film and TV production. Senator Adam Schiff said the effort will resume next year and hopes to include it in a spending package in March. The bill would give a 20%-30% tax credit on domestic labour costs, aiming to bring jobs back from London, Toronto and other locations, and gathered about 100 co-sponsors.",
+      "topic": "Film policy",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
-      "published": "2026-12-28T09:09+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD043_a7c7b8.jpg",
-      "colour": "#ecd4b5"
+      "url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
+      "published": "2026-12-29T12:00+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
+      "colour": "#2e2321"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cinema",
-      "title": "Luca Guadagnino's Artificial posts third-highest per-screen average of 2026 in limited release",
-      "summary": "Neon's Artificial, directed by Luca Guadagnino, earned $455,832 from five locations in Los Angeles and New York over the Christmas weekend. That works out to $91,166 per theatre, the third-highest per-screen average of 2026 for a limited release, behind A24's The Debut and The Moment. The film is about the origins of OpenAI and its founder, Sam Altman.",
-      "topic": "Box office",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
-      "published": "2026-12-27T20:09+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDARTI_EC025.jpg?w=650",
-      "colour": "#1e2426"
+      "title": "Neon's Jeff Deutchman to step down as president of acquisitions and production",
+      "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, will leave the studio by the end of the year after almost a decade there. He joined at Neon's launch in 2017 and oversaw releases including 'Parasite' and 'Anora', both Best Picture Oscar winners. Neon founder and CEO Tom Quinn praised his contribution.",
+      "topic": "Film industry",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+      "published": "2026-12-29T03:18+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg",
+      "colour": "#aa8982"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "cinema",
+      "title": "Craig Baldwin, influential San Francisco collage filmmaker, dies at 74",
+      "summary": "Craig Baldwin, an archivist and collage filmmaker at the centre of San Francisco's underground film and art scene since the 1970s, died on Sunday after a battle with throat cancer, according to an announcement on his Facebook page. He built his found-footage films from educational and industrial films salvaged from library and school audiovisual departments. His works include 'Wild Gunman' (1978) and 'Tribulation 99' (1991).",
+      "topic": "Obituary",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/",
+      "published": "2026-12-29T00:38+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Craig-Baldwin-Obit-Main-2026-v2.jpg?w=1296&h=730&crop=1",
+      "colour": "#403d3a"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "cinema",
+      "title": "Eve Brenner, character actor and voice of the Mouse Queen, dies at 101",
+      "summary": "Eve Brenner, a long-serving film and TV character actor, has died aged 101. She voiced the Mouse Queen in Disney's 'The Great Mouse Detective' and had a recurring role on FX's 'Baskets'. Interact Theater Company, of which she was a longtime member, confirmed the death in an Instagram post.",
+      "topic": "Obituary",
+      "source": "Deadline Film",
+      "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+      "published": "2026-12-28T23:20+02:00",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Eve-Brenner.jpg",
+      "colour": "#241d2a"
     }
   ]
 }

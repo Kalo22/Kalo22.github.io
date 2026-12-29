@@ -1,43 +1,43 @@
 {
   "category": "animals",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "animals",
-      "title": "EU to phase out pig farrowing crates under forthcoming law",
-      "summary": "The European Commission says draft pig welfare legislation, due in the second quarter of 2027, will move farms from crate systems to pen systems for mother pigs. Separate proposals would phase in a ban on hen cages over 12 years and end the systematic killing of day-old male chicks over five years. The plans may be amended by EU member states and the European Parliament.",
-      "topic": "EU animal welfare",
-      "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-      "published": "2026-12-27T09:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/e23cc3017669985fd6ed8947a4928dfd731e4da6/0_0_4700_3760/master/4700.jpg?width=700&quality=85&auto=format&fit=max&s=593645182c032bd041b0df1d2f5f68ef",
-      "colour": "#83755a"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "animals",
-      "title": "Campaigners urge UK government to keep promise to ban trail hunting",
-      "summary": "Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting, as more than 100 hunts took place across the UK on Boxing Day. A consultation on a ban received 184,000 responses earlier this year, but ministers have not yet responded. The Department for Environment, Food and Rural Affairs says it is still committed to the ban but has not given a timeframe.",
-      "topic": "Trail hunting",
-      "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-      "published": "2026-12-26T18:44+02:00",
-      "image": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=700&quality=85&auto=format&fit=max&s=9f446ede0c92007fd404bcc9c31db416",
-      "colour": "#2d1d1e"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "animals",
-      "title": "Bugs Matter survey shows flying insects down 18% a year in UK",
-      "summary": "The citizen science Bugs Matter survey, run by Buglife and Kent Wildlife Trust, counts insect splats on vehicle number plates. It shows flying insects have declined by 18% every year over the past six years across the UK. This year drivers made 25,000 trips from April to September, and Ireland and France took part for the first time.",
-      "topic": "Insect decline",
+      "title": "Cambodia's fishing cats may number only 34 to 67, a study estimates",
+      "summary": "A study in the journal Oryx estimates Cambodia has between 34 and 67 fishing cats, based on camera trap surveys at three sites from 2021 to 2023. The lead author says the species should be listed as Critically Endangered in Cambodia. The researchers say the estimate is uncertain because much of the cat's potential habitat has not been surveyed.",
+      "topic": "Fishing cats",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
-      "published": "2026-12-28T13:16+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23011954/Episyrphus-balteatusMaleSc-Steven-Falk-768x512.jpg",
-      "colour": "#516e32"
+      "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
+      "published": "2026-12-29T15:08+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
+      "colour": "#303121"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "animals",
+      "title": "Genetic study shows African elephant species once mixed widely, but human pressure now causes inbreeding",
+      "summary": "A continent-wide genomic study of savanna and forest elephants in Africa found that both species once roamed widely and exchanged genes. Ivory hunting and habitat fragmentation from farms and towns have led to more inbreeding in both species near human settlements.",
+      "topic": "Elephants",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
+      "published": "2026-12-28T18:10+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/13085309/669648566_1559252276203308_6009203004774138240_n-768x512.jpg",
+      "colour": "#b5a798"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "animals",
+      "title": "Barn owl nest in Manhattan prompts New York birding group to ban owl photos",
+      "summary": "A family of barn owls moved into a water tower on Manhattan's Upper West Side in October, drawing crowds and many photos. Less than a month later, the New York Birders Facebook group, which has about 9,000 members, stopped allowing owl photos. An admin said the decision was partly due to an \"explosion\" of owl photos.",
+      "topic": "Birdwatching",
+      "source": "The Guardian Animals",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+      "published": "2026-12-29T14:41+02:00",
+      "image": "https://i.guim.co.uk/img/media/67261c29bf7c4d3827fa8d34b683eb23cf271ca9/541_0_3501_2801/master/3501.jpg?width=700&quality=85&auto=format&fit=max&s=f4814dae817ca1bd9d72bc98b1334a29",
+      "colour": "#4f5d6c"
     }
   ]
 }

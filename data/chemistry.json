@@ -1,43 +1,43 @@
 {
   "category": "chemistry",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "chemistry",
-      "title": "Air travel adds sulfur dioxide to the stratosphere, about fivefold in one northern region",
-      "summary": "NOAA atmospheric chemist Andrew Rollins and colleagues found that commercial flights raise sulfur dioxide about fivefold in the northern lower stratosphere, a layer that naturally holds almost no sulfur. The team based this on seven flight campaigns over roughly 10 years, and the work was published in PNAS. The authors say it may help researchers studying ways to cool the warming climate.",
-      "topic": "Aviation emissions",
-      "source": "C&EN",
-      "url": "https://cen.acs.org/environment/atmospheric-chemistry/sulfur-dioxide-aerosols-stratosphere/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "published": "2026-12-24T15:01+02:00",
-      "image": "https://s7d1.scene7.com/is/image/CENODS/news---planes-are-a-notable-source-of-stratospheric-sulfur---723150:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
-      "colour": "#23201c"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "chemistry",
-      "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
-      "summary": "After a search of nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane. Methane is a major component of natural gas, the second-most-used energy source in the US.",
-      "topic": "Methane enzyme",
+      "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+      "summary": "A team led by Kyushu University made the first Prussian blue analog with nickel at every metal site in its three-dimensional framework, a structure long thought impossible. The sodium-containing version let protons pass through more easily than any previously reported analog, which the team says makes such materials promising as solid electrolytes for fuel cells. The study was published in Angewandte Chemie International Edition on 28 December 2026.",
+      "topic": "Materials chemistry",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
-      "published": "2026-12-24T16:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg",
-      "colour": "#c2c8be"
+      "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+      "published": "2026-12-28T21:30+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-synth.jpg",
+      "colour": "#c0c6c1"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "chemistry",
-      "title": "Westlake University scientist describes proteomic virtual cell model for a hard-to-treat cancer",
-      "summary": "Tiannan Guo, a founding faculty member at Westlake University, discusses his lab's work on proteomic virtual cell models, which use protein data to predict how cells behave. In a recent Nature paper, his lab reported such a model for one of the hardest cancers to treat, which predicted how patient tumour cells would respond to drug combinations. The source is an interview, so the details come from Guo himself.",
-      "topic": "Proteomics and cancer",
-      "source": "C&EN",
-      "url": "https://cen.acs.org/analytical-chemistry/big-data/tiannan-guo-proteomic-virtual-cell/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "published": "2026-12-28T15:00+02:00",
-      "image": "https://s7d1.scene7.com/is/image/CENODS/Feature--Q_A-with-Tiannan-Guo---715254:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
-      "colour": "#133451"
+      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+      "summary": "Using NASA's James Webb Space Telescope, a Chapman University team reports the first plausible infrared detection of cyano-substituted polycyclic aromatic hydrocarbons outside a cold molecular cloud. The molecules were previously detected only by radio, and the evidence is in the planetary nebula NGC 7027, also called the Jewel Bug Nebula. The team is led by Vincent Esposito, and the findings are described as tentative.",
+      "topic": "Astrochemistry",
+      "source": "Phys.org Chemistry",
+      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "published": "2026-12-28T20:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-infrared-detecti.jpg",
+      "colour": "#57595c"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "chemistry",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+      "summary": "Researchers at the Dalian Institute of Chemical Physics used three-dimensional electron diffraction to map the atomic structure of zeolites at different gas pressures. In one zeolite, carbon dioxide made potassium ions move and the pores open, which explains its adsorption behaviour. The study was published in Science on 17 December and may help in designing zeolites for gas separation and catalysis.",
+      "topic": "Zeolite adsorption",
+      "source": "Phys.org Chemistry",
+      "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
+      "published": "2026-12-28T18:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-dimensional-elec.jpg",
+      "colour": "#244672"
     }
   ]
 }

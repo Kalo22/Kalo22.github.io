@@ -1,67 +1,65 @@
 {
   "category": "cars",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cars",
-      "title": "Tesla needs 483,900 deliveries in Q4 to beat its 2023 annual record",
-      "summary": "Tesla must deliver 483,900 vehicles in the fourth quarter to match its 2023 annual record of 1,808,581. Visible Alpha's analyst consensus is 479,600, which would leave Tesla about 4,300 short. Electrek's tally of Tesla's reports shows 1,324,681 deliveries in the first nine months of 2026, up 8.8% on the same period of 2025.",
-      "topic": "Tesla deliveries",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
-      "published": "2026-12-28T16:14+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&w=1000",
-      "colour": "#b32f2e"
-    },
-    {
-      "date": "2026-12-28",
-      "field": "cars",
-      "title": "BYD opens its 3,000th highway flash-charging station, in Jilin's cold north-east",
-      "summary": "BYD completed its 3,000th highway flash-charging station on December 26 at the Chagan Lake service area in Songyuan, Jilin province. The station is part of a push of its 1,500 kW megawatt-class charging into China's frigid, high-altitude north-east, according to the company's Weibo post.",
-      "topic": "EV charging",
+      "title": "Ford F-Series is the best-selling US pickup for 50th year, but sales are down",
+      "summary": "The Ford F-Series was named the best-selling truck in the United States for the 50th consecutive year. Its January-to-September sales were 561,508, down 9.5% from 620,580 in the same period last year. Ford counts all F-Series models together, including the heavier Super Duty trucks.",
+      "topic": "Ford F-Series",
       "source": "Carscoops",
-      "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut/",
-      "published": "2026-12-27T21:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/how-much-the-nissan-skyline-gt-rs-horsepower-has-risen-since-its-1969-debut/l-intro-1797867973.jpg",
-      "colour": "#1d262c"
+      "url": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck/",
+      "published": "2026-12-29T13:00+02:00",
+      "image": "https://www.carscoops.com/img/gallery/ford-f-series-celebrates-50-years-as-americas-best-selling-pickup/l-intro-1798531594.jpg",
+      "colour": "#3c4128"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cars",
-      "title": "Cars built in 2002 become legal to import into the US in 2027",
-      "summary": "Under US federal law, vehicles not made for American roads can be imported once they are 25 years old. From 2027, cars produced in 2002 can be imported and titled in the US, but only from the day they turn 25, so the production date matters. Carscoops lists five cars that become newly eligible, including Honda's NSX-R and Ford's original Focus RS.",
-      "topic": "US car imports",
+      "title": "Porsche will unveil the electric 718 Boxster on February 23",
+      "summary": "Porsche will unveil the all-electric 718 Boxster on February 23, after a long development delayed by the 2024 collapse of battery supplier Northvolt. A Christmas teaser confirmed the first variant will be called the 718 GTS. The car uses a skateboard-style layout with the battery pack under the floor.",
+      "topic": "Porsche Boxster",
       "source": "Carscoops",
-      "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027/",
-      "published": "2026-12-27T22:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/the-5-coolest-cars-coming-to-america-in-2027/l-intro-1797868158.jpg",
-      "colour": "#173a57"
+      "url": "https://www.carscoops.com/2357752/porsche-boxster-electric-launch/",
+      "published": "2026-12-29T12:00+02:00",
+      "image": "https://www.carscoops.com/img/gallery/porsche-set-to-unwrap-its-electric-boxster-february-23/l-intro-1798472444.jpg",
+      "colour": "#4b514d"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cars",
-      "title": "Porsche expects three new high-performance 911 models in 2027",
-      "summary": "Car and Driver expects three new 911 models in 2027: a rear-wheel-drive 911 Turbo with a Touring package in spring, a limited-edition revival of the whaletail 930 in summer, and a new 911 GT3 RS that switches to a turbocharged flat-six in autumn. The magazine also says the Mission S concept could reach production in 2029 or 2030 at a tentative starting price above $500,000.",
-      "topic": "Porsche 911",
+      "title": "Volkswagen will revive the Up name for a new electric city car due in 2027",
+      "summary": "Volkswagen will revive the Up name for its entry-level electric city car, which launches in 2027. The Renault Twingo rival is expected to cost around £17,000 and was previewed by the ID Every1 concept. It may go into production as the ID 1.",
+      "topic": "Volkswagen EV",
+      "source": "Autocar",
+      "url": "https://www.autocar.co.uk/car-news/new-cars/volkswagens-new-electric-city-car-will-revive-name",
+      "published": "2026-12-29T13:00+02:00"
+    },
+    {
+      "date": "2026-12-29",
+      "field": "cars",
+      "title": "GM may not build a second-generation Chevy Blazer EV, reports say",
+      "summary": "According to GM Authority, the Chevy Blazer EV may last only one generation, with GM focusing on the smaller, cheaper Equinox EV. GM sold 4,426 Blazer EVs in the US in the first nine months of 2026, down nearly 79% from 20,825 a year earlier. GM told Electrek the reports are speculation and it does not comment on future product plans.",
+      "topic": "Chevy Blazer EV",
       "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/news/a74709273/porsche-911-future-expanded-lineup-details/",
-      "published": "2026-12-27T16:00+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/d57b284e-d8d5-4ba9-8507-0d286959c3ed.jpeg",
-      "colour": "#aeb7cb"
+      "url": "https://www.caranddriver.com/news/a74805278/chevy-blazer-ev-not-getting-second-generation/",
+      "published": "2026-12-28T21:53+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2024-chevrolet-blazer-ev-rs-awd-269-672cd5a1bad1b.jpg",
+      "colour": "#c1b9ae"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "field": "cars",
-      "title": "Prototype electric BMW M3 beats BMW's M4 GT4 race car in BMW's own test",
-      "summary": "In a BMW M video filmed at the Paul Ricard circuit, a prototype electric M3 and the M4 GT4 EVO race car tied 3-3 across six challenges. The electric M3 won a bonus tiebreaker run on pre-heated M Performance tyres, which are an added-cost option. The car is due to be shown at CES in Las Vegas in early January 2027.",
-      "topic": "BMW electric M3",
+      "title": "Patent drawings may show a new Ferrari hypercar with no exhaust pipes",
+      "summary": "Patent drawings filed in Vietnam show what could be a new Ferrari hypercar with no exhaust pipes, possibly to mark the 80th anniversary of the brand. Ferrari has not confirmed what the drawings show, whether the car will be built, or whether it will be electric.",
+      "topic": "Ferrari design",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
-      "published": "2026-12-27T23:53+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_BMW.png?w=1000",
-      "colour": "#aac9ee"
+      "url": "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/",
+      "published": "2026-12-29T03:58+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ferrari_MAIN.jpg?quality=82&strip=all&w=1000",
+      "colour": "#4e1e1f"
     }
   ]
 }
