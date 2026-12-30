@@ -1,65 +1,65 @@
 {
   "category": "gaming",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "gaming",
-      "title": "PlayStation Privacy Update Lets Sony Use Personal Data to Train AI",
-      "summary": "PlayStation emailed users about a privacy policy update that took effect on September 29, 2026, three months before the email. The policy says Sony may use personal information to develop and train artificial intelligence and machine learning models. The email said users need to take no action.",
-      "topic": "PlayStation privacy",
+      "title": "GTA 6 Lawsuit Documents Show Rockstar Told Actor His Likeness Would Not Be Used",
+      "summary": "Actor George Anthony Richardson is suing Rockstar Games, saying the company used his likeness for the GTA 6 character Boobie Ike without permission. Newly surfaced court documents include a June 29, 2026 email from Rockstar's casting director saying his likeness is not used in the project and he was never scanned, so only his voice appears. The documents were reported by the New York Post.",
+      "topic": "GTA 6",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
-      "published": "2026-12-28T20:28+02:00"
+      "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+      "published": "2026-12-30T01:22+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
+      "colour": "#361b3b"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "gaming",
-      "title": "Actor Sues Rockstar Games Over GTA 6 Character Boobie Ike",
-      "summary": "Actor George Anthony Richardson has sued Rockstar Games in New York, alleging the studio used his likeness for the GTA 6 character Boobie Ike in breach of a deal, according to TMZ. Another actor, Mike Forbs, has responded on social media, calling himself \"the real Boobie Ike.\"",
-      "topic": "GTA 6 lawsuit",
+      "title": "Elden Ring Movie Has Finished Filming and Is Set for March 2028",
+      "summary": "The Elden Ring movie, directed by Alex Garland, has wrapped filming and is planned for release on March 3, 2028. Production began in spring 2026, and the cast includes Kit Connor, Nick Offerman and Cailee Spaeny. George R.R. Martin, who co-wrote the game, wrote on his blog that he felt \"hopeful\" about the project.",
+      "topic": "Elden Ring film",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
-      "published": "2026-12-29T02:02+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
-      "colour": "#575675"
+      "url": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions",
+      "published": "2026-12-30T12:24+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/30/elden-ring-again-1798626227309.jpg",
+      "colour": "#132d35"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "gaming",
-      "title": "GTA 6 Actor Says Rockstar Told Him to Delete Motion Capture Selfie",
-      "summary": "Bobby Moynihan, who plays Cal Hampton in GTA 6, says Rockstar asked him to take down a selfie he posted in his motion capture suit. He says he posted it the night the game came out, and that in six years at the studio he took only one picture.",
-      "topic": "GTA 6 actors",
+      "title": "GTA 6 Fans Study Cut Content for Clues About Future Single-Player DLC",
+      "summary": "Fans are examining features and locations cut from GTA 6 to predict possible future content. One community member noted that some electrical infrastructure in the Florida Keys leads nowhere, which could suggest a planned area that was dropped. Early assets for a cut city, Sundown Beach, were also found in the game files and shared by the GTA Wiki account.",
+      "topic": "GTA 6",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "published": "2026-12-29T12:18+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg",
-      "colour": "#453626"
+      "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+      "published": "2026-12-30T11:36+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg",
+      "colour": "#3fa798"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "gaming",
-      "title": "Pokémon Winds and Waves Leak Shows Overhauled Combat From Old Build",
-      "summary": "Leaked Pokémon Winds and Waves footage shows a heavily changed combat system that is still turn-based, and fans are divided over it. The footage reportedly comes from a build several years old, and may come from the 2025 teraleak. The game is due in 2027, so the leaked changes may not appear in the final version.",
-      "topic": "Pokémon leak",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
-      "published": "2026-12-29T13:34+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/pokemonwindswaves-15-1798543760644.jpg",
-      "colour": "#c4b390"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "gaming",
-      "title": "Indie Studio Releases Roblox Version of Draw a Lie to Beat AI Clones",
-      "summary": "Indie developer Bluespy Studios published an official Roblox version of its card party game Draw a Lie before its main launch. The studio acted after a commenter urged someone to use AI to make a copy on Roblox. The studio said the move was to get ahead of copycats.",
-      "topic": "Indie games, AI",
+      "title": "Pokémon Go 'New Year's 2027' Event Runs Until January 4",
+      "summary": "The Pokémon Go New Year's 2027 event runs from December 29 to January 4 and has no boosted spawns. Players must choose one of three branching Timed Research paths, featuring Abra, Aipom or Popplio, each with different tasks and rewards. Rewards include a Galarian Mr. Mime encounter and 5 Rare Candy.",
+      "topic": "Pokémon Go",
       "source": "Polygon",
-      "url": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
-      "published": "2026-12-29T01:05+02:00",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/draw-a-lie-steam.jpg?w=1000",
-      "colour": "#5a3e2e"
+      "url": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+      "published": "2026-12-29T20:58+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg?w=1000",
+      "colour": "#1f0e41"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "gaming",
+      "title": "Fan-Made Game of Thrones Mod for Bannerlord Taken Offline",
+      "summary": "Realm of Thrones, a fan-made Game of Thrones conversion for Mount and Blade II: Bannerlord, has been removed from Nexus Mods and ModDB, and its Discord server has shut down. No official reason has been given, but moderators suspect a legal threat from HBO and Warner Bros. Members of the community say the mod's Patreon page and a dispute within the community may have led to the complaint.",
+      "topic": "Game mods",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+      "published": "2026-12-29T19:47+02:00"
     }
   ]
 }

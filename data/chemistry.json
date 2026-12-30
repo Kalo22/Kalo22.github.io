@@ -1,43 +1,43 @@
 {
   "category": "chemistry",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "chemistry",
-      "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
-      "summary": "A team led by Kyushu University made the first Prussian blue analog with nickel at every metal site in its three-dimensional framework, a structure long thought impossible. The sodium-containing version let protons pass through more easily than any previously reported analog, which the team says makes such materials promising as solid electrolytes for fuel cells. The study was published in Angewandte Chemie International Edition on 28 December 2026.",
-      "topic": "Materials chemistry",
-      "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
-      "published": "2026-12-28T21:30+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-synth.jpg",
-      "colour": "#c0c6c1"
+      "title": "Cambridge researchers use electricity to light 'unsuitable' rare-earth nanoparticles, making first LEDs from them",
+      "summary": "Cambridge researchers found a way to make electricity drive light-emitting lanthanide-doped nanoparticles, which do not conduct electricity and were previously considered unsuitable for conventional electronics. Tiny molecular antennas pass energy to the particles without current flowing through them. The team, at the Cavendish Laboratory and publishing in Nature, built what they describe as the world's first LEDs using these materials, which could support deep-tissue medical imaging and more efficient optical data communication.",
+      "topic": "LED materials",
+      "source": "ScienceDaily Chemistry",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "published": "2026-12-30T01:07+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+      "colour": "#1b1e24"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "chemistry",
-      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-      "summary": "Using NASA's James Webb Space Telescope, a Chapman University team reports the first plausible infrared detection of cyano-substituted polycyclic aromatic hydrocarbons outside a cold molecular cloud. The molecules were previously detected only by radio, and the evidence is in the planetary nebula NGC 7027, also called the Jewel Bug Nebula. The team is led by Vincent Esposito, and the findings are described as tentative.",
-      "topic": "Astrochemistry",
-      "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-      "published": "2026-12-28T20:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-infrared-detecti.jpg",
-      "colour": "#57595c"
+      "title": "Springer Nature's publishing systems offline after cyberattack; Nature journals back online",
+      "summary": "Springer Nature shut down its systems after a cyberattack, leaving article access, submission and peer review unavailable since December 24. As of the afternoon of December 29, Nature and other Springer Nature journals were back online, but some other Springer sites and platforms have not yet been restored. The publisher has a phased plan to restore access to millions of articles.",
+      "topic": "Publishing cyberattack",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/policy/publishing/springer-nature-website-outage-cybersecurity/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-29T17:31+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/Springer-Nature-outage---725901:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#d3c0aa"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "chemistry",
-      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
-      "summary": "Researchers at the Dalian Institute of Chemical Physics used three-dimensional electron diffraction to map the atomic structure of zeolites at different gas pressures. In one zeolite, carbon dioxide made potassium ions move and the pores open, which explains its adsorption behaviour. The study was published in Science on 17 December and may help in designing zeolites for gas separation and catalysis.",
-      "topic": "Zeolite adsorption",
+      "title": "Study finds electron redistribution, not nickel oxidation alone, drives urea oxidation catalysis",
+      "summary": "A National Taiwan University team led by Hao Ming Chen reports, in Angewandte Chemie International Edition, that during electrochemical urea oxidation nickel phthalocyanine stayed in its divalent state. Curved carbon nanotubes changed its electron arrangement, leaving a nearly half-filled nickel 3d orbital that strengthened binding to urea-derived intermediates and boosted activity. The results offer a new view on whether the change from Ni2+ to Ni3+ is essential, a question long debated.",
+      "topic": "Catalyst chemistry",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
-      "published": "2026-12-28T18:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-dimensional-elec.jpg",
-      "colour": "#244672"
+      "url": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html",
+      "published": "2026-12-29T17:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nickel-catalyzed-urea.jpg",
+      "colour": "#b0a8a9"
     }
   ]
 }

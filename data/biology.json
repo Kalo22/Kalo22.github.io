@@ -1,43 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "biology",
-      "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment finds",
-      "summary": "In a 56-day experiment in an Ontario lake, floating plastic supported less algal growth and fewer invertebrates than wood. Fathead minnows seemed to prefer plastic for spawning, but eggs in nests on construction foam had a higher share of nonviable eggs. The researchers, from the University of Toronto and partners, published in Proceedings of the Royal Society B.",
-      "topic": "Plastic pollution",
+      "title": "Arctic plants may fail to keep up with rapid warming",
+      "summary": "A study led by Professor Wang Wei of the Chinese Academy of Sciences, published in Current Biology, modelled 574 Arctic seed plant species. None are projected to spread fast enough to follow their shifting climate-suitable habitat, and 10.3% to 70.0% could lose range depending on the emissions scenario. The researchers say cutting emissions could give these plants more time to migrate.",
+      "topic": "Arctic plants",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
-      "published": "2026-12-29T15:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lake-experiment-explor.jpg",
-      "colour": "#282318"
+      "url": "https://phys.org/news/2026-12-arctic-rapid.html",
+      "published": "2026-12-30T14:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-forefront-landscap.jpg",
+      "colour": "#433a2e"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "biology",
-      "title": "Engineered gut bacteria can record diet and environmental changes in their DNA",
-      "summary": "A KAIST-led team built a CRISPR-based DNA recorder, a gene-editing tool, that lets gut bacteria store records of their responses over time. The engineered system raised the share of bacteria that recorded information from 12% to 62%. In mice, fecal samples alone revealed past events in the gut, but the system has not been tested in humans.",
-      "topic": "Gut microbiome",
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+      "summary": "A global synthesis of field warming experiments, published in PNAS, found that warming reduced total soil organic carbon by 2.5% on average. Mineral-associated carbon rose by 3.2%, while particulate carbon fell by 4.1%. The researchers from the Wuhan Botanical Garden say warming magnitude mainly drove these changes, while duration shaped how they developed.",
+      "topic": "Soil carbon",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
-      "published": "2026-12-28T19:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-technol.jpg",
-      "colour": "#f1e0da"
+      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+      "published": "2026-12-29T23:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/soil-3.jpg",
+      "colour": "#684f3b"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "biology",
-      "title": "Protein KLF17 found to drive early development in human embryos",
-      "summary": "A Chinese Academy of Sciences study found that the protein KLF17 helps human embryos switch on a network of genes needed for early development. When researchers reduced KLF17, the first cell divisions proceeded normally, but few embryos developed beyond the eight-cell stage. The study was published in Developmental Cell on Dec. 24.",
-      "topic": "Embryo development",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
-      "published": "2026-12-28T18:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-p-18.jpg",
-      "colour": "#c2dbd1"
+      "title": "Zombie-ant fungus ants stay attached to plants at least 10 months after death",
+      "summary": "In Malaysian Borneo, scientists found that ants killed by the fungus Ophiocordyceps unilateralis can remain clinging to plants for at least 10 months. This lasts far longer than for other small creatures killed by similar fungi, according to a study in PeerJ that included ecologist Dr. Tom Fayle of Queen Mary University of London. The fungus is the real-world inspiration for the zombie outbreak in HBO's The Last of Us.",
+      "topic": "Zombie-ant fungus",
+      "source": "ScienceDaily Biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "published": "2026-12-30T01:18+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/last-of-us-zombie-ant-fungus-corpse.webp",
+      "colour": "#333e0a"
     }
   ]
 }

@@ -1,67 +1,67 @@
 {
   "category": "climate",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "climate",
-      "title": "Analysis estimates 8,350 US deaths from Trump plan to roll back methane limits",
-      "summary": "A new analysis by former EPA air officials, using the agency's own modelling tools, estimates that the plan to scrap Biden-era methane limits would cause about 8,350 US deaths. Nearly 6,000 of those deaths, through 2050, are linked to climate impacts such as stronger storms and heatwaves, and the rest to toxic air pollution. The authors say the economic damages would be more than triple the savings the administration estimates for industry, and the EPA no longer estimates the health and economic costs of its cuts.",
-      "topic": "Methane rules",
-      "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-      "published": "2026-12-29T13:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=700&quality=85&auto=format&fit=max&s=390f939774290b4c605e7ae20f89dfae",
-      "colour": "#2f7eb2"
+      "title": "Six dead as US East Coast storm knocks out power and disrupts travel",
+      "summary": "At least six people have died in road incidents linked to a powerful nor'easter storm across Virginia, West Virginia and New York, some caused by falling trees. The storm temporarily left as many as 600,000 customers without power. Virginia's governor declared a state of emergency, and nearly 100,000 customers there were still without power on Wednesday morning.",
+      "topic": "US storm",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "published": "2026-12-30T14:01+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+      "colour": "#3a221f"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "climate",
-      "title": "UK energy minister says Britain must break fossil fuel reliance before Rosebank decision",
-      "summary": "Energy minister Michael Shanks told the Guardian the government is determined to break Britain's reliance on volatile fossil fuel markets, and accused the Conservatives of short-termism for backing a gas-focused approach. A decision on the Rosebank oilfield is expected at the start of 2027, and Shanks would not say whether it will be approved. UK energy bills are set to rise 26% in January, mainly because of geopolitical conflict.",
-      "topic": "UK energy policy",
-      "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-      "published": "2026-12-29T12:45+02:00",
-      "image": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=b1ffce4de506c7538906276e03b647aa",
-      "colour": "#ed426e"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "climate",
-      "title": "At least 460 wild sloths exported from Guyana since 2022, with little data on their numbers",
-      "summary": "At least 460 wild sloths were legally exported from Guyana between 2022 and 2025, nearly two-thirds of them to the United States, according to government data obtained by Inside Climate News. Guyana's wildlife commission has almost no scientific data on sloth populations to judge whether this trade is sustainable, and lacks the funding for a population assessment. Peru also authorises commercial capture of sloths for the international wildlife trade.",
-      "topic": "Wildlife trade",
+      "title": "Planned $6.4bn desalination plant in Corpus Christi could be the largest of its kind in the Americas",
+      "summary": "A $6.4 billion seawater desalination facility is planned on Harbor Island in Corpus Christi, Texas, which could one day produce 100 million gallons of fresh water a day. Desalination removes salt from seawater to make it drinkable. The region nearly ran out of water during a drought before heavy rains refilled reservoirs earlier this year.",
+      "topic": "Water supply",
       "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
-      "published": "2026-12-29T12:00+02:00",
-      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_0552-819x1024.jpg",
-      "colour": "#264721"
+      "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+      "published": "2026-12-30T12:30+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Roberts-Point-Park.jpg",
+      "colour": "#3a3b30"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "climate",
-      "title": "Labadie coal plant near St. Louis is the nation's No. 1 sulfur dioxide polluter among coal plants",
-      "summary": "Labadie Energy Center, about 30 miles outside St. Louis, is Missouri's largest coal-fired power plant and lacks modern sulfur dioxide scrubbers, which greatly reduce emissions of a gas that harms lungs. According to recent US EPA data, it is the top sulfur dioxide polluter among the nation's more than 200 coal plants and a major emitter of mercury. The article links the plant to local asthma problems, including an 8-year-old girl's emergency hospital stay.",
-      "topic": "Coal pollution",
+      "title": "New US permitting law weakens state and tribal power to block water-polluting projects, opponents say",
+      "summary": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA) into law earlier this month. Opponents say it weakens Clean Water Act protections by limiting what states and tribes can consider when certifying water quality for federally permitted projects, especially pipelines and transmission lines. The law is intended to speed up energy infrastructure projects.",
+      "topic": "Clean water law",
       "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-      "published": "2026-12-28T14:40+02:00",
-      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/labadie-6662c-1024x683.jpg",
-      "colour": "#6e839a"
+      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+      "published": "2026-12-30T11:55+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1402161409-1024x683.jpg",
+      "colour": "#9ca5b1"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "climate",
-      "title": "Reader donations to Guardian climate charity appeal pass £600,000",
-      "summary": "Donations to the Guardian's 2026 charity appeal have passed £600,000 at its halfway point. The appeal supports communities hit by the climate crisis through three charities, with money targeted at the world's poorest countries. Warnings say the El Niño weather pattern is set to peak in January, raising the risk of heat, drought, fires, floods and water shortages.",
-      "topic": "Climate charity",
+      "title": "California's Highway 1 is crumbling into the Pacific, and its future is in doubt",
+      "summary": "Highway 1 through the Big Sur coast has had major closures at least 55 times since it opened 89 years ago, due to landslides, wildfires and coastal erosion. Emergency spending on the road reached roughly $312 million over the last six years. Record high tides and severe storms have raised questions about whether the highway can survive.",
+      "topic": "Coastal erosion",
       "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/society/2026/dec/28/reader-donations-guardian-charity-appeal",
-      "published": "2026-12-28T13:08+02:00",
-      "image": "https://i.guim.co.uk/img/media/ce6a0f5b32594627829ccc8d5ecf328483017a07/190_134_4642_3713/master/4642.jpg?width=700&quality=85&auto=format&fit=max&s=e32bfae949558a3fb6ba61798d4930d0",
-      "colour": "#8c2c29"
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+      "published": "2026-12-29T18:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=700&quality=85&auto=format&fit=max&s=cfbf1ea141a39646fdcedf0b089c3d92",
+      "colour": "#a37551"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "climate",
+      "title": "Lincolnshire tree project on course for half a million trees",
+      "summary": "A project to plant 750,000 trees in Lincolnshire is expected to reach 500,000 trees in the ground during the next planting season, according to the county council. Lincolnshire has tree cover on 4% of its land, compared with a national average of 13%. In early December, 1,500 native broadleaf trees were planted near Biscathorpe.",
+      "topic": "Tree planting",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
+      "published": "2026-12-30T12:19+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e73a/live/1b46d3a0-fb09-11f1-a65e-c357c97eeb8b.jpg",
+      "colour": "#b7ba6a"
     }
   ]
 }

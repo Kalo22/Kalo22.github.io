@@ -1,65 +1,67 @@
 {
   "category": "cars",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "cars",
-      "title": "Ford F-Series is the best-selling US pickup for 50th year, but sales are down",
-      "summary": "The Ford F-Series was named the best-selling truck in the United States for the 50th consecutive year. Its January-to-September sales were 561,508, down 9.5% from 620,580 in the same period last year. Ford counts all F-Series models together, including the heavier Super Duty trucks.",
-      "topic": "Ford F-Series",
-      "source": "Carscoops",
-      "url": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck/",
-      "published": "2026-12-29T13:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/ford-f-series-celebrates-50-years-as-americas-best-selling-pickup/l-intro-1798531594.jpg",
-      "colour": "#3c4128"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "cars",
-      "title": "Porsche will unveil the electric 718 Boxster on February 23",
-      "summary": "Porsche will unveil the all-electric 718 Boxster on February 23, after a long development delayed by the 2024 collapse of battery supplier Northvolt. A Christmas teaser confirmed the first variant will be called the 718 GTS. The car uses a skateboard-style layout with the battery pack under the floor.",
-      "topic": "Porsche Boxster",
-      "source": "Carscoops",
-      "url": "https://www.carscoops.com/2357752/porsche-boxster-electric-launch/",
-      "published": "2026-12-29T12:00+02:00",
-      "image": "https://www.carscoops.com/img/gallery/porsche-set-to-unwrap-its-electric-boxster-february-23/l-intro-1798472444.jpg",
-      "colour": "#4b514d"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "cars",
-      "title": "Volkswagen will revive the Up name for a new electric city car due in 2027",
-      "summary": "Volkswagen will revive the Up name for its entry-level electric city car, which launches in 2027. The Renault Twingo rival is expected to cost around £17,000 and was previewed by the ID Every1 concept. It may go into production as the ID 1.",
-      "topic": "Volkswagen EV",
-      "source": "Autocar",
-      "url": "https://www.autocar.co.uk/car-news/new-cars/volkswagens-new-electric-city-car-will-revive-name",
-      "published": "2026-12-29T13:00+02:00"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "cars",
-      "title": "GM may not build a second-generation Chevy Blazer EV, reports say",
-      "summary": "According to GM Authority, the Chevy Blazer EV may last only one generation, with GM focusing on the smaller, cheaper Equinox EV. GM sold 4,426 Blazer EVs in the US in the first nine months of 2026, down nearly 79% from 20,825 a year earlier. GM told Electrek the reports are speculation and it does not comment on future product plans.",
-      "topic": "Chevy Blazer EV",
+      "title": "Ford expands carbon monoxide recall of 704,152 Bronco Sport and Escape models",
+      "summary": "Ford has updated its guidance for owners of recalled Bronco Sport and Escape models, which may have a cracked catalytic converter inlet cone that can leak carbon monoxide. The recall was filed with US regulators on November 24, 2026, after two college students died earlier this year, and Ford now advises owners with symptoms such as dizziness or headache to seek medical attention. Jalopnik reports that Ford faces five class action lawsuits claiming it knew of the problem since 2023.",
+      "topic": "Ford recall",
       "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/news/a74805278/chevy-blazer-ev-not-getting-second-generation/",
-      "published": "2026-12-28T21:53+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/2024-chevrolet-blazer-ev-rs-awd-269-672cd5a1bad1b.jpg",
-      "colour": "#c1b9ae"
+      "url": "https://www.caranddriver.com/news/a74810963/ford-carbon-monoxide-recall-added-warning/",
+      "published": "2026-12-29T19:23+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2023-bronco-sport-heritage-edition-robin-s-egg-blue-01-1675973354.jpg",
+      "colour": "#6b6644"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "cars",
-      "title": "Patent drawings may show a new Ferrari hypercar with no exhaust pipes",
-      "summary": "Patent drawings filed in Vietnam show what could be a new Ferrari hypercar with no exhaust pipes, possibly to mark the 80th anniversary of the brand. Ferrari has not confirmed what the drawings show, whether the car will be built, or whether it will be electric.",
-      "topic": "Ferrari design",
+      "title": "BYD gives free city driver-assist navigation to about 3 million cars in China",
+      "summary": "BYD announced its largest driver-assistance software update on December 27, adding city navigation to its entry-level God's Eye C system for around 3 million vehicles in China. The feature is free for life and uses cameras rather than LiDAR, so it reaches affordable models such as the Seagull, which starts under $10,000. The rollout runs in three batches, with the final one expected by February 2027.",
+      "topic": "BYD driver assistance",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/",
-      "published": "2026-12-29T03:58+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ferrari_MAIN.jpg?quality=82&strip=all&w=1000",
-      "colour": "#4e1e1f"
+      "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
+      "published": "2026-12-30T01:11+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-free-city-navigation.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#853d28"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "cars",
+      "title": "Honda reportedly seeks deeper ties with Nissan, possibly including a merger",
+      "summary": "According to reports from Japan's NHK, Honda wants to strengthen its partnership with Nissan, up to and including a capital merger. Talks are reportedly under way on how much equity each company would hold in the other. The two firms already work together on electronic control units for cars due around the end of the 2020s, and both have struggled financially.",
+      "topic": "Nissan Honda talks",
+      "source": "Car and Driver",
+      "url": "https://www.caranddriver.com/news/a74811288/nissan-honda-discussing-closer-partnership/",
+      "published": "2026-12-29T18:48+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/6c2ad008-1b9b-4415-813d-2de148ab2e36.jpg",
+      "colour": "#1c222d"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "cars",
+      "title": "Honda fuel pump settlement could extend warranty to 15 years for over 6 million vehicles",
+      "summary": "A proposed class-action settlement covering more than 6.3 million Honda and Acura vehicles received preliminary court approval on September 24, according to law firm Beasley Allen. About 3.1 million of those vehicles were not part of earlier fuel pump recalls. The case concerns low-pressure fuel pumps made by Denso, which plaintiffs say can deform and cause engines to stall.",
+      "topic": "Honda fuel pumps",
+      "source": "Car and Driver",
+      "url": "https://www.caranddriver.com/news/a74811099/honda-fuel-pump-lawsuit-settlement-warranty-extension/",
+      "published": "2026-12-29T18:01+02:00",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2d53025a-97be-48b8-acfd-0ee7ce5dd24c.jpg",
+      "colour": "#d9c8ac"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "cars",
+      "title": "BMW's new iX3 becomes a strong seller in the US and Europe",
+      "summary": "BMW sold 1,101 iX3 electric SUVs in the US in the third quarter of 2026, after deliveries began in mid-September, placing it ahead of the Porsche Macan EV and Audi Q6 e-tron. In Europe, BMW registered 9,241 iX3s in November, making it the best-selling luxury-brand EV in the region for that month, according to Dataforce. BMW says the car has received over 100,000 orders in Europe and has increased production at its Hungarian plant.",
+      "topic": "BMW iX3 sales",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/",
+      "published": "2026-12-29T19:25+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX3-sales-EV.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#392f2c"
     }
   ]
 }
