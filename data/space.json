@@ -1,43 +1,55 @@
 {
   "category": "space",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "space",
-      "title": "Artemis Accords reach 79 nations as record 20 sign in 2026",
-      "summary": "A record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 with Kazakhstan's signing in December. NASA says about two-thirds of the countries party to the 1967 Outer Space Treaty have now signed. NASA Deputy Administrator Matt Anderson said the accords are moving from principles into practice, linked to the agency's plans to return Americans to the Moon.",
-      "topic": "Artemis Accords",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "published": "2026-12-28T22:58+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
-      "colour": "#353e46"
+      "title": "Weather delays SpaceX launch of U.S. Space Force data satellites to Jan. 3",
+      "summary": "A SpaceX Falcon 9 launch of the USSF-494 mission was scrubbed on Dec. 29 because of poor weather. The rocket will now launch from California at 5:20 p.m. PST on Jan. 3, 2027. The mission will place satellites in low Earth orbit for the U.S. Space Force's Space Data Network, which uses optical links to move data securely for the military.",
+      "topic": "SpaceX launch",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "published": "2026-12-29T19:56+02:00",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_USSF_494_Vertical.jpg",
+      "colour": "#c7ccd6"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "space",
-      "title": "Webb telescope image shows Uranus with its rings and nine of its moons",
-      "summary": "NASA's James Webb Space Telescope has imaged Uranus in infrared light, showing its vertical rings and nine of its 29 moons. Most of Uranus's moons are named after characters from Shakespeare and Alexander Pope, and their orbits follow Kepler's laws of planetary motion.",
-      "topic": "Uranus",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "published": "2026-12-29T07:05+02:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
-      "colour": "#bbc1dc"
+      "title": "Space telescopes dominated 2026, with Hubble's 200,000th orbit and Roman's first photos",
+      "summary": "A review of 2026 highlights the failed Swift reboost mission, which was an attempt to raise the orbit of NASA's Swift telescope. It also notes Hubble completing its 200,000th orbit and the first spectacular photos from the Roman telescope.",
+      "topic": "Space telescopes",
+      "source": "Space.com",
+      "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "published": "2026-12-30T13:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
+      "colour": "#161c2e"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "space",
-      "title": "Webb telescope reveals hidden stars in star cluster NGC 602",
-      "summary": "A NASA Webb image released on 18 December shows NGC 602, a star cluster in the Small Magellanic Cloud, a small neighbouring galaxy of the Milky Way. NASA says the region began forming stars about 8 million years ago, after two shells of hydrogen gas collided, with further bursts of new stars 4 to 5 and 2 million years ago.",
-      "topic": "Webb telescope",
+      "title": "NASA selects X3M Systems for program analysis support contract",
+      "summary": "NASA has chosen X3M Systems, LLC for the PAAC VI support services contract. The contract covers project planning, financial services and related work at NASA Headquarters, Goddard Space Flight Center and Langley Research Center. Task orders will range from a minimum of $1 million to a maximum of $495 million, and the five-year ordering period is expected to begin April 1, 2027.",
+      "topic": "NASA contract",
       "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "published": "2026-12-28T17:13+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-      "colour": "#7d2b1d"
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "published": "2026-12-29T23:05+02:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+      "colour": "#0b559c"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "space",
+      "title": "On this day in 1777, Captain James Cook observed an annular solar eclipse",
+      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, a type sometimes called a ring of fire. He was searching for the Northwest Passage at the time. This is a historical anniversary item.",
+      "topic": "Space history",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+      "published": "2026-12-29T22:11+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/orF5taD8wvqrjFwGEwgnx7-1920-80.jpg",
+      "colour": "#59472e"
     }
   ]
 }

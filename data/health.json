@@ -1,67 +1,67 @@
 {
   "category": "health",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "health",
-      "title": "Britons urged to watch for heart attack and cardiac arrest symptoms amid year-end surge",
-      "summary": "NHS data shows hospital admissions for heart attacks and cardiac arrests rose on 30 and 31 December in 2024 and 2025. The average of 275 admissions a day was 19% above the daily average for the rest of the year. NHS England urges people to call 999 straight away if they spot the warning signs, because delay can cause more damage to the heart muscle.",
-      "topic": "Heart health",
-      "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
-      "published": "2026-12-29T08:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/226c8041da016718543b7a5e20784f234008bd64/0_783_3599_2877/master/3599.jpg?width=700&quality=85&auto=format&fit=max&s=6c516b692b837e8f726f2880a721c578",
-      "colour": "#f9aff4"
+      "title": "US measles cases approach 10,000 in 2026, with 23 deaths",
+      "summary": "The US had 9,934 confirmed measles cases and 23 deaths as of December 28, according to the CDC. The country lost its measles elimination status in November, which it had held since 2000. Of the reported cases, 97% were in people who were unvaccinated or whose vaccination status was unknown.",
+      "topic": "Measles outbreak",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-measles-surges-cases.html",
+      "published": "2026-12-30T12:39+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/measles-infants-2.jpg",
+      "colour": "#61060a"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "health",
-      "title": "US overdose deaths kept falling into 2026, but the outlook for policy is uncertain",
-      "summary": "Preliminary data shows US overdose deaths, which began falling in 2024, kept declining into summer 2026, with a predicted 65,724 fatal overdoses in the 12 months before June. Experts say the country should not ease off, but the Trump administration has opposed harm reduction measures and the Justice Department has sued a Rhode Island nonprofit that runs a state-sanctioned drug-use site.",
-      "topic": "Drug overdoses",
+      "title": "RSV vaccine protection fades over time but still lasts across two seasons",
+      "summary": "A study in the Annals of Internal Medicine found the RSV vaccine was 60% effective against RSV-related emergency department visits, 61% against hospital admission and 70% against critical illness about 300 days after vaccination. Effectiveness declined over time but was still 38% against emergency visits and 42% against hospitalisation at around 433 to 437 days. The CDC researchers analysed data from two RSV seasons.",
+      "topic": "RSV vaccine",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+      "published": "2026-12-30T01:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/12-vaccine.jpg",
+      "colour": "#853835"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "health",
+      "title": "Alabama hospital closures linked to higher medical debt, study finds",
+      "summary": "A University of Alabama at Birmingham study in JAMA Network Open linked nine hospital closures in Alabama between 2011 and 2019 to an increase of about $194 in median medical debt in collections among people with such debt. The increase was $269 in rural counties. The study found the share of people with medical debt did not rise.",
+      "topic": "Medical debt",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-highlights-potential-hospital-closures-medical.html",
+      "published": "2026-12-30T14:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/medical-debt.jpg",
+      "colour": "#ccd2f0"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "health",
+      "title": "Weight management app users saw smaller waists in 18-month Finnish study",
+      "summary": "A University of Oulu study published in BMC Medicine found that participants using the Onnikka weight management app had smaller waist circumference on average by the end of 18 months. Some kept their weight loss through follow-up, though weight changes varied widely between people. Researchers also observed favourable long-term changes in blood pressure.",
+      "topic": "Weight loss app",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+      "published": "2026-12-30T14:40+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/bmi-2.jpg",
+      "colour": "#d9dfe5"
+    },
+    {
+      "date": "2026-12-30",
+      "field": "health",
+      "title": "Employer health insurance premiums hit highest rise in 16 years for 2026",
+      "summary": "Health insurance premiums for US workers and businesses have risen faster than wages and inflation over the past 40 years, according to STAT's analysis of federal data. The premium increases employers paid for 2026 are the highest in the 16 years since the Affordable Care Act was passed. The analysis is part of STAT's series on employer-based coverage.",
+      "topic": "Health insurance costs",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/",
-      "published": "2026-12-29T11:30+02:00",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/drugpolicy-3towatch-1-1024x576.jpg",
-      "colour": "#9e50d2"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "health",
-      "title": "Shoulder arthritis is often seen on X-rays even in adults with no pain",
-      "summary": "A population-based study published in Annals of Internal Medicine found that shoulder arthritis visible on X-rays is common in middle-aged and older adults. Most of these adults have no shoulder pain, with 85% of shoulders showing arthritis on imaging having no current symptoms. The researchers suggest that age-related changes seen on scans may not always be the cause of shoulder pain.",
-      "topic": "Joint health",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html",
-      "published": "2026-12-29T15:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/shoulder-x-ray-1.jpg",
-      "colour": "#191e24"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "health",
-      "title": "US regulator reviews injuries linked to two Shark LED face masks",
-      "summary": "The US Food and Drug Administration said on 22 December that it is investigating reports of burns, blistering, scarring and eye injuries, including vision changes, linked to the Shark CryoGlow and CryoGlow Plus LED face masks. The cause, frequency and duration of the injuries are unknown. This is not a recall, and the masks remain on sale; users should stop using them if they feel discomfort and seek medical advice if they suspect an injury.",
-      "topic": "Consumer device safety",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html",
-      "published": "2026-12-29T01:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/led-face-masks.jpg",
-      "colour": "#93386a"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "health",
-      "title": "Insulin resistance rises fastest during the transition into menopause, study finds",
-      "summary": "A UCLA Health study published in JCI Insight found that insulin resistance, a precursor to type 2 diabetes, increases fastest from about 1.5 years before to 2.5 years after a woman's final menstrual period. The rise continued after accounting for changes in body mass index. The researchers say this may contribute to higher diabetes and heart disease risk after menopause, and that diet and exercise matter before the transition.",
-      "topic": "Menopause health",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html",
-      "published": "2026-12-29T15:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/menopause-1.jpg",
-      "colour": "#534130"
+      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/",
+      "published": "2026-12-30T11:30+02:00",
+      "image": "https://www.statnews.com/wp-content/uploads/2026/12/OOPOOR_Wordpress_ChartImagev3-1024x576.jpg",
+      "colour": "#f6eee3"
     }
   ]
 }

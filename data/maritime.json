@@ -1,43 +1,43 @@
 {
   "category": "maritime",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "maritime",
-      "title": "Iran Hits Three More Ships in Strait of Hormuz, No Casualties Reported",
-      "summary": "Iran struck three vessels near the Strait of Hormuz and Gulf of Oman on Sunday night and Monday, according to Orbital Risk Intelligence. The targets included the bulker Ocean Freedom, the VLCC Egypt Prosperity and the tanker An Lan, with no crew casualties, spills or disabled vessels reported. Orbital assesses that Iran has attacked about four dozen ships in December.",
-      "topic": "Strait of Hormuz",
-      "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
-      "published": "2026-12-29T03:32+02:00",
-      "image": "https://maritime-executive.com/media/images/article/1798508230_6b330ec6b1dbf.png",
-      "colour": "#153b48"
+      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
+      "summary": "Six of Yamal LNG's 14 icebreaking tankers were positioned off northern Norway and in the Barents Sea on December 29, according to the German environmental group Urgewald. Only four of the 29 LNG carriers linked to the project were carrying cargo, and just four cargoes were loaded at Sabetta between December 21 and 27, compared with six in the same period last year. The EU import ban takes full effect on January 1, cutting off a market that took roughly 80% of Yamal's exports in the first 11 months of 2026.",
+      "topic": "Arctic LNG sanctions",
+      "source": "gCaptain",
+      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+      "published": "2026-12-30T12:06+02:00",
+      "image": "https://gcaptain.com/wp-content/uploads/2024/11/ARc7-LNG-Carrier-STS-800x533.jpg",
+      "colour": "#62a2cf"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "maritime",
-      "title": "U.S. Forces Destroy Another Suspected Iranian Mine-Laying Drone in Hormuz",
-      "summary": "U.S. Central Command said its forces destroyed a suspected Iranian mine-laying drone in the Strait of Hormuz on December 28. The unmanned vessel was launched by the Islamic Revolutionary Guard Corps, and the strike follows similar U.S. operations in recent weeks. It came four days after Treasury Secretary Scott Bessent dismissed Iranian claims that tankers were hitting naval mines.",
-      "topic": "Hormuz mines",
+      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+      "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday. The report comes as tensions in the Middle East continue to escalate.",
+      "topic": "Hormuz shipping attacks",
       "source": "gCaptain",
-      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-      "published": "2026-12-29T01:51+02:00",
+      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
+      "published": "2026-12-29T22:23+02:00",
       "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
       "colour": "#506475"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "field": "maritime",
-      "title": "Russia Sends Sanctioned LNG Tanker on Midwinter Arctic Voyage Toward Asia",
-      "summary": "The sanctioned icebreaking LNG carrier Christophe de Margerie left Novatek's Arctic LNG 2 project on December 27 and is heading east along Russia's Arctic coast, with an arrival date signalled as January 10. It is the first attempt to deliver LNG from this project to Asia by the eastern Arctic route at this time of year. The voyage comes days before an EU ban on Russian LNG imports under long-term contracts takes effect on January 1.",
-      "topic": "Arctic LNG shipping",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
-      "published": "2026-12-29T11:07+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/Christophe-de-Margerie-2017-ice-trials-800x545.jpg",
-      "colour": "#a8c2d8"
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "summary": "Yemen's Houthis, through their Humanitarian Operations Coordination Center, told shipowners to cancel voyages to seven Saudi Red Sea ports, including Jeddah and Yanbu, or risk their vessels being targeted. Hours later, UKMTO said a tanker was struck by an unidentified projectile at Saudi Aramco's Jazan refinery at 0146 UTC on Wednesday, with all crew reported safe.",
+      "topic": "Red Sea shipping threat",
+      "source": "Splash247",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "published": "2026-12-30T11:44+02:00",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia.jpg",
+      "colour": "#99a5a9"
     }
   ]
 }
