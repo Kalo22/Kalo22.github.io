@@ -1,5 +1,10 @@
 // "Good morning, name" when the app is opened. The page loads behind it.
 // It runs before the rest of the page and reads the saved settings itself.
+window.hello = name => {
+  const hour = new Date().getHours();
+  const words = hour >= 5 && hour < 12 ? "Good morning" : hour >= 12 && hour < 18 ? "Good afternoon" : "Good evening";
+  return name ? words + ", " + name : words;
+};
 window.greet = () => {
   if (document.getElementById("greeting")) return;
   let s = null;
@@ -12,7 +17,6 @@ window.greet = () => {
     removeEventListener("keydown", skip);
     // a release reload that waited for the greeting can run now
     dispatchEvent(new Event("viewchange"));
-    dispatchEvent(new Event("greeted"));
   };
   // Enter and Space only skip: they must not also press the button underneath, which would bring it back
   const skip = e => {
@@ -25,8 +29,6 @@ window.greet = () => {
   const timer = setTimeout(done, 1800);
   box.id = "greeting";
   box.dataset.type = themeOf(document.documentElement.dataset.theme).greeting;
-  const now = new Date(), hour = now.getHours();
-  const hello = hour >= 5 && hour < 12 ? "Good morning" : hour >= 12 && hour < 18 ? "Good afternoon" : "Good evening";
   const name = typeof s?.name === "string" ? s.name.trim().slice(0, 40) : "";
   sizeName(name);
   const card = document.createElement("div");
@@ -35,10 +37,10 @@ window.greet = () => {
   art.className = "g-art";
   const line = document.createElement("p");
   line.className = "g-hello";
-  line.textContent = name ? hello + ", " + name : hello;
+  line.textContent = hello(name);
   const date = document.createElement("p");
   date.className = "g-date";
-  date.textContent = now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  date.textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
   // handwriting and typing arrive letter by letter, all within about a second
   if (box.dataset.type === "write" || box.dataset.type === "type") {
     const text = line.textContent;

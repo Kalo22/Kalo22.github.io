@@ -153,8 +153,7 @@ addEventListener("wheel", e => {
   // sideways, pinching to zoom, a zoomed page, the menu and the category bar are left to the browser
   if (!byPost() || !mouse.matches || e.ctrlKey || e.metaKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY) ||
     visualViewport.scale > 1.01 || document.body.classList.contains("menu-open") || e.target.closest?.("#nav, #menu")) return;
-  // the opening animation has taken it, or the greeting still covers the page
-  if (e.defaultPrevented) return;
+  // the greeting still covers the page
   e.preventDefault();
   if (document.getElementById("greeting")) return;
   // some browsers count in lines or pages, not pixels
@@ -424,6 +423,6 @@ addEventListener("scroll", () => {
   const h = document.documentElement;
   bar.style.transform = "scaleX(" + (scrollY / Math.max(1, h.scrollHeight - innerHeight)) + ")";
   toTop.hidden = scrollY < 600;
-  // on wide screens a strip behind the logo comes in once the header has nearly scrolled by
-  document.body.classList.toggle("scrolled", scrollY > title.parentElement.offsetHeight - 64);
+  // the header and the logo show only at the very top
+  document.body.classList.toggle("scrolled", scrollY > 8);
 }, { passive: true });

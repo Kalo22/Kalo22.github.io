@@ -66,8 +66,12 @@ export function renderMenu(categories, hasNews, current) {
   gear.append(drawing([["scurrentColor", GEAR]], 24, 1.7));
   foot.append(mine, gear);
   menu.replaceChildren(list, foot);
-  // the theme's personal line under the date
-  const s = getSettings();
-  sizeName(s.name.trim());
-  document.getElementById("detail").textContent = themeOf(s.theme).detail(s.name.trim());
+  // the greeting at the top of the news pages
+  const name = getSettings().name.trim();
+  sizeName(name);
+  sayHello(name);
 }
+
+const sayHello = name => { document.getElementById("detail").textContent = hello(name.slice(0, 40)); };
+// an app left open overnight must not still say "Good evening"
+document.addEventListener("visibilitychange", () => { if (!document.hidden) sayHello(getSettings().name.trim()); });
