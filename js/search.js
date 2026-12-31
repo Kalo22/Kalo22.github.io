@@ -1,0 +1,99 @@
+// The search window: the latest stories of all categories, two to a row, each a photo and a title.
+// News text is set with textContent only.
+import { el, button } from "./settings.js";
+import { openWindow } from "./window.js";
+
+const STEP = 12;
+const isHttps = u => typeof u === "string" && u.startsWith("https://");
+const fold = text => String(text || "").normalize("NFC").toLocaleLowerCase();
+
+// gives the categories, the stories loaded so far and the way to load more; set by app.js
+let source = null;
+export const setSource = give => { source = give; };
+
+// title matches first; a story in two categories is listed once
+function find(words, categories, stories) {
+  const seen = new Set(), inTitle = [], elsewhere = [];
+  for (const c of categories) {
+    for (const i of stories.get(c.key) || []) {
+      const id = i.url || i.title;
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const title = fold(i.title), all = title + "\n" + fold(i.summary) + "\n" + fold(i.source);
+      if (words.every(w => title.includes(w))) inTitle.push(i);
+      else if (words.every(w => all.includes(w))) elsewhere.push(i);
+    }
+  }
+  return [...inTitle, ...elsewhere];
+}
+
+function result(i) {
+  const a = el("a", "found");
+  if (isHttps(i.url)) { a.href = i.url; a.target = "_blank"; a.rel = "noopener"; }
+  const picture = el("span", "found-pic");
+  if (isHttps(i.image)) {
+    const img = el("img");
+    img.alt = ""; img.decoding = "async"; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+    img.addEventListener("error", () => img.remove());
+    img.src = i.image;
+    picture.append(img);
+  }
+  const title = el("span", "found-title", i.title);
+  if (i.lang) title.lang = i.lang;
+  a.append(picture, title);
+  const item = el("li");
+  item.append(a);
+  return item;
+}
+
+export function openSearch() {
+  const field = el("input", "win-field");
+  field.type = "search";
+  field.placeholder = "Search the news";
+  field.setAttribute("aria-label", "Search the news");
+  field.enterKeyHint = "search";
+  field.autocomplete = "off";
+  const body = openWindow("search", "Search", field);
+  const status = el("p", "win-note"), list = el("ul", "found-list");
+  status.setAttribute("role", "status");
+  const more = button("win-more", "Show more");
+  body.append(status, list, more);
+
+  const { categories, stories, load } = source();
+  const made = new Map(); // story -> its row, so that a photo is not fetched twice
+  let shown = STEP, loading = true;
+  const draw = () => {
+    const words = fold(field.value).split(/\s+/).filter(Boolean);
+    const found = words.length ? find(words, categories, stories) : [];
+    // a row that has the focus keeps it when the list is filled again, as when another file arrives
+    const held = list.contains(document.activeElement) ? document.activeElement : null;
+    list.replaceChildren(...found.slice(0, shown).map(i => made.get(i) || made.set(i, result(i)).get(i)));
+    if (held?.isConnected) held.focus({ preventScroll: true });
+    more.hidden = found.length <= shown;
+    const failed = categories.filter(c => stories.get(c.key) === null).map(c => c.label);
+    const text = [];
+    if (loading) text.push("Loading the stories…");
+    if (words.length && found.length) text.push(found.length === 1 ? "1 story" : found.length + " stories");
+    else if (words.length && !loading) text.push("No stories match.");
+    else if (!words.length && !loading) text.push("Type a word to search today's stories.");
+    if (failed.length) text.push("Could not load: " + failed.join(", ") + ".");
+    // unchanged text is left alone, so that a screen reader does not repeat it
+    if (status.textContent !== text.join(" · ")) status.textContent = text.join(" · ");
+  };
+
+  field.addEventListener("input", () => { shown = STEP; body.scrollTop = 0; draw(); });
+  // the Search key of a phone's keyboard puts the keyboard away
+  field.addEventListener("keydown", e => { if (e.key === "Enter") field.blur(); });
+  more.addEventListener("click", () => {
+    const first = shown;
+    shown += STEP;
+    draw();
+    list.children[first]?.querySelector("a[href]")?.focus({ preventScroll: true });
+  });
+
+  // a file that failed before is tried again
+  const missing = categories.filter(c => !Array.isArray(stories.get(c.key)));
+  missing.forEach(c => stories.delete(c.key));
+  Promise.all(missing.map(c => load(c.key).then(draw))).then(() => { loading = false; draw(); });
+  draw();
+}
