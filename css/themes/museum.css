@@ -34,13 +34,11 @@
 [data-theme="museum"] #nav { margin-top: 8px; }
 [data-theme="museum"] #pill { top: auto; bottom: 0; height: 3px; }
 [data-theme="museum"] #nav a.on { color: var(--link); font-weight: 600; }
-/* the menu is the floor guide: a plan of rooms with doorways, the entrance hall across the top */
+/* the menu is the floor guide: a plan of rooms with doorways, in rows */
 [data-theme="museum"] #menu { border: 1px solid #2b2420; border-radius: 2px; box-shadow: 0 20px 50px rgba(30,20,10,.4); }
 [data-theme="museum"] .menu-list { gap: 3px; padding: 3px; }
 [data-theme="museum"] #menu .menu-list a { position: relative; gap: 3px; min-height: 66px; padding: 8px 4px 10px; color: var(--text); border: 0; border-radius: 0;
   background: #e8e3d9; box-shadow: 0 0 0 3px #2b2420; }
-[data-theme="museum"] #menu .menu-list a:first-child { grid-column: 1 / -1; }
-@media (orientation: landscape) and (max-height: 500px) { [data-theme="museum"] #menu .menu-list a:first-child { grid-column: auto; } }
 /* a doorway in the wall under each room */
 [data-theme="museum"] #menu .menu-list a::after { content: ""; position: absolute; z-index: 1; left: calc(50% - 13px); bottom: -3px; width: 26px; height: 3px; background: #e8e3d9; }
 [data-theme="museum"] #menu .menu-list a:hover { background: #fff; }
@@ -80,4 +78,3 @@
 
 /* the logo stands on the dark header */
 [data-theme="museum"] :is(#logo, #logo svg) { color: #f8f3ea; }
-[data-theme="museum"] #logo .ring { fill: #e3b552; }
