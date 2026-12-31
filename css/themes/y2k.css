@@ -16,21 +16,19 @@
 /* the welcome box */
 [data-theme="y2k"] #detail { margin-top: 20px; padding: 12px 14px; color: #000080; background: #fffbe0;
   border: 3px ridge #d4d0c8; font: 700 1.15rem/1.4 var(--display); }
-[data-theme="y2k"] #menu-button { color: #101040; background: #d4d0c8; border: 3px outset #eeeade; }
+[data-theme="y2k"] #menu-button, [data-theme="y2k"] #bubbles a:not([aria-current]) { color: #101040; background: #d4d0c8; border: 3px outset #eeeade; }
 [data-theme="y2k"] #menu-button:active { border-style: inset; }
 [data-theme="y2k"] #nav { background: #d4d0c8; border: 3px outset #eeeade; }
 [data-theme="y2k"] #nav a { color: #0000cc; text-decoration: underline; }
 [data-theme="y2k"] #nav a.on { color: #fff; }
 /* the menu is a bevelled list of links */
 [data-theme="y2k"] #menu { gap: 6px; padding: 6px; background: #d4d0c8; border: 3px outset #eeeade; border-radius: 0; }
-[data-theme="y2k"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; background: #fff; border: 2px inset #eeeade; padding: 4px; }
-[data-theme="y2k"] #menu .menu-list a { justify-content: flex-start; gap: 8px; flex-wrap: wrap; color: #0000cc; text-decoration: underline; }
-[data-theme="y2k"] #menu .menu-list a::before { content: ""; flex: none; border: 5px solid transparent; border-left: 8px solid #c25a00; margin-right: -4px; }
+[data-theme="y2k"] .menu-list { gap: 4px; background: #fff; border: 2px inset #eeeade; padding: 4px; font-size: .74rem; }
+/* bevelled buttons with blue links */
+[data-theme="y2k"] #menu .menu-list a { min-height: 56px; padding-inline: 1px; color: #0000cc; text-decoration: underline; background: #eeeade; border: 3px outset #fff; border-radius: 0; }
+[data-theme="y2k"] #menu .menu-list a::before { content: ""; flex: none; border: 5px solid transparent; border-left: 8px solid #c25a00; margin-right: -3px; }
 [data-theme="y2k"] #menu .menu-list a:hover { color: #c00000; background: #fffbe0; }
-[data-theme="y2k"] #menu .menu-list a[aria-current] { color: #000; background: #ffe14d; text-decoration: none; }
-[data-theme="y2k"] .menu-foot { border: 0; }
-[data-theme="y2k"] #menu .menu-foot a { color: #0000cc; text-decoration: underline; background: #eeeade; border: 3px outset #fff; }
-[data-theme="y2k"] #menu .menu-foot a[aria-current] { color: #000; border-style: inset; }
+[data-theme="y2k"] #menu .menu-list a[aria-current] { color: #000; background: #ffe14d; border-style: inset; text-decoration: none; }
 [data-theme="y2k"] h2 { padding: 8px 12px; gap: 12px; font-size: 1.15rem; font-weight: 700; color: #fff; background: var(--fill);
   border: 2px outset #d4d0c8; }
 [data-theme="y2k"] h2::after { height: 14px; background: repeating-linear-gradient(0deg, rgba(255,255,255,.55) 0 2px, transparent 2px 4px); }

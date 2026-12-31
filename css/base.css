@@ -122,37 +122,60 @@ article p { margin: 0; font-size: .97rem; color: var(--muted); overflow-wrap: an
 footer { text-align: center; font-size: .85rem; padding: 0 16px calc(84px + env(safe-area-inset-bottom)); color: var(--muted); }
 main :is(a, button, input) { scroll-margin-bottom: 72px; }
 
-/* menu: a bubble that grows from the button */
+/* menu: a panel that grows from the button, with round bubbles in a row beside it */
 [hidden] { display: none !important; }
 #menu { position: fixed; z-index: 8; bottom: calc(var(--foot) + 56px); right: calc(var(--edge-r) - 6px);
         width: min(380px, calc(100% - 12px)); max-height: calc(100% - max(10px, env(safe-area-inset-top)) - var(--foot) - 118px);
         display: flex; flex-direction: column; gap: 10px; padding: 10px;
-        visibility: hidden; clip-path: circle(0 at calc(100% - 30px) 100%);
-        transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s .35s; }
-#menu a { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex: none; min-width: 0; min-height: 44px;
-          padding: 4px 12px; text-decoration: none; overflow-wrap: anywhere; }
-.menu-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 2px 6px;
-             min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
-.menu-foot { display: flex; align-items: center; gap: 6px; flex: none; padding-top: 10px; }
-#menu .gear { justify-content: center; width: 48px; min-height: 48px; padding: 0; }
-#menu .gear svg { width: 24px; height: 24px; }
-#menu .me { flex: 1; justify-content: flex-start; gap: 8px; padding: 4px 6px; font-size: .9rem; line-height: 1.35; font-weight: 700; }
+        visibility: hidden; opacity: 0; transform: scale(.12); transform-origin: calc(100% - 30px) calc(100% + 32px);
+        transition: transform .28s cubic-bezier(.4,0,.7,.2), opacity .22s ease-in .06s, visibility 0s .28s; }
+#menu a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; min-height: 62px;
+          padding: 8px 4px; text-align: center; text-decoration: none; overflow-wrap: anywhere; line-height: 1.25; }
+.menu-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); grid-auto-rows: max-content; align-content: start;
+             gap: 6px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; font-size: .82rem; }
+.menu-list .label { max-width: 100%; }
+/* a photo shows only once it is in */
+.menu-list img { display: none; width: 56px; height: 56px; flex: none; border-radius: 50%; object-fit: cover; }
+.menu-list .pictured img { display: block; }
 .menu-open { overflow: hidden; }
-.menu-open #menu { visibility: visible; clip-path: circle(150% at calc(100% - 30px) 100%);
-                   transition: clip-path .35s cubic-bezier(.5,0,.3,1), visibility 0s; }
+.menu-open #menu { visibility: visible; opacity: 1; transform: none;
+                   transition: transform .42s cubic-bezier(.2,1.25,.4,1), opacity .18s, visibility 0s; }
+/* the bubbles come out of the button one after another, the nearest first */
+#bubbles { position: fixed; z-index: 9; bottom: var(--foot); right: calc(var(--edge-r) + 56px); display: flex; gap: 8px; pointer-events: none; }
+#bubbles .bubble { display: grid; place-items: center; text-decoration: none; width: 48px; height: 48px; padding: 0; overflow: hidden; border-radius: 50%; cursor: pointer;
+                   pointer-events: auto; visibility: hidden; opacity: 0; transform: translateX(32px) scale(.3);
+                   transition: transform .22s ease-in, opacity .18s, visibility 0s .22s; }
+.menu-open #bubbles .bubble { visibility: visible; opacity: 1; transform: none;
+                              transition: transform .4s cubic-bezier(.3,1.6,.5,1), opacity .2s, visibility 0s; }
+.menu-open #bubbles .bubble:nth-last-child(1) { transition-delay: .06s, .06s, 0s; }
+.menu-open #bubbles .bubble:nth-last-child(2) { transition-delay: .12s, .12s, 0s; }
+.menu-open #bubbles .bubble:nth-last-child(3) { transition-delay: .18s, .18s, 0s; }
+.menu-open #bubbles .bubble:nth-last-child(4) { transition-delay: .24s, .24s, 0s; }
+.bubble svg { width: 26px; height: 26px; }
+.bubble .avatar svg { width: 100%; height: 100%; }
+#bubbles .avatar { width: 38px; height: 38px; border-radius: 50%; }
+/* meanwhile the category bar leaves to the left */
+html[data-theme] #nav { transition: transform .4s cubic-bezier(.3,1.2,.5,1), opacity .25s, visibility 0s, box-shadow .4s, border-color .4s; }
+html[data-theme] body.menu-open #nav { visibility: hidden; opacity: 0; transform: translateX(-100vw);
+  transition: transform .35s cubic-bezier(.5,0,.7,.4), opacity .3s ease-in, visibility 0s .35s; }
 #shade { position: fixed; inset: 0; z-index: 7; display: none; }
 .menu-open #shade { display: block; }
 #menu-button { color: var(--text); background: var(--card2); border: 1px solid var(--line); border-radius: var(--radius);
                position: fixed; bottom: var(--foot); right: var(--edge-r); z-index: 9; width: 48px; height: 48px;
                display: grid; place-items: center; cursor: pointer; }
 #menu-button span, #menu-button span::before, #menu-button span::after { display: block; width: 18px; height: 2px; background: currentColor; }
-#menu-button span { position: relative; }
-#menu-button span::before, #menu-button span::after { content: ""; position: absolute; left: 0; top: -6px; transition: transform .3s, top .3s; }
+/* to a cross: the outer lines meet, then turn. Closing goes the other way round */
+#menu-button span { position: relative; transition: transform .4s cubic-bezier(.3,1.5,.5,1), background-color .1s .16s; }
+#menu-button span::before, #menu-button span::after { content: ""; position: absolute; left: 0; top: -6px;
+  transition: transform .2s ease-in, top .18s ease-out .18s; }
 #menu-button span::after { top: 6px; }
-/* open: the three lines become a cross */
-.menu-open #menu-button span { background: transparent; }
-.menu-open #menu-button span::before { top: 0; transform: rotate(45deg); background: var(--text); }
-.menu-open #menu-button span::after { top: 0; transform: rotate(-45deg); background: var(--text); }
+#menu-button { transition: scale .15s; }
+#menu-button:active { scale: .9; }
+.menu-open #menu-button span { background: transparent; transform: rotate(90deg); transition: transform .5s cubic-bezier(.3,1.5,.5,1), background-color .1s .1s; }
+.menu-open #menu-button span::before, .menu-open #menu-button span::after { top: 0; background: var(--text);
+  transition: top .16s ease-in, transform .34s cubic-bezier(.3,1.8,.5,1) .14s; }
+.menu-open #menu-button span::before { transform: rotate(45deg); }
+.menu-open #menu-button span::after { transform: rotate(-45deg); }
 #title:focus { outline: none; }
 @media (max-width: 959px) {
   main { padding-bottom: 32px; }
@@ -167,8 +190,8 @@ main :is(a, button, input) { scroll-margin-bottom: 72px; }
   #logo { position: fixed; left: 24px; width: 220px; justify-content: flex-start; white-space: nowrap; }
   #logo span { display: block; }
   #menu-button { border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-  #menu { width: min(580px, calc(100% - 48px)); padding: 14px; }
-  #menu .menu-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #menu { width: min(720px, calc(100% - 48px)); padding: 14px; }
+  #menu .menu-list { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
   /* the bar stops before the back-to-top button, in the other corner */
   html[data-theme] #nav { max-width: calc(100% - 2 * var(--edge) - 112px); }
   #to-top { display: grid; place-items: center; position: fixed; left: 24px; bottom: var(--foot); z-index: 6; width: 48px; height: 48px;
@@ -177,6 +200,13 @@ main :is(a, button, input) { scroll-margin-bottom: 72px; }
   #to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 }
 @keyframes arrive { from { opacity: 0; transform: translateY(10px); } }
+
+/* a phone held sideways: the menu is wider and uses the height up to the top, so that more of it shows */
+@media (orientation: landscape) and (max-height: 500px) {
+  #menu { width: min(640px, calc(100% - 72px)); max-height: calc(100% - var(--foot) - 64px); padding: 8px; }
+  #menu .menu-list a { min-height: 52px; padding-block: 5px; }
+  .menu-list img { width: 40px; height: 40px; }
+}
 
 /* the header's text is on the right, in every theme and on every page; the logo has the room on the left */
 html:root[data-theme] body header { display: flex; flex-flow: row wrap; justify-content: flex-end; align-content: center; align-items: center;
@@ -386,13 +416,14 @@ small { display: block; font-size: .72rem; line-height: 1.3; }
 #menu a { color: var(--muted); border-radius: var(--radius); }
 #menu a:hover { color: var(--text); background: var(--card2); }
 #menu a[aria-current] { color: var(--on-accent); font-weight: 600; background: var(--fill); }
-#menu .me { color: var(--text); }
-#menu small { color: inherit; }
+#menu .menu-list a { border: 1px solid var(--line); border-radius: min(var(--radius), 18px); }
+#menu small { color: inherit; font-size: .66rem; }
 /* the focus ring is drawn inside the link: the scrolling list would cut it off outside */
 #menu a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
-/* keeps the picture apart from a highlighted row of the same colour */
-#menu a[aria-current] .avatar { box-shadow: 0 0 0 2px var(--on-accent); }
-.menu-foot { border-top: 1px solid var(--line); }
+#bubbles .bubble { color: var(--text); background: var(--card2); border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+#bubbles a[aria-current] { color: var(--on-accent); background: var(--fill); }
+/* keeps the picture apart from a bubble of the same colour */
+#bubbles a[aria-current] .avatar { box-shadow: 0 0 0 2px var(--on-accent); }
 #shade { background: rgba(0,0,0,.6); }
 
 /* settings, profile, picker and messages */

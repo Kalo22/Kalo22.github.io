@@ -69,9 +69,9 @@
 [data-theme="colour"] #nav a[href="#top"].on { background: #f6f6f8; }
 /* the menu is a wall of colour blocks */
 [data-theme="colour"] #menu { border-radius: 30px; background: #16161d; box-shadow: 0 24px 60px rgba(0,0,0,.7); }
-[data-theme="colour"] .menu-list { display: grid; gap: 7px; }
-[data-theme="colour"] #menu .menu-list a { flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 0; min-height: 68px;
-  padding: 8px 10px 10px; color: #0e0e12; font-weight: 800; line-height: 1.25; background: var(--tint); border-radius: 18px; }
+[data-theme="colour"] .menu-list { display: grid; gap: 7px; font-size: .76rem; }
+[data-theme="colour"] #menu .menu-list a { justify-content: flex-end; align-items: flex-start; gap: 0; min-height: 68px; text-align: left; border: 0;
+  padding: 8px 6px 10px; color: #0e0e12; font-weight: 800; line-height: 1.25; background: var(--tint); border-radius: 18px; }
 [data-theme="colour"] #menu .menu-list a:first-child { grid-column: 1 / -1; min-height: 52px; background: #f6f6f8; }
 [data-theme="colour"] #menu .menu-list a:hover { filter: brightness(1.1); }
 /* the open block turns dark inside a ring of its own colour */
