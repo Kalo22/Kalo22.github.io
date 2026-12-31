@@ -1,65 +1,53 @@
 {
   "category": "gaming",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "GTA 6 Lawsuit Documents Show Rockstar Told Actor His Likeness Would Not Be Used",
-      "summary": "Actor George Anthony Richardson is suing Rockstar Games, saying the company used his likeness for the GTA 6 character Boobie Ike without permission. Newly surfaced court documents include a June 29, 2026 email from Rockstar's casting director saying his likeness is not used in the project and he was never scanned, so only his voice appears. The documents were reported by the New York Post.",
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "summary": "Owlcat Games has delayed its role-playing game Warhammer 40,000: Dark Heresy by four weeks. The studio says it needs more time to polish the game.",
+      "topic": "Game delay",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "published": "2026-12-30T19:12+02:00",
+      "image": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "colour": "#ac3828"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "gaming",
+      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "summary": "Eurogamer has named Grand Theft Auto 6 its game of the year for 2026. Its reviewers called the game astounding because it combines many separate things, each executed surprisingly well.",
       "topic": "GTA 6",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
-      "published": "2026-12-30T01:22+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
-      "colour": "#361b3b"
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "published": "2026-12-31T13:32+02:00"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "Elden Ring Movie Has Finished Filming and Is Set for March 2028",
-      "summary": "The Elden Ring movie, directed by Alex Garland, has wrapped filming and is planned for release on March 3, 2028. Production began in spring 2026, and the cast includes Kit Connor, Nick Offerman and Cailee Spaeny. George R.R. Martin, who co-wrote the game, wrote on his blog that he felt \"hopeful\" about the project.",
-      "topic": "Elden Ring film",
+      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "summary": "Michael Jai White, who plays Kordell Grant in GTA 6, has clarified his comments that video games are a waste of time. In a Vlad TV interview he said he has no interest in playing games and sees no benefit in them for himself, while not judging others.",
+      "topic": "GTA 6 actor",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions",
-      "published": "2026-12-30T12:24+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/30/elden-ring-again-1798626227309.jpg",
-      "colour": "#132d35"
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "published": "2026-12-31T13:02+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
+      "colour": "#202338"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "GTA 6 Fans Study Cut Content for Clues About Future Single-Player DLC",
-      "summary": "Fans are examining features and locations cut from GTA 6 to predict possible future content. One community member noted that some electrical infrastructure in the Florida Keys leads nowhere, which could suggest a planned area that was dropped. Early assets for a cut city, Sundown Beach, were also found in the game files and shared by the GTA Wiki account.",
-      "topic": "GTA 6",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
-      "published": "2026-12-30T11:36+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg",
-      "colour": "#3fa798"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "gaming",
-      "title": "Pokémon Go 'New Year's 2027' Event Runs Until January 4",
-      "summary": "The Pokémon Go New Year's 2027 event runs from December 29 to January 4 and has no boosted spawns. Players must choose one of three branching Timed Research paths, featuring Abra, Aipom or Popplio, each with different tasks and rewards. Rewards include a Galarian Mr. Mime encounter and 5 Rare Candy.",
-      "topic": "Pokémon Go",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
-      "published": "2026-12-29T20:58+02:00",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg?w=1000",
-      "colour": "#1f0e41"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "gaming",
-      "title": "Fan-Made Game of Thrones Mod for Bannerlord Taken Offline",
-      "summary": "Realm of Thrones, a fan-made Game of Thrones conversion for Mount and Blade II: Bannerlord, has been removed from Nexus Mods and ModDB, and its Discord server has shut down. No official reason has been given, but moderators suspect a legal threat from HBO and Warner Bros. Members of the community say the mod's Patreon page and a dispute within the community may have led to the complaint.",
-      "topic": "Game mods",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
-      "published": "2026-12-29T19:47+02:00"
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "summary": "The creator of Game UI Database, a long-standing resource for game developers, is in conflict with a copycat site. The rival is an AI-generated \"alternative\" built for AI users.",
+      "topic": "Game UI copycat",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "published": "2026-12-31T05:06+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
+      "colour": "#5c5861"
     }
   ]
 }

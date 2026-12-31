@@ -1,67 +1,67 @@
 {
   "category": "cinema",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "‘Dune: Part Three’ Set to Open in China on Schedule After Two Weeks of Uncertainty",
-      "summary": "An official notice issued on December 29 by the government-run China Movie Data Information Network confirmed that the film will open in mainland China on December 31. The release followed nearly two weeks of doubt after advance screenings and the Beijing premiere were cancelled over costume designer Jacqueline West's remarks linking star Timothée Chalamet's robes to the Dalai Lama. The film is scheduled to run in Chinese cinemas through January 30, 2027.",
-      "topic": "Dune: Part Three",
+      "title": "South Korea's 2026 cinema attendance rebounds 11.9%, with local films gaining share",
+      "summary": "According to the Korean Film Council's KOBIS data, South Korean cinema attendance reached about 118.6 million admissions through Dec. 30, up 11.9% on 2025, and revenue rose 17.5% to KRW1.230 trillion. Korean films drew about 55.9 million admissions, up 28.4%, lifting their market share to 47.1%. The historical epic \"The King's Warden\" drew 16.9 million admissions, the second-most-attended film in South Korean box office history.",
+      "topic": "South Korea box office",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
-      "published": "2026-12-30T10:32+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB127.jpg",
-      "colour": "#775f4a"
+      "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
+      "published": "2026-12-31T14:44+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/02/The-Kings-Warden.jpg",
+      "colour": "#3a3028"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "French Cinema Admissions Reach 189.8 Million in 2026, the Best Year Since 2019",
-      "summary": "French cinemas sold 189.8 million tickets in 2026, an 18.9 percent increase on 2025, according to the national film body CNC. Hollywood blockbusters such as Spider-Man: Brand New Day, The Odyssey and Avengers: Doomsday helped drive the rebound, alongside local hits. French titles took 40.5 percent of admissions, while US movies took 44.1 percent.",
-      "topic": "French box office",
+      "title": "Spain's 2026 box office rises 35% to a record for local films",
+      "summary": "According to Rentrak Spain's provisional figures through Dec. 30, Spanish box office rose 35% to €613 million, and admissions reached 85.5 million, up 31%. Spanish films took a record €137 million, and \"La Bola Negra\" became the second-highest-grossing local film of all time in Spain with €42.5 million.",
+      "topic": "Spain box office",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
+      "published": "2026-12-31T13:14+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/09-La-Bola-Negra-2.jpg",
+      "colour": "#655035"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "cinema",
+      "title": "Italy's 2026 box office reaches about $696 million, its best result since 2016",
+      "summary": "According to the national compiler Cinetel's preliminary report, Italian cinema admissions rose about 25% to more than 85.5 million in 2026, with grosses of roughly €658 million ($696 million), up about 32%. Italian-produced films had their best year in a decade, with a market share above 26.5%, and \"The Odyssey\" was among the top titles.",
+      "topic": "Italy box office",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
+      "published": "2026-12-31T12:40+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg",
+      "colour": "#282222"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "cinema",
+      "title": "Dune: Part Three passes $400 million worldwide, faster than its predecessor",
+      "summary": "Warner Bros. and Legendary's \"Dune: Part Three\" had grossed $405 million worldwide and $180 million domestically by Tuesday, 13 days after its Dec. 18 domestic release. It reached $400 million two days faster than \"Dune: Part Two\" did at the same point in its run.",
+      "topic": "Dune film",
       "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/france-box-office-hits-post-pandemic-high-film-movies-2026-1236787304/",
-      "published": "2026-12-30T12:35+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/DeGaulle_Odyssey_SpiderMan_Marsupilami.jpg?w=1440&h=810&crop=1",
-      "colour": "#4b3023"
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/",
+      "published": "2026-12-30T22:44+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/rev-1-DUN3-T1-0050rv3_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1",
+      "colour": "#3f2f30"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "HBO’s ‘Harry Potter’ Series Sets Record for HBO and HBO Max Premiere Viewing",
-      "summary": "HBO said the first episode of ‘Harry Potter and the Philosopher’s Stone’ drew 46.8 million viewers globally across its first three days, counting both HBO and HBO Max. That is the biggest three-day premiere for either service, beating the previous record of 28.8 million set by the ‘House of the Dragon’ debut. The second episode also drew 43.1 million viewers.",
-      "topic": "Harry Potter series",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
-      "published": "2026-12-29T22:27+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Harry-actor-Dominic-Mclaughlin.jpg?w=650",
-      "colour": "#5a1d21"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "cinema",
-      "title": "Francesca Eastwood Shares Tribute and Last Photo of Father Clint Eastwood, Who Died Aged 96",
-      "summary": "Clint Eastwood died on December 22 at the age of 96 of natural causes at his ranch in Carmel, California. His daughter Francesca Eastwood marked his death with an Instagram tribute, posting the last photo she took of him on a film camera he had given her. She wrote that he 'belongs to the whole world' and described his kindness and sense of humour.",
-      "topic": "Clint Eastwood",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/",
-      "published": "2026-12-29T21:53+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Francesca-and-Clint-Eastwood-Main-2026.jpg?w=1296&h=730&crop=1",
-      "colour": "#56496d"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "cinema",
-      "title": "‘Friday the 13th’ Rights Owner Sues Paramount Over Missing Franchise Revenue",
-      "summary": "Horror Inc., the company that owns the rights to the first eight Friday the 13th films, filed a 32-page complaint on December 22 in Los Angeles County Superior Court. It accuses Paramount Pictures of leaving nearly $77 million in gross receipts off the profit statements used to calculate Horror Inc.'s share. The company says Paramount classified streaming income as home video income, and the suit alleges wider accounting misconduct.",
-      "topic": "Friday the 13th lawsuit",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/friday-the-13th-franchise-owners-sue-paramount-lawsuit-1236787144/",
-      "published": "2026-12-30T03:07+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2018/10/friday_the_13th_the_new_blood_still.jpg?w=1296&h=730&crop=1",
-      "colour": "#142631"
+      "title": "India's censor board refuses certificate for Robert Eggers' horror film Werwulf",
+      "summary": "India's Central Board of Film Certification has refused to certify Robert Eggers' \"Werwulf\", blocking its planned Jan. 1 release in the country. Its chair said an examination committee found multiple violations of certification guidelines, and the applicant accepted the recommendations and closed the application. According to ANI, citing unnamed sources, the objections concerned depictions of satanism and cannibalism, along with extreme violence.",
+      "topic": "Werwulf censorship",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+      "published": "2026-12-31T10:37+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/09-Werwulf-1.jpg",
+      "colour": "#1f2124"
     }
   ]
 }
