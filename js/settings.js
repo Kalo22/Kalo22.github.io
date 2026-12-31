@@ -141,11 +141,15 @@ function scrolling(panel, changed) {
 }
 
 function about(panel) {
+  const link = el("a", "", "About SourceLens"), more = el("p");
+  link.href = "about/";
+  more.append(link);
   panel.append(
     el("p", "", "SourceLens collects the news every weekday morning. Each story is a short summary with a link to the publisher."),
     el("p", "", "Your settings, name and photo are saved on this device only."),
     el("p", "", "If you turn on notifications, the maker of your browser, such as Apple or Google, delivers them. You save a code for this device on GitHub."),
-    el("p", "", "Story photos load straight from the publishers' own sites."));
+    el("p", "", "Story photos load straight from the publishers' own sites."),
+    more);
 }
 
 export const SETTINGS_PAGES = { categories: "Categories", bulgarian: "Bulgaria news", themes: "Themes", greeting: "Greeting", scrolling: "Scrolling", notifications: "Notifications", about: "About" };

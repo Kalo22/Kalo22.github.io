@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- no script runs here; only this site's own files load -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0a08">
+<title>SourceLens: a personalised news feed from many sources</title>
+<meta name="description" content="SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.">
+<link rel="canonical" href="https://kalo22.github.io/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SourceLens">
+<meta property="og:title" content="SourceLens: a personalised news feed from many sources">
+<meta property="og:description" content="SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.">
+<meta property="og:url" content="https://kalo22.github.io/about/">
+<meta property="og:image" content="https://kalo22.github.io/about/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SourceLens logo and the words: your news, from many sources">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SourceLens: a personalised news feed from many sources">
+<meta name="twitter:description" content="SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.">
+<meta name="twitter:image" content="https://kalo22.github.io/about/share.png">
+<meta name="twitter:image:alt" content="SourceLens logo and the words: your news, from many sources">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="stylesheet" href="about.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://kalo22.github.io/#website",
+   "url": "https://kalo22.github.io/",
+   "name": "SourceLens",
+   "description": "SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://kalo22.github.io/#app",
+   "name": "SourceLens",
+   "url": "https://kalo22.github.io/",
+   "description": "SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.",
+   "applicationCategory": "NewsApplication",
+   "operatingSystem": "Any with a modern web browser",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "image": "https://kalo22.github.io/about/share.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kalo22.github.io/about/#questions",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is SourceLens?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SourceLens is a personalised news feed that collects stories from many different sources and shows each one as a short summary. It runs in your web browser. You can also add it to your home screen or computer like an app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who writes the summaries?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An AI model, Claude from Anthropic, chooses the stories and writes the summaries. It works from the headline and a short part of each article. No person checks the summaries before they appear. AI can make mistakes, so open the original article for anything that matters to you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is SourceLens objective?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SourceLens is built to report facts, not opinions. The AI is told to state only what the source says, to leave out opinion columns, reviews and adverts, and to use a surprising claim only if a second source reports it. Every story names its source and links to it. No method removes all bias, so compare sources when a story matters."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is my news feed personalised?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You choose the categories, their order and how many stories each one shows. SourceLens does not study what you read to decide what to show. Everyone who picks a category gets the same stories in it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often is the news updated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SourceLens is updated on weekday mornings, Sofia time. There are no updates on Saturday or Sunday. The timing can vary. A quiet category may show stories from an earlier day, and they say so."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, you do not need an account. Open the app and choose your categories."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is SourceLens free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, SourceLens is free to use. It has no subscription and no adverts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does SourceLens store on my device?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your settings, name and picture are saved on your device only. The app also keeps a copy of its own files and of the news it has loaded, so it can open offline. SourceLens has no analytics or tracking code. Story photos load directly from the publishers’ websites, and the site is hosted on GitHub Pages, so those services receive the usual technical details of a visit, such as your internet address. If you turn on notifications, your browser's maker, such as Apple or Google, delivers them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I read the news offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, SourceLens opens offline and shows the news it has already loaded. New stories, original articles and most photos need an internet connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages does SourceLens use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SourceLens is in English, and the Bulgaria news can also be read in Bulgarian. You switch between the two languages in the Bulgaria section or in Settings."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><svg viewBox="0 0 100 100" aria-hidden="true"><clipPath id="iris"><circle cx="50" cy="50" r="37"/></clipPath><g clip-path="url(#iris)"><g transform="rotate(0 50 50)"><path class="blade" d="M34.36 18.35L33.9 18.71L33.73 18.95L33.56 19.36L33.53 19.66L33.58 20.09L33.84 20.62L35.71 22.53L38.17 24.84L40.7 27.01L43.34 29.08L46.09 31.04L48.92 32.88L58.79 38.61L59.34 38.8L59.91 38.77L60.31 38.6L60.74 38.22L60.89 37.97L61.02 37.56L61.28 34.56L61.55 32.24L62.31 27.62L63.35 23.05L64.49 18.96L64.47 18.52L64.39 18.24L64.25 17.98L63.96 17.65L63.1 17.22L60.67 16.35L58.59 15.76L56.88 15.38L54.76 15.02L53.02 14.83L51.29 14.72L49.14 14.71L47.39 14.8L45.26 15.02L43.53 15.3L41.43 15.76L39.74 16.22L37.71 16.91L36.08 17.56z"/></g><g transform="rotate(60 50 50)"><path class="blade" d="M34.36 18.35L33.9 18.71L33.73 18.95L33.56 19.36L33.53 19.66L33.58 20.09L33.84 20.62L35.71 22.53L38.17 24.84L40.7 27.01L43.34 29.08L46.09 31.04L48.92 32.88L58.79 38.61L59.34 38.8L59.91 38.77L60.31 38.6L60.74 38.22L60.89 37.97L61.02 37.56L61.28 34.56L61.55 32.24L62.31 27.62L63.35 23.05L64.49 18.96L64.47 18.52L64.39 18.24L64.25 17.98L63.96 17.65L63.1 17.22L60.67 16.35L58.59 15.76L56.88 15.38L54.76 15.02L53.02 14.83L51.29 14.72L49.14 14.71L47.39 14.8L45.26 15.02L43.53 15.3L41.43 15.76L39.74 16.22L37.71 16.91L36.08 17.56z"/></g><g transform="rotate(120 50 50)"><path class="blade" d="M34.36 18.35L33.9 18.71L33.73 18.95L33.56 19.36L33.53 19.66L33.58 20.09L33.84 20.62L35.71 22.53L38.17 24.84L40.7 27.01L43.34 29.08L46.09 31.04L48.92 32.88L58.79 38.61L59.34 38.8L59.91 38.77L60.31 38.6L60.74 38.22L60.89 37.97L61.02 37.56L61.28 34.56L61.55 32.24L62.31 27.62L63.35 23.05L64.49 18.96L64.47 18.52L64.39 18.24L64.25 17.98L63.96 17.65L63.1 17.22L60.67 16.35L58.59 15.76L56.88 15.38L54.76 15.02L53.02 14.83L51.29 14.72L49.14 14.71L47.39 14.8L45.26 15.02L43.53 15.3L41.43 15.76L39.74 16.22L37.71 16.91L36.08 17.56z"/></g><g transform="rotate(180 50 50)"><path class="blade" d="M34.36 18.35L33.9 18.71L33.73 18.95L33.56 19.36L33.53 19.66L33.58 20.09L33.84 20.62L35.71 22.53L38.17 24.84L40.7 27.01L43.34 29.08L46.09 31.04L48.92 32.88L58.79 38.61L59.34 38.8L59.91 38.77L60.31 38.6L60.74 38.22L60.89 37.97L61.02 37.56L61.28 34.56L61.55 32.24L62.31 27.62L63.35 23.05L64.49 18.96L64.47 18.52L64.39 18.24L64.25 17.98L63.96 17.65L63.1 17.22L60.67 16.35L58.59 15.76L56.88 15.38L54.76 15.02L53.02 14.83L51.29 14.72L49.14 14.71L47.39 14.8L45.26 15.02L43.53 15.3L41.43 15.76L39.74 16.22L37.71 16.91L36.08 17.56z"/></g><g transform="rotate(240 50 50)"><path class="blade" d="M34.36 18.35L33.9 18.71L33.73 18.95L33.56 19.36L33.53 19.66L33.58 20.09L33.84 20.62L35.71 22.53L38.17 24.84L40.7 27.01L43.34 29.08L46.09 31.04L48.92 32.88L58.79 38.61L59.34 38.8L59.91 38.77L60.31 38.6L60.74 38.22L60.89 37.97L61.02 37.56L61.28 34.56L61.55 32.24L62.31 27.62L63.35 23.05L64.49 18.96L64.47 18.52L64.39 18.24L64.25 17.98L63.96 17.65L63.1 17.22L60.67 16.35L58.59 15.76L56.88 15.38L54.76 15.02L53.02 14.83L51.29 14.72L49.14 14.71L47.39 14.8L45.26 15.02L43.53 15.3L41.43 15.76L39.74 16.22L37.71 16.91L36.08 17.56z"/></g><g transform="rotate(300 50 50)"><path class="blade" d="M34.36 18.35L33.9 18.71L33.73 18.95L33.56 19.36L33.53 19.66L33.58 20.09L33.84 20.62L35.71 22.53L38.17 24.84L40.7 27.01L43.34 29.08L46.09 31.04L48.92 32.88L58.79 38.61L59.34 38.8L59.91 38.77L60.31 38.6L60.74 38.22L60.89 37.97L61.02 37.56L61.28 34.56L61.55 32.24L62.31 27.62L63.35 23.05L64.49 18.96L64.47 18.52L64.39 18.24L64.25 17.98L63.96 17.65L63.1 17.22L60.67 16.35L58.59 15.76L56.88 15.38L54.76 15.02L53.02 14.83L51.29 14.72L49.14 14.71L47.39 14.8L45.26 15.02L43.53 15.3L41.43 15.76L39.74 16.22L37.71 16.91L36.08 17.56z"/></g></g><path class="ring" d="M88.25 34.55L89.89 36.58L91.13 38.83L92.17 41.19L93.02 43.65L93.7 46.18L94.2 48.77L94.53 51.4L94.68 54.07L94.65 56.75L94.44 59.45L94.06 62.14L93.5 64.81L92.77 67.45L91.86 70.06L90.78 72.61L89.54 75.09L88.14 77.51L86.58 79.83L84.87 82.07L83.02 84.19L81.03 86.2L78.91 88.09L76.68 89.85L74.33 91.46L71.88 92.93L69.33 94.25L66.71 95.41L64.01 96.4L61.25 97.22L58.44 97.87L55.59 98.34L52.72 98.64L49.83 98.76L46.94 98.7L44.05 98.46L41.18 98.03L38.35 97.44L35.55 96.67L32.81 95.72L30.14 94.61L27.54 93.34L25.02 91.91L22.6 90.32L20.28 88.59L18.07 86.73L15.99 84.73L14.03 82.61L12.22 80.38L10.54 78.04L9.02 75.61L7.64 73.09L6.43 70.5L5.38 67.85L4.5 65.14L3.79 62.38L3.25 59.6L2.88 56.79L2.68 53.97L2.66 51.16L2.81 48.35L3.13 45.57L3.62 42.82L4.27 40.11L5.09 37.46L6.06 34.87L7.18 32.35L8.45 29.92L9.87 27.57L11.41 25.32L13.09 23.18L14.88 21.16L16.79 19.25L18.8 17.47L20.91 15.82L23.11 14.31L25.38 12.95L27.72 11.73L30.13 10.66L32.58 9.74L35.07 8.98L37.59 8.37L40.13 7.92L42.68 7.63L45.23 7.49L47.77 7.51L50.3 7.69L52.79 8.03L55.24 8.51L57.64 9.16L59.98 9.98L59.92 10.22L57.54 9.7L55.14 9.32L52.72 9.09L50.29 9L47.85 9.06L45.43 9.26L43.02 9.6L40.64 10.08L38.29 10.71L35.98 11.47L33.72 12.37L31.51 13.4L29.38 14.56L27.31 15.85L25.33 17.26L23.43 18.78L21.62 20.41L19.92 22.14L18.32 23.98L16.83 25.9L15.46 27.91L14.21 30L13.09 32.16L12.09 34.38L11.23 36.65L10.51 38.97L9.93 41.34L9.48 43.73L9.18 46.14L9.02 48.57L9.01 51L9.14 53.43L9.42 55.85L9.84 58.24L10.4 60.61L11.1 62.94L11.93 65.23L12.9 67.46L14 69.63L15.23 71.73L16.58 73.75L18.05 75.69L19.63 77.54L21.31 79.29L23.1 80.94L24.98 82.48L26.95 83.91L29.01 85.22L31.13 86.4L33.32 87.46L35.57 88.38L37.88 89.17L40.22 89.82L42.6 90.33L45 90.69L47.43 90.92L49.86 91L52.29 90.94L54.71 90.73L57.12 90.38L59.5 89.88L61.85 89.25L64.16 88.48L66.41 87.57L68.61 86.53L70.75 85.36L72.81 84.07L74.79 82.66L76.68 81.13L78.48 79.49L80.18 77.75L81.77 75.91L83.25 73.98L84.62 71.97L85.86 69.88L86.98 67.72L87.96 65.49L88.81 63.21L89.53 60.89L90.1 58.52L90.54 56.13L90.83 53.72L90.98 51.29L90.98 48.86L90.84 46.43L90.56 44.01L90.13 41.62L89.57 39.25L88.86 36.92L88.01 34.64z"/></svg><span>SourceLens</span></a>
+  <a class="small-button" href="../">Open SourceLens</a>
+</header>
+<main>
+  <section class="hero">
+    <h1>Your own news feed, from many different sources</h1>
+    <p class="lead">SourceLens is a personalised news feed: AI picks stories from many publishers, sums each one up in a few plain sentences and links to the original article.</p>
+    <p><a class="button" href="../">Open SourceLens</a></p>
+    <p class="note">Free. No account. Updated on weekday mornings.</p>
+  </section>
+
+  <section class="three" aria-label="Why SourceLens">
+    <div class="card">
+      <h2>Personalised</h2>
+      <p>You choose what you follow. Pick your categories, put them in order and set how many stories each one shows.</p>
+    </div>
+    <div class="card">
+      <h2>Many sources</h2>
+      <p>The source list has more than 90 news feeds and pages, including BBC News, DW, Al Jazeera, Euronews and The Guardian. Each category draws on several.</p>
+    </div>
+    <div class="card">
+      <h2>Objective</h2>
+      <p>Facts, not opinions. The AI is told to say only what the source says. Every story names its source, so you can check it yourself.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="shots">
+    <h2 id="shots">A look at the app</h2>
+    <div class="shots">
+      <figure><img src="feed.webp" width="600" height="1299" loading="lazy" alt="The SourceLens front page on a phone: the date, then top stories from Space, Technology and Aviation with headline and summary."><figcaption>Your front page</figcaption></figure>
+      <figure><img src="menu.webp" width="600" height="1299" loading="lazy" alt="The SourceLens menu open on a phone: a list of categories to scroll through, with a row of round shortcut buttons below."><figcaption>Every category in one menu</figcaption></figure>
+      <figure><img src="themes.webp" width="600" height="1299" loading="lazy" alt="The Themes page in SourceLens: small previews of the looks to choose from, such as Morning, Newspaper and News broadcast."><figcaption>Choose your look</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">How it works</h2>
+    <ol class="steps">
+      <li><strong>Collect.</strong> On weekday mornings, SourceLens reads the news feeds and pages on its source list.</li>
+      <li><strong>Choose.</strong> AI picks the most important and reliable stories in each category. It drops adverts, opinion pieces and repeats.</li>
+      <li><strong>Summarise.</strong> The AI writes a headline and two or three short sentences for each story.</li>
+      <li><strong>Read.</strong> You read the summaries. Tap a story to open the publisher’s full article.</li>
+    </ol>
+    <p class="note">The summaries are written by AI and are not checked by a person before they appear. They can contain mistakes. The original article is the reference.</p>
+  </section>
+
+  <section aria-labelledby="features">
+    <h2 id="features">Features</h2>
+    <h3>20 categories</h3>
+    <ul class="chips"><li>Aviation</li><li>Defence</li><li>Technology</li><li>General</li><li>Bulgaria</li><li>Politics</li><li>Business</li><li>AI</li><li>Maritime</li><li>Space</li><li>Cars</li><li>Sports</li><li>Cinema</li><li>Pop</li><li>Gaming</li><li>Biology</li><li>Chemistry</li><li>Health</li><li>Climate</li><li>Animals</li></ul>
+    <ul class="list">
+      <li><strong>Themes.</strong> Fifteen looks, from Morning to Newspaper to Terminal.</li>
+      <li><strong>Search.</strong> Find a word in the latest stories, or find a category by name.</li>
+      <li><strong>Bulgaria news in two languages.</strong> Read it in English or in Bulgarian.</li>
+      <li><strong>Two ways to scroll.</strong> Scroll freely, or move one story at a time.</li>
+      <li><strong>Offline reading.</strong> News you have already loaded stays readable without a connection.</li>
+      <li><strong>No account.</strong> Your choices stay on your device.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="install">
+    <h2 id="install">Add SourceLens to your device</h2>
+    <div class="three">
+      <div class="card">
+        <h3>iPhone and iPad</h3>
+        <ol><li>Open SourceLens in Safari.</li><li>Tap the Share button.</li><li>Tap “Add to Home Screen”, then “Add”.</li></ol>
+      </div>
+      <div class="card">
+        <h3>Android</h3>
+        <ol><li>Open SourceLens in Chrome.</li><li>Tap the menu with three dots.</li><li>Tap “Add to Home screen” or “Install app”.</li></ol>
+      </div>
+      <div class="card">
+        <h3>Computer</h3>
+        <ol><li>Open SourceLens in Chrome or Edge.</li><li>Click the install icon in the address bar, or find “Install” in the menu.</li><li>In Safari on a Mac, choose File, then “Add to Dock”.</li></ol>
+      </div>
+    </div>
+    <p class="note">The names of these buttons can differ a little between versions.</p>
+  </section>
+
+  <section class="faq" aria-labelledby="questions">
+    <h2 id="questions">Questions and answers</h2>
+      <h3>What is SourceLens?</h3>
+      <p>SourceLens is a personalised news feed that collects stories from many different sources and shows each one as a short summary. It runs in your web browser. You can also add it to your home screen or computer like an app.</p>
+      <h3>Who writes the summaries?</h3>
+      <p>An AI model, Claude from Anthropic, chooses the stories and writes the summaries. It works from the headline and a short part of each article. No person checks the summaries before they appear. AI can make mistakes, so open the original article for anything that matters to you.</p>
+      <h3>Is SourceLens objective?</h3>
+      <p>SourceLens is built to report facts, not opinions. The AI is told to state only what the source says, to leave out opinion columns, reviews and adverts, and to use a surprising claim only if a second source reports it. Every story names its source and links to it. No method removes all bias, so compare sources when a story matters.</p>
+      <h3>How is my news feed personalised?</h3>
+      <p>You choose the categories, their order and how many stories each one shows. SourceLens does not study what you read to decide what to show. Everyone who picks a category gets the same stories in it.</p>
+      <h3>How often is the news updated?</h3>
+      <p>SourceLens is updated on weekday mornings, Sofia time. There are no updates on Saturday or Sunday. The timing can vary. A quiet category may show stories from an earlier day, and they say so.</p>
+      <h3>Do I need an account?</h3>
+      <p>No, you do not need an account. Open the app and choose your categories.</p>
+      <h3>Is SourceLens free?</h3>
+      <p>Yes, SourceLens is free to use. It has no subscription and no adverts.</p>
+      <h3>What does SourceLens store on my device?</h3>
+      <p>Your settings, name and picture are saved on your device only. The app also keeps a copy of its own files and of the news it has loaded, so it can open offline. SourceLens has no analytics or tracking code. Story photos load directly from the publishers’ websites, and the site is hosted on GitHub Pages, so those services receive the usual technical details of a visit, such as your internet address. If you turn on notifications, your browser's maker, such as Apple or Google, delivers them.</p>
+      <h3>Can I read the news offline?</h3>
+      <p>Yes, SourceLens opens offline and shows the news it has already loaded. New stories, original articles and most photos need an internet connection.</p>
+      <h3>Which languages does SourceLens use?</h3>
+      <p>SourceLens is in English, and the Bulgaria news can also be read in Bulgarian. You switch between the two languages in the Bulgaria section or in Settings.</p>
+  </section>
+
+  <section class="end">
+    <h2>Start reading</h2>
+    <p><a class="button" href="../">Open SourceLens</a></p>
+  </section>
+</main>
+<footer>
+  <p>SourceLens</p>
+  <p>Last updated <time datetime="2026-12-31">31 December 2026</time></p>
+</footer>
+</body>
+</html>

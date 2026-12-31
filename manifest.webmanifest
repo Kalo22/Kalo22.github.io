@@ -1,7 +1,7 @@
 {
   "name": "SourceLens",
   "short_name": "SourceLens",
-  "description": "Daily aviation, defence, technology, general and Bulgarian news.",
+  "description": "A personalised news feed from many sources.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
