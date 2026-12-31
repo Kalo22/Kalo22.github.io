@@ -25,7 +25,8 @@ function movePill(a) {
   if (!a) return;
   pill.style.width = a.offsetWidth + "px";
   pill.style.transform = "translateX(" + a.offsetLeft + "px)";
-  a.scrollIntoView({ inline: "center", block: "nearest" });
+  // the bar alone moves, so that the page behind does not
+  nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: still.matches ? "instant" : "smooth" });
 }
 
 // the category bar on a category page: the same chips, leading to the other pages
@@ -59,7 +60,20 @@ const setActive = key => {
   links[key].classList.add("on");
   movePill(links[key]);
 };
+// while a tap on a chip scrolls the page, the pill goes straight to that chip instead of visiting each one passed
+let going = 0;
+nav.addEventListener("click", e => {
+  const a = e.target.closest("a"), key = a && Object.keys(links).find(k => links[k] === a);
+  if (view !== "feed" || !key || !a.getAttribute("href").startsWith("#") || a.getAttribute("href").startsWith("#/")) return;
+  setActive(key);
+  clearTimeout(going);
+  // the fallback is for browsers that do not report the end of a scroll
+  going = setTimeout(() => { going = 0; }, 2500);
+});
+addEventListener("scrollend", () => { clearTimeout(going); going = 0; });
+for (const type of ["touchstart", "wheel"]) addEventListener(type, () => { clearTimeout(going); going = 0; }, { passive: true });
 const spy = () => {
+  if (going) return;
   const secs = [...main.querySelectorAll("section")];
   if (view !== "feed" || !secs.length) return;
   let key = secs[0].id;
@@ -347,9 +361,9 @@ function route(moved) {
   reveal.disconnect();
   main.replaceChildren();
   page.replaceChildren();
+  const slid = nav.scrollLeft;
   nav.querySelectorAll("a").forEach(a => a.remove());
   links = {}; current = null;
-  pill.style.width = "0";
   document.body.dataset.view = view;
   // the feed's title is the day; a category page has the day under its name
   title.textContent = { settings: SETTINGS_PAGES[sub] || "Settings", profile: "Profile", picker: "Your news", weather: "Weather in Sofia" }[view] ||
@@ -396,6 +410,9 @@ function route(moved) {
   }
   addLanguageSwitch();
   nav.hidden = !Object.keys(links).length;
+  // the pill slides from where it was to the new chip
+  if (!links[current]) pill.style.width = "0";
+  nav.scrollLeft = slid;
   movePill(links[current]);
   setMode();
 

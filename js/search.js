@@ -84,8 +84,12 @@ export function openSearch() {
   const draw = () => {
     const words = fold(field.value).split(/\s+/).filter(Boolean);
     const found = words.length ? find(words, categories, stories) : [];
-    // no word typed: every category
+    // no word typed: every category. Else those that fit, names that begin with the word first
     for (const [label, row] of rows) row.hidden = !words.every(w => label.includes(w));
+    const rank = label => !words.length || label.startsWith(words[0]) ? 0 : label.includes(" " + words[0]) ? 1 : 2;
+    const order = [...rows].sort((a, b) => rank(a[0]) - rank(b[0])).map(([, row]) => row);
+    // moved only when the order differs, so that a row with the focus keeps it
+    if (order.some((row, n) => names.children[n] !== row)) names.append(...order);
     names.hidden = rows.every(([, row]) => row.hidden);
     // a row that has the focus keeps it when the list is filled again, as when another file arrives
     const held = list.contains(document.activeElement) ? document.activeElement : null;
@@ -103,7 +107,7 @@ export function openSearch() {
     if (status.textContent !== text.join(" · ")) status.textContent = text.join(" · ");
   };
 
-  field.addEventListener("input", () => { shown = STEP; body.scrollTop = 0; draw(); });
+  field.addEventListener("input", () => { shown = STEP; body.scrollTop = 0; draw(); names.scrollLeft = 0; });
   // the Search key of a phone's keyboard puts the keyboard away
   field.addEventListener("keydown", e => { if (e.key === "Enter") field.blur(); });
   more.addEventListener("click", () => {

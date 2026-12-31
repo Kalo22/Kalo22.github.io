@@ -28,6 +28,7 @@ export function openWindow(kind, name, field) {
   });
   // a swipe moves the window's own list only, never the stories behind it
   box.addEventListener("touchmove", e => {
+    if (e.target.closest?.(".found-cats")) return;
     const list = e.target.closest?.(".win-body");
     if (e.cancelable && e.touches.length === 1 && (!list || list.scrollHeight <= list.clientHeight)) e.preventDefault();
   }, { passive: false });
