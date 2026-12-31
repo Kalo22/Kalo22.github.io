@@ -13,7 +13,8 @@ shell = re.findall(r'"([^"]*)"', match.group(1))
 problems = [f"in SHELL but does not exist: {f}" for f in shell
             if f != "./" and not os.path.isfile(os.path.join(root, f))]
 for folder, dirs, files in os.walk(root):
-    dirs[:] = [d for d in dirs if not d.startswith(".")]
+    # about/ is a page of its own, not part of the app: not saved in advance
+    dirs[:] = [d for d in dirs if not d.startswith(".") and not (folder == root and d == "about")]
     for name in files:
         path = os.path.relpath(os.path.join(folder, name), root).replace(os.sep, "/")
         if path.endswith((".js", ".css")) and path != "sw.js" and path not in shell:

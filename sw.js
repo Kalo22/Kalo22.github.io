@@ -1,6 +1,6 @@
 // SourceLens service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261231-214631";
+const CACHE = "morning-scout-20261231-215821";
 // the news is kept apart, so that a new release does not throw away the copy used offline
 const DATA = "morning-scout-data";
 // fonts too: they are saved when a theme first uses them and kept across releases.
@@ -41,6 +41,14 @@ self.addEventListener("fetch", e => {
       save(req, res, DATA);
       return res;
     }).catch(() => caches.match(req)));
+    return;
+  }
+  if (url.pathname.startsWith(new URL("about/", location).pathname)) {
+    // the page about SourceLens: newest from the network, saved copy when offline, never the app's page
+    e.respondWith(fetch(req, { cache: "no-cache" }).then(res => {
+      save(req, res);
+      return res;
+    }).catch(() => caches.match(req, { ignoreSearch: true })));
     return;
   }
   if (url.pathname.endsWith(".woff2")) {
