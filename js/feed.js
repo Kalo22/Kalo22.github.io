@@ -77,6 +77,14 @@ function card(i, latest, tag, eager, section) {
     txt.append(src);
   }
   art.append(media, txt);
+  // a tap anywhere else on the card opens the story too; the keyboard and screen readers have the headline's link
+  if (isHttps(i.url)) {
+    const cover = make("a", "cover");
+    cover.href = i.url; cover.target = "_blank"; cover.rel = "noopener";
+    cover.tabIndex = -1;
+    cover.setAttribute("aria-hidden", "true");
+    txt.append(cover);
+  }
   return art;
 }
 

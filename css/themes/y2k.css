@@ -68,7 +68,6 @@
   font-size: 1.3rem; }
 [data-theme="y2k"] .panel h2.sub { padding: 0; color: #000080; background: none; border: 0; }
 
-/* the logo stands on the navy header and strip; in the opening animation it has the text colour */
-html:not(.intro)[data-theme="y2k"] :is(#logo, #logo svg) { color: #ffffff; }
-html:not(.intro)[data-theme="y2k"] #logo .ring { fill: #ffe14d; }
-@media (min-width: 960px) { [data-theme="y2k"] body::after { background: #000080; } }
+/* the logo stands on the navy header */
+[data-theme="y2k"] :is(#logo, #logo svg) { color: #ffffff; }
+[data-theme="y2k"] #logo .ring { fill: #ffe14d; }
