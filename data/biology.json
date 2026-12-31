@@ -1,43 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "biology",
-      "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment finds",
-      "summary": "In a 56-day experiment in an Ontario lake, floating plastic supported less algal growth and fewer invertebrates than wood. Fathead minnows seemed to prefer plastic for spawning, but eggs in nests on construction foam had a higher share of nonviable eggs. The researchers, from the University of Toronto and partners, published in Proceedings of the Royal Society B.",
-      "topic": "Plastic pollution",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
-      "published": "2026-12-29T15:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lake-experiment-explor.jpg",
-      "colour": "#282318"
+      "title": "Discarded strawberry leaves may help protect nerve cells in Parkinson's, mouse study finds",
+      "summary": "Researchers at Osaka Metropolitan University found that extracts from strawberry leaves, which growers usually discard, improved movement and reduced nerve cell damage in mice with Parkinson's-like symptoms. The leaves contain higher levels of antioxidant polyphenols than the fruit does. The authors say the findings only raise the possibility that this farm waste could one day help prevent the disease.",
+      "topic": "Parkinson's disease",
+      "source": "ScienceDaily Biology",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "published": "2026-12-30T15:40+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
+      "colour": "#18371b"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "biology",
-      "title": "Engineered gut bacteria can record diet and environmental changes in their DNA",
-      "summary": "A KAIST-led team built a CRISPR-based DNA recorder, a gene-editing tool, that lets gut bacteria store records of their responses over time. The engineered system raised the share of bacteria that recorded information from 12% to 62%. In mice, fecal samples alone revealed past events in the gut, but the system has not been tested in humans.",
-      "topic": "Gut microbiome",
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "summary": "Climate change, longer droughts and hotter summers are known to raise the risk of wildfires in Chile. A study also points to invasive nonnative plants, which can change how fires behave and make ecosystems more flammable. These less widely recognised factors may also play a role in how wildfires spread.",
+      "topic": "Wildfires, invasive plants",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
-      "published": "2026-12-28T19:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-technol.jpg",
-      "colour": "#f1e0da"
+      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "published": "2026-12-31T03:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-identifies-invas.jpg",
+      "colour": "#424127"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "biology",
-      "title": "Protein KLF17 found to drive early development in human embryos",
-      "summary": "A Chinese Academy of Sciences study found that the protein KLF17 helps human embryos switch on a network of genes needed for early development. When researchers reduced KLF17, the first cell divisions proceeded normally, but few embryos developed beyond the eight-cell stage. The study was published in Developmental Cell on Dec. 24.",
-      "topic": "Embryo development",
+      "title": "Fossil carnivore's ever-growing canine teeth offer a clue to how walruses got their tusks",
+      "summary": "Neotherium mirum, a fossil animal more than 15 million years old from California's Sharktooth Hill Bonebed, could keep adding material to its canine tooth roots long after most other carnivores' teeth stopped growing. The fossil shows an early step in the tooth growth that may have led to walrus tusks. The article's headline links tusks to fights over mates, which the extract does not explain.",
+      "topic": "Walrus evolution",
       "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
-      "published": "2026-12-28T18:00+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-p-18.jpg",
-      "colour": "#c2dbd1"
+      "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+      "published": "2026-12-30T18:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/pacific-walrus.jpg",
+      "colour": "#5d3f25"
     }
   ]
 }

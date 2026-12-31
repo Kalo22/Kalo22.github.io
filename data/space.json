@@ -1,43 +1,43 @@
 {
   "category": "space",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "space",
-      "title": "Artemis Accords reach 79 nations as record 20 sign in 2026",
-      "summary": "A record 20 nations signed the Artemis Accords in 2026, bringing the total to 79 with Kazakhstan's signing in December. NASA says about two-thirds of the countries party to the 1967 Outer Space Treaty have now signed. NASA Deputy Administrator Matt Anderson said the accords are moving from principles into practice, linked to the agency's plans to return Americans to the Moon.",
-      "topic": "Artemis Accords",
+      "title": "NASA sets tanking test for SLS rocket ahead of Artemis III",
+      "summary": "NASA plans a tanking test of the SLS rocket in its short stack configuration no earlier than Wednesday, Jan. 6. The test will load super-cold liquid hydrogen and oxygen into the core stage at Launch Pad 39B. Artemis III will later test docking with commercial lunar landers in low Earth orbit with astronauts aboard.",
+      "topic": "Artemis III",
       "source": "NASA",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "published": "2026-12-28T22:58+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
-      "colour": "#353e46"
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "published": "2026-12-30T21:21+02:00",
+      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~medium.jpg",
+      "colour": "#6083a5"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "space",
-      "title": "Webb telescope image shows Uranus with its rings and nine of its moons",
-      "summary": "NASA's James Webb Space Telescope has imaged Uranus in infrared light, showing its vertical rings and nine of its 29 moons. Most of Uranus's moons are named after characters from Shakespeare and Alexander Pope, and their orbits follow Kepler's laws of planetary motion.",
-      "topic": "Uranus",
+      "title": "Rocket launches from Florida streaked across Orlando sky in 2026",
+      "summary": "A NASA image shows fiery trails from 27 rocket launches photographed in 2026 from a rooftop in Orlando, Florida. The launches were about 80 km away from the Space Coast launch pads, and many carried communications satellites into orbit.",
+      "topic": "Rocket launches",
       "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "published": "2026-12-29T07:05+02:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
-      "colour": "#bbc1dc"
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "published": "2026-12-31T07:05+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "colour": "#182c40"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "space",
-      "title": "Webb telescope reveals hidden stars in star cluster NGC 602",
-      "summary": "A NASA Webb image released on 18 December shows NGC 602, a star cluster in the Small Magellanic Cloud, a small neighbouring galaxy of the Milky Way. NASA says the region began forming stars about 8 million years ago, after two shells of hydrogen gas collided, with further bursts of new stars 4 to 5 and 2 million years ago.",
-      "topic": "Webb telescope",
+      "title": "NASA finds woven fabric passes fire tests for future Moon and Mars missions",
+      "summary": "NASA reports that a grey woven fabric from Spain passed flammability tests in 37% oxygen at 8.2 psi. Future Moon and Mars missions may use higher-oxygen cabins to shorten preparation before spacewalks, which raises fire risk. The fabric must still be tested in its final design.",
+      "topic": "Spacecraft materials",
       "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "published": "2026-12-28T17:13+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-      "colour": "#7d2b1d"
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "published": "2026-12-30T21:07+02:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "colour": "#c5c6c5"
     }
   ]
 }

@@ -1,43 +1,41 @@
 {
   "category": "maritime",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "maritime",
-      "title": "Iran Hits Three More Ships in Strait of Hormuz, No Casualties Reported",
-      "summary": "Iran struck three vessels near the Strait of Hormuz and Gulf of Oman on Sunday night and Monday, according to Orbital Risk Intelligence. The targets included the bulker Ocean Freedom, the VLCC Egypt Prosperity and the tanker An Lan, with no crew casualties, spills or disabled vessels reported. Orbital assesses that Iran has attacked about four dozen ships in December.",
-      "topic": "Strait of Hormuz",
+      "title": "Second Tanker Hit at Saudi Arabia's Jazan Port in a Week",
+      "summary": "A crude oil tanker, the Ursus Arctos, was hit by two drones near the Jazan refinery on Saudi Arabia's Red Sea coast on December 30, causing a fire during cargo discharge. UKMTO reported that the crew were unharmed and no pollution had been reported. It is the second tanker hit at Jazan this month, after the Elka Cosmos on December 20.",
+      "topic": "Red Sea attacks",
       "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
-      "published": "2026-12-29T03:32+02:00",
-      "image": "https://maritime-executive.com/media/images/article/1798508230_6b330ec6b1dbf.png",
-      "colour": "#153b48"
+      "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
+      "published": "2026-12-31T00:28+02:00"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "maritime",
-      "title": "U.S. Forces Destroy Another Suspected Iranian Mine-Laying Drone in Hormuz",
-      "summary": "U.S. Central Command said its forces destroyed a suspected Iranian mine-laying drone in the Strait of Hormuz on December 28. The unmanned vessel was launched by the Islamic Revolutionary Guard Corps, and the strike follows similar U.S. operations in recent weeks. It came four days after Treasury Secretary Scott Bessent dismissed Iranian claims that tankers were hitting naval mines.",
-      "topic": "Hormuz mines",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-      "published": "2026-12-29T01:51+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
-      "colour": "#506475"
+      "title": "Iranian State Media Says Seven Tankers Caught Fire After Hitting Mines in Hormuz",
+      "summary": "According to Iranian state media, quoting the army, seven tankers have caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. on Wednesday. Earlier this month, US Central Command disputed Iranian claims that five tankers had struck mines, saying all primary transit routes had been cleared earlier this year.",
+      "topic": "Strait of Hormuz",
+      "source": "MarineLink",
+      "url": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423",
+      "published": "2026-12-31T12:06+02:00",
+      "image": "https://images.marinelink.com/images/maritime/w150/pawinee-adobe-stock-175909.jpeg",
+      "colour": "#083e3c"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "maritime",
-      "title": "Russia Sends Sanctioned LNG Tanker on Midwinter Arctic Voyage Toward Asia",
-      "summary": "The sanctioned icebreaking LNG carrier Christophe de Margerie left Novatek's Arctic LNG 2 project on December 27 and is heading east along Russia's Arctic coast, with an arrival date signalled as January 10. It is the first attempt to deliver LNG from this project to Asia by the eastern Arctic route at this time of year. The voyage comes days before an EU ban on Russian LNG imports under long-term contracts takes effect on January 1.",
-      "topic": "Arctic LNG shipping",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
-      "published": "2026-12-29T11:07+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/Christophe-de-Margerie-2017-ice-trials-800x545.jpg",
-      "colour": "#a8c2d8"
+      "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Gains Some Support",
+      "summary": "Calcalist reports that support is growing for the sale of container carrier Zim, which would split the company between Hapag-Lloyd and Israeli investors. Israel's shipping authority has rejected the revised terms, and Zim's workers' union still opposes the deal. Hapag-Lloyd and the investment fund FIMI still need government approval.",
+      "topic": "Zim sale",
+      "source": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/sale-of-zim-to-hapag-lloyd-and-israeli-investors-begins-to-draw-support",
+      "published": "2026-12-31T00:41+02:00",
+      "image": "https://maritime-executive.com/media/images/article/Photos/Vessels_Large/Zim-LNG-fueled-containership-docked.jpg",
+      "colour": "#6bb4e0"
     }
   ]
 }

@@ -1,67 +1,67 @@
 {
   "category": "cinema",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "'Avengers: Doomsday' overtakes 'The Odyssey' to become second-biggest North American release of 2026",
-      "summary": "Marvel's 'Avengers: Doomsday' earned $117.8 million in its second weekend in North America, taking its domestic total to $637.1 million. That passes Universal's 'The Odyssey' ($629 million), making it the year's second-highest-grossing release in the region after only 10 days. It is also now the 13th-highest-grossing domestic release of all time.",
-      "topic": "Box office",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
-      "published": "2026-12-28T22:29+02:00",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Avengers-Odyssey-Split.jpg?w=650",
-      "colour": "#c7e2fc"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "cinema",
-      "title": "Senator Adam Schiff vows to revive Hollywood production tax credit bill in 2027",
-      "summary": "Congress ended 2026 without passing a multibillion-dollar incentive for US film and TV production. Senator Adam Schiff said the effort will resume next year and hopes to include it in a spending package in March. The bill would give a 20%-30% tax credit on domestic labour costs, aiming to bring jobs back from London, Toronto and other locations, and gathered about 100 co-sponsors.",
-      "topic": "Film policy",
+      "title": "South Korea's 2026 cinema attendance rebounds 11.9%, with local films gaining share",
+      "summary": "According to the Korean Film Council's KOBIS data, South Korean cinema attendance reached about 118.6 million admissions through Dec. 30, up 11.9% on 2025, and revenue rose 17.5% to KRW1.230 trillion. Korean films drew about 55.9 million admissions, up 28.4%, lifting their market share to 47.1%. The historical epic \"The King's Warden\" drew 16.9 million admissions, the second-most-attended film in South Korean box office history.",
+      "topic": "South Korea box office",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
-      "published": "2026-12-29T12:00+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
-      "colour": "#2e2321"
+      "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
+      "published": "2026-12-31T14:44+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/02/The-Kings-Warden.jpg",
+      "colour": "#3a3028"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "Neon's Jeff Deutchman to step down as president of acquisitions and production",
-      "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, will leave the studio by the end of the year after almost a decade there. He joined at Neon's launch in 2017 and oversaw releases including 'Parasite' and 'Anora', both Best Picture Oscar winners. Neon founder and CEO Tom Quinn praised his contribution.",
-      "topic": "Film industry",
+      "title": "Spain's 2026 box office rises 35% to a record for local films",
+      "summary": "According to Rentrak Spain's provisional figures through Dec. 30, Spanish box office rose 35% to €613 million, and admissions reached 85.5 million, up 31%. Spanish films took a record €137 million, and \"La Bola Negra\" became the second-highest-grossing local film of all time in Spain with €42.5 million.",
+      "topic": "Spain box office",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
-      "published": "2026-12-29T03:18+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg",
-      "colour": "#aa8982"
+      "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
+      "published": "2026-12-31T13:14+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/09-La-Bola-Negra-2.jpg",
+      "colour": "#655035"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "Craig Baldwin, influential San Francisco collage filmmaker, dies at 74",
-      "summary": "Craig Baldwin, an archivist and collage filmmaker at the centre of San Francisco's underground film and art scene since the 1970s, died on Sunday after a battle with throat cancer, according to an announcement on his Facebook page. He built his found-footage films from educational and industrial films salvaged from library and school audiovisual departments. His works include 'Wild Gunman' (1978) and 'Tribulation 99' (1991).",
-      "topic": "Obituary",
+      "title": "Italy's 2026 box office reaches about $696 million, its best result since 2016",
+      "summary": "According to the national compiler Cinetel's preliminary report, Italian cinema admissions rose about 25% to more than 85.5 million in 2026, with grosses of roughly €658 million ($696 million), up about 32%. Italian-produced films had their best year in a decade, with a market share above 26.5%, and \"The Odyssey\" was among the top titles.",
+      "topic": "Italy box office",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
+      "published": "2026-12-31T12:40+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg",
+      "colour": "#282222"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "cinema",
+      "title": "Dune: Part Three passes $400 million worldwide, faster than its predecessor",
+      "summary": "Warner Bros. and Legendary's \"Dune: Part Three\" had grossed $405 million worldwide and $180 million domestically by Tuesday, 13 days after its Dec. 18 domestic release. It reached $400 million two days faster than \"Dune: Part Two\" did at the same point in its run.",
+      "topic": "Dune film",
       "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/",
-      "published": "2026-12-29T00:38+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Craig-Baldwin-Obit-Main-2026-v2.jpg?w=1296&h=730&crop=1",
-      "colour": "#403d3a"
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/",
+      "published": "2026-12-30T22:44+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/rev-1-DUN3-T1-0050rv3_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1",
+      "colour": "#3f2f30"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "cinema",
-      "title": "Eve Brenner, character actor and voice of the Mouse Queen, dies at 101",
-      "summary": "Eve Brenner, a long-serving film and TV character actor, has died aged 101. She voiced the Mouse Queen in Disney's 'The Great Mouse Detective' and had a recurring role on FX's 'Baskets'. Interact Theater Company, of which she was a longtime member, confirmed the death in an Instagram post.",
-      "topic": "Obituary",
-      "source": "Deadline Film",
-      "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
-      "published": "2026-12-28T23:20+02:00",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Eve-Brenner.jpg",
-      "colour": "#241d2a"
+      "title": "India's censor board refuses certificate for Robert Eggers' horror film Werwulf",
+      "summary": "India's Central Board of Film Certification has refused to certify Robert Eggers' \"Werwulf\", blocking its planned Jan. 1 release in the country. Its chair said an examination committee found multiple violations of certification guidelines, and the applicant accepted the recommendations and closed the application. According to ANI, citing unnamed sources, the objections concerned depictions of satanism and cannibalism, along with extreme violence.",
+      "topic": "Werwulf censorship",
+      "source": "Variety Film",
+      "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+      "published": "2026-12-31T10:37+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/09-Werwulf-1.jpg",
+      "colour": "#1f2124"
     }
   ]
 }

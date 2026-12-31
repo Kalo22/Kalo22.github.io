@@ -1,43 +1,43 @@
 {
   "category": "animals",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "animals",
-      "title": "Cambodia's fishing cats may number only 34 to 67, a study estimates",
-      "summary": "A study in the journal Oryx estimates Cambodia has between 34 and 67 fishing cats, based on camera trap surveys at three sites from 2021 to 2023. The lead author says the species should be listed as Critically Endangered in Cambodia. The researchers say the estimate is uncertain because much of the cat's potential habitat has not been surveyed.",
-      "topic": "Fishing cats",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
-      "published": "2026-12-29T15:08+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
-      "colour": "#303121"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "animals",
-      "title": "Genetic study shows African elephant species once mixed widely, but human pressure now causes inbreeding",
-      "summary": "A continent-wide genomic study of savanna and forest elephants in Africa found that both species once roamed widely and exchanged genes. Ivory hunting and habitat fragmentation from farms and towns have led to more inbreeding in both species near human settlements.",
-      "topic": "Elephants",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
-      "published": "2026-12-28T18:10+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/13085309/669648566_1559252276203308_6009203004774138240_n-768x512.jpg",
-      "colour": "#b5a798"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "animals",
-      "title": "Barn owl nest in Manhattan prompts New York birding group to ban owl photos",
-      "summary": "A family of barn owls moved into a water tower on Manhattan's Upper West Side in October, drawing crowds and many photos. Less than a month later, the New York Birders Facebook group, which has about 9,000 members, stopped allowing owl photos. An admin said the decision was partly due to an \"explosion\" of owl photos.",
-      "topic": "Birdwatching",
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "summary": "Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England over a century ago. Landowners released 36 native wildcats into woods near Bruton in Somerset from late 2025, and kittens were spotted there this summer on trailcam images. The trial release was carried out by Keep It Wild, a not-for-profit group.",
+      "topic": "Wildcats",
       "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
-      "published": "2026-12-29T14:41+02:00",
-      "image": "https://i.guim.co.uk/img/media/67261c29bf7c4d3827fa8d34b683eb23cf271ca9/541_0_3501_2801/master/3501.jpg?width=700&quality=85&auto=format&fit=max&s=f4814dae817ca1bd9d72bc98b1334a29",
-      "colour": "#4f5d6c"
+      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "published": "2026-12-31T09:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=700&quality=85&auto=format&fit=max&s=2e332904741161054e6fb7a0d6658620",
+      "colour": "#434045"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "animals",
+      "title": "Taiwan's wind energy ambition collides with island's endangered white dolphins",
+      "summary": "The Taiwanese white dolphin, a subspecies found only off Taiwan's west coast, is classified as critically endangered. The latest scientific estimates put the population at around 50, down from at least 100 estimated when it was first identified in 2002. Causes cited include pollution, declining food, habitat damage, port development and fishing-net entanglement, and more than half of observed dolphins have scars from fishing gear.",
+      "topic": "Marine mammals",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "published": "2026-12-31T05:00+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29092721/202403251100290-dolphins-taiwan-768x512.jpg",
+      "colour": "#8399a0"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "animals",
+      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
+      "summary": "Four species of mulgara, small nocturnal marsupials from Australia's deserts, were officially declared extinct in 2026 on the IUCN Red List. Other species on the list include the Javan lapwing, a bird not recorded since 1939 on the Indonesian island of Java, and the snail of the rapids, which surveys from 2011 to 2024 failed to find in the High Paraná River.",
+      "topic": "Extinctions",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
+      "published": "2026-12-31T09:46+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31051332/Naturalis_Biodiversity_Center_-_RMNH.AVES_.110066_-_Vanellus_macropterus_Wagler_1827_-_Javan_Wattled_Lapwing_-_specimen_-_lateral_view-768x512.jpeg",
+      "colour": "#000000"
     }
   ]
 }

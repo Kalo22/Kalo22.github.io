@@ -1,65 +1,53 @@
 {
   "category": "gaming",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "PlayStation Privacy Update Lets Sony Use Personal Data to Train AI",
-      "summary": "PlayStation emailed users about a privacy policy update that took effect on September 29, 2026, three months before the email. The policy says Sony may use personal information to develop and train artificial intelligence and machine learning models. The email said users need to take no action.",
-      "topic": "PlayStation privacy",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
-      "published": "2026-12-28T20:28+02:00"
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "summary": "Owlcat Games has delayed its role-playing game Warhammer 40,000: Dark Heresy by four weeks. The studio says it needs more time to polish the game.",
+      "topic": "Game delay",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "published": "2026-12-30T19:12+02:00",
+      "image": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "colour": "#ac3828"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "Actor Sues Rockstar Games Over GTA 6 Character Boobie Ike",
-      "summary": "Actor George Anthony Richardson has sued Rockstar Games in New York, alleging the studio used his likeness for the GTA 6 character Boobie Ike in breach of a deal, according to TMZ. Another actor, Mike Forbs, has responded on social media, calling himself \"the real Boobie Ike.\"",
-      "topic": "GTA 6 lawsuit",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
-      "published": "2026-12-29T02:02+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
-      "colour": "#575675"
+      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "summary": "Eurogamer has named Grand Theft Auto 6 its game of the year for 2026. Its reviewers called the game astounding because it combines many separate things, each executed surprisingly well.",
+      "topic": "GTA 6",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "published": "2026-12-31T13:32+02:00"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "GTA 6 Actor Says Rockstar Told Him to Delete Motion Capture Selfie",
-      "summary": "Bobby Moynihan, who plays Cal Hampton in GTA 6, says Rockstar asked him to take down a selfie he posted in his motion capture suit. He says he posted it the night the game came out, and that in six years at the studio he took only one picture.",
-      "topic": "GTA 6 actors",
+      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "summary": "Michael Jai White, who plays Kordell Grant in GTA 6, has clarified his comments that video games are a waste of time. In a Vlad TV interview he said he has no interest in playing games and sees no benefit in them for himself, while not judging others.",
+      "topic": "GTA 6 actor",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "published": "2026-12-29T12:18+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg",
-      "colour": "#453626"
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "published": "2026-12-31T13:02+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
+      "colour": "#202338"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "field": "gaming",
-      "title": "Pokémon Winds and Waves Leak Shows Overhauled Combat From Old Build",
-      "summary": "Leaked Pokémon Winds and Waves footage shows a heavily changed combat system that is still turn-based, and fans are divided over it. The footage reportedly comes from a build several years old, and may come from the 2025 teraleak. The game is due in 2027, so the leaked changes may not appear in the final version.",
-      "topic": "Pokémon leak",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
-      "published": "2026-12-29T13:34+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/pokemonwindswaves-15-1798543760644.jpg",
-      "colour": "#c4b390"
-    },
-    {
-      "date": "2026-12-29",
-      "field": "gaming",
-      "title": "Indie Studio Releases Roblox Version of Draw a Lie to Beat AI Clones",
-      "summary": "Indie developer Bluespy Studios published an official Roblox version of its card party game Draw a Lie before its main launch. The studio acted after a commenter urged someone to use AI to make a copy on Roblox. The studio said the move was to get ahead of copycats.",
-      "topic": "Indie games, AI",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
-      "published": "2026-12-29T01:05+02:00",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/draw-a-lie-steam.jpg?w=1000",
-      "colour": "#5a3e2e"
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "summary": "The creator of Game UI Database, a long-standing resource for game developers, is in conflict with a copycat site. The rival is an AI-generated \"alternative\" built for AI users.",
+      "topic": "Game UI copycat",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "published": "2026-12-31T05:06+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
+      "colour": "#5c5861"
     }
   ]
 }
