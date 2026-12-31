@@ -83,3 +83,8 @@ body:not([data-view="feed"], [data-view="category"]) #temp { display: none; }
 
 /* "Updated every weekday morning" is about the news, not the sample weather */
 body[data-view="weather"] footer { display: none; }
+
+/* An iPhone app on the home screen lifts the menu button on a page too short to scroll: it then measures the screen
+   without the status bar. Such a page (weather, settings, profile) is made taller than the screen by that much. */
+html { min-height: calc(100% + env(safe-area-inset-top)); }
+body:not([data-view="feed"], [data-view="category"]) { min-height: calc(100vh + 1px); min-height: calc(100lvh + 1px); }
