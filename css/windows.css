@@ -17,7 +17,14 @@ dialog.win[open] .win-box { animation: win-in .22s ease-out; }
   border: 1px solid var(--line); border-radius: var(--radius); }
 .win-close, .win-more { cursor: pointer; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
 .win-close { flex: none; width: 44px; height: 44px; padding: 0; font: 400 1.6rem/1 var(--body); }
-.win-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px max(12px, (100% - 1440px) / 2) 14px; }
+.win-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px max(12px, (100% - 1440px) / 2) calc(76px + var(--kb, 0px)); }
+.win-menu { position: absolute; z-index: 1; right: var(--edge-r); bottom: max(var(--foot), calc(var(--kb, 0px) + 8px)); display: grid;
+  place-items: center; width: 48px; height: 48px; padding: 0; cursor: pointer; color: var(--text); background: var(--card2);
+  border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 4px 14px rgba(0,0,0,.35); transition: bottom .28s ease-out; }
+.win-menu span, .win-menu span::before, .win-menu span::after { display: block; width: 18px; height: 2px; background: currentColor; }
+.win-menu span { position: relative; }
+.win-menu span::before, .win-menu span::after { content: ""; position: absolute; left: 0; top: -6px; }
+.win-menu span::after { top: 6px; }
 .win-note { display: block; margin: 0 0 10px; font-size: .85rem; color: var(--muted); }
 .win-more { display: block; width: 100%; min-height: 44px; margin-top: 12px; font: 700 .95rem/1.3 var(--body); }
 

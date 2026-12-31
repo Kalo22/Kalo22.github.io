@@ -61,6 +61,28 @@ function shortcut(c) {
   return item;
 }
 
+// The menu button, at the bottom right of the search window. It rides up with the phone's keyboard,
+// and leads to the menu: the categories and the round bubbles.
+function menuAboveKeyboard(box) {
+  const menu = button("win-menu", "", "Open menu");
+  menu.append(el("span"));
+  // the field keeps the focus until the tap is over: else the keyboard leaves and the button moves from under the finger
+  menu.addEventListener("pointerdown", e => e.preventDefault());
+  menu.addEventListener("click", () => {
+    closeWindow();
+    document.getElementById("menu-button").click();
+  });
+  box.querySelector(".win-box").append(menu);
+  const view = window.visualViewport;
+  if (!view) return;
+  // the keyboard covers the page without resizing it: its height is what the visible part no longer reaches
+  const lift = () => box.style.setProperty("--kb", Math.max(0, Math.round(innerHeight - view.height - view.offsetTop)) + "px");
+  view.addEventListener("resize", lift);
+  view.addEventListener("scroll", lift);
+  box.addEventListener("close", () => { view.removeEventListener("resize", lift); view.removeEventListener("scroll", lift); });
+  lift();
+}
+
 export function openSearch() {
   const field = el("input", "win-field");
   field.type = "search";
@@ -75,6 +97,7 @@ export function openSearch() {
   const names = el("ul", "found-cats");
   names.setAttribute("aria-label", "Categories");
   body.append(names, status, list, more);
+  menuAboveKeyboard(body.closest("dialog"));
 
   const { all, categories, stories, load } = source();
   const rows = all.map(c => [fold(c.label), shortcut(c)]);
