@@ -4,7 +4,7 @@ import { getSettings, myCategories } from "./store.js";
 import { avatar } from "./profile.js";
 import { el } from "./settings.js";
 import { openSearch } from "./search.js";
-import { openWeather, weatherIcon } from "./weather.js";
+import { weatherIcon } from "./weather.js";
 
 const button = document.getElementById("menu-button"), menu = document.getElementById("menu"),
       shade = document.getElementById("shade"), bubbles = document.getElementById("bubbles");
@@ -69,7 +69,7 @@ const lens = () => {
   return svg;
 };
 
-// the round bubbles, left to right. Each has a name, a picture, and an address (or "press", for a window)
+// the round bubbles, left to right. Each has a name, a picture, and an address (or "press", for the search window)
 const shortcuts = () => {
   const name = getSettings().name.trim();
   // a window opens with the menu gone, and gives the focus back to the menu button
@@ -78,7 +78,7 @@ const shortcuts = () => {
   return [
     { label: name ? "Profile: " + name : "Your profile", href: "#/profile", picture: face },
     { label: "Settings", href: "#/settings", picture: () => drawing([["currentColor", GEAR]], 24) },
-    { label: "Sample weather for Sofia", press: after(openWeather), picture: weatherIcon },
+    { label: "Sample weather for Sofia", href: "#/weather", picture: weatherIcon },
     { label: "Search", press: after(openSearch), picture: () => drawing([["scurrentColor", GLASS]], 24, 2.2) },
     { label: "Front page", href: "#/", className: "home", picture: lens }
   ];

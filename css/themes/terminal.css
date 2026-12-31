@@ -20,7 +20,7 @@
 [data-theme="terminal"] header h1 { font-weight: 400; font-size: clamp(.9rem, 4vw, 1.3rem); letter-spacing: -.02em; line-height: 1.45; }
 [data-theme="terminal"] body[data-view="feed"] header h1::before { content: "$ date"; }
 [data-theme="terminal"] body[data-view="category"] header h1::before { content: "$ cd"; }
-[data-theme="terminal"] body:is([data-view="settings"], [data-view="profile"], [data-view="picker"]) header h1::before { content: "$ config"; }
+[data-theme="terminal"] body:is([data-view="settings"], [data-view="profile"], [data-view="picker"], [data-view="weather"]) header h1::before { content: "$ config"; }
 [data-theme="terminal"] header h1::before { display: block; color: var(--link); font-size: .8em; }
 [data-theme="terminal"] #logo { color: var(--text); }
 /* the prompt, with a block cursor */

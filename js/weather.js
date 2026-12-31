@@ -1,6 +1,5 @@
 // Sample weather for Sofia: fixed figures, shown as a sample. No location is asked for and nothing is fetched.
-import { el, button } from "./settings.js";
-import { openWindow } from "./window.js";
+import { el } from "./settings.js";
 
 const CLOUD = "M7 19h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6 10.6 4.25 4.25 0 0 0 7 19z";
 const SHAPES = {
@@ -19,18 +18,12 @@ const HOURS = [["+1 h", "Partly cloudy", 2], ["+2 h", "Cloudy", 2], ["+3 h", "Cl
 const DAYS = [["Snow", 1, -3], ["Cloudy", 3, -2], ["Sunny", 5, -4], ["Partly cloudy", 4, -1], ["Sunny", 6, -2]];
 const degrees = n => String(n).replace("-", "−") + "°";
 
-export function openWeather() {
-  const body = openWindow("weather", "Weather in Sofia");
-  // the menu button stays usable: the window covers the real one, so a copy in the theme's look stands in its place
-  const box = body.closest("dialog"), real = document.getElementById("menu-button"), look = getComputedStyle(real);
-  const menu = button("win-menu", "", "Open menu");
-  menu.append(el("span"));
-  for (const p of ["color", "background", "border", "border-radius", "box-shadow"]) menu.style.setProperty(p, look.getPropertyValue(p));
-  menu.addEventListener("click", () => { box.close(); real.click(); });
-  box.append(menu);
+// the Weather page, #/weather
+export function renderWeather(page) {
+  const panel = el("div", "panel weather");
   const now = el("div", "now"), about = el("div");
   about.append(el("span", "now-sky", NOW.sky),
-    el("span", "win-note", `Feels like ${degrees(NOW.feels)} · Wind ${NOW.wind} · Humidity ${NOW.humidity}`));
+    el("span", "now-more", `Feels like ${degrees(NOW.feels)} · Wind ${NOW.wind} · Humidity ${NOW.humidity}`));
   now.append(icon(NOW.sky), el("span", "now-temp", degrees(NOW.temp)), about);
   const row = (kind, name, ...values) => {
     const item = el("li");
@@ -51,16 +44,12 @@ export function openWeather() {
   }));
   const badge = el("p", "sample");
   badge.append(el("strong", "", "Sample"), " Made-up figures, not a real forecast.");
-  body.append(badge, now, el("h3", "win-sub", "Next hours"), hours, el("h3", "win-sub", "Next days"), days);
+  panel.append(badge, now, el("h2", "sub", "Next hours"), hours, el("h2", "sub", "Next days"), days);
+  page.append(panel);
 }
 
-// the temperature in the header's top line
+// the temperature in the header's top line, a link to the page
 const temp = document.getElementById("temp");
 temp.append(weatherIcon(), el("span", "", degrees(NOW.temp)));
 temp.hidden = false;
 temp.setAttribute("aria-label", `Sample weather for Sofia, ${NOW.temp} degrees. Open the details`);
-temp.addEventListener("click", () => {
-  // some browsers do not focus a tapped button, and the focus should come back here
-  temp.focus({ preventScroll: true });
-  openWeather();
-});
