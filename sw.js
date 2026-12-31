@@ -1,6 +1,6 @@
 // SourceLens service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261231-224712";
+const CACHE = "morning-scout-20261231-225531";
 // the news is kept apart, so that a new release does not throw away the copy used offline
 const DATA = "morning-scout-data";
 // fonts too: they are saved when a theme first uses them and kept across releases.
