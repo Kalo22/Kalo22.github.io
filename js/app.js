@@ -4,6 +4,7 @@ import { renderFeed } from "./feed.js";
 import { el, renderPicker, renderSettings, SETTINGS_PAGES, NOT_SAVED } from "./settings.js";
 import { loadPhoto, renderProfile } from "./profile.js";
 import { renderMenu, closeMenu, refreshAvatar } from "./menu.js";
+import { setSource } from "./search.js";
 
 const nav = document.getElementById("nav"), pill = document.getElementById("pill"),
       main = document.getElementById("news"), page = document.getElementById("page"),
@@ -70,6 +71,9 @@ addEventListener("resize", () => movePill(links[current]));
 // the chips change width when a theme's font arrives
 document.fonts.addEventListener("loadingdone", () => movePill(links[current]));
 
+// the menu or a window is over the page: keys and the wheel leave the stories where they are
+const covered = () => document.body.classList.contains("menu-open") || !!document.querySelector("dialog[open]");
+
 // one story at a time: each story is one screen, or more if its summary needs it
 const byPost = () => document.documentElement.classList.contains("by-post");
 
@@ -125,7 +129,7 @@ let aim = null, aimTimer = 0;
 addEventListener("keydown", e => {
   const down = e.key === "ArrowDown";
   if (!byPost() || (!down && e.key !== "ArrowUp") || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey ||
-    document.body.classList.contains("menu-open") || e.target.closest("input, textarea, select")) return;
+    covered() || e.target.closest("input, textarea, select")) return;
   e.preventDefault();
   // a key pressed again while the page is still moving counts from where it is going
   const from = aim ?? scrollY, list = stops(), at = stopAt(list, from), { start, end } = span(list[at]);
@@ -150,9 +154,9 @@ addEventListener("touchstart", () => { aim = null; }, { passive: true });
 const mouse = matchMedia("(pointer: fine)");
 let gesture = { time: -Infinity };
 addEventListener("wheel", e => {
-  // sideways, pinching to zoom, a zoomed page, the menu and the category bar are left to the browser
+  // sideways, pinching to zoom, a zoomed page, the menu, a window and the category bar are left to the browser
   if (!byPost() || !mouse.matches || e.ctrlKey || e.metaKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY) ||
-    visualViewport.scale > 1.01 || document.body.classList.contains("menu-open") || e.target.closest?.("#nav, #menu")) return;
+    visualViewport.scale > 1.01 || covered() || e.target.closest?.("#nav, #menu")) return;
   // the greeting still covers the page
   e.preventDefault();
   if (document.getElementById("greeting")) return;
@@ -237,6 +241,16 @@ function load(key) {
   const keep = list => { if (getSettings().bulgarian === chosen) stories.set(key, list); };
   return loadStories(key).then(keep, () => keep(null));
 }
+
+// search reads every category that has news, switched off or not, and shares the files already loaded
+setSource(() => {
+  // the reader changed the language since the news was drawn: read the other Bulgaria file
+  if (language !== getSettings().bulgarian) {
+    stories.delete("bulgaria");
+    readIndex();
+  }
+  return { categories: myCategories(categories).filter(c => !hasNews || hasNews.has(c.key)), stories, load };
+});
 
 // the two languages of the Bulgaria news, switched where the news is read
 function addLanguageSwitch() {
