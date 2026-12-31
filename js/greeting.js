@@ -26,8 +26,9 @@ window.greet = () => {
     }
     done();
   };
-  const timer = setTimeout(done, 1800);
+  let timer = setTimeout(done, 2400);
   box.id = "greeting";
+  box.className = "g-wait";
   box.dataset.type = themeOf(document.documentElement.dataset.theme).greeting;
   const name = typeof s?.name === "string" ? s.name.trim().slice(0, 40) : "";
   sizeName(name);
@@ -41,6 +42,8 @@ window.greet = () => {
   const date = document.createElement("p");
   date.className = "g-date";
   date.textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  // the three circles of the Colour theme
+  if (box.dataset.type === "merge") art.append(...[1, 2, 3].map(() => document.createElement("i")));
   // handwriting and typing arrive letter by letter, all within about a second
   if (box.dataset.type === "write" || box.dataset.type === "type") {
     const text = line.textContent;
@@ -67,6 +70,22 @@ window.greet = () => {
   box.addEventListener("click", done);
   addEventListener("keydown", skip);
   document.body.prepend(box);
+  // The movement starts once the font has arrived (or after a quarter of a second), so that the words
+  // do not change shape half way, and on a fresh frame, so that the first part is not skipped.
+  const start = () => {
+    if (!box.classList.contains("g-wait") || !box.isConnected) return;
+    clearTimeout(timer);
+    timer = setTimeout(done, 1800);
+    box.classList.remove("g-wait");
+  };
+  // the second frame comes after the screen is drawn; the timer covers a browser that is not drawing frames
+  const begin = () => {
+    requestAnimationFrame(() => requestAnimationFrame(start));
+    setTimeout(start, 100);
+  };
+  box.offsetHeight; // lays the words out, which asks for their font
+  document.fonts?.ready.then(begin);
+  setTimeout(begin, 250);
 };
 
 // once per opening: a reload, for example after a new release, does not repeat it

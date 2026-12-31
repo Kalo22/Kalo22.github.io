@@ -1,14 +1,17 @@
 /* The greeting shown on opening. One movement per theme; js/greeting.js removes it after 1.8 seconds at most. */
 #greeting { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden; padding: 24px;
             text-align: center; color: var(--text); background: var(--page, none), var(--bg); cursor: pointer; touch-action: none;
-            /* also hides itself, in case the timer is held back */
-            animation: g-gone 0s 1.8s forwards; }
+            /* fades into the page, and so also hides itself in case the timer is held back */
+            animation: g-gone .3s 1.5s ease-in forwards; }
+/* until the letters' font is in, nothing moves and the words are not shown */
+#greeting.g-wait, #greeting.g-wait *, #greeting.g-wait *::before, #greeting.g-wait *::after { animation: none !important; }
+.g-wait .g-card { visibility: hidden; }
 .g-card { position: relative; width: min(560px, 100%); }
 .g-hello { margin: 0; font: 800 clamp(2rem, 9vw, 4rem)/1.1 var(--display); letter-spacing: -.02em; overflow-wrap: anywhere;
            text-wrap: balance; }
 .g-date { margin: 14px 0 0; color: var(--muted); }
 .g-art { display: none; }
-@keyframes g-gone { to { visibility: hidden; } }
+@keyframes g-gone { to { opacity: 0; visibility: hidden; } }
 @keyframes g-fade { from { opacity: 0; } }
 
 /* Morning: the sun comes up over the horizon and the words follow */
@@ -135,14 +138,17 @@
 @keyframes g-shine { from { transform: translateX(-160%) skewX(-18deg); opacity: 1; } to { transform: translateX(420%) skewX(-18deg); opacity: 1; } }
 
 /* Colour: three colours merge above the words */
-[data-type="merge"] .g-art { display: block; width: 220px; height: 160px; margin: 0 auto 26px; background-repeat: no-repeat; background-blend-mode: screen;
-  background-image: radial-gradient(circle closest-side, #3b7ef0 98%, transparent), radial-gradient(circle closest-side, #e2557f 98%, transparent),
-    radial-gradient(circle closest-side, #2faf6a 98%, transparent);
-  background-size: 108px 108px; background-position: 50% 0, 22% 100%, 78% 100%; animation: g-merge 1.2s cubic-bezier(.3,.8,.3,1) both; }
+/* three whole circles, moved and faded only: the graphics chip does this without redrawing, and nothing cuts them off */
+[data-type="merge"] .g-art { display: block; position: relative; isolation: isolate; width: 220px; height: 160px; margin: 0 auto 26px; }
+[data-type="merge"] .g-art i { position: absolute; top: 52px; width: 108px; height: 108px; border-radius: 50%; mix-blend-mode: screen;
+  will-change: transform, opacity; animation: g-merge 1.1s cubic-bezier(.22,.8,.26,1) both; }
+[data-type="merge"] .g-art i:nth-child(1) { top: 0; left: 56px; background: #3b7ef0; --x: 0px; --y: -90px; }
+[data-type="merge"] .g-art i:nth-child(2) { left: 25px; background: #e2557f; --x: -100px; --y: 60px; }
+[data-type="merge"] .g-art i:nth-child(3) { left: 87px; background: #2faf6a; --x: 100px; --y: 60px; }
 [data-type="merge"] .g-hello { font-weight: 800; letter-spacing: -.03em;
   font-size: min(clamp(2rem, 9vw, 4rem), calc((min(100vw, 608px) - 48px) / max(var(--word, 10), 10) / .66)); }
 [data-type="merge"] .g-hello, [data-type="merge"] .g-date { animation: g-fade .6s .5s both; }
-@keyframes g-merge { from { background-position: 50% -160px, -200px 260px, 420px 260px; } }
+@keyframes g-merge { from { transform: translate(var(--x), var(--y)) scale(.6); opacity: 0; } }
 
 /* a phone held sideways: everything smaller, so a long name fits */
 @media (max-height: 500px) {
