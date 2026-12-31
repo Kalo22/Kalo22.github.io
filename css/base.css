@@ -554,3 +554,25 @@ html.by-post[data-theme] body[data-view="feed"] #news section:has(.lang) .cards 
   html.by-post[data-theme] body[data-view="feed"] #news section .cards article:first-child.has-pic .media.media { max-height: none; }
   html.by-post[data-theme] body[data-view="feed"] #news section .cards article:first-child.has-pic .media img { height: calc(var(--story) - var(--head)); }
 }
+
+/* A page with a title only (weather, profile): the title is as tall as the logo and level with it, also on a phone
+   with a notch, where the header's smallest height no longer does this */
+html:root[data-theme] body:is([data-view="weather"], [data-view="profile"]) header h1#title#title { display: grid; align-content: center;
+  justify-items: center; min-height: 48px; }
+/* the header's empty rows above the title must add no space, or the title sits below the logo */
+html:root[data-theme] body:is([data-view="weather"], [data-view="profile"]) header { row-gap: 0; }
+
+/* phones: wider story windows */
+@media (max-width: 600px) { main { padding-left: 8px; padding-right: 8px; } }
+/* one story at a time: a story reaches down to just above the bar at the bottom */
+html.by-post { --story: calc(100vh - 64px - env(safe-area-inset-top) - var(--foot)); }
+@supports (height: 100svh) { html.by-post { --story: calc(100svh - 64px - env(safe-area-inset-top) - var(--foot)); } }
+
+/* a hint to scroll, at the left edge of the front page's first screen: a short line that travels down */
+@media (max-width: 959px) {
+  body[data-view="feed"] main::after { content: ""; position: fixed; z-index: 3; left: max(3px, env(safe-area-inset-left)); top: 46%;
+    width: 2px; height: 72px; border-radius: 2px; pointer-events: none; opacity: .35;
+    background: linear-gradient(transparent, var(--text)); animation: scroll-hint 1.9s ease-in-out infinite; }
+  .scrolled main::after, body[data-view="feed"].scrolled main::after { opacity: 0; animation: none; }
+}
+@keyframes scroll-hint { 0% { transform: translateY(-36px); opacity: 0; } 40% { opacity: .65; } 100% { transform: translateY(56px); opacity: 0; } }
