@@ -5,6 +5,7 @@ import { el, renderPicker, renderSettings, SETTINGS_PAGES, NOT_SAVED } from "./s
 import { loadPhoto, renderProfile } from "./profile.js";
 import { renderMenu, closeMenu, refreshAvatar } from "./menu.js";
 import { setSource } from "./search.js";
+import { renderWeather } from "./weather.js";
 
 const nav = document.getElementById("nav"), pill = document.getElementById("pill"),
       main = document.getElementById("news"), page = document.getElementById("page"),
@@ -229,7 +230,7 @@ function showStories(list, withNav) {
 // the categories the page at this address shows whose files are not loaded yet
 function needed() {
   const hash = location.hash;
-  if (!hasNews || !getSettings().picked || hash.startsWith("#/settings") || hash === "#/profile") return [];
+  if (!hasNews || !getSettings().picked || hash.startsWith("#/settings") || hash === "#/profile" || hash === "#/weather") return [];
   const mine = myCategories(categories);
   const one = hash.startsWith("#/c/") && mine.find(c => c.key === hash.slice(4));
   return (one ? [one] : mine.filter(c => c.on)).map(c => c.key).filter(k => hasNews.has(k) && !stories.has(k));
@@ -249,7 +250,9 @@ setSource(() => {
     stories.delete("bulgaria");
     readIndex();
   }
-  return { categories: myCategories(categories).filter(c => !hasNews || hasNews.has(c.key)), stories, load };
+  // "all" is every category, with news or not, for finding one by its name
+  const all = myCategories(categories);
+  return { all, categories: all.filter(c => !hasNews || hasNews.has(c.key)), stories, load };
 });
 
 // the two languages of the Bulgaria news, switched where the news is read
@@ -302,7 +305,8 @@ function readIndex() {
     { weekday: "long", day: "numeric", month: "long" });
 }
 
-// Addresses: #/ (feed), #/c/<key>, #/settings, #/settings/<page>, #/profile. "#<key>" is a place on the feed.
+// Addresses: #/ (feed), #/c/<key>, #/settings, #/settings/<page>, #/profile, #/weather.
+// "#<key>" is a place on the feed.
 function route(moved) {
   // the reader changed the language: read the other Bulgaria file
   if (language !== getSettings().bulgarian) {
@@ -331,7 +335,7 @@ function route(moved) {
   const one = hash.startsWith("#/c/") ? mine.find(c => c.key === hash.slice(4)) : null;
   const settings = hash === "#/settings" || hash.startsWith("#/settings/");
   const sub = settings ? hash.slice("#/settings/".length) : "";
-  let next = settings ? "settings" : hash === "#/profile" ? "profile" : one ? "category" : "feed";
+  let next = settings ? "settings" : hash === "#/profile" ? "profile" : hash === "#/weather" ? "weather" : one ? "category" : "feed";
   if ((next === "feed" || next === "category") && !getSettings().picked) next = "picker";
   // an old link to a category that is not on the feed opens that category by itself
   if (next === "feed" && anchor && known(anchor) && !mine.some(c => c.key === anchor && c.on && (!hasNews || hasNews.has(c.key)))) {
@@ -348,7 +352,7 @@ function route(moved) {
   pill.style.width = "0";
   document.body.dataset.view = view;
   // the feed's title is the day; a category page has the day under its name
-  title.textContent = { settings: SETTINGS_PAGES[sub] || "Settings", profile: "Profile", picker: "Your news" }[view] ||
+  title.textContent = { settings: SETTINGS_PAGES[sub] || "Settings", profile: "Profile", picker: "Your news", weather: "Weather in Sofia" }[view] ||
     (one ? one.label : dateText);
   dateEl.textContent = dateText;
   dateEl.hidden = !(view === "category");
@@ -362,6 +366,7 @@ function route(moved) {
 
   if (view === "settings") renderSettings(page, sub, categories, hasNews, () => menuFor(address));
   else if (view === "profile") renderProfile(page, () => menuFor(location.hash.startsWith("#/settings") ? "#/settings" : location.hash || "#/"));
+  else if (view === "weather") renderWeather(page);
   else if (view === "picker") renderPicker(page, categories, hasNews, saved => {
     places.delete(entry);
     view = "";

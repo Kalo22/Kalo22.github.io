@@ -1,30 +1,32 @@
-/* Search and sample weather: a window over the page, and the temperature in the header.
-   Colours come from the theme's variables. */
+/* The search window, the Weather page and the temperature in the header. Colours come from the theme's variables. */
 :root:has(dialog[open]) { overflow: hidden; }
-dialog.win { width: min(640px, 100% - 16px); max-width: none; max-height: none; padding: 0; overflow: hidden; overscroll-behavior: contain;
-  margin: max(8px, env(safe-area-inset-top)) auto auto; color: var(--text); background: var(--page, none), var(--bg);
-  border: 1px solid var(--line); border-radius: min(var(--radius), 22px); box-shadow: 0 18px 50px rgba(0,0,0,.45); }
-dialog.win::backdrop { background: rgba(0,0,0,.6); }
+/* search fills the screen */
+dialog.win { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; overflow: hidden;
+  overscroll-behavior: contain; color: var(--text); background: var(--page, none), var(--bg); border: 0; }
+@supports (height: 100dvh) { dialog.win { height: 100dvh; } }
 dialog.win[open] .win-box { animation: win-in .22s ease-out; }
 @keyframes win-in { from { opacity: 0; transform: translateY(12px); } }
-/* the theme's card colour over its page: the text colours are chosen to be read on a card */
-.win-box { display: flex; flex-direction: column; background: var(--card); max-height: calc(100vh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
-@supports (height: 100dvh) { .win-box { max-height: calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); } }
-/* the search window keeps its height while the results change */
-.win-search .win-box { height: 720px; }
-.win-head { display: flex; align-items: center; gap: 8px; padding: 10px 10px 8px 14px; border-bottom: 1px solid var(--line); }
-html[data-theme] dialog.win .win-title { display: block; flex: 1; min-width: 0; margin: 0; padding: 0; text-align: left; font: 700 1.2rem/1.3 var(--display);
-  letter-spacing: 0; color: var(--text); background: none; border: 0; text-shadow: none; }
-html[data-theme] dialog.win .win-title::before, html[data-theme] dialog.win .win-title::after { content: none; }
+/* the theme's card colour over its page: the text colours are chosen to be read on a card. Clear of a phone's notch */
+.win-box { position: relative; display: flex; flex-direction: column; height: 100%; background: var(--card);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+/* keeps the phone's white clock and battery readable on light themes */
+.win-box::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--statusbar, transparent); }
+/* on very wide screens the content stops at the width of the news page */
+.win-head { display: flex; align-items: center; gap: 8px; padding: 10px max(10px, (100% - 1440px) / 2) 8px; border-bottom: 1px solid var(--line); }
 .win-field { flex: 1; min-width: 0; height: 44px; padding: 0 12px; font: 16px/1.3 var(--body); color: var(--text); background: var(--card);
   border: 1px solid var(--line); border-radius: var(--radius); }
 .win-close, .win-more { cursor: pointer; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
 .win-close { flex: none; width: 44px; height: 44px; padding: 0; font: 400 1.6rem/1 var(--body); }
-.win-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px 14px; }
+.win-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px max(12px, (100% - 1440px) / 2) 14px; }
 .win-note { display: block; margin: 0 0 10px; font-size: .85rem; color: var(--muted); }
 .win-more { display: block; width: 100%; min-height: 44px; margin-top: 12px; font: 700 .95rem/1.3 var(--body); }
 
+.found-cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
+.found-cats a { display: flex; align-items: center; min-height: 44px; padding: 4px 14px; font-size: .9rem; text-decoration: none; color: var(--text);
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.found-cats a:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }
 .found-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: stretch; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 600px) { .found-list { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } }
 .found-list li { display: flex; min-width: 0; }
 .found { display: flex; flex-direction: column; width: 100%; overflow: hidden; text-decoration: none; color: var(--text); background: var(--card);
   border: 1px solid var(--line); border-radius: min(var(--radius), 14px); }
@@ -40,8 +42,9 @@ html[data-theme] dialog.win .win-title::before, html[data-theme] dialog.win .win
 /* a phone held sideways: lower photos, so that more results show */
 @media (max-height: 500px) { .found-pic { aspect-ratio: 3 / 1; } }
 
-.win-weather { text-align: center; }
-html[data-theme] dialog.win-weather { width: min(440px, 100% - 16px); }
+/* the Weather page */
+.weather { text-align: center; }
+@media (max-width: 359px) { .panel.weather { padding-left: 10px; padding-right: 10px; } }
 .sample { margin: 0 0 12px; font-size: .85rem; color: var(--muted); }
 .sample strong { display: inline-block; margin-right: 6px; padding: 1px 10px; color: var(--on-accent); background: var(--fill);
   border-radius: var(--radius); }
@@ -49,8 +52,8 @@ html[data-theme] dialog.win-weather { width: min(440px, 100% - 16px); }
 .now > svg { width: 56px; height: 56px; color: var(--link); }
 .now-temp { font: 800 3rem/1.1 var(--display); }
 .now-sky { display: block; font-weight: 700; }
-.now .win-note { margin: 0; }
-.win-sub { margin: 16px 0 6px; font: 700 1rem/1.3 var(--display); text-align: left; }
+.now-more { display: block; font-size: .85rem; color: var(--muted); }
+.panel.weather h2.sub { margin: 16px 0 6px; font-size: 1rem; }
 .hours, .days { margin: 0; padding: 0; list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: min(var(--radius), 14px); }
 .hours { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); padding: 8px 2px; }
 .hours li { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: .85rem; }
@@ -63,7 +66,7 @@ html[data-theme] dialog.win-weather { width: min(440px, 100% - 16px); }
 
 /* the temperature takes the header's own text colour, so it reads on every theme's header */
 #temp { display: inline-flex; align-items: center; justify-content: center; gap: 4px; flex: none; white-space: nowrap;
-  min-width: 48px; min-height: 48px; padding: 2px 4px; cursor: pointer; font: 700 .95rem/1.1 var(--body); color: inherit;
+  min-width: 48px; min-height: 48px; padding: 2px 4px; font: 700 .95rem/1.1 var(--body); color: inherit; text-decoration: none;
   background: transparent; border: 0; }
 #temp svg { width: 28px; height: 28px; }
 @media (max-width: 359px) { #temp svg { width: 24px; height: 24px; } }
@@ -75,11 +78,5 @@ body:not([data-view="feed"], [data-view="category"]) #temp { display: none; }
 #temp { transition: visibility 0s; }
 .scrolled #temp { visibility: hidden; transition: visibility 0s .25s; }
 
-/* the menu button stays usable over the weather window */
-.win-weather .win-box { max-height: calc(100vh - 80px - env(safe-area-inset-top) - var(--foot)); }
-@supports (height: 100dvh) { .win-weather .win-box { max-height: calc(100dvh - 80px - env(safe-area-inset-top) - var(--foot)); } }
-.win-menu { position: fixed; right: var(--edge-r); bottom: var(--foot); display: grid; place-items: center; width: 48px; height: 48px; padding: 0; cursor: pointer; }
-.win-menu span, .win-menu span::before, .win-menu span::after { display: block; width: 18px; height: 2px; background: currentColor; }
-.win-menu span { position: relative; }
-.win-menu span::before, .win-menu span::after { content: ""; position: absolute; left: 0; top: -6px; }
-.win-menu span::after { top: 6px; }
+/* "Updated every weekday morning" is about the news, not the sample weather */
+body[data-view="weather"] footer { display: none; }

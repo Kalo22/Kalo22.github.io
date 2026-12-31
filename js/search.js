@@ -1,13 +1,13 @@
-// The search window: the latest stories of all categories, two to a row, each a photo and a title.
+// The search window: categories found by name, then the latest stories of all categories, each a photo and a title.
 // News text is set with textContent only.
 import { el, button } from "./settings.js";
-import { openWindow } from "./window.js";
+import { openWindow, closeWindow } from "./window.js";
 
 const STEP = 12;
 const isHttps = u => typeof u === "string" && u.startsWith("https://");
 const fold = text => String(text || "").normalize("NFC").toLocaleLowerCase();
 
-// gives the categories, the stories loaded so far and the way to load more; set by app.js
+// gives all categories, those with news, the stories loaded so far and the way to load more; set by app.js
 let source = null;
 export const setSource = give => { source = give; };
 
@@ -46,6 +46,21 @@ function result(i) {
   return item;
 }
 
+// a link to a category's page
+function shortcut(c) {
+  const a = el("a", "", c.label);
+  a.href = "#/c/" + c.key;
+  // a change of address closes the window by itself; on the page already open there is none
+  a.addEventListener("click", e => {
+    if (a.getAttribute("href") !== location.hash) return;
+    e.preventDefault();
+    closeWindow();
+  });
+  const item = el("li");
+  item.append(a);
+  return item;
+}
+
 export function openSearch() {
   const field = el("input", "win-field");
   field.type = "search";
@@ -57,14 +72,21 @@ export function openSearch() {
   const status = el("p", "win-note"), list = el("ul", "found-list");
   status.setAttribute("role", "status");
   const more = button("win-more", "Show more");
-  body.append(status, list, more);
+  const names = el("ul", "found-cats");
+  names.setAttribute("aria-label", "Categories");
+  body.append(names, status, list, more);
 
-  const { categories, stories, load } = source();
+  const { all, categories, stories, load } = source();
+  const rows = all.map(c => [fold(c.label), shortcut(c)]);
+  names.append(...rows.map(([, row]) => row));
   const made = new Map(); // story -> its row, so that a photo is not fetched twice
   let shown = STEP, loading = true;
   const draw = () => {
     const words = fold(field.value).split(/\s+/).filter(Boolean);
     const found = words.length ? find(words, categories, stories) : [];
+    // no word typed: every category
+    for (const [label, row] of rows) row.hidden = !words.every(w => label.includes(w));
+    names.hidden = rows.every(([, row]) => row.hidden);
     // a row that has the focus keeps it when the list is filled again, as when another file arrives
     const held = list.contains(document.activeElement) ? document.activeElement : null;
     list.replaceChildren(...found.slice(0, shown).map(i => made.get(i) || made.set(i, result(i)).get(i)));
