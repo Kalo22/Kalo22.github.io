@@ -5,7 +5,7 @@ dialog.win { width: min(640px, 100% - 16px); max-width: none; max-height: none; 
   margin: max(8px, env(safe-area-inset-top)) auto auto; color: var(--text); background: var(--page, none), var(--bg);
   border: 1px solid var(--line); border-radius: min(var(--radius), 22px); box-shadow: 0 18px 50px rgba(0,0,0,.45); }
 dialog.win::backdrop { background: rgba(0,0,0,.6); }
-dialog.win[open] { animation: win-in .22s ease-out; }
+dialog.win[open] .win-box { animation: win-in .22s ease-out; }
 @keyframes win-in { from { opacity: 0; transform: translateY(12px); } }
 /* the theme's card colour over its page: the text colours are chosen to be read on a card */
 .win-box { display: flex; flex-direction: column; background: var(--card); max-height: calc(100vh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
@@ -62,16 +62,36 @@ html[data-theme] dialog.win-weather { width: min(440px, 100% - 16px); }
 .days .deg:last-child { font-weight: 400; color: var(--muted); }
 
 /* the temperature takes the header's own text colour, so it reads on every theme's header */
-#temp { display: inline-flex; align-items: center; gap: 5px; flex: none; min-height: 36px; padding: 3px 10px; cursor: pointer;
-  font: 700 .9rem/1.2 var(--body); color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 999px; }
-#temp svg { width: 20px; height: 20px; }
-#temp small { display: inline; font-size: .68rem; font-weight: 700; color: inherit; text-transform: uppercase; letter-spacing: .04em; }
+#temp { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; flex: none;
+  min-width: 48px; min-height: 48px; padding: 2px 4px; cursor: pointer; font: 700 .95rem/1.1 var(--body); color: inherit;
+  background: transparent; border: 0; }
+#temp svg { width: 28px; height: 28px; }
 /* two headers need more: a blue-grey one, and a navy band that the button can fall below */
 html[data-theme="retro"] #temp { color: #fff; }
 html[data-theme="y2k"] #temp { color: #101040; background: #d4d0c8; border: 3px outset #eeeade; border-radius: 0; }
 body:not([data-view="feed"], [data-view="category"]) #temp { display: none; }
-/* on a category page it shares the greeting's line, above the category's name */
-body[data-view="category"] #temp { order: -1; }
+/* on phones the header is two columns: the words, one under the other, and the weather on their right */
+@media (max-width: 959px) {
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header { display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: none; grid-template-areas: none; column-gap: 10px; row-gap: 2px; align-content: center; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header > :is(h1, p, #detail:is(#detail)) { grid-area: auto; grid-column: 1; justify-self: end; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header::before { grid-area: 1 / 1 / 2 / -1; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header::after { grid-area: 5 / 1 / 6 / -1; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header #detail:is(#detail) { grid-row: 2; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header h1 { grid-row: 3 !important; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header .date { grid-row: 4 !important; }
+  html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header #temp { grid-column: 2; grid-row: 2 / span 2; align-self: center; }
+  html:root[data-theme] body[data-view="category"] header #temp { grid-row: 2 / span 3; }
+}
 /* a hidden temperature must not take a tap or the keyboard focus */
 #temp { transition: visibility 0s; }
 .scrolled #temp { visibility: hidden; transition: visibility 0s .25s; }
+
+/* the menu button stays usable over the weather window */
+.win-weather .win-box { max-height: calc(100vh - 80px - env(safe-area-inset-top) - var(--foot)); }
+@supports (height: 100dvh) { .win-weather .win-box { max-height: calc(100dvh - 80px - env(safe-area-inset-top) - var(--foot)); } }
+.win-menu { position: fixed; right: var(--edge-r); bottom: var(--foot); display: grid; place-items: center; width: 48px; height: 48px; padding: 0; cursor: pointer; }
+.win-menu span, .win-menu span::before, .win-menu span::after { display: block; width: 18px; height: 2px; background: currentColor; }
+.win-menu span { position: relative; }
+.win-menu span::before, .win-menu span::after { content: ""; position: absolute; left: 0; top: -6px; }
+.win-menu span::after { top: 6px; }

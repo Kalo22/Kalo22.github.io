@@ -134,9 +134,6 @@ main :is(a, button, input) { scroll-margin-bottom: 72px; }
 .menu-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); grid-auto-rows: max-content; align-content: start;
              gap: 6px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; font-size: .82rem; }
 .menu-list .label { max-width: 100%; }
-/* a photo shows only once it is in */
-.menu-list img { display: none; width: 56px; height: 56px; flex: none; border-radius: 50%; object-fit: cover; }
-.menu-list .pictured img { display: block; }
 .menu-open { overflow: hidden; }
 .menu-open #menu { visibility: visible; opacity: 1; transform: none;
                    transition: transform .42s cubic-bezier(.2,1.25,.4,1), opacity .18s, visibility 0s; }
@@ -205,7 +202,6 @@ html[data-theme] body.menu-open #nav { visibility: hidden; opacity: 0; transform
 @media (orientation: landscape) and (max-height: 500px) {
   #menu { width: min(640px, calc(100% - 72px)); max-height: calc(100% - var(--foot) - 64px); padding: 8px; }
   #menu .menu-list a { min-height: 52px; padding-block: 5px; }
-  .menu-list img { width: 40px; height: 40px; }
 }
 
 /* the header's text is on the right, in every theme and on every page; the logo has the room on the left */

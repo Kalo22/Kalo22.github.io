@@ -26,9 +26,6 @@
 [data-theme="broadcast"] #menu .menu-list a { justify-content: flex-start; padding: 0 2px 6px; color: var(--text); border-radius: 2px; font: 700 1rem/1.2 var(--display); }
 [data-theme="broadcast"] #menu .menu-list a::before { counter-increment: run; content: counter(run); align-self: stretch; margin: 0 -2px 3px; color: #fff;
   background: #15306a; font-size: .8rem; font-variant-numeric: tabular-nums; }
-[data-theme="broadcast"] #menu .menu-list a.pictured { padding-top: 6px; }
-[data-theme="broadcast"] #menu .menu-list a.pictured::before { content: none; }
-[data-theme="broadcast"] .menu-list img { border: 2px solid #fff; box-shadow: 0 0 0 2px #d0122f; margin-bottom: 3px; }
 [data-theme="broadcast"] #menu .menu-list a[aria-current] { color: #0a1a3d; background: #fff; }
 [data-theme="broadcast"] #menu .menu-list a[aria-current]::before { background: #d0122f; }
 [data-theme="broadcast"] #menu .menu-list small { font-family: var(--body); }

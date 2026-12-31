@@ -1,5 +1,5 @@
 // Sample weather for Sofia: fixed figures, shown as a sample. No location is asked for and nothing is fetched.
-import { el } from "./settings.js";
+import { el, button } from "./settings.js";
 import { openWindow } from "./window.js";
 
 const CLOUD = "M7 19h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6 10.6 4.25 4.25 0 0 0 7 19z";
@@ -21,6 +21,13 @@ const degrees = n => String(n).replace("-", "−") + "°";
 
 export function openWeather() {
   const body = openWindow("weather", "Weather in Sofia");
+  // the menu button stays usable: the window covers the real one, so a copy in the theme's look stands in its place
+  const box = body.closest("dialog"), real = document.getElementById("menu-button"), look = getComputedStyle(real);
+  const menu = button("win-menu", "", "Open menu");
+  menu.append(el("span"));
+  for (const p of ["color", "background", "border", "border-radius", "box-shadow"]) menu.style.setProperty(p, look.getPropertyValue(p));
+  menu.addEventListener("click", () => { box.close(); real.click(); });
+  box.append(menu);
   const now = el("div", "now"), about = el("div");
   about.append(el("span", "now-sky", NOW.sky),
     el("span", "win-note", `Feels like ${degrees(NOW.feels)} · Wind ${NOW.wind} · Humidity ${NOW.humidity}`));
@@ -49,7 +56,7 @@ export function openWeather() {
 
 // the temperature in the header's top line
 const temp = document.getElementById("temp");
-temp.append(weatherIcon(), el("span", "", degrees(NOW.temp)), el("small", "", "Sample"));
+temp.append(weatherIcon(), el("span", "", degrees(NOW.temp)));
 temp.hidden = false;
 temp.setAttribute("aria-label", `Sample weather for Sofia, ${NOW.temp} degrees. Open the details`);
 temp.addEventListener("click", () => {

@@ -26,7 +26,6 @@ function toggle(open) {
   button.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   document.body.classList.toggle("menu-open", open);
   behind.forEach(e => { e.inert = open; });
-  if (open) loadPictures();
 }
 const isOpen = () => button.getAttribute("aria-expanded") === "true";
 export const closeMenu = () => { if (isOpen()) toggle(false); };
@@ -52,38 +51,17 @@ document.getElementById("logo").addEventListener("click", closeMenu);
 
 export const refreshAvatar = () => bubbles.querySelector(".avatar")?.replaceWith(face());
 
-// category photos, in the themes that show them: images/categories/<key>.jpg, "today" for the front page.
-// They are fetched when the menu is first opened. A tile stays text until its photo is in; a failed one is tried again at the next opening.
-const pictures = new Map(); // key -> the image
-function loadPictures() {
-  if (!themeOf(getSettings().theme).photos) return;
-  for (const a of menu.querySelectorAll("a[data-picture]")) {
-    const key = a.dataset.picture;
-    let img = pictures.get(key);
-    if (!img) {
-      img = el("img");
-      img.alt = "";
-      img.width = img.height = 56;
-      img.addEventListener("load", () => img.parentElement?.classList.add("pictured"));
-      img.addEventListener("error", () => { pictures.delete(key); img.remove(); });
-      img.src = "images/categories/" + encodeURIComponent(key) + ".jpg";
-      pictures.set(key, img);
-    }
-    a.prepend(img);
-    a.classList.toggle("pictured", img.complete && img.naturalWidth > 0);
-  }
-}
-
 // the round bubbles, left to right. Each has a name, a picture, and an address (or "press", for a window)
 const shortcuts = () => {
   const name = getSettings().name.trim();
   // a window opens with the menu gone, and gives the focus back to the menu button
   const after = open => () => { closeMenu(); button.focus(); open(); };
+  // from the button leftwards: search, weather, settings, profile
   return [
-    { label: "Search", press: after(openSearch), picture: () => drawing([["scurrentColor", GLASS]], 24, 2.2) },
-    { label: "Sample weather for Sofia", press: after(openWeather), picture: weatherIcon },
+    { label: name ? "Profile: " + name : "Your profile", href: "#/profile", picture: face },
     { label: "Settings", href: "#/settings", picture: () => drawing([["currentColor", GEAR]], 24) },
-    { label: name ? "Profile: " + name : "Your profile", href: "#/profile", picture: face }
+    { label: "Sample weather for Sofia", press: after(openWeather), picture: weatherIcon },
+    { label: "Search", press: after(openSearch), picture: () => drawing([["scurrentColor", GLASS]], 24, 2.2) }
   ];
 };
 
@@ -92,20 +70,19 @@ export function renderMenu(categories, hasNews, current) {
     // "true" marks Settings while one of its pages is open
     if (href === current) a.setAttribute("aria-current", href === location.hash || href === "#/" ? "page" : "true");
   };
-  const tile = (key, href, text, className) => {
+  const tile = (href, text, className) => {
     const a = el("a", className);
     a.href = href;
-    a.dataset.picture = key;
     a.append(el("span", "label", text));
     mark(a, href);
     return a;
   };
   const list = el("div", "menu-list");
-  list.append(tile("today", "#/", "Today"));
+  list.append(tile("#/", "Today"));
   // the reader's own categories come first; the others are only listed on wide screens
   const mineFirst = myCategories(categories).sort((a, b) => b.on - a.on);
   for (const c of mineFirst) {
-    const a = tile(c.key, "#/c/" + c.key, c.label, c.on ? "" : "off");
+    const a = tile("#/c/" + c.key, c.label, c.on ? "" : "off");
     if (hasNews && !hasNews.has(c.key)) a.append(el("small", "", "no news yet"));
     list.append(a);
   }
@@ -119,7 +96,6 @@ export function renderMenu(categories, hasNews, current) {
     b.append(picture());
     return b;
   }));
-  if (isOpen()) loadPictures();
   // the greeting at the top of the news pages
   const name = getSettings().name.trim();
   sizeName(name);

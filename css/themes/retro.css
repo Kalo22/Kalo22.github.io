@@ -48,8 +48,6 @@
 [data-theme="retro"] #menu .menu-list a::before { content: ""; flex: none; width: 48px; height: 48px; border-radius: 12px; border: 1px solid rgba(0,0,0,.35);
   background: linear-gradient(rgba(255,255,255,.75), rgba(255,255,255,.22) 48%, transparent 50%), var(--c); box-shadow: 0 2px 4px rgba(0,0,0,.35), inset 0 -8px 10px rgba(255,255,255,.3); }
 /* a photo takes the place of the coloured icon */
-[data-theme="retro"] #menu .menu-list a.pictured::before { content: none; }
-[data-theme="retro"] .menu-list img { width: 48px; height: 48px; border-radius: 12px; border: 1px solid rgba(0,0,0,.35); box-shadow: 0 2px 4px rgba(0,0,0,.35); }
 [data-theme="retro"] #menu .menu-list a:nth-child(6n+2)::before { --c: #38a63a; }
 [data-theme="retro"] #menu .menu-list a:nth-child(6n+3)::before { --c: #e8871a; }
 [data-theme="retro"] #menu .menu-list a:nth-child(6n+4)::before { --c: #7d55c8; }
