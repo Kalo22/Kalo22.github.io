@@ -88,6 +88,41 @@ function card(i, latest, tag, eager, section) {
   return art;
 }
 
+// The big-screen layout (css/base.css): each card gets a size, in blocks that always fill whole rows,
+// so that no section has a hole whatever the number of stories. Cards stay in reading order.
+const BLOCKS = {
+  full: ["s-full"],
+  pair: ["s-wide", "s-side"],
+  lead: ["s-lead", "s-md", "s-md"],
+  // the same, mirrored: two stacked on the left, the large one on the right
+  mirror: ["s-md s-left", "s-md s-left", "s-lead s-right"],
+  row: ["s-sm", "s-sm", "s-sm", "s-sm"]
+};
+
+// hasPic says whether the story at a position has a photo: without one, a large card would be mostly empty
+export function sizes(count, hasPic = () => true) {
+  const out = [], turn = ["lead", "row", "pair", "mirror"];
+  let next = 0, leads = 0;
+  for (let left = count; left > 0;) {
+    let name = turn[next++ % turn.length];
+    // never leave one story over for a row of its own
+    if (left <= 3) name = ["full", "pair", "lead"][left - 1];
+    else if (BLOCKS[name].length > left || left - BLOCKS[name].length === 1) name = left === 4 ? "row" : "pair";
+    // large stories take turns on the left and on the right
+    if (name === "lead" || name === "mirror") {
+      name = leads % 2 ? "mirror" : "lead";
+      if (hasPic(out.length + BLOCKS[name].findIndex(s => s.startsWith("s-lead")))) leads++;
+      else name = left === 3 ? "full" : "pair";
+    }
+    out.push(...BLOCKS[name]);
+    left -= BLOCKS[name].length;
+  }
+  return out;
+}
+
+const arrange = cards => sizes(cards.children.length, n => cards.children[n].classList.contains("has-pic"))
+  .forEach((size, n) => cards.children[n].classList.add(...size.split(" ")));
+
 // latest is the day shown at the top of the page; an older story says which day it is from.
 // With a nav (the feed), the first story of each category goes to "Top stories" and the rest to its section.
 export function renderFeed(items, categories, main, nav, latest) {
@@ -128,12 +163,14 @@ export function renderFeed(items, categories, main, nav, latest) {
       if (g.list.length === 1) art.id = g.key;
       chip(g.key, g.label, g.list.length > 1 ? "#" + g.key : "#/c/" + g.key);
     }
+    arrange(top);
   }
   for (const g of groups) {
     const list = nav ? g.list.slice(1) : g.list;
     if (!list.length) continue;
     const cards = section(g.key, g.label);
     list.forEach(i => add(cards, i, "", g.label));
+    arrange(cards);
   }
   return links;
 }
