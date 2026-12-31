@@ -41,7 +41,6 @@
   background: #e8e3d9; box-shadow: 0 0 0 3px #2b2420; }
 [data-theme="museum"] #menu .menu-list a:first-child { grid-column: 1 / -1; }
 @media (orientation: landscape) and (max-height: 500px) { [data-theme="museum"] #menu .menu-list a:first-child { grid-column: auto; } }
-[data-theme="museum"] .menu-list img { border: 3px solid #fdfcf9; box-shadow: 0 0 0 2px #2b2420; margin-bottom: 2px; }
 /* a doorway in the wall under each room */
 [data-theme="museum"] #menu .menu-list a::after { content: ""; position: absolute; z-index: 1; left: calc(50% - 13px); bottom: -3px; width: 26px; height: 3px; background: #e8e3d9; }
 [data-theme="museum"] #menu .menu-list a:hover { background: #fff; }
