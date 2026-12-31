@@ -1,43 +1,41 @@
 {
   "category": "maritime",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "maritime",
-      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow's Arctic Gas Exports",
-      "summary": "Six of Yamal LNG's 14 icebreaking tankers were positioned off northern Norway and in the Barents Sea on December 29, according to the German environmental group Urgewald. Only four of the 29 LNG carriers linked to the project were carrying cargo, and just four cargoes were loaded at Sabetta between December 21 and 27, compared with six in the same period last year. The EU import ban takes full effect on January 1, cutting off a market that took roughly 80% of Yamal's exports in the first 11 months of 2026.",
-      "topic": "Arctic LNG sanctions",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
-      "published": "2026-12-30T12:06+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2024/11/ARc7-LNG-Carrier-STS-800x533.jpg",
-      "colour": "#62a2cf"
+      "title": "Second Tanker Hit at Saudi Arabia's Jazan Port in a Week",
+      "summary": "A crude oil tanker, the Ursus Arctos, was hit by two drones near the Jazan refinery on Saudi Arabia's Red Sea coast on December 30, causing a fire during cargo discharge. UKMTO reported that the crew were unharmed and no pollution had been reported. It is the second tanker hit at Jazan this month, after the Elka Cosmos on December 20.",
+      "topic": "Red Sea attacks",
+      "source": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
+      "published": "2026-12-31T00:28+02:00"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "maritime",
-      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
-      "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday. The report comes as tensions in the Middle East continue to escalate.",
-      "topic": "Hormuz shipping attacks",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
-      "published": "2026-12-29T22:23+02:00",
-      "image": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-800x467.jpg",
-      "colour": "#506475"
+      "title": "Iranian State Media Says Seven Tankers Caught Fire After Hitting Mines in Hormuz",
+      "summary": "According to Iranian state media, quoting the army, seven tankers have caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. on Wednesday. Earlier this month, US Central Command disputed Iranian claims that five tankers had struck mines, saying all primary transit routes had been cleared earlier this year.",
+      "topic": "Strait of Hormuz",
+      "source": "MarineLink",
+      "url": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423",
+      "published": "2026-12-31T12:06+02:00",
+      "image": "https://images.marinelink.com/images/maritime/w150/pawinee-adobe-stock-175909.jpeg",
+      "colour": "#083e3c"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "maritime",
-      "title": "Houthis demand evacuation of Saudi Red Sea ports",
-      "summary": "Yemen's Houthis, through their Humanitarian Operations Coordination Center, told shipowners to cancel voyages to seven Saudi Red Sea ports, including Jeddah and Yanbu, or risk their vessels being targeted. Hours later, UKMTO said a tanker was struck by an unidentified projectile at Saudi Aramco's Jazan refinery at 0146 UTC on Wednesday, with all crew reported safe.",
-      "topic": "Red Sea shipping threat",
-      "source": "Splash247",
-      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-      "published": "2026-12-30T11:44+02:00",
-      "image": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia.jpg",
-      "colour": "#99a5a9"
+      "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Gains Some Support",
+      "summary": "Calcalist reports that support is growing for the sale of container carrier Zim, which would split the company between Hapag-Lloyd and Israeli investors. Israel's shipping authority has rejected the revised terms, and Zim's workers' union still opposes the deal. Hapag-Lloyd and the investment fund FIMI still need government approval.",
+      "topic": "Zim sale",
+      "source": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/sale-of-zim-to-hapag-lloyd-and-israeli-investors-begins-to-draw-support",
+      "published": "2026-12-31T00:41+02:00",
+      "image": "https://maritime-executive.com/media/images/article/Photos/Vessels_Large/Zim-LNG-fueled-containership-docked.jpg",
+      "colour": "#6bb4e0"
     }
   ]
 }

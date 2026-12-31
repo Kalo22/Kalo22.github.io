@@ -1,55 +1,43 @@
 {
   "category": "space",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "space",
-      "title": "Weather delays SpaceX launch of U.S. Space Force data satellites to Jan. 3",
-      "summary": "A SpaceX Falcon 9 launch of the USSF-494 mission was scrubbed on Dec. 29 because of poor weather. The rocket will now launch from California at 5:20 p.m. PST on Jan. 3, 2027. The mission will place satellites in low Earth orbit for the U.S. Space Force's Space Data Network, which uses optical links to move data securely for the military.",
-      "topic": "SpaceX launch",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-      "published": "2026-12-29T19:56+02:00",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_USSF_494_Vertical.jpg",
-      "colour": "#c7ccd6"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "space",
-      "title": "Space telescopes dominated 2026, with Hubble's 200,000th orbit and Roman's first photos",
-      "summary": "A review of 2026 highlights the failed Swift reboost mission, which was an attempt to raise the orbit of NASA's Swift telescope. It also notes Hubble completing its 200,000th orbit and the first spectacular photos from the Roman telescope.",
-      "topic": "Space telescopes",
-      "source": "Space.com",
-      "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
-      "published": "2026-12-30T13:00+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
-      "colour": "#161c2e"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "space",
-      "title": "NASA selects X3M Systems for program analysis support contract",
-      "summary": "NASA has chosen X3M Systems, LLC for the PAAC VI support services contract. The contract covers project planning, financial services and related work at NASA Headquarters, Goddard Space Flight Center and Langley Research Center. Task orders will range from a minimum of $1 million to a maximum of $495 million, and the five-year ordering period is expected to begin April 1, 2027.",
-      "topic": "NASA contract",
+      "title": "NASA sets tanking test for SLS rocket ahead of Artemis III",
+      "summary": "NASA plans a tanking test of the SLS rocket in its short stack configuration no earlier than Wednesday, Jan. 6. The test will load super-cold liquid hydrogen and oxygen into the core stage at Launch Pad 39B. Artemis III will later test docking with commercial lunar landers in low Earth orbit with astronauts aboard.",
+      "topic": "Artemis III",
       "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "published": "2026-12-29T23:05+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
-      "colour": "#0b559c"
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "published": "2026-12-30T21:21+02:00",
+      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~medium.jpg",
+      "colour": "#6083a5"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "space",
-      "title": "On this day in 1777, Captain James Cook observed an annular solar eclipse",
-      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, a type sometimes called a ring of fire. He was searching for the Northwest Passage at the time. This is a historical anniversary item.",
-      "topic": "Space history",
-      "source": "Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
-      "published": "2026-12-29T22:11+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/orF5taD8wvqrjFwGEwgnx7-1920-80.jpg",
-      "colour": "#59472e"
+      "title": "Rocket launches from Florida streaked across Orlando sky in 2026",
+      "summary": "A NASA image shows fiery trails from 27 rocket launches photographed in 2026 from a rooftop in Orlando, Florida. The launches were about 80 km away from the Space Coast launch pads, and many carried communications satellites into orbit.",
+      "topic": "Rocket launches",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "published": "2026-12-31T07:05+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "colour": "#182c40"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "space",
+      "title": "NASA finds woven fabric passes fire tests for future Moon and Mars missions",
+      "summary": "NASA reports that a grey woven fabric from Spain passed flammability tests in 37% oxygen at 8.2 psi. Future Moon and Mars missions may use higher-oxygen cabins to shorten preparation before spacewalks, which raises fire risk. The fabric must still be tested in its final design.",
+      "topic": "Spacecraft materials",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "published": "2026-12-30T21:07+02:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "colour": "#c5c6c5"
     }
   ]
 }

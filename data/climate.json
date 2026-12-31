@@ -1,67 +1,67 @@
 {
   "category": "climate",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "climate",
-      "title": "Six dead as US East Coast storm knocks out power and disrupts travel",
-      "summary": "At least six people have died in road incidents linked to a powerful nor'easter storm across Virginia, West Virginia and New York, some caused by falling trees. The storm temporarily left as many as 600,000 customers without power. Virginia's governor declared a state of emergency, and nearly 100,000 customers there were still without power on Wednesday morning.",
-      "topic": "US storm",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-      "published": "2026-12-30T14:01+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-      "colour": "#3a221f"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "climate",
-      "title": "Planned $6.4bn desalination plant in Corpus Christi could be the largest of its kind in the Americas",
-      "summary": "A $6.4 billion seawater desalination facility is planned on Harbor Island in Corpus Christi, Texas, which could one day produce 100 million gallons of fresh water a day. Desalination removes salt from seawater to make it drinkable. The region nearly ran out of water during a drought before heavy rains refilled reservoirs earlier this year.",
-      "topic": "Water supply",
-      "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
-      "published": "2026-12-30T12:30+02:00",
-      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Roberts-Point-Park.jpg",
-      "colour": "#3a3b30"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "climate",
-      "title": "New US permitting law weakens state and tribal power to block water-polluting projects, opponents say",
-      "summary": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA) into law earlier this month. Opponents say it weakens Clean Water Act protections by limiting what states and tribes can consider when certifying water quality for federally permitted projects, especially pipelines and transmission lines. The law is intended to speed up energy infrastructure projects.",
-      "topic": "Clean water law",
-      "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
-      "published": "2026-12-30T11:55+02:00",
-      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1402161409-1024x683.jpg",
-      "colour": "#9ca5b1"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "climate",
-      "title": "California's Highway 1 is crumbling into the Pacific, and its future is in doubt",
-      "summary": "Highway 1 through the Big Sur coast has had major closures at least 55 times since it opened 89 years ago, due to landslides, wildfires and coastal erosion. Emergency spending on the road reached roughly $312 million over the last six years. Record high tides and severe storms have raised questions about whether the highway can survive.",
-      "topic": "Coastal erosion",
+      "title": "Global temperatures back above 2C over preindustrial levels as record El Niño brings floods and droughts",
+      "summary": "Global temperatures have returned to more than 2C above preindustrial levels, and the record-breaking El Niño, a periodic warming of the Pacific Ocean, shows no sign of fading. Floods and mudslides have killed at least 108 people in Ecuador since August, with 73 dead in Peru and 19 in Bolivia. Paraguay's president has declared a \"climate catastrophe\" after rainfall displaced tens of thousands of people in Argentina and Paraguay.",
+      "topic": "El Niño, global heating",
       "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-      "published": "2026-12-29T18:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=700&quality=85&auto=format&fit=max&s=cfbf1ea141a39646fdcedf0b089c3d92",
-      "colour": "#a37551"
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "published": "2026-12-30T21:50+02:00",
+      "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=700&quality=85&auto=format&fit=max&s=9447611219e91cd16ae6be9f74223469",
+      "colour": "#cca36d"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "climate",
-      "title": "Lincolnshire tree project on course for half a million trees",
-      "summary": "A project to plant 750,000 trees in Lincolnshire is expected to reach 500,000 trees in the ground during the next planting season, according to the county council. Lincolnshire has tree cover on 4% of its land, compared with a national average of 13%. In early December, 1,500 native broadleaf trees were planted near Biscathorpe.",
-      "topic": "Tree planting",
+      "title": "Northern Ireland's wettest January since 1877 among a year of contrasting weather",
+      "summary": "The Met Office says January 2026 was Northern Ireland's second wettest month on record and its wettest since 1877, with 195.6mm of rain, 170% of the long-term average. County Down recorded its wettest January on record. The year also included four summer heatwaves, with temperatures coming close to an all-time record.",
+      "topic": "Northern Ireland weather",
       "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
-      "published": "2026-12-30T12:19+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e73a/live/1b46d3a0-fb09-11f1-a65e-c357c97eeb8b.jpg",
-      "colour": "#b7ba6a"
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o",
+      "published": "2026-12-31T08:52+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg",
+      "colour": "#86accf"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "climate",
+      "title": "Heatwaves linked to mass fish deaths in English rivers and lakes",
+      "summary": "The Environment Agency says the 2026 droughts put \"tremendous stress\" on local fish populations. A BBC Freedom of Information request found that more than half of the fish death reports in England since 2016 were in June, July and August, though 2026 data is not yet fully collated. Warmer water holds less oxygen while fish need more of it, and algae blooms in heat can also drain oxygen, leaving fish gasping at the surface.",
+      "topic": "Heatwaves, fish deaths",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
+      "published": "2026-12-31T08:10+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
+      "colour": "#2b382b"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "climate",
+      "title": "England's new 2,689-mile coastal path faces rerouting as the sea erodes it",
+      "summary": "The BBC has found at least eight sections of the King Charles III England Coast Path could be re-routed weeks after completion. Its research identified 44 places on the coast where the path appears to need repairs, many due to erosion, landslips or storm damage. The path's architects say these planned \"roll backs\" are what the route was designed to accommodate.",
+      "topic": "Coastal erosion",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
+      "published": "2026-12-31T02:10+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg",
+      "colour": "#6895c1"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "climate",
+      "title": "California's Rose Parade postponed for the first time in 137 years due to storm",
+      "summary": "The Rose Parade in Pasadena, California, has been postponed for the first time in its 137-year history because of a powerful storm with relentless rain and strong winds. Organisers say it will be moved to a later date, and the storm has already caused evacuations, water rescues and the collapse of a beach pier. The accompanying Rose Bowl football game is still scheduled for Friday.",
+      "topic": "California storm",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "published": "2026-12-31T04:19+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "colour": "#3b2811"
     }
   ]
 }

@@ -1,43 +1,43 @@
 {
   "category": "chemistry",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "chemistry",
-      "title": "Cambridge researchers use electricity to light 'unsuitable' rare-earth nanoparticles, making first LEDs from them",
-      "summary": "Cambridge researchers found a way to make electricity drive light-emitting lanthanide-doped nanoparticles, which do not conduct electricity and were previously considered unsuitable for conventional electronics. Tiny molecular antennas pass energy to the particles without current flowing through them. The team, at the Cavendish Laboratory and publishing in Nature, built what they describe as the world's first LEDs using these materials, which could support deep-tissue medical imaging and more efficient optical data communication.",
-      "topic": "LED materials",
-      "source": "ScienceDaily Chemistry",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-      "published": "2026-12-30T01:07+02:00",
-      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
-      "colour": "#1b1e24"
-    },
-    {
-      "date": "2026-12-30",
-      "field": "chemistry",
-      "title": "Springer Nature's publishing systems offline after cyberattack; Nature journals back online",
-      "summary": "Springer Nature shut down its systems after a cyberattack, leaving article access, submission and peer review unavailable since December 24. As of the afternoon of December 29, Nature and other Springer Nature journals were back online, but some other Springer sites and platforms have not yet been restored. The publisher has a phased plan to restore access to millions of articles.",
-      "topic": "Publishing cyberattack",
+      "title": "Mistletoe berries yield new glue with 'remarkable' strength",
+      "summary": "Researchers at the Technical University of Munich have made a new adhesive from a sugar mixture derived from European mistletoe berries, according to a study published in September. The team says the glue can support thousands of pounds and bonds to a wide variety of materials. It may be a sustainable alternative to petroleum-based adhesives.",
+      "topic": "Green adhesives",
       "source": "C&EN",
-      "url": "https://cen.acs.org/policy/publishing/springer-nature-website-outage-cybersecurity/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "published": "2026-12-29T17:31+02:00",
-      "image": "https://s7d1.scene7.com/is/image/CENODS/Springer-Nature-outage---725901:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
-      "colour": "#d3c0aa"
+      "url": "https://cen.acs.org/biological-chemistry/natural-products/mistletoe-glues-adhesives-strong/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-29T15:00+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/Mistletoe-produces-a-natural--more-sustainable-glue---637750:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#616030"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "chemistry",
-      "title": "Study finds electron redistribution, not nickel oxidation alone, drives urea oxidation catalysis",
-      "summary": "A National Taiwan University team led by Hao Ming Chen reports, in Angewandte Chemie International Edition, that during electrochemical urea oxidation nickel phthalocyanine stayed in its divalent state. Curved carbon nanotubes changed its electron arrangement, leaving a nearly half-filled nickel 3d orbital that strengthened binding to urea-derived intermediates and boosted activity. The results offer a new view on whether the change from Ni2+ to Ni3+ is essential, a question long debated.",
-      "topic": "Catalyst chemistry",
+      "title": "Polymer study finds solvent molecules weaken an X-ray signal, supporting a new structure model",
+      "summary": "Researchers at Keio University and Kanazawa University found that when solvent molecules enter the disordered regions of a polymer, the first sharp diffraction peak, an X-ray signal that reflects internal structure, becomes weaker. The results support a proposed \"host-guest coamorphous\" structure, in which solvent molecules sit inside the polymer's disordered regions.",
+      "topic": "Polymer structure",
       "source": "Phys.org Chemistry",
-      "url": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html",
-      "published": "2026-12-29T17:40+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nickel-catalyzed-urea.jpg",
-      "colour": "#b0a8a9"
+      "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+      "published": "2026-12-28T22:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-host-guest.jpg",
+      "colour": "#c4c4c3"
+    },
+    {
+      "date": "2026-12-31",
+      "field": "chemistry",
+      "title": "Petunias glow green using genes from a luminescent mushroom",
+      "summary": "Petunias have been engineered with genes from the luminescent mushroom Neonothopanus nambi, so the flowers release green light. The plants make the enzyme luciferase and convert caffeic acid, a common plant molecule, into luciferin, a system similar to the one fireflies use. Ordinary petunias can be bought online, and the red colour in a photo comes from chlorophyll glowing under ultraviolet light.",
+      "topic": "Bioluminescent plants",
+      "source": "C&EN",
+      "url": "https://cen.acs.org/biological-chemistry/gene-editing/light-bio-firefly-petunia-gmo-bioluminescence/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "published": "2026-12-30T18:23+02:00",
+      "image": "https://s7d1.scene7.com/is/image/CENODS/Chempics--Luminescent-petunia---726351-1:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+      "colour": "#440102"
     }
   ]
 }

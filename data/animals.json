@@ -1,43 +1,43 @@
 {
   "category": "animals",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "animals",
-      "title": "Endangered Malayan tapirs fall through the cracks in Indonesia's conservation planning",
-      "summary": "A Malayan tapir was killed in July in Mesuji, Lampung, on Sumatra, leading to two people being jailed. The IUCN estimates fewer than 2,500 Malayan tapirs remain in the wild, but that assessment dates from 2014. Indonesia, which holds a large share of the species, has had no active conservation plan for it since the last one expired in 2022.",
-      "topic": "Tapirs",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
-      "published": "2026-12-30T10:43+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30083044/54129929696_d53afc9a0a_malayan-tapir-768x512.jpg",
-      "colour": "#686458"
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "summary": "Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England over a century ago. Landowners released 36 native wildcats into woods near Bruton in Somerset from late 2025, and kittens were spotted there this summer on trailcam images. The trial release was carried out by Keep It Wild, a not-for-profit group.",
+      "topic": "Wildcats",
+      "source": "The Guardian Animals",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "published": "2026-12-31T09:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=700&quality=85&auto=format&fit=max&s=2e332904741161054e6fb7a0d6658620",
+      "colour": "#434045"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "animals",
-      "title": "Indigenous rangers help protect Australia's great desert skink, but burrow counts fell this year",
-      "summary": "The great desert skink, listed as vulnerable in Australia, survives in roughly 20 known localities, nearly all on land managed by Indigenous rangers. Rangers counted 401 active burrows this year, down from 700 in 2025, though fewer plots were surveyed and heavy rains may have washed away some signs. At Uluru-Kata Tjuta National Park, removing two feral cats more than halved how often cats visited skink burrows.",
-      "topic": "Lizards",
+      "title": "Taiwan's wind energy ambition collides with island's endangered white dolphins",
+      "summary": "The Taiwanese white dolphin, a subspecies found only off Taiwan's west coast, is classified as critically endangered. The latest scientific estimates put the population at around 50, down from at least 100 estimated when it was first identified in 2002. Causes cited include pollution, declining food, habitat damage, port development and fishing-net entanglement, and more than half of observed dolphins have scars from fishing gear.",
+      "topic": "Marine mammals",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
-      "published": "2026-12-30T06:59+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
-      "colour": "#7aadea"
+      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "published": "2026-12-31T05:00+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29092721/202403251100290-dolphins-taiwan-768x512.jpg",
+      "colour": "#8399a0"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "field": "animals",
-      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
-      "summary": "In 2021, researchers from the NorthEast Pacific Deep-sea Exploration Project found what they describe as the largest deep-sea skate nursery ever found, on a seamount summit more than 1.5 kilometers deep off British Columbia. Egg cases, each as long as a forearm, covered the summit and upper slopes. Skates are flat fish related to sharks and rays.",
-      "topic": "Deep-sea fish",
+      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
+      "summary": "Four species of mulgara, small nocturnal marsupials from Australia's deserts, were officially declared extinct in 2026 on the IUCN Red List. Other species on the list include the Javan lapwing, a bird not recorded since 1939 on the Indonesian island of Java, and the snail of the rapids, which surveys from 2011 to 2024 failed to find in the High Paraná River.",
+      "topic": "Extinctions",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
-      "published": "2026-12-30T08:10+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
-      "colour": "#032c41"
+      "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
+      "published": "2026-12-31T09:46+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31051332/Naturalis_Biodiversity_Center_-_RMNH.AVES_.110066_-_Vanellus_macropterus_Wagler_1827_-_Javan_Wattled_Lapwing_-_specimen_-_lateral_view-768x512.jpeg",
+      "colour": "#000000"
     }
   ]
 }
