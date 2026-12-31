@@ -68,4 +68,3 @@
 
 /* the logo stands on the navy header */
 [data-theme="y2k"] :is(#logo, #logo svg) { color: #ffffff; }
-[data-theme="y2k"] #logo .ring { fill: #ffe14d; }

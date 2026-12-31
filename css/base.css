@@ -28,7 +28,7 @@ header h1 { grid-area: title; margin: 0; font: 800 clamp(1.2rem, 5.6vw, 2.2rem)/
         justify-content: center; gap: 10px; min-width: 48px; height: 48px; text-decoration: none; color: var(--text);
         font: 800 1.15rem/1 var(--display); }
 #logo svg { width: 42px; height: 42px; flex: none; overflow: visible; fill: currentColor; color: var(--text); }
-#logo .ring { fill: var(--link); }
+#logo .ring, #bubbles .ring { fill: #5ec8f2; }
 #logo span { display: none; }
 #to-top { display: none; }
 /* they show at the top of the page only. Both keep their room, so nothing jumps */
@@ -125,10 +125,10 @@ main :is(a, button, input) { scroll-margin-bottom: 72px; }
 /* menu: a panel that grows from the button, with round bubbles in a row beside it */
 [hidden] { display: none !important; }
 #menu { position: fixed; z-index: 8; bottom: calc(var(--foot) + 56px); right: calc(var(--edge-r) - 6px);
-        width: min(380px, calc(100% - 12px)); max-height: calc(100% - max(10px, env(safe-area-inset-top)) - var(--foot) - 118px);
+        width: min(380px, calc(100% - 12px)); max-height: min(60%, 100% - max(10px, env(safe-area-inset-top)) - var(--foot) - 118px);
         display: flex; flex-direction: column; gap: 10px; padding: 10px;
         visibility: hidden; opacity: 0; transform: scale(.12); transform-origin: calc(100% - 30px) calc(100% + 32px);
-        transition: transform .28s cubic-bezier(.4,0,.7,.2), opacity .22s ease-in .06s, visibility 0s .28s; }
+        transition: transform .36s cubic-bezier(.4,0,.2,1), opacity .3s ease .04s, visibility 0s .36s; }
 #menu a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; min-height: 62px;
           padding: 8px 4px; text-align: center; text-decoration: none; overflow-wrap: anywhere; line-height: 1.25; }
 .menu-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); grid-auto-rows: max-content; align-content: start;
@@ -141,28 +141,41 @@ main :is(a, button, input) { scroll-margin-bottom: 72px; }
 #bubbles { position: fixed; z-index: 9; bottom: var(--foot); right: calc(var(--edge-r) + 56px); display: flex; gap: 8px; pointer-events: none; }
 #bubbles .bubble { display: grid; place-items: center; text-decoration: none; width: 48px; height: 48px; padding: 0; overflow: hidden; border-radius: 50%; cursor: pointer;
                    pointer-events: auto; visibility: hidden; opacity: 0; transform: translateX(32px) scale(.3);
-                   transition: transform .22s ease-in, opacity .18s, visibility 0s .22s; }
+                   transition: transform .26s cubic-bezier(.4,0,.2,1) var(--out, 0s), opacity .22s ease var(--out, 0s), visibility 0s calc(var(--out, 0s) + .26s); }
+/* closing: they leave one by one, the farthest first */
+#bubbles .bubble:nth-last-child(4) { --out: .04s; }
+#bubbles .bubble:nth-last-child(3) { --out: .08s; }
+#bubbles .bubble:nth-last-child(2) { --out: .12s; }
+#bubbles .bubble:nth-last-child(1) { --out: .16s; }
 .menu-open #bubbles .bubble { visibility: visible; opacity: 1; transform: none;
                               transition: transform .4s cubic-bezier(.3,1.6,.5,1), opacity .2s, visibility 0s; }
 .menu-open #bubbles .bubble:nth-last-child(1) { transition-delay: .06s, .06s, 0s; }
 .menu-open #bubbles .bubble:nth-last-child(2) { transition-delay: .12s, .12s, 0s; }
 .menu-open #bubbles .bubble:nth-last-child(3) { transition-delay: .18s, .18s, 0s; }
 .menu-open #bubbles .bubble:nth-last-child(4) { transition-delay: .24s, .24s, 0s; }
+.menu-open #bubbles .bubble:nth-last-child(5) { transition-delay: .3s, .3s, 0s; }
 .bubble svg { width: 26px; height: 26px; }
+/* the logo on the bubble that leads to the front page */
+.bubble svg.lens { width: 36px; height: 36px; fill: currentColor; }
+/* five bubbles beside the button on the narrowest phones */
+@media (max-width: 359px) {
+  #bubbles { gap: 4px; bottom: calc(var(--foot) + 2px); }
+  #bubbles .bubble { width: 44px; height: 44px; }
+}
 .bubble .avatar svg { width: 100%; height: 100%; }
 #bubbles .avatar { width: 38px; height: 38px; border-radius: 50%; }
 /* meanwhile the category bar leaves to the left */
-html[data-theme] #nav { transition: transform .4s cubic-bezier(.3,1.2,.5,1), opacity .25s, visibility 0s, box-shadow .4s, border-color .4s; }
+html[data-theme] #nav { transition: transform .4s cubic-bezier(.4,0,.2,1), opacity .35s, visibility 0s, box-shadow .4s, border-color .4s; }
 html[data-theme] body.menu-open #nav { visibility: hidden; opacity: 0; transform: translateX(-100vw);
   transition: transform .35s cubic-bezier(.5,0,.7,.4), opacity .3s ease-in, visibility 0s .35s; }
-#shade { position: fixed; inset: 0; z-index: 7; display: none; }
-.menu-open #shade { display: block; }
+#shade { position: fixed; inset: 0; z-index: 7; visibility: hidden; opacity: 0; transition: opacity .36s ease, visibility 0s .36s; }
+.menu-open #shade { visibility: visible; opacity: 1; transition: opacity .3s ease, visibility 0s; }
 #menu-button { color: var(--text); background: var(--card2); border: 1px solid var(--line); border-radius: var(--radius);
                position: fixed; bottom: var(--foot); right: var(--edge-r); z-index: 9; width: 48px; height: 48px;
                display: grid; place-items: center; cursor: pointer; }
 #menu-button span, #menu-button span::before, #menu-button span::after { display: block; width: 18px; height: 2px; background: currentColor; }
 /* to a cross: the outer lines meet, then turn. Closing goes the other way round */
-#menu-button span { position: relative; transition: transform .4s cubic-bezier(.3,1.5,.5,1), background-color .1s .16s; }
+#menu-button span { position: relative; transition: transform .36s cubic-bezier(.4,0,.2,1), background-color .1s .16s; }
 #menu-button span::before, #menu-button span::after { content: ""; position: absolute; left: 0; top: -6px;
   transition: transform .2s ease-in, top .18s ease-out .18s; }
 #menu-button span::after { top: 6px; }
@@ -176,9 +189,6 @@ html[data-theme] body.menu-open #nav { visibility: hidden; opacity: 0; transform
 #title:focus { outline: none; }
 @media (max-width: 959px) {
   main { padding-bottom: 32px; }
-}
-@media (max-width: 959px) {
-  #menu .menu-list a.off { display: none; }
 }
 /* wide screens: the logo is fixed and has its name beside it */
 @media (min-width: 960px) {
@@ -204,23 +214,35 @@ html[data-theme] body.menu-open #nav { visibility: hidden; opacity: 0; transform
   #menu .menu-list a { min-height: 52px; padding-block: 5px; }
 }
 
-/* the header's text is on the right, in every theme and on every page; the logo has the room on the left */
-html:root[data-theme] body header { display: flex; flex-flow: row wrap; justify-content: flex-end; align-content: center; align-items: center;
-  gap: 6px 14px; min-height: 68px; padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 10px 72px; text-align: right; }
-@media (min-width: 960px) {
-  html:root[data-theme] body header { padding-left: 260px; padding-right: 24px; }
+/* the header's text is in the centre of the screen: two equal side columns, the logo in the left one and the weather in the right one */
+html:root[data-theme] body header { --side: 68px; display: grid; grid-template-columns: var(--side) minmax(0, 1fr) var(--side);
+  grid-template-rows: none; grid-template-areas: none; column-gap: 8px; row-gap: 2px; align-content: center; align-items: center; justify-items: center;
+  min-height: 68px; padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-left), env(safe-area-inset-right)) 10px; text-align: center; }
+@media (max-width: 359px) {
+  html:root[data-theme] body header { --side: 62px; column-gap: 4px; padding-left: 8px; padding-right: 8px; }
+  html body:is([data-view="category"], [data-view="settings"], [data-view="profile"], [data-view="picker"]) header h1 { font-size: 1.05rem; }
 }
-html:root[data-theme] body header h1 { min-width: 0; margin: 0; text-align: right; }
-html body[data-view="feed"] header::before, html body[data-view="feed"] header::after,
-html body[data-view="category"] header::before, html body[data-view="category"] header::after { flex: 0 0 100%; }
+@media (min-width: 960px) {
+  html:root[data-theme] body header { --side: 200px; column-gap: 12px; padding-left: 24px; padding-right: 24px; }
+}
+html:root[data-theme] body header > :is(h1, p, #detail:is(#detail)) { grid-area: auto; grid-column: 2; justify-self: center; max-width: 100%;
+  min-width: 0; text-align: center; }
+html:root[data-theme] body header #detail:is(#detail) { grid-row: 2; }
+html:root[data-theme] body header h1#title#title { grid-row: 3; margin: 0; }
+html:root[data-theme] body header .date#date#date { grid-row: 4; }
+html:root[data-theme] body header #temp { grid-column: 3; grid-row: 2 / span 3; justify-self: end; align-self: center; }
+/* a theme's decoration above the text stays clear of the logo; the one below has the whole width on the news pages */
+html:root[data-theme] body header::before { grid-area: 1 / 2 / 2 / 3; justify-self: stretch; }
+html:root[data-theme] body header::after { grid-area: 5 / 2 / 6 / 3; justify-self: stretch; }
+html:root[data-theme] body:is([data-view="feed"], [data-view="category"]) header::after { grid-area: 5 / 1 / 6 / -1; }
+/* Settings has no logo, so the title has the whole width */
+body[data-view="settings"] #logo { display: none; }
+html:root[data-theme] body[data-view="settings"] header { --side: 0px; }
 html body[data-view="feed"] header h1 { font-size: 1rem; line-height: 1.4; padding: 0; }
-html body[data-view="category"] header h1 { flex: 0 0 100%; }
 html body[data-view="category"] header .date { font-size: .9rem; margin: 0; }
-/* the greeting comes first and shares a line with the date where both fit */
-html body header::before { order: -2; }
-html body[data-view] header p#detail:is(#detail) { order: -1; margin: 0; min-width: 0; padding: 1px 10px; font-size: 1rem; font-weight: 700;
+html body[data-view] header p#detail:is(#detail) { margin: 0; min-width: 0; padding: 1px 10px; font-size: 1rem; font-weight: 700;
   line-height: 1.3; letter-spacing: 0; }
-/* without a box around it, the greeting ends where the date does */
+/* without a box around it, the greeting is as wide as its words */
 html:is([data-theme="morning"], [data-theme="minimal"], [data-theme="newspaper"], [data-theme="intel"], [data-theme="journal"],
   [data-theme="photojournalism"], [data-theme="terminal"], [data-theme="colour"]) body[data-view] header p#detail:is(#detail) { padding-inline: 0; }
 
@@ -468,3 +490,10 @@ small { display: block; font-size: .72rem; line-height: 1.3; }
 
 /* room for the scrollbar is kept, so the fixed header does not jump when the menu opens */
 @media (min-width: 960px) { html { scrollbar-gutter: stable; } }
+
+/* while it fades out, the dark layer lets taps through */
+#shade { pointer-events: none; }
+.menu-open #shade { pointer-events: auto; }
+
+/* the home bubble keeps the plain look on the front page: an accent fill would ring the logo in the theme colour */
+html[data-theme] body #bubbles a.home[aria-current] { color: var(--text); background: var(--card2); }

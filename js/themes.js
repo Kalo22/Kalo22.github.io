@@ -184,7 +184,7 @@
     return done;
   };
 
-  // one blade of the small lens, the logo without its ring
+  // one blade of the small lens
   const BLADE = "M29.93 9.17L29.45 9.5L29.2 9.78L28.93 10.3L28.84 10.67L28.84 11.25L28.93 11.62L29.32 12.28L31.43 14.23L34.77 17.12L37.08 19L40.58 21.68L44.22 24.25L47.94 26.68L50.48 28.22L59.42 33.4L59.96 33.61L60.73 33.64L61.45 33.38L62.02 32.87L62.22 32.54L62.4 31.99L63.04 25.4L63.95 19.22L64.85 14.55L66.1 9.16L66.1 8.56L66 8.17L65.72 7.65L65.29 7.23L64.95 7.03L64.28 6.8L61.58 6L58.89 5.38L56.69 4.99L54.45 4.72L52.22 4.55L49.99 4.5L47.76 4.56L45.53 4.72L43.31 4.99L41.11 5.38L38.42 6L36.25 6.63L34.14 7.36L32.06 8.19z";
 
   const show = theme => {
@@ -196,7 +196,9 @@
     const [bg, fg] = theme.tab;
     const blades = [0, 60, 120, 180, 240, 300].map(turn => `<path transform="rotate(${turn} 50 50)" d="${BLADE}"/>`).join("");
     const svg = `<svg xmlns="${SVG}" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="${bg}"/>` +
-      `<g fill="${fg}" transform="translate(8 8) scale(.84)">${blades}</g></svg>`;
+      `<g fill="${fg}" transform="translate(16 16) scale(.68)">${blades}</g>` +
+      // the logo's light blue ring, open at the top right
+      `<circle cx="50" cy="50" r="40" fill="none" stroke="#5ec8f2" stroke-width="7" stroke-linecap="round" stroke-dasharray="214 38" transform="rotate(-20 50 50)"/></svg>`;
     document.querySelector('link[rel="icon"]').href = "data:image/svg+xml," + encodeURIComponent(svg);
   };
 

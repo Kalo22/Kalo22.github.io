@@ -17,7 +17,6 @@
 [data-theme="retro"] header h1 { font-weight: 700; font-size: clamp(1.05rem, 4.8vw, 1.8rem); text-align: center; color: #fff; text-shadow: 0 -1px 0 #38475e; }
 [data-theme="retro"] #logo { color: #fff; }
 [data-theme="retro"] #logo svg { color: #fff; filter: drop-shadow(0 -1px 0 #38475e); }
-[data-theme="retro"] #logo .ring { fill: #fff; }
 [data-theme="retro"] .date { color: #fff; text-align: center; }
 [data-theme="retro"] #detail { justify-self: center; max-width: 100%; margin: 12px 0 0; padding: 7px 22px; color: #1d2430; font-weight: 700;
   font-size: 1rem; text-shadow: 0 1px 0 #fff; border: 1px solid #5c6b82; border-radius: 999px;

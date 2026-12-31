@@ -35,27 +35,27 @@
 [data-theme="colour"] :is([data-field="health"], [data-key="health"], a[href="#/c/health"], a[href="#health"], section#health) { --h: 0; }
 [data-theme="colour"] :is([data-field="climate"], [data-key="climate"], a[href="#/c/climate"], a[href="#climate"], section#climate) { --h: 165; }
 [data-theme="colour"] :is([data-field="animals"], [data-key="animals"], a[href="#/c/animals"], a[href="#animals"], section#animals) { --h: 25; }
-/* the reader's favourite is the first category in their order, the second entry of the menu */
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/aviation"]) { --fav: 205; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/defence"]) { --fav: 90; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/technology"]) { --fav: 250; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/general"]) { --fav: 38; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/bulgaria"]) { --fav: 148; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/politics"]) { --fav: 350; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/business"]) { --fav: 175; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/ai"]) { --fav: 280; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/maritime"]) { --fav: 225; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/space"]) { --fav: 265; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/cars"]) { --fav: 14; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/sports"]) { --fav: 120; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/cinema"]) { --fav: 318; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/pop"]) { --fav: 335; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/gaming"]) { --fav: 298; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/biology"]) { --fav: 72; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/chemistry"]) { --fav: 55; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/health"]) { --fav: 0; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/climate"]) { --fav: 165; }
-[data-theme="colour"]:has(.menu-list a:nth-child(2)[href="#/c/animals"]) { --fav: 25; }
+/* the reader's favourite is the first category in their order, the first entry of the menu */
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/aviation"]) { --fav: 205; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/defence"]) { --fav: 90; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/technology"]) { --fav: 250; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/general"]) { --fav: 38; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/bulgaria"]) { --fav: 148; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/politics"]) { --fav: 350; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/business"]) { --fav: 175; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/ai"]) { --fav: 280; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/maritime"]) { --fav: 225; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/space"]) { --fav: 265; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/cars"]) { --fav: 14; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/sports"]) { --fav: 120; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/cinema"]) { --fav: 318; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/pop"]) { --fav: 335; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/gaming"]) { --fav: 298; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/biology"]) { --fav: 72; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/chemistry"]) { --fav: 55; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/health"]) { --fav: 0; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/climate"]) { --fav: 165; }
+[data-theme="colour"]:has(.menu-list a:nth-child(1)[href="#/c/animals"]) { --fav: 25; }
 /* light for text and blocks, deep for the surface behind a story */
 [data-theme="colour"] :is(article, section, a, .rows li) { --tint: hsl(var(--h, 215) var(--s-tint, 88%) 79%); --deep: hsl(var(--h, 215) var(--s, 42%) 17%);
   --bubble: hsl(var(--h, 215) var(--s, 52%) 29%); --soft: hsl(var(--h, 215) var(--s-tint, 100%) 90%); }
@@ -72,11 +72,9 @@
 [data-theme="colour"] .menu-list { display: grid; gap: 7px; font-size: .76rem; }
 [data-theme="colour"] #menu .menu-list a { justify-content: flex-end; align-items: flex-start; gap: 0; min-height: 68px; text-align: left; border: 0;
   padding: 8px 6px 10px; color: #0e0e12; font-weight: 800; line-height: 1.25; background: var(--tint); border-radius: 18px; }
-[data-theme="colour"] #menu .menu-list a:first-child { grid-column: 1 / -1; min-height: 52px; background: #f6f6f8; }
 [data-theme="colour"] #menu .menu-list a:hover { filter: brightness(1.1); }
 /* the open block turns dark inside a ring of its own colour */
 [data-theme="colour"] #menu .menu-list a[aria-current] { color: var(--tint); background: #0e0e12; box-shadow: inset 0 0 0 4px var(--tint); }
-[data-theme="colour"] #menu .menu-list a:first-child[aria-current] { color: #f6f6f8; box-shadow: inset 0 0 0 4px #f6f6f8; }
 [data-theme="colour"] h2 { gap: 14px; font-weight: 800; letter-spacing: -.03em; color: var(--tint, #f6f6f8); }
 [data-theme="colour"] #top h2 { color: #f6f6f8; }
 [data-theme="colour"] h2::after { flex: 0 0 44px; height: 12px; border-radius: 12px; background: currentColor; }
