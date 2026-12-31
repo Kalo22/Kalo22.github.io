@@ -21,7 +21,10 @@ dialog.win[open] .win-box { animation: win-in .22s ease-out; }
 .win-note { display: block; margin: 0 0 10px; font-size: .85rem; color: var(--muted); }
 .win-more { display: block; width: 100%; min-height: 44px; margin-top: 12px; font: 700 .95rem/1.3 var(--body); }
 
-.found-cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
+.found-cats { display: flex; gap: 8px; margin: 0 0 12px; padding: 0 0 4px; list-style: none; overflow-x: auto; overscroll-behavior-x: contain;
+  scrollbar-width: none; }
+.found-cats::-webkit-scrollbar { display: none; }
+.found-cats li { flex: none; }
 .found-cats a { display: flex; align-items: center; min-height: 44px; padding: 4px 14px; font-size: .9rem; text-decoration: none; color: var(--text);
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
 .found-cats a:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }

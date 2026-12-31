@@ -46,6 +46,24 @@ export function renderPicker(page, categories, hasNews, done) {
   page.append(form);
 }
 
+// the address before this one
+let cameFrom = "";
+addEventListener("hashchange", e => { cameFrom = e.oldURL; });
+
+// Back to the list of settings once a choice is made. It takes this page's place in the history.
+// It stays when the choice could not be saved, so that the warning is seen.
+function leaveAfter(set, warning) {
+  const leave = () => {
+    if (warning.textContent || !set.isConnected) return;
+    // came from the list: step back to it, so that Back does not have to be pressed twice later
+    if (cameFrom.endsWith("#/settings")) history.back();
+    else location.replace("#/settings");
+  };
+  // a tap or click, also on the choice already made; arrow keys only move between the choices
+  set.addEventListener("click", e => { if (e.detail && e.target.closest("label")) setTimeout(leave, 200); });
+  set.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); e.target.click(); setTimeout(leave, 200); } });
+}
+
 // a status line and a save function that reports into it
 function saver(changed) {
   const warning = el("p", "warning");
@@ -85,6 +103,7 @@ function themes(panel, changed) {
     label.append(radio, swatch, caption);
     set.append(label);
   }
+  leaveAfter(set, warning);
   panel.append(warning, set);
 }
 
@@ -95,10 +114,13 @@ function greeting(panel, changed) {
   box.type = "checkbox"; box.checked = getSettings().greet;
   box.addEventListener("change", () => save(s => { s.greet = box.checked; }));
   label.append(box, el("span", "", "Greet me when the app opens"));
+  const holder = el("div");
+  holder.append(label);
+  leaveAfter(holder, warning);
   const now = button("main-button", "Show the greeting now");
   // after this click is over, so that the same key press or tap does not close it
   now.addEventListener("click", () => setTimeout(window.greet));
-  panel.append(label, el("p", "", "It lasts under two seconds. A tap or any key skips it, and it moves differently in each theme."),
+  panel.append(holder, el("p", "", "It lasts under two seconds. A tap or any key skips it, and it moves differently in each theme."),
     warning, now);
 }
 
@@ -118,6 +140,7 @@ function bulgarian(panel, changed) {
     label.append(radio, text);
     set.append(label);
   }
+  leaveAfter(set, warning);
   panel.append(warning, set);
 }
 
@@ -137,6 +160,7 @@ function scrolling(panel, changed) {
     label.append(radio, text);
     set.append(label);
   }
+  leaveAfter(set, warning);
   panel.append(warning, set);
 }
 

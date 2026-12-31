@@ -10,6 +10,8 @@ const button = document.getElementById("menu-button"), menu = document.getElemen
       shade = document.getElementById("shade"), bubbles = document.getElementById("bubbles");
 const GEAR = "M9.77 4.21L10.25 1.55A10.6 10.6 0 0 1 13.75 1.55L14.23 4.21A8.1 8.1 0 0 1 15.93 4.92L15.93 4.92L18.16 3.37A10.6 10.6 0 0 1 20.63 5.84L19.08 8.07A8.1 8.1 0 0 1 19.79 9.77L19.79 9.77L22.45 10.25A10.6 10.6 0 0 1 22.45 13.75L19.79 14.23A8.1 8.1 0 0 1 19.08 15.93L19.08 15.93L20.63 18.16A10.6 10.6 0 0 1 18.16 20.63L15.93 19.08A8.1 8.1 0 0 1 14.23 19.79L14.23 19.79L13.75 22.45A10.6 10.6 0 0 1 10.25 22.45L9.77 19.79A8.1 8.1 0 0 1 8.07 19.08L8.07 19.08L5.84 20.63A10.6 10.6 0 0 1 3.37 18.16L4.92 15.93A8.1 8.1 0 0 1 4.21 14.23L4.21 14.23L1.55 13.75A10.6 10.6 0 0 1 1.55 10.25L4.21 9.77A8.1 8.1 0 0 1 4.92 8.07L4.92 8.07L3.37 5.84A10.6 10.6 0 0 1 5.84 3.37L8.07 4.92A8.1 8.1 0 0 1 9.77 4.21zM8.4 12a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0-7.2 0z";
 const GLASS = "M4 10.5a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0M15.5 15.5L20.5 20.5";
+// a paper scroll: rolled back at the top, forward at the bottom
+const SCROLL = "M19 17V5a2 2 0 0 0-2-2H4M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3M11 8h4M11 12h4";
 const PERSON = "M8.5 9a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M5.5 19.5c.8-6.5 12.2-6.5 13 0";
 // the reader's picture; with no name or picture yet, a figure rather than a question mark
 const face = () => {
@@ -60,15 +62,6 @@ document.getElementById("logo").addEventListener("click", closeMenu);
 
 export const refreshAvatar = () => bubbles.querySelector(".avatar")?.replaceWith(face());
 
-// the logo, copied from the page; its clip path needs a name of its own
-const lens = () => {
-  const svg = document.querySelector("#logo svg").cloneNode(true);
-  svg.setAttribute("class", "lens");
-  svg.querySelector("clipPath").id = "iris-home";
-  svg.querySelector("[clip-path]").setAttribute("clip-path", "url(#iris-home)");
-  return svg;
-};
-
 // the round bubbles, left to right. Each has a name, a picture, and an address (or "press", for the search window)
 const shortcuts = () => {
   const name = getSettings().name.trim();
@@ -80,7 +73,7 @@ const shortcuts = () => {
     { label: "Settings", href: "#/settings", picture: () => drawing([["currentColor", GEAR]], 24) },
     { label: "Sample weather for Sofia", href: "#/weather", picture: weatherIcon },
     { label: "Search", press: after(openSearch), picture: () => drawing([["scurrentColor", GLASS]], 24, 2.2) },
-    { label: "Front page", href: "#/", className: "home", picture: lens }
+    { label: "Front page", href: "#/", className: "home", picture: () => drawing([["scurrentColor", SCROLL]], 24, 1.8) }
   ];
 };
 
