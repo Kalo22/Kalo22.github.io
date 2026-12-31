@@ -18,7 +18,10 @@
 [data-theme="morning"] .meta span, [data-theme="morning"] #menu-button { border-radius: 999px; }
 [data-theme="morning"] #pill { box-shadow: 0 0 18px rgba(255,122,26,.55); }
 [data-theme="morning"] #menu { border-color: #5a3418; border-radius: 28px; }
-[data-theme="morning"] #menu a { border-radius: 999px; }
+/* warm round tiles; a photo sits in a ring of sunrise */
+[data-theme="morning"] #menu .menu-list a { border-radius: 999px; min-height: 76px; }
+[data-theme="morning"] #menu .menu-list a.pictured { border-radius: 30px; }
+[data-theme="morning"] .menu-list img { border: 2px solid #ff7a1a; }
 [data-theme="morning"] h2 { color: #ff962e; }
 [data-theme="morning"] h2::after { border-radius: 3px; box-shadow: 0 0 14px rgba(255,122,26,.5);
   background: linear-gradient(90deg, #ff7a1a, #c2410c 50%, transparent); }

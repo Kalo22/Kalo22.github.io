@@ -14,18 +14,19 @@
 [data-theme="aero"] body::before { inset: -12%; animation: aero-drift 26s ease-in-out infinite alternate; }
 @keyframes aero-drift { from { transform: translate3d(-4%, -2%, 0) scale(1); } to { transform: translate3d(4%, 3%, 0) scale(1.08); } }
 /* one recipe of glass for everything that floats */
-[data-theme="aero"] :is(#menu-button, #nav, #detail, article, .panel) { background: var(--card); border: 1px solid var(--line);
+[data-theme="aero"] :is(#menu-button, .bubble, #nav, #detail, article, .panel) { background: var(--card); border: 1px solid var(--line);
   backdrop-filter: blur(28px) saturate(1.5); -webkit-backdrop-filter: blur(28px) saturate(1.5);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 0 24px rgba(255,255,255,.05), 0 18px 44px rgba(8,4,30,.35); }
 [data-theme="aero"] header h1 { font-weight: 700; letter-spacing: -.025em; }
 [data-theme="aero"] #detail { margin-top: 16px; padding: 20px 22px; border-radius: 26px; font: 600 1.9rem/1.2 var(--display); letter-spacing: -.02em; }
-[data-theme="aero"] :is(#nav, #nav a, #pill, .meta span, #menu-button, .panel button, .panel input[type="text"]) { border-radius: 999px; }
+[data-theme="aero"] :is(#nav, #nav a, #pill, .meta span, #menu-button, .bubble, .panel button, .panel input[type="text"]) { border-radius: 999px; }
 [data-theme="aero"] #menu { border: 1px solid var(--line); border-radius: 34px; background: rgba(38,28,84,.6);
   backdrop-filter: blur(34px) saturate(1.7); -webkit-backdrop-filter: blur(34px) saturate(1.7);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 24px 60px rgba(8,4,30,.5); }
 [data-theme="aero"] .menu-list { gap: 8px; }
-[data-theme="aero"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; min-height: 52px; color: #fff;
-  background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; font-weight: 600; }
+[data-theme="aero"] #menu .menu-list a { min-height: 70px; color: #fff; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18);
+  border-radius: 24px; font-weight: 600; box-shadow: inset 0 1px 0 rgba(255,255,255,.25); }
+[data-theme="aero"] .menu-list img { border: 2px solid rgba(255,255,255,.65); box-shadow: 0 6px 14px rgba(8,4,30,.45); }
 [data-theme="aero"] #menu .menu-list a[aria-current] { color: var(--on-accent); background: var(--fill); }
 [data-theme="aero"] #shade { background: rgba(10,6,32,.4); }
 @media (min-width: 960px) {

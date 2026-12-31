@@ -15,14 +15,13 @@
 [data-theme="minimal"] #nav { border-width: 0 0 1px; border-radius: 0; }
 /* the menu is a plain large list */
 [data-theme="minimal"] #menu { gap: 18px; border-radius: 2px; box-shadow: 0 20px 60px rgba(0,0,0,.14); }
-[data-theme="minimal"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
-[data-theme="minimal"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; min-height: 48px; font-size: 1.7rem; font-weight: 300;
-  letter-spacing: -.02em; color: var(--text); background: none; }
-[data-theme="minimal"] #menu .menu-list a[aria-current] { font-weight: 700; color: var(--text); background: none; }
+/* thin circles, nothing else */
+[data-theme="minimal"] .menu-list { gap: 8px; }
+[data-theme="minimal"] #menu .menu-list a { aspect-ratio: 1; font-weight: 400; color: var(--text); background: none; border-radius: 50%; }
+/* a short screen has no room for circles */
+@media (orientation: landscape) and (max-height: 500px) { [data-theme="minimal"] #menu .menu-list a { aspect-ratio: auto; border-radius: 999px; } }
 [data-theme="minimal"] #menu .menu-list a:hover { background: var(--card2); }
-[data-theme="minimal"] #menu .menu-list small { font-weight: 400; letter-spacing: 0; }
-[data-theme="minimal"] #menu .menu-foot a[aria-current] { color: #fff; }
-[data-theme="minimal"] #menu .menu-foot a[aria-current] .avatar { background: #fff; color: #111; }
+[data-theme="minimal"] #menu .menu-list a[aria-current] { font-weight: 700; color: var(--on-accent); background: var(--fill); border-color: transparent; }
 [data-theme="minimal"] h2 { font-size: 1.5rem; font-weight: 300; }
 [data-theme="minimal"] h2::after { height: 1px; background: var(--line); }
 [data-theme="minimal"] article { border: 0; border-top: 1px solid var(--text); border-radius: 0; }

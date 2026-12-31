@@ -1,11 +1,12 @@
-// The list of themes, and the loading of their stylesheets, run before the first paint: name, icon, tab icon colours, greeting and four avatars.
+// The list of themes, and the loading of their stylesheets, run before the first paint: name, icon, tab icon colours, greeting, four avatars and
+// whether the menu shows category photos.
 // All drawings are lists of paths. A colour that starts with "s" is drawn as a line, any other is filled.
 (() => {
   const dot = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0z`;
   const back = colour => [colour, "M0 0h64v64H0z"];
 
   window.THEMES = [
-    { key: "morning", name: "Morning", greeting: "sunrise", tab: ["#0d0a08", "#ff9a2e"],
+    { key: "morning", name: "Morning", greeting: "sunrise", photos: true, tab: ["#0d0a08", "#ff9a2e"],
       icon: "M3 18h18M7 18a5 5 0 0 1 10 0M12 6v3M4.5 10.5l2 2M19.5 10.5l-2 2",
       avatars: [
         ["Sunrise", back("#3a1c0a"), ["#ffb347", "M14 44a18 18 0 0 1 36 0z"], ["s#ff7a1a", "M32 12v8M11 24l6 6M53 24l-6 6M8 45h48M18 53h28"]],
@@ -21,7 +22,7 @@
         ["Typewriter key", back("#17140f"), ["#f8f5ec", dot(32, 32, 21)], ["s#17140f", dot(32, 32, 16)], ["s#6e1a12", "M24 41l8-19l8 19M27 35h10"]],
         ["Flat cap", back("#f8f5ec"), ["#6e1a12", "M9 39c0-14 11-21 24-21s20 8 21 17l6 6c-6 3-12 3-18 1c-8 3-22 2-33-3z"], ["s#f8f5ec", "M14 37c12 4 27 4 39 0"]]
       ] },
-    { key: "broadcast", name: "News broadcast", greeting: "bar", tab: ["#06122a", "#ffd23f"],
+    { key: "broadcast", name: "News broadcast", greeting: "bar", photos: true, tab: ["#06122a", "#ffd23f"],
       icon: "M12 13v8M9 21h6M9 14a4.5 4.5 0 0 1 0-6.5M15 7.500a4.500 4.500 0 0 1 0 6.500M6 17a9 9 0 0 1 0-12.500M18 4.500a9 9 0 0 1 0 12.500M11 11h2",
       avatars: [
         ["Microphone", back("#15306a"), ["#ffffff", "M24 17a8 8 0 0 1 16 0v13a8 8 0 0 1-16 0z"], ["s#ffd23f", "M18 29a14 14 0 0 0 28 0M32 43v11M23 54h18"]],
@@ -45,7 +46,7 @@
         ["Computer", back("#04104a"), ["#c6d0ea", "M11 10h42v33H11zM25 43h14l3 8H22zM16 51h32v4H16z"], ["#0a1a66", "M16 15h32v23H16z"], ["s#5ff2ff", "M21 22l5 4l-5 4M29 31h9"]],
         ["Pointer", back("#ffc400"), ["#ffffff", "M20 9l27 27H35l8 17l-8 4l-8-18l-7 8z"], ["s#14104a", "M20 9l27 27H35l8 17l-8 4l-8-18l-7 8z"]]
       ] },
-    { key: "aero", name: "Glass", greeting: "blur", tab: ["#dcebfa", "#1d4ed8"],
+    { key: "aero", name: "Glass", greeting: "blur", photos: true, tab: ["#dcebfa", "#1d4ed8"],
       icon: "M4 9h11v11H4zM9 9V4h11v11h-5M7 13l3-1",
       avatars: [
         ["Bubbles", back("#0a78ba"), ["#bfe8ff", dot(27, 37, 18)], ["#ffffff", dot(46, 17, 8)], ["s#ffffff", "M15 34a13 13 0 0 1 11-11"]],
@@ -53,7 +54,7 @@
         ["Leaf", back("#eefbe6"), ["#3f9a2a", "M12 52c-3-25 13-41 42-41c0 28-16 44-42 41z"], ["s#eefbe6", "M12 52c9-14 18-23 31-30"]],
         ["Water drop", back("#d8f0ff"), ["#0a78ba", "M32 8c9 13 17 22 17 31a17 17 0 0 1-34 0c0-9 8-18 17-31z"], ["s#ffffff", "M23 39a10 10 0 0 0 7 10"]]
       ] },
-    { key: "retro", name: "Retro glass", greeting: "shine", tab: ["#06275a", "#8ff0ff"],
+    { key: "retro", name: "Retro glass", greeting: "shine", photos: true, tab: ["#06275a", "#8ff0ff"],
       icon: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M6.500 9.500c2-4 9-4 11 0c-3-1.500-8-1.500-11 0",
       avatars: [
         ["Orb", back("#06275a"), ["#1797e6", dot(32, 32, 22)], ["#bff2ff", "M17 26c3-17 27-17 30 0c-8-5-22-5-30 0z"], ["s#8ff0ff", "M20 45q12 9 24 0"]],
@@ -61,7 +62,7 @@
         ["Speech bubble", back("#e6f6ff"), ["#0a5fb0", "M10 14h44v28H32L19 54v-12h-9z"], ["#ffffff", dot(22, 28, 3.500) + dot(32, 28, 3.500) + dot(42, 28, 3.500)]],
         ["Power button", back("#021c38"), ["s#8ff0ff", "M22 18a18 18 0 1 0 20 0M32 10v20"]]
       ] },
-    { key: "seventies", name: "70s TV", greeting: "tube", tab: ["#2c1a10", "#e9a825"],
+    { key: "seventies", name: "70s TV", greeting: "tube", photos: true, tab: ["#2c1a10", "#e9a825"],
       icon: "M4 8h16v12H4zM8 3l4 5l4-5M7 11h8v6H7zM17.500 11.500v.5M17.500 15v.5",
       avatars: [
         ["Television", back("#e9a825"), ["#8b5a2b", "M9 21h46v33H9z"], ["#e6d2a6", "M15 27h27v21H15z"], ["#2c1a10", dot(49, 31, 3) + dot(49, 42, 3)], ["s#2c1a10", "M23 8l9 13l9-13"]],
@@ -93,7 +94,7 @@
         ["Helix", back("#161a22"), ["s#8fb4ee", "M22 8c0 16 20 16 20 24s-20 8-20 24"], ["s#ffffff", "M42 8c0 16-20 16-20 24s20 8 20 24"], ["s#8fb4ee", "M25 14h14M25 50h14M28 25h8M28 39h8"]],
         ["Telescope", back("#cdd9ee"), ["#1b4a94", "M10 32l34-20l7 12l-34 20z"], ["#161a22", "M44 9l6-3l8 14l-5 3z"], ["s#161a22", "M30 36l-10 21M30 36l10 21M30 36v19"]]
       ] },
-    { key: "photojournalism", name: "Photo\u00adjournalism", greeting: "shutter", tab: ["#000000", "#ffffff"],
+    { key: "photojournalism", name: "Photo\u00adjournalism", greeting: "shutter", photos: true, tab: ["#000000", "#ffffff"],
       icon: "M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M14.500 3.400L9.500 12M20.800 9.500H11M18.400 18.400L13.500 10M9.500 20.600l5-8.600M3.200 14.500H13M5.600 5.600L10.500 14",
       avatars: [
         ["Lens", back("#1b1b1b"), ["#ffffff", dot(32, 32, 23)], ["#000000", dot(32, 32, 17)], ["#3a3a3a", dot(32, 32, 9)], ["s#ffffff", "M22 29a11 11 0 0 1 8-8"]],
@@ -101,7 +102,7 @@
         ["Marked frame", back("#000000"), ["#cfcfcf", "M14 18h36v28H14z"], ["#000000", "M14 46l12-15l8 9l6-6l10 12z"], ["s#ff5a47", "M9 33c0-27 48-28 47-2c-1 25-45 27-46 6"]],
         ["Tripod", back("#ff5a47"), ["#000000", "M20 11h24v15H20zM44 15l8-3v13l-8-3z"], ["s#000000", "M32 26v10M32 34L17 56M32 34l15 22M32 34v22"]]
       ] },
-    { key: "museum", name: "Museum exhibition", greeting: "spotlight", tab: ["#6b1f24", "#f6f3ec"],
+    { key: "museum", name: "Museum exhibition", greeting: "spotlight", photos: true, tab: ["#6b1f24", "#f6f3ec"],
       icon: "M3 9l9-5.500l9 5.500zM6 12v6M10 12v6M14 12v6M18 12v6M3 21h18",
       avatars: [
         ["Column", back("#6b1f24"), ["#f6f3ec", "M17 10h30v6H17zM15 50h34v6H15zM22 18h20v30H22z"], ["s#6b1f24", "M28 20v26M36 20v26"]],

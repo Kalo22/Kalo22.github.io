@@ -41,13 +41,12 @@
 [data-theme="terminal"] #nav a.on { color: #06200a; }
 /* the menu is the output of ls */
 [data-theme="terminal"] #menu { background: #111; border: 1px solid #4a4a4a; box-shadow: 0 18px 44px rgba(0,0,0,.8); border-radius: 8px; }
-[data-theme="terminal"] .menu-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
-[data-theme="terminal"] .menu-list::before { content: "$ ls ~/news"; padding: 6px 12px; color: var(--link); }
-[data-theme="terminal"] #menu .menu-list a { justify-content: flex-start; flex-wrap: wrap; column-gap: 10px; min-height: 40px; color: #7ab7ff; text-transform: lowercase; }
-[data-theme="terminal"] #menu .menu-list a::after { content: "/"; margin-left: -10px; }
+[data-theme="terminal"] .menu-list { gap: 6px; font-size: .74rem; }
+[data-theme="terminal"] .menu-list::before { grid-column: 1 / -1; content: "$ ls ~/news"; padding: 2px 4px; color: var(--link); font-size: .85rem; }
+[data-theme="terminal"] #menu .menu-list a { min-height: 52px; padding: 6px 2px; color: #7ab7ff; text-transform: lowercase; border: 1px dashed var(--line); border-radius: 0; }
+[data-theme="terminal"] #menu .menu-list .label::after { content: "/"; }
 [data-theme="terminal"] #menu .menu-list a:hover { background: var(--card2); }
 [data-theme="terminal"] #menu .menu-list a[aria-current] { color: var(--on-accent); background: var(--fill); }
-[data-theme="terminal"] .menu-foot { border-top: 1px solid var(--line); }
 [data-theme="terminal"] #shade { background: rgba(0,0,0,.7); }
 /* headings as tail prints them */
 [data-theme="terminal"] h2 { display: block; font-weight: 700; font-size: 1.05rem; color: #e5c07b; }

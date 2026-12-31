@@ -1,11 +1,13 @@
 // SourceLens service worker: the page opens fast and works offline.
 // The deploy script rewrites this name on every deployment (scout/stamp.py), so each release gets a new cache.
-const CACHE = "morning-scout-20261231-165849";
+const CACHE = "morning-scout-20261231-181322";
 // the news is kept apart, so that a new release does not throw away the copy used offline
 const DATA = "morning-scout-data";
 // fonts too: they are saved when a theme first uses them and kept across releases.
 // Raise the number, here and in index.html, when a font file changes: the old cache is then deleted.
 const FONTS = "morning-scout-fonts-v2";
+// category photos, saved when the menu first shows them; raise the number when a photo changes
+const PHOTOS = "morning-scout-photos-v1";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "categories.json",
   "css/base.css", "css/themes/morning.css", "css/themes/newspaper.css", "css/themes/broadcast.css", "css/themes/minimal.css", "css/themes/y2k.css", "css/themes/aero.css", "css/themes/retro.css", "css/themes/seventies.css", "css/themes/intel.css", "css/themes/notes.css", "css/themes/journal.css", "css/themes/photojournalism.css", "css/themes/museum.css", "css/themes/terminal.css", "css/themes/colour.css", "css/greeting.css", "css/motion.css",
   "js/themes.js", "js/greeting.js", "js/start.js", "js/app.js", "js/feed.js", "js/store.js",
@@ -27,7 +29,7 @@ self.addEventListener("install", e => {
 
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => ![CACHE, DATA, FONTS].includes(k)).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => ![CACHE, DATA, FONTS, PHOTOS].includes(k)).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -48,6 +50,14 @@ self.addEventListener("fetch", e => {
       // "reload" skips the browser's own cache, so an old font cannot slip into a new font cache
       fetch(req, { cache: "reload" }).then(res => {
         save(req, res, FONTS);
+        return res;
+      })));
+    return;
+  }
+  if (url.pathname.includes("/images/categories/")) {
+    e.respondWith(caches.open(PHOTOS).then(c => c.match(req)).then(hit => hit ||
+      fetch(req, { cache: "reload" }).then(res => {
+        save(req, res, PHOTOS);
         return res;
       })));
     return;
