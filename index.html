@@ -17,7 +17,25 @@
 <meta name="apple-mobile-web-app-title" content="SourceLens">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <!-- morning-scout-template -->
-<title>SourceLens</title>
+<title>SourceLens: today's news from many sources, in short</title>
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SourceLens">
+<meta property="og:title" content="SourceLens: today's news from many sources, in short">
+<meta property="og:description" content="SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.">
+<meta property="og:url" content="https://kalo22.github.io/">
+<meta property="og:image" content="https://kalo22.github.io/about/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SourceLens logo and the words: your news, from many sources">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SourceLens: today's news from many sources, in short">
+<meta name="twitter:description" content="SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.">
+<meta name="twitter:image" content="https://kalo22.github.io/about/share.png">
+<!-- data for search engines, not a script that runs -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://kalo22.github.io/#website", "url": "https://kalo22.github.io/", "name": "SourceLens", "description": "SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.", "inLanguage": "en"}
+</script>
 <link rel="stylesheet" href="css/base.css">
 <!-- themes.js writes the link of the chosen theme here, after base.css and before greeting.css -->
 <script src="js/themes.js"></script>
@@ -46,18 +64,22 @@
 <nav id="bubbles" aria-label="Shortcuts"></nav>
 <nav id="nav" aria-label="Sections"><span id="pill"></span></nav>
 <header>
-  <h1 id="title" tabindex="-1">Loading…</h1>
+  <h1 id="title" tabindex="-1">SourceLens news feed</h1>
   <p class="date" id="date" hidden></p>
   <p id="detail"></p>
   <a id="temp" href="#/weather" hidden></a>
 </header>
 <main>
-  <noscript><p>SourceLens needs JavaScript to show the news. <a href="about/">Read what SourceLens is</a>.</p></noscript>
+  <noscript>
+    <p>SourceLens is a personalised news feed from many different sources. AI writes short, factual summaries every weekday, each linked to the original article.</p>
+    <p>Categories include Aviation, Defence, Technology, Business, AI, Politics, Bulgaria, Space and Health.</p>
+    <p>SourceLens needs JavaScript to show the news. <a href="about/">Read what SourceLens is</a>.</p>
+  </noscript>
   <div id="page"></div>
   <div id="news"></div>
 </main>
 <button id="to-top" type="button" aria-label="Back to the top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg></button>
-<footer>Updated every weekday morning.</footer>
+<footer>Updated every weekday morning. <a href="about/">About SourceLens</a></footer>
 <script type="module" src="js/app.js"></script>
 <script src="js/start.js"></script>
 </body>

@@ -120,6 +120,7 @@ article p { margin: 0; font-size: .97rem; color: var(--muted); overflow-wrap: an
   #nav a { padding: 0 13px; }
 }
 footer { text-align: center; font-size: .85rem; padding: 0 16px calc(84px + env(safe-area-inset-bottom)); color: var(--muted); }
+footer a { color: inherit; display: inline-block; padding: 6px 0; text-underline-offset: 3px; }
 main :is(a, button, input) { scroll-margin-bottom: 72px; }
 
 /* menu: a panel that grows from the button, with round bubbles in a row beside it */
