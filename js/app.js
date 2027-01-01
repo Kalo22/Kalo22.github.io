@@ -1,5 +1,5 @@
 // Starts the page: loads the news, shows the page named in the address and runs the scroll effects.
-import { loadIndex, loadStories, loadCategories, getSettings, updateSettings, myCategories, onOtherTab } from "./store.js";
+import { loadIndex, loadStories, loadCategories, freshNews, getSettings, updateSettings, myCategories, onOtherTab } from "./store.js";
 import { renderFeed } from "./feed.js";
 import { el, renderPicker, renderSettings, SETTINGS_PAGES, NOT_SAVED } from "./settings.js";
 import { loadPhoto, renderProfile } from "./profile.js";
@@ -93,6 +93,7 @@ const covered = () => document.body.classList.contains("menu-open") || !!documen
 const byPost = () => document.documentElement.classList.contains("by-post");
 
 function setMode() {
+  forget();
   const on = getSettings().scroll === "post" && (view === "feed" || view === "category") && !!main.querySelector("article");
   document.documentElement.classList.toggle("by-post", on);
   main.querySelector(".end")?.remove();
@@ -119,19 +120,28 @@ function joinHeader() {
   first.classList.add("first-story");
   const lead = first.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0);
   first.style.setProperty("--lead", Math.max(0, Math.round(lead)) + "px");
+  forget();
 }
 // measured again whenever something above the first story may have changed: the header grows when the greeting
 // or a font arrives, and the stories' own layout settles after they are put on the page
-const rejoin = new ResizeObserver(() => { if (byPost()) requestAnimationFrame(joinHeader); });
+const rejoin = new ResizeObserver(() => { forget(); if (byPost()) requestAnimationFrame(joinHeader); });
 rejoin.observe(title.parentElement);
 rejoin.observe(main);
-addEventListener("resize", () => { if (byPost()) joinHeader(); });
+addEventListener("resize", () => { forget(); if (byPost()) joinHeader(); });
 
 // the places the page stops at: the header (unless it is joined to the first story), each story and the end
 const stops = () => [...(document.documentElement.classList.contains("joined") ? [] : [title.parentElement]),
   ...main.querySelectorAll("article, .end")];
-// the first and the last scroll position that show a stop; they differ if it is taller than the screen
+// the first and the last scroll position that show a stop; they differ if it is taller than the screen.
+// They are measured once and remembered until the layout changes: measuring on every scroll made scrolling stutter.
+let spans = new WeakMap();
+function forget() { spans = new WeakMap(); }
 function span(e) {
+  let found = spans.get(e);
+  if (!found) spans.set(e, found = measure(e));
+  return found;
+}
+function measure(e) {
   const page = getComputedStyle(document.documentElement), box = e.getBoundingClientRect();
   // never past the last position the page can scroll to
   const start = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight,
@@ -447,6 +457,39 @@ function route(moved) {
   dispatchEvent(new Event("viewchange"));
 }
 
+// The news first shown is the copy saved last time. Newer news replaces it at once if the reader has not
+// started yet; otherwise a button offers it, so that stories never change under the reader's eyes.
+let started = false;
+for (const type of ["pointerdown", "keydown", "wheel", "touchstart"]) {
+  // a tap that only skips the greeting is not reading
+  addEventListener(type, e => { if (!e.target.closest?.("#greeting")) started = true; }, { capture: true, passive: true });
+}
+const onNews = () => view === "feed" || view === "category";
+
+async function update() {
+  if (!await freshNews()) return;
+  const loaded = await loadIndex().catch(() => null);
+  if (!loaded) return;
+  const show = () => {
+    index = loaded;
+    readIndex();
+    stories.clear();
+    if (!onNews()) return; // the next page shown reads the new files
+    view = "";
+    route(false);
+  };
+  if (!onNews() || (!started && !covered() && scrollY < 8)) return show();
+  const button = el("button", "fresh", "New stories");
+  button.type = "button";
+  button.addEventListener("click", () => {
+    button.remove();
+    places.delete(entry);
+    scrollTo({ top: 0, behavior: "instant" });
+    show();
+  });
+  document.body.append(button);
+}
+
 // the photo comes when it comes: a slow or stuck photo store must not hold up the news
 const showPhoto = () => loadPhoto().then(refreshAvatar);
 
@@ -466,7 +509,8 @@ Promise.all([loadIndex().catch(() => null), loadCategories()])
       route(false);
       showPhoto();
     }));
-    route(false);
+    // after the page is drawn, so that every file it used is checked
+    Promise.resolve(route(false)).then(update);
     showPhoto();
   })
   .catch(() => {
