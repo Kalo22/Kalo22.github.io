@@ -1,41 +1,43 @@
 {
   "category": "maritime",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "maritime",
-      "title": "Second Tanker Hit at Saudi Arabia's Jazan Port in a Week",
-      "summary": "A crude oil tanker, the Ursus Arctos, was hit by two drones near the Jazan refinery on Saudi Arabia's Red Sea coast on December 30, causing a fire during cargo discharge. UKMTO reported that the crew were unharmed and no pollution had been reported. It is the second tanker hit at Jazan this month, after the Elka Cosmos on December 20.",
-      "topic": "Red Sea attacks",
+      "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+      "summary": "A tugboat capsized at the Port of Colonia in Uruguay, killing its skipper and blocking one port entrance. The tug Alcion, owned by ferry operator Buquebus, was assisting a ferry when it listed and overturned, and a deckhand escaped. The prosecutor's office and the Uruguayan Navy have opened an investigation.",
+      "topic": "Port accident",
       "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
-      "published": "2026-12-31T00:28+02:00"
+      "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+      "published": "2026-12-31T21:37+02:00",
+      "image": "https://maritime-executive.com/media/images/article/1798746081_6b36afe12d578.jpg",
+      "colour": "#80a7c3"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "maritime",
-      "title": "Iranian State Media Says Seven Tankers Caught Fire After Hitting Mines in Hormuz",
-      "summary": "According to Iranian state media, quoting the army, seven tankers have caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. on Wednesday. Earlier this month, US Central Command disputed Iranian claims that five tankers had struck mines, saying all primary transit routes had been cleared earlier this year.",
-      "topic": "Strait of Hormuz",
+      "title": "Houthis Lay Naval Mines in Southern Red Sea",
+      "summary": "The Saudi-led coalition said Yemen's Houthis have begun deploying drifting naval mines in the southern Red Sea, and that its forces had detected and removed 26 of them. The coalition called the action \"maritime terrorism\". Yemeni government forces separately found four Houthi mines washed ashore on an island off Midi, but it is unclear whether these were among the 26.",
+      "topic": "Red Sea mines",
       "source": "MarineLink",
-      "url": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423",
-      "published": "2026-12-31T12:06+02:00",
-      "image": "https://images.marinelink.com/images/maritime/w150/pawinee-adobe-stock-175909.jpeg",
-      "colour": "#083e3c"
+      "url": "https://www.marinelink.com/news/houthis-lay-naval-mines-southern-red-sea-545438",
+      "published": "2026-12-31T19:17+02:00",
+      "image": "https://images.marinelink.com/images/maritime/w150/adobe-stockgrispb-175925.jpeg",
+      "colour": "#8ecbf6"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "maritime",
-      "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Gains Some Support",
-      "summary": "Calcalist reports that support is growing for the sale of container carrier Zim, which would split the company between Hapag-Lloyd and Israeli investors. Israel's shipping authority has rejected the revised terms, and Zim's workers' union still opposes the deal. Hapag-Lloyd and the investment fund FIMI still need government approval.",
-      "topic": "Zim sale",
+      "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+      "summary": "French authorities completed a rescue of the cargo ship Vega Philippa, which lost power and manoeuvring ability on December 30 while drifting toward the Yeu-Noirmoutier offshore wind farm. The ship was ordered to drop anchor, and tugs and a French Navy helicopter helped return it to port. The wind farm, with 61 turbines, began operating in April 2026.",
+      "topic": "Ship rescue",
       "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/sale-of-zim-to-hapag-lloyd-and-israeli-investors-begins-to-draw-support",
-      "published": "2026-12-31T00:41+02:00",
-      "image": "https://maritime-executive.com/media/images/article/Photos/Vessels_Large/Zim-LNG-fueled-containership-docked.jpg",
-      "colour": "#6bb4e0"
+      "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+      "published": "2026-12-31T20:34+02:00",
+      "image": "https://maritime-executive.com/media/images/article/Photos/Vessels_Small/Vega-Philippa-tow.jpg",
+      "colour": "#858e91"
     }
   ]
 }

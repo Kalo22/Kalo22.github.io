@@ -1,43 +1,43 @@
 {
   "category": "animals",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "animals",
-      "title": "Wildcats breed in English countryside for first time in more than a century",
-      "summary": "Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England over a century ago. Landowners released 36 native wildcats into woods near Bruton in Somerset from late 2025, and kittens were spotted there this summer on trailcam images. The trial release was carried out by Keep It Wild, a not-for-profit group.",
-      "topic": "Wildcats",
-      "source": "The Guardian Animals",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-      "published": "2026-12-31T09:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=700&quality=85&auto=format&fit=max&s=2e332904741161054e6fb7a0d6658620",
-      "colour": "#434045"
+      "title": "Georgia creates nature reserve to protect critically endangered sturgeon in Rioni River",
+      "summary": "Georgia's new Rioni Managed Reserve, covering 554 hectares in western Georgia, took effect on January 1 after parliament approved it in May 2026. The Rioni is described by Georgia's Agency of Protected Areas as the last known river in the Black Sea basin where critically endangered sturgeon still spawn naturally. The reserve bans extraction of natural resources, and sturgeon fishing was already strictly prohibited.",
+      "topic": "Sturgeon conservation",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "published": "2027-01-01T13:36+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2027/01/01113454/GEO-0010-TEV-1_resized-768x512.jpg",
+      "colour": "#e6aea1"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "animals",
-      "title": "Taiwan's wind energy ambition collides with island's endangered white dolphins",
-      "summary": "The Taiwanese white dolphin, a subspecies found only off Taiwan's west coast, is classified as critically endangered. The latest scientific estimates put the population at around 50, down from at least 100 estimated when it was first identified in 2002. Causes cited include pollution, declining food, habitat damage, port development and fishing-net entanglement, and more than half of observed dolphins have scars from fishing gear.",
-      "topic": "Marine mammals",
+      "title": "Experts call for cross-border action to save South Asia's pangolins from poaching",
+      "summary": "The Indian pangolin and Chinese pangolin face relentless poaching in South Asia, driven by international trafficking networks. Experts at a June gathering in Kathmandu drew up a 25-year regional roadmap to help the species recover. According to Priyan Perera, a forestry professor at Lincoln University, New Zealand, pilot conservation projects are being prepared in Sri Lanka.",
+      "topic": "Pangolin trafficking",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
-      "published": "2026-12-31T05:00+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29092721/202403251100290-dolphins-taiwan-768x512.jpg",
-      "colour": "#8399a0"
+      "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera-2/",
+      "published": "2027-01-01T14:52+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2027/01/01124640/P1-female-Indian-pangolin-with-her-cub-768x512.jpeg",
+      "colour": "#3a553e"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "animals",
-      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
-      "summary": "Four species of mulgara, small nocturnal marsupials from Australia's deserts, were officially declared extinct in 2026 on the IUCN Red List. Other species on the list include the Javan lapwing, a bird not recorded since 1939 on the Indonesian island of Java, and the snail of the rapids, which surveys from 2011 to 2024 failed to find in the High Paraná River.",
-      "topic": "Extinctions",
+      "title": "Study finds shift from subsistence to commercial wildlife hunting in Laos",
+      "summary": "A study published in Ecology and Evolution surveyed wildlife hunting in three rural Laos provinces and found more than 50 species are hunted. Researchers recorded nearly 3,300 animals from 57 species in August to October 2021, and the authors say their figures likely underestimate the wildlife trade. Experts called the shift from subsistence to commercial hunting 'deeply concerning'.",
+      "topic": "Wildlife hunting",
       "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
-      "published": "2026-12-31T09:46+02:00",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31051332/Naturalis_Biodiversity_Center_-_RMNH.AVES_.110066_-_Vanellus_macropterus_Wagler_1827_-_Javan_Wattled_Lapwing_-_specimen_-_lateral_view-768x512.jpeg",
-      "colour": "#000000"
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+      "published": "2027-01-01T05:03+02:00",
+      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31125917/Image_1-pig-tailed-macaques-768x512.jpg",
+      "colour": "#313824"
     }
   ]
 }

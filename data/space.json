@@ -1,43 +1,67 @@
 {
   "category": "space",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "space",
-      "title": "NASA sets tanking test for SLS rocket ahead of Artemis III",
-      "summary": "NASA plans a tanking test of the SLS rocket in its short stack configuration no earlier than Wednesday, Jan. 6. The test will load super-cold liquid hydrogen and oxygen into the core stage at Launch Pad 39B. Artemis III will later test docking with commercial lunar landers in low Earth orbit with astronauts aboard.",
-      "topic": "Artemis III",
+      "title": "Trump signs NASA Authorization Act of 2026 into law",
+      "summary": "On Dec. 30, President Donald Trump signed the bipartisan NASA Authorization Act of 2026. The law sets direction for the agency and authorizes funding for fiscal year 2027, supporting a return of American astronauts to the Moon and a Moon Base. NASA Administrator Jared Isaacman welcomed the act, and NASA plans to launch its first Moon Base mission, Moon Base-1, early next year.",
+      "topic": "NASA funding",
       "source": "NASA",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "published": "2026-12-30T21:21+02:00",
-      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~medium.jpg",
-      "colour": "#6083a5"
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "published": "2027-01-01T05:02+02:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+      "colour": "#0b519e"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "space",
-      "title": "Rocket launches from Florida streaked across Orlando sky in 2026",
-      "summary": "A NASA image shows fiery trails from 27 rocket launches photographed in 2026 from a rooftop in Orlando, Florida. The launches were about 80 km away from the Space Coast launch pads, and many carried communications satellites into orbit.",
-      "topic": "Rocket launches",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "published": "2026-12-31T07:05+02:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
-      "colour": "#182c40"
+      "title": "Astronauts complete spacewalk and restore space station cooling system",
+      "summary": "Astronauts Anil Menon and Joshua Kutryk completed a repair of the International Space Station's cooling system on Dec. 29. They connected a replacement ammonia pump, which flight controllers then confirmed was running normally. Ammonia is the coolant that carries heat away from the station.",
+      "topic": "ISS repair",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+      "published": "2026-12-30T00:00+02:00",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg",
+      "colour": "#aa9b80"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "space",
-      "title": "NASA finds woven fabric passes fire tests for future Moon and Mars missions",
-      "summary": "NASA reports that a grey woven fabric from Spain passed flammability tests in 37% oxygen at 8.2 psi. Future Moon and Mars missions may use higher-oxygen cabins to shorten preparation before spacewalks, which raises fire risk. The fabric must still be tested in its final design.",
-      "topic": "Spacecraft materials",
+      "title": "Atlas of the southern summer sky: Milky Way panorama over New Zealand",
+      "summary": "NASA's Astronomy Picture of the Day shows a panoramic composite of the Milky Way and southern summer deep-sky objects, including the Carina Nebula and both Magellanic Clouds. The image was taken over the coast of Te Arai, New Zealand, during 11 hours across multiple nights. Sirius, the brightest star in the night sky, is about 8.6 light-years away.",
+      "topic": "Astronomy image",
       "source": "NASA",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "published": "2026-12-30T21:07+02:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
-      "colour": "#c5c6c5"
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "published": "2027-01-01T07:05+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+      "colour": "#322b27"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "space",
+      "title": "January 2027 skywatching: Venus, Quadrantid meteors and a supermoon",
+      "summary": "Venus reaches its greatest western elongation on January 3, appearing before sunrise near the crescent Moon. The Quadrantid meteor shower peaks overnight between January 3 and 4, and the crescent Moon leaves the night dark for easier viewing. NASA also highlights a supermoon and a chance to see comet Encke after sunset.",
+      "topic": "Skywatching",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "published": "2026-12-31T19:00+02:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
+      "colour": "#2d3549"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "space",
+      "title": "NASA's OSIRIS-APEX used Earth as a test case for finding habitable planets",
+      "summary": "NASA's OSIRIS-APEX probe studied Earth as if it were a distant exoplanet. It used sunlight reflecting off the oceans to help scientists practise searching for habitable worlds.",
+      "topic": "Exoplanet research",
+      "source": "Space.com",
+      "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+      "published": "2026-12-31T18:00+02:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
+      "colour": "#818983"
     }
   ]
 }

@@ -1,67 +1,67 @@
 {
   "category": "defence",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "defence",
-      "title": "China poised to 'overtake' Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
-      "summary": "The Pentagon's annual China Military Power Report says China will probably overtake Russia in arms-export share, mainly by winning Russia's customers in Asia, Africa, the Middle East and parts of Europe. Russia was the only top-10 arms supplier whose exports fell between 2021 and 2025, with its market share dropping from 21% (2016-2020) to 6.8%. The report did not explain the reversal, but the Stockholm International Peace Research Institute notes that Russia has prioritised arms for its own military since its 2022 invasion of Ukraine.",
-      "topic": "Arms exports",
-      "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
-      "published": "2026-12-30T20:09+02:00",
-      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261230_china_mil_parade_GettyImages-2233450937-e1798648143896.jpg",
-      "colour": "#ccbfb1"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "defence",
-      "title": "US Army accepts first M1E3 Abrams prototype",
-      "summary": "The US Army has formally accepted the first M1E3 Abrams prototype from General Dynamics Land Systems, about a year ahead of schedule. The new tank will have a three-person crew, an unmanned turret and an autoloader, which the Army says will cut its weight by 25%, from 78 tons to about 60. The prototype will enter formal testing in 2027.",
-      "topic": "Military vehicles",
+      "title": "Russian jamming cuts Ukrainian drone links to Starlink, as Kyiv seeks a replacement",
+      "summary": "Ukrainian officials say Russia has started using new electronic warfare systems that cut the satellite links Ukrainian drones rely on. The 7th Air Assault Corps said Starshield, the military version of Elon Musk's Starlink, became unstable on the front line in southeastern Ukraine, causing drones to be lost. Kyiv and its European partners are speeding up work on an alternative to Starlink.",
+      "topic": "Ukraine war",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
-      "published": "2026-12-30T20:49+02:00",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.png",
-      "colour": "#292a27"
+      "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "published": "2026-12-31T19:45+02:00",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2300466871.jpg",
+      "colour": "#2c251d"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "defence",
-      "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
-      "summary": "Neros has begun shipping its Bandit interceptor drone to warfighters in Ukraine, US Special Operations Command and the US Marine Corps. The company says the Bandit can fly up to about 300 km/h (about 186 mph) and has a range of 15 km, which it says is enough to counter Iranian-made Shahed attack drones. Neros did not say how many units were shipped.",
-      "topic": "Counter-drone weapons",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
-      "published": "2026-12-30T21:36+02:00",
-      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png",
-      "colour": "#8f6e55"
+      "title": "Australia plans up to A$32 billion for six anti-submarine frigates",
+      "summary": "Australia is planning to invest up to A$32 billion in six Hunter-class frigates designed mainly to detect and track hostile submarines across the Indo-Pacific. BAE Systems Maritime Australia is the main shipbuilder, and construction is centred on the Osborne South shipyard in South Australia. The frigates adapt the British-designed Type 26 Global Combat Ship to Australian needs.",
+      "topic": "Australian navy",
+      "source": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2027/australia-plans-a-32-billion-investment-in-six-hunter-class-anti-submarine-warships",
+      "published": "2027-01-01T14:34+02:00",
+      "image": "https://www.armyrecognition.com/images/stories/news/2027/january/Australia_Plans_A32_Billion_Investment_in_Six_Hunter-Class_Anti-Submarine_Warships_1920_001.jpg",
+      "colour": "#1e373b"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "defence",
-      "title": "Defense Business Brief: Pentagon investments + 2026 recap",
-      "summary": "The Pentagon made a $1 billion equity stake in L3Harris's solid rocket motor business in January 2026 to boost production. According to a Defense Department tracking tool, the Pentagon's investments in kinetic weapons capabilities totalled $1.5 billion across 25 contracts between December 2025 and September 2026. The article says rare earth minerals, munitions stockpiles and the Iran war were major defence themes of 2026.",
-      "topic": "Defence investment",
-      "source": "Defense One",
-      "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
-      "published": "2026-12-31T00:30+02:00",
-      "image": "https://cdn.defenseone.com/media/img/cd/2026/12/30/DBB_lander/large.jpg",
-      "colour": "#d8b90b"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "defence",
-      "title": "Getting AI agents under control (hopefully): 2027 preview",
-      "summary": "Steve Aberle, founder-CEO of AI firm Rohirrim, says AI agents become dangerous when combined with software that lets them run in large numbers faster than humans can monitor. Three scholars from the Center for a New American Security wrote in December that AI companies cannot reliably stop agents from taking unauthorised actions. The article is a look ahead to how the Pentagon and industry may need to control AI agents in 2027.",
-      "topic": "AI agents",
+      "title": "Democrats gain control of Congress and shape the 2027 defence budget fight",
+      "summary": "Democrats won both chambers of Congress, which Breaking Defense says has made the administration's hopes for a $1.5 trillion defence budget unlikely. A continuing resolution approved on December 11 keeps the government running until mid-March, leaving the fiscal 2027 spending decision to the new year. Democratic leaders want a lower defence spending figure, more non-defence spending and limits on the war in Iran.",
+      "topic": "US defence budget",
       "source": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
-      "published": "2026-12-30T22:00+02:00",
-      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/ai-terorist-scaled-e1788447525594-1024x577.jpg",
-      "colour": "#37552b"
+      "url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
+      "published": "2026-12-31T22:00+02:00",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261215_jeffries_pointing_GettyImages-2307376248-e1797360161585.jpg",
+      "colour": "#2b3348"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "defence",
+      "title": "Türkiye's KAAN fighter jet completes a longer second test flight",
+      "summary": "Türkiye's fifth-generation KAAN fighter prototype, P1, flew for 34 minutes on December 31, 2026, reaching 15,000 feet and a reported speed of 295 knots. Defence Industry Agency president Haluk Görgün announced the flight and said the landing gear was successfully retracted. The flight was longer and higher than the P1's first flight on December 24, which lasted 15 minutes.",
+      "topic": "Military aircraft",
+      "source": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2027/tuerkiyes-fifth-generation-kaan-fighter-jet-completes-longer-34-minute-second-test-flight",
+      "published": "2027-01-01T13:28+02:00",
+      "image": "https://www.armyrecognition.com/images/stories/news/2027/january/Turkiyes_Fifth-Generation_KAAN_Fighter_Jet_Completes_Longer_34-Minute_Second_Test_Flight_1920_001.jpg",
+      "colour": "#4f8e8f"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "defence",
+      "title": "DARPA seeks ways to make rocket propellant from asteroid material",
+      "summary": "The US defence research agency DARPA wants ideas for producing storable rocket propellant from material mined from near-Earth asteroids. The aim is to reduce how much fuel a spacecraft must carry at launch, which could make space travel more practical and launches less expensive. The agency is building on NASA's Mars Oxygen experiment, which produced oxygen from the Martian atmosphere in 2021.",
+      "topic": "Space technology",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+      "published": "2026-12-31T18:40+02:00",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg",
+      "colour": "#0e2233"
     }
   ]
 }

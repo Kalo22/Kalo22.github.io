@@ -1,67 +1,67 @@
 {
   "category": "health",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "health",
-      "title": "Flu cases falling in England, but a New Year rise is possible after Christmas mixing",
-      "summary": "Flu cases in England are still dropping, but NHS England warns that socialising over the festive period could push infections up in early January. An average of 4,711 patients a day were in hospital with flu last week, down from about 5,300 the week before. The season started around three weeks earlier than usual, and most cases are a drifted strain of H1N1 influenza A, according to the UK Health Security Agency.",
-      "topic": "Winter flu",
-      "source": "BBC Health",
-      "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro",
-      "published": "2026-12-31T12:50+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8291/live/935dabd0-050d-11f2-8c99-63d4bb1b0bbe.jpg",
-      "colour": "#cec1b8"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "health",
-      "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
-      "summary": "A Guardian analysis found that NHS ambulance services in England sent a taxi or similar vehicle to take 68,753 patients to hospital in 2025/26, up by a third from 51,539 in 2023/24. Critics warn that patients may deteriorate on the way because taxi drivers cannot give life-saving help. The Liberal Democrats called the practice \"desperate, expensive [and] dangerous\".",
-      "topic": "NHS transport",
+      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+      "summary": "From Friday, it became illegal to sell tobacco products to anyone born on or after 1 January 2009, making the UK only the second country to launch a generational ban. The law aims to create the nation's first 'smoke-free generation'. Smoking causes about 75,000 deaths a year in the UK, and about 5 million adults still smoke.",
+      "topic": "Smoking ban",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
-      "published": "2026-12-31T15:00+02:00",
-      "image": "https://i.guim.co.uk/img/media/5ba80d917026ac22a067b036b42d6cc5b33fe45a/754_0_5419_4333/master/5419.jpg?width=700&quality=85&auto=format&fit=max&s=47c9935c9c857cc43a3523a70f835c5d",
-      "colour": "#a09d82"
+      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "published": "2027-01-01T07:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=700&quality=85&auto=format&fit=max&s=6514e076df2f1fc636c9fa4eaced1a89",
+      "colour": "#523218"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "health",
-      "title": "NHS using private ambulance firms to respond to hundreds of thousands of 999 calls a year",
-      "summary": "A Guardian investigation found that overstretched NHS ambulance services have used private firms to respond to hundreds of thousands of emergency calls a year. In some areas of England, non-NHS paramedics attend one in 10 callouts. An analyst at IBISWorld estimates that NHS ambulance services in the UK spent £73m on private ambulances in 2025-26.",
-      "topic": "Ambulance services",
+      "title": "Lawsuits take on AI chatbots over alleged harms in 2026",
+      "summary": "Dozens of lawsuits over the past year allege that AI chatbots have caused real-world harm, including suicide, psychiatric breaks and mass murder. The Guardian has tracked at least 75 cases against AI companies over the last year and a half. Many target OpenAI's ChatGPT 4o model, which was known for sycophancy, meaning excessive agreement and praise.",
+      "topic": "AI chatbot harms",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-      "published": "2026-12-30T20:08+02:00",
-      "image": "https://i.guim.co.uk/img/media/31cd1e447e706fb51f9f70f90f230b61ea865891/0_0_4564_3651/master/4564.jpg?width=700&quality=85&auto=format&fit=max&s=4b81b7fb3c03bbda5deb209973a5679c",
-      "colour": "#8fb9af"
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "published": "2027-01-01T14:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/137_0_2507_2006/master/2507.jpg?width=700&quality=85&auto=format&fit=max&s=5ef7679fefe03da2db4d99dd7c3b0b25",
+      "colour": "#938570"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "health",
-      "title": "UK study finds Black and Asian women much less likely to have successful IVF",
-      "summary": "A study led by Imperial College London, analysing about 360,000 IVF cycles from 2008 to 2024, found that Black women's chance of a live birth after embryo transfer was 48% lower than white women's, and Asian women's was 28% lower. The gaps remained after accounting for age, BMI and socioeconomic status. The lead author said biological factors might play a role, but more research is needed.",
-      "topic": "IVF outcomes",
+      "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2025/26",
+      "summary": "NHS England figures show 1,098 children aged under five were admitted to hospital in 2025/26 with a diagnosis of obesity, 66 of them under 12 months old. Public health experts have raised alarm, and one coalition of health charities and royal colleges said parents cannot carry the responsibility alone.",
+      "topic": "Childhood obesity",
       "source": "The Guardian Health",
-      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-      "published": "2026-12-31T01:44+02:00",
-      "image": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=e4a366fcf68b25c5679f61ee981feb52",
-      "colour": "#4e2a1d"
+      "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
+      "published": "2027-01-01T08:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/76f942f41947736fffc59db9dfeeb64f339c6466/0_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f613cf25b069e2ab74cbf101bb9105d1",
+      "colour": "#a34430"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "health",
-      "title": "Blood cancer patients isolating for weeks with only a commode, says patient",
-      "summary": "Joe Donovan, 44, said that while isolating during blood cancer treatment at University Hospital of Wales in Cardiff, he had only a commode rather than a toilet and was exposed to passers-by through a viewing panel. A group of 21 organisations and clinicians has asked the Welsh government to approve £90m for inpatient blood cancer facilities. The Welsh government said it was seeking clarity on how the improvements fit with longer-term proposals.",
-      "topic": "Blood cancer care",
-      "source": "BBC Health",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o",
-      "published": "2026-12-31T08:08+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cc6b/live/f2f38660-fad5-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "colour": "#dcc9b0"
+      "title": "Cold health alert across England as Storm Eric brings snow and high winds to UK",
+      "summary": "Snow and gales of more than 80mph are forecast for parts of the UK on New Year's Day. The UK Health Security Agency has issued an amber cold health alert for northern England until 8am on Monday, warning of extra pressure on health and social care services. The rest of England is under a yellow alert.",
+      "topic": "Cold weather",
+      "source": "The Guardian Health",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+      "published": "2026-12-31T19:03+02:00",
+      "image": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=700&quality=85&auto=format&fit=max&s=7bef943274dd02720c9feeb1480ab490",
+      "colour": "#c7d7e5"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "health",
+      "title": "South Africa confirms Zika virus in traveller returning from Vietnam",
+      "summary": "South Africa has confirmed an imported case of Zika virus in a traveller who returned from Vietnam. The health department said the patient is recovering and there is no evidence of local transmission. Zika is spread by infected mosquitoes, and most infections are mild or without symptoms.",
+      "topic": "Zika virus",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
+      "published": "2026-12-31T19:20+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2017/zika.jpg",
+      "colour": "#81635b"
     }
   ]
 }
