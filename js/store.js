@@ -1,9 +1,37 @@
 // Loads the site's data files and keeps the reader's settings on this device.
 // "no-cache": the server is always asked, and an unchanged file is not downloaded again
-const readJson = url => fetch(url, { cache: "no-cache" }).then(r => {
+const download = url => fetch(url, { cache: "no-cache" }).then(r => {
   if (!r.ok) throw new Error(url + ": " + r.status);
-  return r.json();
+  return r.text();
 });
+
+// When the page opens, the news is shown from the copy the service worker saved last time, without waiting
+// for the network. freshNews() then checks it against the server.
+let useSaved = true;
+const shownSaved = new Map(); // address -> the saved text that was used
+const saved = async url => {
+  try {
+    const hit = await (await caches.open("morning-scout-data")).match(url);
+    return hit ? await hit.text() : null;
+  } catch {
+    return null; // no cache in this browser or in this mode
+  }
+};
+async function readJson(url) {
+  const old = useSaved ? await saved(url) : null;
+  if (old === null) return JSON.parse(await download(url));
+  const data = JSON.parse(old);
+  shownSaved.set(url, old);
+  return data;
+}
+
+// true if the server has other news than the saved copy that was shown; from now on all news comes from the server
+export async function freshNews() {
+  useSaved = false;
+  const changed = await Promise.all([...shownSaved].map(([url, old]) => download(url).then(text => text !== old, () => false)));
+  shownSaved.clear();
+  return changed.includes(true);
+}
 
 // which categories have stories, and from which day
 export const loadIndex = () => readJson("data/index.json").then(d => {

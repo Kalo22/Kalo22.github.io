@@ -143,7 +143,6 @@ export function renderFeed(items, categories, main, nav, latest) {
   const add = (cards, i, tag, name) => {
     const art = card(i, latest, tag, !pictures && isHttps(i.image), name);
     if (isHttps(i.image)) pictures++;
-    art.style.transitionDelay = (Math.min(cards.children.length, 5) * 120) + "ms";
     cards.append(art);
     return art;
   };
