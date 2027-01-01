@@ -576,3 +576,10 @@ html.by-post { --story: calc(100vh - 64px - env(safe-area-inset-top) - var(--foo
   .scrolled main::after, body[data-view="feed"].scrolled main::after { opacity: 0; animation: none; }
 }
 @keyframes scroll-hint { 0% { transform: translateY(-36px); opacity: 0; } 40% { opacity: .65; } 100% { transform: translateY(56px); opacity: 0; } }
+
+/* one story at a time: the header and the first story are one screen (js/app.js measures --lead, the room above it) */
+html.by-post.joined header { scroll-snap-align: none; }
+html.by-post.joined[data-theme] body[data-view] #news article.first-story.first-story.first-story { scroll-margin-top: var(--lead);
+  min-height: calc(var(--story) - var(--lead)); }
+html.by-post.joined[data-theme] body[data-view] #news article.first-story.first-story .media.media { flex-basis: calc((var(--story) - var(--lead)) * .25); }
+html.by-post.joined[data-theme] body[data-view] #news article.first-story.first-story .media img { min-height: calc((var(--story) - var(--lead)) * .2); }
