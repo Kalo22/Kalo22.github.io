@@ -96,19 +96,40 @@ function setMode() {
   const on = getSettings().scroll === "post" && (view === "feed" || view === "category") && !!main.querySelector("article");
   document.documentElement.classList.toggle("by-post", on);
   main.querySelector(".end")?.remove();
+  joinHeader();
   if (!on) return;
   const end = el("div", "end"), back = el("button", "", "Back to the first story");
   back.type = "button";
   back.addEventListener("click", () => {
-    scrollTo({ top: span(stops()[1]).start, behavior: still.matches ? "instant" : "smooth" });
+    scrollTo({ top: 0, behavior: still.matches ? "instant" : "smooth" });
     main.querySelector("article h3 a")?.focus({ preventScroll: true });
   });
   end.append(el("p", "", "That is all for today"), back);
   main.append(end);
 }
 
-// the places the page stops at: the header, each story and the end
-const stops = () => [title.parentElement, ...main.querySelectorAll("article, .end")];
+// The header and the first story are one screen, so that one swipe brings both: the first story is shorter by the
+// room above it, and the page stops with the header in view. On a phone held sideways there is not enough room.
+function joinHeader() {
+  const root = document.documentElement, first = main.querySelector("article");
+  main.querySelector(".first-story")?.classList.remove("first-story");
+  const join = byPost() && !!first && innerHeight >= 500;
+  root.classList.toggle("joined", join);
+  if (!join) return;
+  first.classList.add("first-story");
+  const lead = first.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0);
+  first.style.setProperty("--lead", Math.max(0, Math.round(lead)) + "px");
+}
+// measured again whenever something above the first story may have changed: the header grows when the greeting
+// or a font arrives, and the stories' own layout settles after they are put on the page
+const rejoin = new ResizeObserver(() => { if (byPost()) requestAnimationFrame(joinHeader); });
+rejoin.observe(title.parentElement);
+rejoin.observe(main);
+addEventListener("resize", () => { if (byPost()) joinHeader(); });
+
+// the places the page stops at: the header (unless it is joined to the first story), each story and the end
+const stops = () => [...(document.documentElement.classList.contains("joined") ? [] : [title.parentElement]),
+  ...main.querySelectorAll("article, .end")];
 // the first and the last scroll position that show a stop; they differ if it is taller than the screen
 function span(e) {
   const page = getComputedStyle(document.documentElement), box = e.getBoundingClientRect();
