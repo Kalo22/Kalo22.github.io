@@ -1,43 +1,43 @@
 {
   "category": "biology",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "biology",
-      "title": "Discarded strawberry leaves may help protect nerve cells in Parkinson's, mouse study finds",
-      "summary": "Researchers at Osaka Metropolitan University found that extracts from strawberry leaves, which growers usually discard, improved movement and reduced nerve cell damage in mice with Parkinson's-like symptoms. The leaves contain higher levels of antioxidant polyphenols than the fruit does. The authors say the findings only raise the possibility that this farm waste could one day help prevent the disease.",
-      "topic": "Parkinson's disease",
+      "title": "Molecular map shows how a sweet protein from a West African fruit activates the human sweet taste receptor",
+      "summary": "Researchers at Columbia's Zuckerman Institute used cryo-electron microscopy, a method that images molecules in near-atomic detail, to study thaumatin, a protein from a West African fruit that is over 100,000 times sweeter than table sugar, molecule for molecule. The protein binds to several sites outside the human sweet taste receptor, which closes the receptor's Venus flytrap domain, the part that acts like a hinged trap, and switches it on. Thaumatin does not enter the pocket where sugars bind, according to the study published in the journal Cell.",
+      "topic": "Sweet taste",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "published": "2026-12-31T18:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/much-sweeter-than-suga.jpg",
+      "colour": "#000000"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "biology",
+      "title": "Self-cleaving RNA tools could help plants produce more proteins without slowing their growth",
+      "summary": "Researchers led by Dr. Zachary Taylor in Professor Ralph Bock's group tested self-cleaving ribozymes, which are RNA molecules that cut themselves at set points, to split RNA from synthetic genes inside tobacco chloroplasts, the structures where plants make energy. The best-performing ribozyme worked better than a method that relies on the plant's own proteins, and the target protein reached about 10% of total leaf protein. The plants' growth was not slowed, which could make plants more useful as production platforms for proteins and pharmaceuticals.",
+      "topic": "Plant biotechnology",
+      "source": "Phys.org Biology",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "published": "2026-12-31T20:00+02:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tobacco-plants-carryin.jpg",
+      "colour": "#3e482d"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "biology",
+      "title": "Scientists uncover how plants make mitraphylline, a rare compound with possible cancer-fighting properties",
+      "summary": "Scientists at UBC Okanagan, led by doctoral student Tuan-Anh Nguyen and Dr. Thu-Thuy Dang, found two plant enzymes that work together to make mitraphylline, a rare molecule with a twisted three-dimensional structure. The first enzyme sets up the molecule's three-dimensional arrangement, and the second completes the change that gives it its distinctive shape. The molecule belongs to a family that has shown antitumor and anti-inflammatory properties, and the findings could make it easier to produce these compounds.",
+      "topic": "Plant chemistry",
       "source": "ScienceDaily Biology",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "published": "2026-12-30T15:40+02:00",
-      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
-      "colour": "#18371b"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "biology",
-      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
-      "summary": "Climate change, longer droughts and hotter summers are known to raise the risk of wildfires in Chile. A study also points to invasive nonnative plants, which can change how fires behave and make ecosystems more flammable. These less widely recognised factors may also play a role in how wildfires spread.",
-      "topic": "Wildfires, invasive plants",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-      "published": "2026-12-31T03:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-identifies-invas.jpg",
-      "colour": "#424127"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "biology",
-      "title": "Fossil carnivore's ever-growing canine teeth offer a clue to how walruses got their tusks",
-      "summary": "Neotherium mirum, a fossil animal more than 15 million years old from California's Sharktooth Hill Bonebed, could keep adding material to its canine tooth roots long after most other carnivores' teeth stopped growing. The fossil shows an early step in the tooth growth that may have led to walrus tusks. The article's headline links tusks to fights over mates, which the extract does not explain.",
-      "topic": "Walrus evolution",
-      "source": "Phys.org Biology",
-      "url": "https://phys.org/news/2026-12-walruses-tusks.html",
-      "published": "2026-12-30T18:20+02:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/pacific-walrus.jpg",
-      "colour": "#5d3f25"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "published": "2026-12-31T12:27+02:00",
+      "image": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
+      "colour": "#1b2836"
     }
   ]
 }

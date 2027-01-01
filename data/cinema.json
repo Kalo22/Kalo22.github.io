@@ -1,67 +1,67 @@
 {
   "category": "cinema",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cinema",
-      "title": "South Korea's 2026 cinema attendance rebounds 11.9%, with local films gaining share",
-      "summary": "According to the Korean Film Council's KOBIS data, South Korean cinema attendance reached about 118.6 million admissions through Dec. 30, up 11.9% on 2025, and revenue rose 17.5% to KRW1.230 trillion. Korean films drew about 55.9 million admissions, up 28.4%, lifting their market share to 47.1%. The historical epic \"The King's Warden\" drew 16.9 million admissions, the second-most-attended film in South Korean box office history.",
-      "topic": "South Korea box office",
-      "source": "Variety Film",
-      "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
-      "published": "2026-12-31T14:44+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/02/The-Kings-Warden.jpg",
-      "colour": "#3a3028"
+      "title": "Caroline Thompson, screenwriter of 'Edward Scissorhands' and 'The Addams Family', dies at 70",
+      "summary": "Caroline Thompson, who wrote Tim Burton's 'Edward Scissorhands', 'The Nightmare Before Christmas' and 'Corpse Bride', has died at 70 after a battle with ALS. She also wrote the 1991 'The Addams Family' and the 1993 'The Secret Garden', and directed the 1994 film 'Black Beauty'.",
+      "topic": "Film obituary",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/",
+      "published": "2026-12-31T20:40+02:00",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Unknown_ba42ee-rotated-e1798742325399.jpeg?w=650",
+      "colour": "#932838"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cinema",
-      "title": "Spain's 2026 box office rises 35% to a record for local films",
-      "summary": "According to Rentrak Spain's provisional figures through Dec. 30, Spanish box office rose 35% to €613 million, and admissions reached 85.5 million, up 31%. Spanish films took a record €137 million, and \"La Bola Negra\" became the second-highest-grossing local film of all time in Spain with €42.5 million.",
-      "topic": "Spain box office",
+      "title": "Kiefer Sutherland charged with battery and assault by Los Angeles city attorney",
+      "summary": "The Los Angeles City Attorney has charged actor Kiefer Sutherland with three misdemeanor counts of criminal threats, battery and assault. The charges relate to an alleged assault on a rideshare driver in Hollywood after his arrest in January, and Sutherland has previously denied all allegations. He is due to be arraigned on January 27 in Los Angeles Superior Court.",
+      "topic": "Kiefer Sutherland",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
-      "published": "2026-12-31T13:14+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/09-La-Bola-Negra-2.jpg",
-      "colour": "#655035"
+      "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+      "published": "2027-01-01T03:17+02:00",
+      "image": "https://variety.com/wp-content/uploads/2026/12/2293629398.jpg",
+      "colour": "#bec7c1"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cinema",
-      "title": "Italy's 2026 box office reaches about $696 million, its best result since 2016",
-      "summary": "According to the national compiler Cinetel's preliminary report, Italian cinema admissions rose about 25% to more than 85.5 million in 2026, with grosses of roughly €658 million ($696 million), up about 32%. Italian-produced films had their best year in a decade, with a market share above 26.5%, and \"The Odyssey\" was among the top titles.",
-      "topic": "Italy box office",
-      "source": "Variety Film",
-      "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
-      "published": "2026-12-31T12:40+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg",
-      "colour": "#282222"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "cinema",
-      "title": "Dune: Part Three passes $400 million worldwide, faster than its predecessor",
-      "summary": "Warner Bros. and Legendary's \"Dune: Part Three\" had grossed $405 million worldwide and $180 million domestically by Tuesday, 13 days after its Dec. 18 domestic release. It reached $400 million two days faster than \"Dune: Part Two\" did at the same point in its run.",
-      "topic": "Dune film",
+      "title": "Elon Musk's promised AI-made full-length 'Odyssey' film misses its end-of-year deadline",
+      "summary": "In July, Elon Musk said that Grok Imagine would make a full-length movie of Homer's 'The Odyssey' before the end of this year. A seven-minute first chapter came out in October, but according to the report the full-length film has not been released by the deadline.",
+      "topic": "AI filmmaking",
       "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/",
-      "published": "2026-12-30T22:44+02:00",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/rev-1-DUN3-T1-0050rv3_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1",
-      "colour": "#3f2f30"
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+      "published": "2027-01-01T11:00+02:00",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/AI-Odyessyy.png?crop=0px%2C0px%2C3445px%2C1928px&resize=1440%2C810",
+      "colour": "#b8c0c8"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cinema",
-      "title": "India's censor board refuses certificate for Robert Eggers' horror film Werwulf",
-      "summary": "India's Central Board of Film Certification has refused to certify Robert Eggers' \"Werwulf\", blocking its planned Jan. 1 release in the country. Its chair said an examination committee found multiple violations of certification guidelines, and the applicant accepted the recommendations and closed the application. According to ANI, citing unnamed sources, the objections concerned depictions of satanism and cannibalism, along with extreme violence.",
-      "topic": "Werwulf censorship",
+      "title": "Netflix and Skydance shares fall in 2026 while Disney, Lionsgate and Starz rise",
+      "summary": "Media stocks had a mixed 2026, with Netflix down 33.6% and Skydance down 38.1% for the year to the close on December 30. Disney rose 20.4%, helped by box office hits and its parks business, while Lionsgate rose 44% amid talks about a possible sale and Starz more than doubled.",
+      "topic": "Hollywood stocks",
       "source": "Variety Film",
-      "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
-      "published": "2026-12-31T10:37+02:00",
-      "image": "https://variety.com/wp-content/uploads/2026/12/09-Werwulf-1.jpg",
-      "colour": "#1f2124"
+      "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
+      "published": "2026-12-31T21:03+02:00",
+      "image": "https://variety.com/wp-content/uploads/2024/12/Media-stocks-NYSE.jpg",
+      "colour": "#524d49"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "cinema",
+      "title": "A24 buys the Los Feliz 3 cinema in Los Angeles",
+      "summary": "Independent studio A24 has completed the purchase of the Los Feliz 3 Theatre on the east side of Los Angeles, a cinema in the neighbourhood since the 1930s. A24 plans to keep it as a film venue and also host live events such as comedy, music and performances. The theatre was previously run by Vintage Cinemas.",
+      "topic": "Cinemas",
+      "source": "IndieWire",
+      "url": "https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/",
+      "published": "2026-12-31T19:47+02:00",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1345427916.jpg?w=650",
+      "colour": "#381e21"
     }
   ]
 }

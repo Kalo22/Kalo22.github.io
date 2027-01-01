@@ -1,67 +1,55 @@
 {
   "category": "climate",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "climate",
-      "title": "Global temperatures back above 2C over preindustrial levels as record El Niño brings floods and droughts",
-      "summary": "Global temperatures have returned to more than 2C above preindustrial levels, and the record-breaking El Niño, a periodic warming of the Pacific Ocean, shows no sign of fading. Floods and mudslides have killed at least 108 people in Ecuador since August, with 73 dead in Peru and 19 in Bolivia. Paraguay's president has declared a \"climate catastrophe\" after rainfall displaced tens of thousands of people in Argentina and Paraguay.",
-      "topic": "El Niño, global heating",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "More than 40 people have died and dozens are missing after a huge avalanche buried homes in GG Sheikh village in Indian-administered Kashmir, local officials said. A federal minister had earlier put the death toll at 65, and officials expect the number to rise. Heavy snow, blocked roads and bad weather that stopped helicopters landing have slowed rescue work, though the army has opened a route to the village.",
+      "topic": "Kashmir avalanche",
+      "source": "BBC Science and Environment",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+      "published": "2027-01-01T13:53+02:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+      "colour": "#667f9e"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "climate",
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "summary": "From 1 January, high-carbon imports such as aluminium, cement, fertiliser, hydrogen, iron and steel face a carbon-based charge in the UK for the first time. This carbon border adjustment mechanism aims to stop UK firms being undercut by goods from countries with weak greenhouse gas controls. In the first year companies only need to keep import records, and payments begin at the end of May 2028. Some experts warn that developing countries could be placed at a disadvantage.",
+      "topic": "Carbon tariffs",
       "source": "The Guardian Climate",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "published": "2026-12-30T21:50+02:00",
-      "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=700&quality=85&auto=format&fit=max&s=9447611219e91cd16ae6be9f74223469",
-      "colour": "#cca36d"
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "published": "2027-01-01T10:00+02:00",
+      "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=700&quality=85&auto=format&fit=max&s=a789bd22f02010f6efa5b2d27cd6732d",
+      "colour": "#582d17"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "climate",
-      "title": "Northern Ireland's wettest January since 1877 among a year of contrasting weather",
-      "summary": "The Met Office says January 2026 was Northern Ireland's second wettest month on record and its wettest since 1877, with 195.6mm of rain, 170% of the long-term average. County Down recorded its wettest January on record. The year also included four summer heatwaves, with temperatures coming close to an all-time record.",
-      "topic": "Northern Ireland weather",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o",
-      "published": "2026-12-31T08:52+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg",
-      "colour": "#86accf"
+      "title": "UK electricity demand rises for third year running in 2026, driven by EVs and data centres",
+      "summary": "According to Carbon Brief analysis, UK electricity demand rose by around 1.5% in 2026, the third straight year of growth. About half the increase came from electric vehicles, around a quarter from data centres and a fifth from higher air conditioning use in record summer heat. Record renewable output covered all of the extra demand, while gas power generation fell slightly. The government has reportedly dropped its target for 95% of electricity to come from low-carbon sources by 2030.",
+      "topic": "UK electricity",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "published": "2027-01-01T08:00+02:00",
+      "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2K8740R.jpg",
+      "colour": "#813013"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "climate",
-      "title": "Heatwaves linked to mass fish deaths in English rivers and lakes",
-      "summary": "The Environment Agency says the 2026 droughts put \"tremendous stress\" on local fish populations. A BBC Freedom of Information request found that more than half of the fish death reports in England since 2016 were in June, July and August, though 2026 data is not yet fully collated. Warmer water holds less oxygen while fish need more of it, and algae blooms in heat can also drain oxygen, leaving fish gasping at the surface.",
-      "topic": "Heatwaves, fish deaths",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
-      "published": "2026-12-31T08:10+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
-      "colour": "#2b382b"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "climate",
-      "title": "England's new 2,689-mile coastal path faces rerouting as the sea erodes it",
-      "summary": "The BBC has found at least eight sections of the King Charles III England Coast Path could be re-routed weeks after completion. Its research identified 44 places on the coast where the path appears to need repairs, many due to erosion, landslips or storm damage. The path's architects say these planned \"roll backs\" are what the route was designed to accommodate.",
-      "topic": "Coastal erosion",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
-      "published": "2026-12-31T02:10+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg",
-      "colour": "#6895c1"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "climate",
-      "title": "California's Rose Parade postponed for the first time in 137 years due to storm",
-      "summary": "The Rose Parade in Pasadena, California, has been postponed for the first time in its 137-year history because of a powerful storm with relentless rain and strong winds. Organisers say it will be moved to a later date, and the storm has already caused evacuations, water rescues and the collapse of a beach pier. The accompanying Rose Bowl football game is still scheduled for Friday.",
-      "topic": "California storm",
-      "source": "BBC Science and Environment",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-      "published": "2026-12-31T04:19+02:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "colour": "#3b2811"
+      "title": "House Democrats map out bipartisan climate agenda for 2027",
+      "summary": "Democrats will take control of the US House in January with their largest majority in 30 years, but climate leaders are focusing on laws that can win Republican support. President Donald Trump keeps veto power, and Democrats lack the two-thirds majorities needed to override him without Republican votes. Most clean energy investments in the 2022 Inflation Reduction Act were erased after Trump returned to office in 2025. A nonprofit, the SEEC Institute, has released a list of more than 800 policy ideas.",
+      "topic": "US climate policy",
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/",
+      "published": "2027-01-01T12:00+02:00",
+      "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2304901122.jpg",
+      "colour": "#362c2f"
     }
   ]
 }

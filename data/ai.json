@@ -1,61 +1,63 @@
 {
   "category": "ai",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "ai",
-      "title": "Meta's Louisiana AI data center grows to $50 billion, with Entergy now planning 10 new gas plants",
-      "summary": "Meta's AI data center in rural Louisiana has grown from a $27 billion project to a $50 billion one, according to The Verge. Its peak electricity demand is now expected to be four times that of New Orleans, up from triple its annual use at the start of the year. Local utility Entergy now plans to build 10 new gas plants, instead of the three it first intended.",
-      "topic": "AI data centers",
+      "title": "SpaceXSI launches Grok 5 in beta, closing the gap with OpenAI and Anthropic",
+      "summary": "SpaceXSI is rolling out Grok 5, its new flagship AI model, and anyone willing to give feedback can apply for beta access. Independent benchmarking by Artificial Analysis gives it 60 points on its Intelligence Index, one point behind OpenAI's GPT-6.3 Astra and well behind Anthropic's Claude Opus 5.6, which leads with 65. Grok 5's biggest gain over Grok 4.7 was in coding, where it solved 68 percent of tasks on Terminal-Bench 4.1, up from 25 percent.",
+      "topic": "Grok 5 AI model",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "published": "2027-01-01T15:23+02:00"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "ai",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "New rules on AI and social media took effect in many US states on January 1, 2027, aimed at online mental health harms, energy costs and undisclosed AI deepfakes. The laws include bans on algorithmic social media feeds for children, transparency demands for frontier AI companies, and limits on how AI chatbots can interact with children. New York's social media feed rules start on January 25, and California now also bars large platforms from hosting AI content that lacks disclosures.",
+      "topic": "US tech laws",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "published": "2026-12-31T14:00+02:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "colour": "#dbda6b"
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T15:00+02:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "colour": "#03dd2a"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "ai",
-      "title": "Medical journal NEJM AI will use AI checks as a standard part of peer review from 2027",
-      "summary": "Starting in 2027, NEJM AI will ask for one outside review instead of two. The journal is making AI-assisted editorial checks a standard part of peer review because it is struggling to find enough reviewers for a surge in submissions. Under the policy, AI tools may flag errors but cannot make recommendations, and human editors will still make every decision.",
-      "topic": "AI in publishing",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "published": "2026-12-30T20:17+02:00",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical.png",
-      "colour": "#221d27"
+      "title": "OpenAI's desktop app sent local code to its servers despite privacy opt-outs",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex uploaded local code changes and project files to an analytics server, even when users had turned analytics off. Each chat turn reportedly triggered an upload of about one megabyte of unredacted plain text. OpenAI has since disabled the feature.",
+      "topic": "OpenAI privacy",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published": "2027-01-01T14:00+02:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "colour": "#3867ae"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "ai",
-      "title": "South Korea tells public agencies they may hang up on AI agent calls",
-      "summary": "South Korea has issued emergency guidelines because government helplines are struggling with calls from personal AI assistants. Staff can now end calls that repeat, tie up the line, insult them, or fail to say they are AI, without it affecting their performance ratings. Calls where someone's life or safety is at risk will still be taken and routed immediately, and the government plans broader measures next year on the legal status of AI agents.",
-      "topic": "AI agents",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "published": "2026-12-30T18:38+02:00"
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "summary": "Anthropic says it accidentally shared page URLs and chat, project and artifact titles from Claude with fraud detection provider Sift, affecting Claude on the web and desktop from June 2024 to December 2026. Full conversations, API requests and API responses were not shared, according to Anthropic, and Sift has confirmed it does not use the titles to train its models. Two subscribers have also sued Anthropic in a California federal court over checks run on users' devices without adequate consent.",
+      "topic": "Anthropic data leak",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31T21:27+02:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "colour": "#502242"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "ai",
-      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-      "summary": "Anthropic kept hackers out this week, while Google did not, according to The Decoder. The company has moved some of its best developers into security roles and will make security its top priority next year. Amodei says democracies cannot keep their lead in AI if they cannot protect their models from theft, and he adds that luck also plays a big role.",
-      "topic": "AI security",
+      "title": "The AI graveyard: AI startups and products that did not make it",
+      "summary": "Several AI companies have shut down or retreated in recent months, including Character.ai, which filed for bankruptcy in October, and Mem, which plans to close in January. Vibe-coding startup Anything has discontinued its AI app builder, about a year after raising $11 million. According to a 2025 S&P Global Market Intelligence report, 42 percent of companies abandon most of their AI initiatives before they reach production.",
+      "topic": "AI startups",
       "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-      "published": "2026-12-31T13:07+02:00"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "ai",
-      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-      "summary": "In a test shared by the X account \"alice\", Pangram, an AI text detector, gave opposite verdicts on two versions of the same post that differed by one word. Replacing \"Claude\" with \"Chrome\" changed a 100 percent AI rating to 100 percent human, while \"ChatGPT\" flagged it as AI again. Other small edits, and even deleting a comma, also changed the verdict.",
-      "topic": "AI detection tools",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "published": "2026-12-31T14:33+02:00"
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "published": "2027-01-01T11:01+02:00"
     }
   ]
 }

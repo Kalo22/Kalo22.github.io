@@ -1,67 +1,67 @@
 {
   "category": "cars",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cars",
-      "title": "US regulator widens Tesla door handle probe to 3.7 million cars",
-      "summary": "The National Highway Traffic Safety Administration expanded its investigation on December 28 to cover 3.7 million Teslas, including the Model S, X, Y, 3 and Cybertruck. It says the electronic handles may fail when the 12-volt battery is low, which could trap occupants. The regulator has received one injury report and 34 complaints, 29 of them from owners who said they were trapped.",
-      "topic": "Tesla recall probe",
-      "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/news/a74817492/nhtsa-tesla-door-handle-investigation/",
-      "published": "2026-12-30T18:07+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/7894774d-e22b-42d0-a83d-a6ee1c134366.jpg",
-      "colour": "#686a44"
+      "title": "\"Clearly a proper GTI\": first drive of the 2027 Volkswagen ID Polo GTI",
+      "summary": "Volkswagen's first electric GTI performance model is the ID Polo GTI, based on the seventh-generation Polo supermini. The car is a GTI rather than the GTX badge used on its other electric hot versions. Autocar's UK first drive took place in the Brecon Beacons.",
+      "topic": "Volkswagen EVs",
+      "source": "Autocar",
+      "url": "https://www.autocar.co.uk/car-news/electric-cars/clearly-proper-gti-uk-exclusive-first-drive-2027-vw-id-polo-gti",
+      "published": "2027-01-01T12:00+02:00",
+      "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/vw-id-polo-gti-feature-2026-005.jpg?itok=3hsTg6Mu",
+      "colour": "#a6866c"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cars",
-      "title": "Tesla's Cybercab sales agreement sets a $50,000 penalty for reselling the car",
-      "summary": "Tesla's binding order agreement says buyers who sell, transfer or encumber a Cybercab without written approval face a penalty of at least $50,000. The document has no end date for this resale penalty. It also allows Tesla to disable the car remotely and bar the buyer from future Tesla purchases.",
-      "topic": "Tesla Cybercab",
-      "source": "Car and Driver",
-      "url": "https://www.caranddriver.com/news/a74818170/tesla-cybercab-resale-penalty/",
-      "published": "2026-12-30T21:13+02:00",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/tesla-cybercab-69866b6a06829.jpg",
-      "colour": "#cfc6ae"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "cars",
-      "title": "Genesis GV90 reportedly takes about 1,500 orders in 20 days, half for the coach-door version",
-      "summary": "Genesis's first full-size electric flagship, the GV90, reportedly drew around 1,500 orders in about 20 days. Half of buyers chose the ultra-luxury Neolun version with hidden coach doors. Orders opened in South Korea on November 10, 2026, where the base seven-seat model starts at 139.5 million won.",
-      "topic": "Genesis GV90",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version/",
-      "published": "2026-12-31T00:00+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/08/Genesis-GV90-coach-door-image.jpeg?quality=82&strip=all&w=1000",
-      "colour": "#0f1d36"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "cars",
-      "title": "US FuelEconomy.gov fuel-economy website remains offline for weeks",
-      "summary": "The Department of Energy's FuelEconomy.gov, which lists EPA fuel-economy ratings for nearly every vehicle, has been down since around December 11, 2026, according to Road & Track. The site shows only a maintenance notice and was still offline when Carscoops published. Car buyers rely on it when comparing running costs.",
-      "topic": "Fuel economy data",
+      "title": "Pocket Bunny R34: a carbon-clad Suzuki Twin kei car styled as a Nissan Skyline GT-R",
+      "summary": "Japanese tuner T.R.A Kyoto has built a body kit that makes the small Suzuki Twin kei car look like a Nissan Skyline GT-R R34. Only the greenhouse, roof, pillars, doors and mirrors come from the Suzuki, and the rest is custom bodywork. The car is due at the 2027 Tokyo Auto Salon, alongside a carbon-fibre version.",
+      "topic": "Car tuning",
       "source": "Carscoops",
-      "url": "https://www.carscoops.com/2360323/fueleconomy-dot-gov-down/",
-      "published": "2026-12-30T21:50+02:00",
-      "image": "https://www.carscoops.com/img/gallery/why-the-heck-is-fueleconomy-gov-still-down/l-intro-1798660145.jpg",
-      "colour": "#203157"
+      "url": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
+      "published": "2027-01-01T12:00+02:00",
+      "image": "https://www.carscoops.com/img/gallery/honey-i-shrunk-the-gt-r-meet-the-carbon-suzuki-that-thinks-its-a-skyline/l-intro-1798649742.jpg",
+      "colour": "#454241"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "cars",
-      "title": "BYD plans up to 300 five-minute flash-charging stations in Spain by 2028",
-      "summary": "BYD plans to open as many as 300 Flash Charging stations in Spain by 2028, with chargers delivering up to 1,500 kW. The company says compatible cars can charge from 10% to 70% in five minutes. The rollout follows a similar BYD announcement for the UK.",
-      "topic": "EV charging",
+      "title": "2026 Cadillac Lyriq-V review: strong performance, weak efficiency",
+      "summary": "Electrek's reviewer found the 2026 Cadillac Lyriq-V the best of the Cadillac EVs they have tested. It has a 615 hp dual-motor powertrain, reaches 60 mph in 3.3 seconds, and starts at US$81,295. Its real-world efficiency was 233 Wh/km, roughly 438 km (272 miles) of range, which the reviewer called its weak point.",
+      "topic": "Electric cars",
       "source": "Electrek",
-      "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
-      "published": "2026-12-31T00:33+02:00",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_SPAIN_MAIN.jpg?quality=82&strip=all&w=1000",
-      "colour": "#6a6e64"
+      "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+      "published": "2027-01-01T02:08+02:00",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/IMG_4541_00-e1794500646618.jpeg?quality=82&strip=all&w=1000",
+      "colour": "#1f272f"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "cars",
+      "title": "Cosworth expects to keep building bespoke engines for many decades",
+      "summary": "Cosworth's managing director, Bruce Wood, told CarScoops that the company expects to keep building bespoke engines for a long time. The firm supplies naturally aspirated engines for hypercars, including the Aston Martin Valkyrie and the Bugatti Tourbillon. Cosworth also builds the V10 for the Red Bull RB17 hypercar.",
+      "topic": "Car engines",
+      "source": "Autocar",
+      "url": "https://www.autocar.co.uk/car-news/motorsport/name-father-meet-david-brabham",
+      "published": "2027-01-01T09:00+02:00",
+      "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/908_le_man_gettyimages-1246479302_2.jpg?itok=GLgzkxpw",
+      "colour": "#555c65"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "cars",
+      "title": "Matt LeBlanc's former Slantnose Porsche 911 Turbo sells for nearly $1.67 million",
+      "summary": "A 1984 Porsche 911 Turbo once owned by Matt LeBlanc failed to sell at a Mecum auction in August, when bidding reached $650,000. It was then offered with no reserve on Bring A Trailer and sold for nearly $1.67 million. The car has under 1,000 miles and is one of 34 examples of its model year.",
+      "topic": "Classic cars",
+      "source": "Carscoops",
+      "url": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
+      "published": "2027-01-01T01:00+02:00",
+      "image": "https://www.carscoops.com/img/gallery/matt-leblancs-former-slantnose-porsche-just-sold-for-1-665-million/l-intro-1797949158.jpg",
+      "colour": "#b2182a"
     }
   ]
 }

@@ -1,53 +1,67 @@
 {
   "category": "gaming",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stale": false,
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "gaming",
-      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-      "summary": "Owlcat Games has delayed its role-playing game Warhammer 40,000: Dark Heresy by four weeks. The studio says it needs more time to polish the game.",
-      "topic": "Game delay",
+      "title": "GTA 6 has reportedly sold over 65 million copies, according to analyst estimates",
+      "summary": "Grand Theft Auto 6 has reportedly sold more than 65 million copies since its launch. The figure comes from new analyst estimates rather than an official publisher announcement.",
+      "topic": "GTA 6 sales",
       "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-      "published": "2026-12-30T19:12+02:00",
-      "image": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "colour": "#ac3828"
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "published": "2026-12-31T19:24+02:00",
+      "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "colour": "#021557"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "gaming",
-      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
-      "summary": "Eurogamer has named Grand Theft Auto 6 its game of the year for 2026. Its reviewers called the game astounding because it combines many separate things, each executed surprisingly well.",
-      "topic": "GTA 6",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-      "published": "2026-12-31T13:32+02:00"
-    },
-    {
-      "date": "2026-12-31",
-      "field": "gaming",
-      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
-      "summary": "Michael Jai White, who plays Kordell Grant in GTA 6, has clarified his comments that video games are a waste of time. In a Vlad TV interview he said he has no interest in playing games and sees no benefit in them for himself, while not judging others.",
-      "topic": "GTA 6 actor",
+      "title": "Sony sues US government to get its full tariff refund back",
+      "summary": "Sony has filed a lawsuit in the US Court of International Trade on December 28, asking for the prompt return of its tariff money. The US Supreme Court earlier this year ruled Trump's tariffs unconstitutional, and the government said it would refund the taxes collected, but the process has been slow. Sony had raised the PS5 price by $50 in August 2025, citing a challenging economic environment.",
+      "topic": "Sony tariffs",
       "source": "IGN",
-      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-      "published": "2026-12-31T13:02+02:00",
-      "image": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
-      "colour": "#202338"
+      "url": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
+      "published": "2026-12-31T19:46+02:00",
+      "image": "https://assets-prd.ignimgs.com/2026/12/31/trump-main-1798739040706.jpg",
+      "colour": "#a6c6d2"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "field": "gaming",
-      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-      "summary": "The creator of Game UI Database, a long-standing resource for game developers, is in conflict with a copycat site. The rival is an AI-generated \"alternative\" built for AI users.",
-      "topic": "Game UI copycat",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
-      "published": "2026-12-31T05:06+02:00",
-      "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
-      "colour": "#5c5861"
+      "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "summary": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. The designation comes only weeks before the game's release.",
+      "topic": "4A Games Russia",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "published": "2026-12-31T18:57+02:00",
+      "image": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "colour": "#343531"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "gaming",
+      "title": "Five surprising findings in Steam's best-selling games of 2026",
+      "summary": "Valve has published a detailed look at Steam in 2026, and Polygon's analysis of its top 100 lists found about 14 new releases, 16 top sellers and 8 most-played titles with AI disclosures. Valve had to pause its Steam Next Fest event amid a flood of AI-assisted games, and indie developers say it is harder than ever to stand out.",
+      "topic": "Steam sales",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+      "published": "2026-12-31T21:25+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg?w=1000",
+      "colour": "#7567b5"
+    },
+    {
+      "date": "2027-01-01",
+      "field": "gaming",
+      "title": "Polygon lists the 50 most anticipated games of 2027",
+      "summary": "Polygon has ranked the 50 most anticipated games of 2027, with at least one notable release every week or two through May. The list includes puzzle games, action roguelikes, a Zelda-style adventure, remakes of Japanese role-playing games and new entries in Nintendo, PlayStation and Xbox series. Armatus, a post-apocalyptic Paris roguelike shooter from Counterplay Games, is among the highlights.",
+      "topic": "2027 games",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/most-anticipated-games-2027/",
+      "published": "2027-01-01T13:00+02:00",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg?w=1000",
+      "colour": "#7b3712"
     }
   ]
 }
