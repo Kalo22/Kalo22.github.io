@@ -61,17 +61,40 @@ function shortcut(c) {
   return item;
 }
 
-// The menu button, at the bottom right of the search window. It rides up with the phone's keyboard,
-// and leads to the menu: the categories and the round bubbles.
+// The menu button, at the bottom right of the search window. It rides up with the phone's keyboard and shows
+// the round bubbles beside it, without the categories. Search stays open until a bubble leads elsewhere.
 function menuAboveKeyboard(box) {
   const menu = button("win-menu", "", "Open menu");
   menu.append(el("span"));
-  // the field keeps the focus until the tap is over: else the keyboard leaves and the button moves from under the finger
-  menu.addEventListener("pointerdown", e => e.preventDefault());
+  menu.setAttribute("aria-expanded", false);
+  // a tap leaves the focus in the field: else the keyboard leaves and the buttons move from under the finger
+  const keep = e => { if (e.target.closest(".win-menu, #bubbles")) e.preventDefault(); };
+  box.addEventListener("pointerdown", keep);
+  box.addEventListener("mousedown", keep);
+  // the page's own bubbles are borrowed, so that they look the same, and are put back when the window closes
+  const bubbles = document.getElementById("bubbles"), place = bubbles.nextSibling, parent = bubbles.parentNode;
   menu.addEventListener("click", () => {
-    closeWindow();
-    document.getElementById("menu-button").click();
+    if (!box.contains(bubbles)) {
+      box.append(bubbles);
+      bubbles.offsetWidth; // drawn closed first, so that they pop out
+    }
+    const open = box.classList.toggle("keys-open");
+    menu.setAttribute("aria-expanded", open);
+    menu.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   });
+  // before the bubble's own action
+  box.addEventListener("click", e => {
+    const bubble = e.target.closest("#bubbles .bubble");
+    if (!bubble) return;
+    // the search bubble: this is search already, so nothing changes
+    if (bubble.tagName !== "A") { e.stopPropagation(); return; }
+    // the page already behind: the address does not change, so the window is closed here
+    if (bubble.getAttribute("aria-current") !== "page" && bubble.getAttribute("href") !== location.hash) return;
+    e.preventDefault();
+    closeWindow();
+    if (bubble.classList.contains("home")) scrollTo({ top: 0 });
+  }, true);
+  box.addEventListener("close", () => { if (box.contains(bubbles)) parent.insertBefore(bubbles, place); });
   box.querySelector(".win-box").append(menu);
   const view = window.visualViewport;
   if (!view) return;
